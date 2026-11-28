@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-11-28T18:31:04Z",
+  "last_run": "2026-11-28T21:45:40Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 27,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -14370,7 +14370,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-11-28T15:15:50Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -15992,17 +15992,17 @@
    "first_seen": "2026-11-18T11:05:29Z",
    "headline": "Näin vaaratiedotetesti eteni radiossa - taustalta kuului rummutusta",
    "headline_en": "Finland to sound emergency alert on every phone at noon",
-   "headline_fi": "Varoitusjärjestelmän uusi testipäivä käsillä - katso suorana kello 11.45 alkaen",
+   "headline_fi": "Näin vaaratiedotetesti eteni radiossa - taustalta kuului rummutusta",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:20:43Z",
+   "last_seen": "2026-11-28T18:33:35Z",
    "weekly": [
     4,
     3,
     23,
-    38
+    39
    ],
-   "this_week": 38,
-   "velocity": 1.5454545454545454,
+   "this_week": 39,
+   "velocity": 1.6956521739130435,
    "markets": {
     "fi": 10
    },
@@ -16069,7 +16069,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T15:15:50Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -16314,58 +16314,59 @@
   "3991": {
    "id": "3991",
    "first_seen": "2026-11-17T10:27:46Z",
-   "headline": "Iraqi government's control of Jurf Al Sakhar marks rare success - but key issues remain | The National",
-   "headline_en": "Iraq deploys army to stronghold of Iran-backed Kataib Hezbollah",
+   "headline": "How an oil feud is deepening rift between Baghdad and Iraq's Kurdish region",
+   "headline_en": "How an oil feud is deepening rift between Baghdad and Iraq's Kurdish region",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-22T14:08:25Z",
+   "last_seen": "2026-11-28T18:33:14Z",
    "weekly": [
     0,
-    0,
-    3,
-    13
+    1,
+    17,
+    32
    ],
-   "this_week": 13,
-   "velocity": 13,
+   "this_week": 32,
+   "velocity": 1.8823529411764706,
    "markets": {
-    "de": 4,
-    "intl": 6
+    "intl": 9,
+    "us": 1
    },
-   "outlets": 4,
+   "outlets": 5,
    "samples": [
     {
-     "t": "العراق ـ اتهامات تهريب النفط تضع \"كتائب حزب الله\" في مواجهة مع بغداد",
-     "u": "https://www.dw.com/ar/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%AA%D9%85%D9%87%D9%84-%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%84%D9%84%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D9%82%D8%A8%D9%84-%D8%AF%D8%AE%D9%88%D9%84-%D9%82%D9%88%D8%A7%D8%AA%D9%87%D8%A7-%D9%85%D8%B9%D9%82%D9%84%D9%87%D8%A7-%D9%81%D9%8A-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82/a-79963732",
-     "d": "dw.com",
-     "c": "de",
-     "l": "ar",
-     "p": "2026-11-16T21:05:27Z"
-    },
-    {
-     "t": "Iraq deploys army to stronghold of Iran-backed Kataib Hezbollah",
-     "u": "https://www.aljazeera.com/news/2026/11/16/iran-deploys-army-to-stronghold-of-iran-backed-kataib-hezbollah",
+     "t": "How an oil feud is deepening rift between Baghdad and Iraq's Kurdish region",
+     "u": "https://www.aljazeera.com/news/2026/11/26/how-an-oil-feud-is-deepening-rift-between-baghdad-and-iraqs-kurdish-region",
      "d": "aljazeera.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-11-16T17:18:14Z"
+     "p": "2026-11-26T14:10:00Z"
     },
     {
-     "t": "Iran's proxy in Iraq rakes in hundreds of millions through oil smuggling",
-     "u": "https://www.reuters.com/world/middle-east/irans-proxy-iraq-rakes-hundreds-millions-through-oil-smuggling-2026-11-16/",
-     "d": "reuters.com",
+     "t": "Iraq's National Security Service reports two more oil smuggling operations | The National",
+     "u": "https://www.thenationalnews.com/news/mena/2026/11/25/iraqs-national-security-service-reports-two-more-oil-smuggling-operations/",
+     "d": "thenationalnews.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-11-16T07:55:00Z"
+     "p": "2026-11-25T16:03:01Z"
+    },
+    {
+     "t": "Iraq's Prime Minister Aims to Wrest More Power from Kurdistan Region",
+     "u": "https://www.nytimes.com/2026/11/24/world/middleeast/iraq-prime-minister-kurdistan-control.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-11-24T19:33:40Z"
     }
    ],
    "abroad_first": "2026-11-12T07:51:49Z",
    "markets_abroad": 2,
    "subjects": [
+    "policy",
     "geopolitics",
-    "policy"
+    "business"
    ],
    "relevant": true,
-   "checked": "2026-11-24T11:45:39Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -16858,7 +16859,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-28T15:15:50Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -18037,22 +18038,22 @@
    "first_seen": "2026-11-22T14:07:59Z",
    "headline": "Asiantuntijat odottavat lisää drooni-iskuja Suomenlahdelle - meriliikenne on silti turvallista",
    "headline_en": "Russian cargo ship struck by drones in Gulf of Finland",
-   "headline_fi": "Suora lähetys kello 17.15: Viranomaiset kertovat Suomeen ajautuneesta palavasta venäläisaluksesta",
+   "headline_fi": "Asiantuntijat odottavat lisää drooni-iskuja Suomenlahdelle - meriliikenne on silti turvallista",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:39Z",
+   "last_seen": "2026-11-28T18:33:06Z",
    "weekly": [
     0,
     1,
-    74,
-    142
+    75,
+    141
    ],
-   "this_week": 142,
-   "velocity": 209,
+   "this_week": 141,
+   "velocity": 1.88,
    "markets": {
-    "fi": 9,
-    "intl": 1
+    "fi": 8,
+    "intl": 2
    },
-   "outlets": 6,
+   "outlets": 7,
    "samples": [
     {
      "t": "Russian cargo ship struck by drones in Gulf of Finland",
@@ -18061,6 +18062,14 @@
      "c": "intl",
      "l": "en",
      "p": "2026-11-22T22:04:34Z"
+    },
+    {
+     "t": "Who's behind drone attacks on Russian ships off Libya and Finland?",
+     "u": "https://www.aljazeera.com/news/2026/11/23/russian-ships-hit-by-drones-off-libya-coast-what-do-we-know",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-23T11:10:12Z"
     }
    ],
    "abroad_first": "2026-11-21T14:01:37Z",
@@ -18206,25 +18215,25 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-11-28T15:15:50Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
   "4255": {
    "id": "4255",
    "first_seen": "2026-11-22T14:08:22Z",
-   "headline": "EU eyes tax on Big Tech to boost budget",
+   "headline": "At odds over budget, EU leaders break off summit early",
    "headline_en": "EU budget: Costa pitches more cuts, Big Tech tax to break deadlock",
    "headline_fi": "EU harkitsee budjettinsa rahoittamista digijättejä verottamalla",
    "state": "acceleration",
-   "last_seen": "2026-11-27T17:35:39Z",
+   "last_seen": "2026-11-28T18:33:07Z",
    "weekly": [
     0,
     0,
-    1,
-    35
+    16,
+    52
    ],
-   "this_week": 35,
+   "this_week": 52,
    "velocity": 21,
    "markets": {
     "de": 5,
@@ -18264,7 +18273,8 @@
    "subjects": [
     "policy",
     "tech",
-    "business"
+    "business",
+    "geopolitics"
    ],
    "relevant": true,
    "checked": "2026-11-22T15:30:53Z",
@@ -18538,14 +18548,14 @@
    "headline_en": "COP31: Climate deal 'not adopted,' summit president says",
    "headline_fi": "YK:n ilmastokokous päättyi tuloksettomana – “Edelläkävijämaiden on nyt etsittävä muita reittejä.”",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:28Z",
+   "last_seen": "2026-11-28T18:32:50Z",
    "weekly": [
     8,
     64,
     70,
-    219
+    224
    ],
-   "this_week": 219,
+   "this_week": 224,
    "velocity": 6.131578947368421,
    "markets": {
     "de": 2,
@@ -18725,7 +18735,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T15:15:50Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -18787,14 +18797,14 @@
    "headline_en": "Ukraine claims strikes on Russian vessels off Libya as cargo ship catches fire in Gulf of Finland",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:23Z",
+   "last_seen": "2026-11-28T18:32:44Z",
    "weekly": [
     0,
     0,
     0,
-    120
+    126
    ],
-   "this_week": 120,
+   "this_week": 126,
    "velocity": 22,
    "markets": {
     "de": 6,
@@ -18922,7 +18932,7 @@
    "headline_en": "Russian attacks across Ukraine injure 30 over past day as rescue operation continues near Kyiv after drone strike",
    "headline_fi": "Ainakin 14 kuoli iskuissa Kiovan alueella - useita yhä kateissa",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:21:11Z",
+   "last_seen": "2026-11-28T18:34:50Z",
    "weekly": [
     0,
     0,
@@ -18990,7 +19000,7 @@
    "headline_en": "Dozens missing as deadly fire tears through Indonesian candy factory",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:27Z",
+   "last_seen": "2026-11-28T18:34:07Z",
    "weekly": [
     0,
     0,
@@ -19044,7 +19054,7 @@
    "headline_en": "As US gears up for Thanksgiving, Iowa braces for controlled bomb blast",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:30Z",
+   "last_seen": "2026-11-28T18:32:56Z",
    "weekly": [
     0,
     0,
@@ -19160,18 +19170,18 @@
   "4244": {
    "id": "4244",
    "first_seen": "2026-11-22T14:08:07Z",
-   "headline": "Kate moved to tears by children’s voice messages in new documentary about cancer journey",
+   "headline": "Amy Dowden praises Cahterine for 'showing the truth of cancer' in new documentary",
    "headline_en": "Kate moved to tears by children’s voice messages in new documentary about cancer journey",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:25Z",
+   "last_seen": "2026-11-28T18:32:48Z",
    "weekly": [
     0,
     0,
-    7,
-    16
+    10,
+    20
    ],
-   "this_week": 16,
+   "this_week": 20,
    "velocity": 2.2857142857142856,
    "markets": {
     "uk": 8,
@@ -19712,7 +19722,7 @@
    "headline_en": "Russia 'plan to launch satellite with nuclear weapon into space by end of the year'",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:55Z",
+   "last_seen": "2026-11-28T18:33:42Z",
    "weekly": [
     0,
     0,
@@ -19780,7 +19790,7 @@
    "headline_en": "From Symantec to Zscaler, the biggest cybersecurity acquisitions",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:21:05Z",
+   "last_seen": "2026-11-28T18:34:45Z",
    "weekly": [
     0,
     0,
@@ -19848,7 +19858,7 @@
    "headline_en": "EU proposes package of Russian sports sanctions, visa bans, and a Krygyzstan crypto blockade",
    "headline_fi": "EU: Raju isku Venäjälle",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:37Z",
+   "last_seen": "2026-11-28T18:33:04Z",
    "weekly": [
     0,
     0,
@@ -19918,7 +19928,7 @@
    "headline_en": "Zelenskyy praises 'exemplary' drone operation that sank Russian warship in a Libyan port",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:21:09Z",
+   "last_seen": "2026-11-28T18:34:48Z",
    "weekly": [
     0,
     0,
@@ -19986,7 +19996,7 @@
    "headline_en": "Mercedes, BMW hit by 24-hour strikes as German pay dispute widens",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:20:25Z",
+   "last_seen": "2026-11-28T18:34:05Z",
    "weekly": [
     13,
     5,
@@ -20033,7 +20043,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T15:15:50Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -20180,14 +20190,14 @@
    "headline_en": "Manchester's Co-op Live arena evacuated after apparent tear gas incident at Don Toliver concert",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:44Z",
+   "last_seen": "2026-11-28T18:33:11Z",
    "weekly": [
     0,
     0,
     0,
-    23
+    25
    ],
-   "this_week": 23,
+   "this_week": 25,
    "velocity": 3.8,
    "markets": {
     "uk": 10
@@ -20231,7 +20241,7 @@
    "headline_en": "Six fall into Aura River after suspension bridge collapses",
    "headline_fi": "Liedon romahtanut silta puretaan - näin paljon se maksaa",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:18Z",
+   "last_seen": "2026-11-28T18:33:59Z",
    "weekly": [
     0,
     0,
@@ -20346,7 +20356,7 @@
    "headline_en": "Police investigating bomb threats against schools in Germany and Denmark",
    "headline_fi": "Satoja pommiuhkauksia kouluihin Saksassa ja Tanskassa",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:21:06Z",
+   "last_seen": "2026-11-28T18:34:45Z",
    "weekly": [
     0,
     12,
@@ -20401,7 +20411,7 @@
    "headline_en": null,
    "headline_fi": "Sdp säästäisi sotesta 1,2 miljardia - näin Antti Lindtman selitti yllättävää käännettä",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:51Z",
+   "last_seen": "2026-11-28T18:33:39Z",
    "weekly": [
     0,
     0,
@@ -20430,7 +20440,7 @@
    "headline_en": "(3rd LD) S. Korea briefly issues alert on eastern island after Russian warplanes near airspace",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:20:05Z",
+   "last_seen": "2026-11-28T18:33:51Z",
    "weekly": [
     0,
     0,
@@ -20496,7 +20506,7 @@
    "headline_en": "US court convicts China's Huawei for fraud, conspiring to steal trade secrets, in sprawling trial over Iran business",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:29Z",
+   "last_seen": "2026-11-28T18:32:51Z",
    "weekly": [
     0,
     0,
@@ -20504,12 +20514,11 @@
     35
    ],
    "this_week": 35,
-   "velocity": 23,
+   "velocity": 35,
    "markets": {
-    "us": 2,
-    "intl": 3,
-    "uk": 1,
-    "de": 4
+    "us": 3,
+    "intl": 5,
+    "uk": 2
    },
    "outlets": 10,
    "samples": [
@@ -20522,27 +20531,27 @@
      "p": "2026-11-25T01:22:11Z"
     },
     {
-     "t": "China's Huawei convicted in sprawling U.S. criminal trial over Iran business",
-     "u": "https://www.japantimes.co.jp/business/2026/11/25/tech/china-huawei-us-iran-business/",
-     "d": "japantimes.co.jp",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T01:33:00Z"
-    },
-    {
      "t": "China's Huawei convicted in sprawling US criminal trial over Iran business",
      "u": "https://www.channelnewsasia.com/world/huawei-convicted-us-criminal-trial-iran-business-trade-secrets-6579566",
      "d": "channelnewsasia.com",
      "c": "intl",
      "l": "en",
      "p": "2026-11-24T21:33:00Z"
+    },
+    {
+     "t": "China's Huawei convicted in sprawling U.S. criminal trial over Iran business",
+     "u": "https://www.japantimes.co.jp/business/2026/11/25/tech/china-huawei-us-iran-business/",
+     "d": "japantimes.co.jp",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-25T01:33:00Z"
     }
    ],
    "abroad_first": "2026-11-24T21:11:44Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [
     "geopolitics",
-    "policy"
+    "tech"
    ],
    "relevant": true,
    "checked": "2026-11-25T18:45:39Z",
@@ -20565,14 +20574,14 @@
    "headline_en": "North Korea expels head of Swiss diplomatic office: State media",
    "headline_fi": "Pohjois-Korea karkotti Sveitsin diplomaatin maasta - edustuston avajaisista ei ehtinyt kulua edes kuukautta",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:33Z",
+   "last_seen": "2026-11-28T18:32:59Z",
    "weekly": [
     0,
     0,
     0,
-    29
+    30
    ],
-   "this_week": 29,
+   "this_week": 30,
    "velocity": 5.6,
    "markets": {
     "intl": 5,
@@ -20703,7 +20712,7 @@
    "headline_en": "UK warns companies of potential Russian sabotage threat",
    "headline_fi": "Britannialta erittäin poikkeuksellinen varoitus Venäjästä",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:36Z",
+   "last_seen": "2026-11-28T18:34:16Z",
    "weekly": [
     0,
     0,
@@ -20711,13 +20720,13 @@
     17
    ],
    "this_week": 17,
-   "velocity": 3,
+   "velocity": 3.4,
    "markets": {
     "intl": 6,
     "fi": 1,
-    "uk": 1,
     "de": 1,
-    "us": 1
+    "us": 1,
+    "uk": 1
    },
    "outlets": 10,
    "samples": [
@@ -20832,14 +20841,14 @@
    "headline_en": null,
    "headline_fi": "Tappara teki tylyn ratkaisun - asiantuntija: \"Tuhottiin ura",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:48Z",
+   "last_seen": "2026-11-28T18:33:17Z",
    "weekly": [
     2,
     1,
     13,
-    28
+    35
    ],
-   "this_week": 28,
+   "this_week": 35,
    "velocity": 2.1666666666666665,
    "markets": {
     "fi": 10
@@ -20858,7 +20867,7 @@
    "headline_en": "Tuesday briefing: The fight over Pip - what happens when two reviews want different things?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:58Z",
+   "last_seen": "2026-11-28T18:33:45Z",
    "weekly": [
     0,
     0,
@@ -20909,14 +20918,14 @@
    "headline_en": "Iran carries out flogging of singer who performed without hijab",
    "headline_fi": "Iran ruoski ilman hijabia esiintyneen 29-vuotiaan laulajan",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:42Z",
+   "last_seen": "2026-11-28T18:33:27Z",
    "weekly": [
     0,
     0,
     0,
-    20
+    21
    ],
-   "this_week": 20,
+   "this_week": 21,
    "velocity": 4,
    "markets": {
     "intl": 3,
@@ -20967,7 +20976,7 @@
    "headline_en": "Turkey: Istanbul 'lion hunt' ends with no big cat found after all",
    "headline_fi": "Leijonaoperaatio Istanbulissa päättyi yllätykseen",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:57Z",
+   "last_seen": "2026-11-28T18:34:36Z",
    "weekly": [
     0,
     0,
@@ -21019,9 +21028,9 @@
    "first_seen": "2026-11-25T15:57:22Z",
    "headline": "Welcher Teufel hat Franziskus geritten? Das verstörende Tagebuch...",
    "headline_en": "Pope Francis diaries recount spiritual crisis, him seeing the 'Devil'",
-   "headline_fi": "Paavi näki Saatanan kolmesti: \"En voi unohtaa käheyttä hänen äänessään",
+   "headline_fi": "Paavi Franciscus kirjoitti päiväkirjaansa nähneensä paholaisen ja helvetin portit",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:14Z",
+   "last_seen": "2026-11-28T18:33:56Z",
    "weekly": [
     0,
     0,
@@ -21029,14 +21038,14 @@
     20
    ],
    "this_week": 20,
-   "velocity": 3.4,
+   "velocity": 4,
    "markets": {
     "de": 3,
-    "uk": 2,
+    "uk": 3,
     "intl": 3,
-    "fi": 2
+    "fi": 1
    },
-   "outlets": 10,
+   "outlets": 8,
    "samples": [
     {
      "t": "Welcher Teufel hat Franziskus geritten? Das verstörende Tagebuch...",
@@ -21055,12 +21064,12 @@
      "p": "2026-11-24T15:21:47Z"
     },
     {
-     "t": "\"Heidnische Verführung\": Papst Franziskus berichtet von Begegnungen mit dem Teufel",
-     "u": "https://www.derstandard.at/story/3000000350734/heidnische-verfuehrung-papst-franziskus-berichtet-von-begegnungen-mit-dem-teufel",
-     "d": "derstandard.at",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T09:15:35Z"
+     "t": "Pope Francis' diary claims he saw the devil three times",
+     "u": "https://www.bbc.com/news/articles/cm78270l4z7no",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-24T11:10:57Z"
     }
    ],
    "abroad_first": "2026-11-24T01:02:00Z",
@@ -21124,9 +21133,9 @@
    "first_seen": "2026-11-25T15:57:17Z",
    "headline": "Einbruch im Landhaus von William und Kate? Zwei Männer festgenommen",
    "headline_en": "Two men arrested over suspected burglary at Prince and Princess of Wales's home | The National",
-   "headline_fi": "Williamin ja Catherinen kakkoskotiin murtauduttu - kaksi miestä pidätetty",
+   "headline_fi": "Williamin ja Catherinen kotiin murtautuneille syytteet",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:04Z",
+   "last_seen": "2026-11-28T18:33:49Z",
    "weekly": [
     0,
     0,
@@ -21134,10 +21143,10 @@
     25
    ],
    "this_week": 25,
-   "velocity": 3.2,
+   "velocity": 5,
    "markets": {
-    "de": 3,
-    "fi": 2,
+    "de": 2,
+    "fi": 3,
     "intl": 4,
     "uk": 1
    },
@@ -21176,46 +21185,30 @@
   "4447": {
    "id": "4447",
    "first_seen": "2026-11-25T15:57:35Z",
-   "headline": "Gyökeres gör drömmål i Champions League",
+   "headline": "Kolme venäläishiihtäjää Rukan maailmancupiin",
    "headline_en": null,
    "headline_fi": "Kolme venäläishiihtäjää Rukan maailmancupiin",
    "state": "acceleration",
-   "last_seen": "2026-11-27T17:36:11Z",
+   "last_seen": "2026-11-28T18:33:15Z",
    "weekly": [
     1,
-    2,
     3,
-    15
+    2,
+    43
    ],
-   "this_week": 15,
-   "velocity": 7,
+   "this_week": 43,
+   "velocity": 21.5,
    "markets": {
-    "fi": 4,
-    "se": 2
+    "fi": 6
    },
-   "outlets": 5,
-   "samples": [
-    {
-     "t": "Tre ryska skidåkare får köra premiären i Finland",
-     "u": "https://www.dn.se/direkt/2026-11-24/tre-ryska-skidakare-far-kora-premiaren-i-finland/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-24T18:44:29Z"
-    },
-    {
-     "t": "Längdskidor: Tre ryska åkare uttagna till världscuppremiären",
-     "u": "https://www.svt.se/sport/langdskidor/tre-ryska-akare-uttagna-till-varldscuppremiaren",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-24T18:36:00Z"
-    }
-   ],
+   "outlets": 3,
+   "samples": [],
    "abroad_first": "2026-11-24T18:36:00Z",
-   "markets_abroad": 1,
-   "subjects": [],
-   "relevant": false
+   "markets_abroad": 0,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true
   },
   "4427": {
    "id": "4427",
@@ -21388,10 +21381,10 @@
    "id": "4412",
    "first_seen": "2026-11-25T15:57:11Z",
    "headline": "M&G boss urges UK to stem flood of firms leaving London Stock Exchange after Compass exit",
-   "headline_en": "'Something bad is happening': Compass reignites City of London exodus fears",
+   "headline_en": "M&G boss urges UK to stem flood of firms leaving London Stock Exchange after Compass exit",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:38Z",
+   "last_seen": "2026-11-28T18:34:18Z",
    "weekly": [
     0,
     0,
@@ -21399,28 +21392,29 @@
     18
    ],
    "this_week": 18,
-   "velocity": 2.6,
+   "velocity": 3.6,
    "markets": {
+    "uk": 6,
     "intl": 3,
-    "uk": 7
+    "de": 1
    },
-   "outlets": 6,
+   "outlets": 7,
    "samples": [
     {
-     "t": "'Something bad is happening': Compass reignites City of London exodus fears",
-     "u": "https://www.ft.com/content/eb2618d4-46db-4d1b-bdc8-62c69c07cb16",
+     "t": "M&G boss urges UK to stem flood of firms leaving London Stock Exchange after Compass exit",
+     "u": "https://www.theguardian.com/business/2026/nov/25/m-and-g-boss-urges-uk-stem-firms-leaving-lse-compass-exit",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-25T09:25:12Z"
+    },
+    {
+     "t": "Compass exit should spur London to beef up its bench",
+     "u": "https://www.ft.com/content/d23b5a83-0ada-4d94-adb1-de826a896174",
      "d": "ft.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-11-24T05:00:15Z"
-    },
-    {
-     "t": "Compass says US an ‘engine for growth’ as it plans to ditch main London listing",
-     "u": "https://www.independent.co.uk/news/business/north-america-london-london-stock-exchange-compass-group-google-b3090392.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T08:00:27Z"
+     "p": "2026-11-24T05:00:24Z"
     },
     {
      "t": "NHS caterer Compass confirms plan to ditch main London listing for New York",
@@ -21432,13 +21426,12 @@
     }
    ],
    "abroad_first": "2026-11-23T07:49:19Z",
-   "markets_abroad": 2,
+   "markets_abroad": 3,
    "subjects": [
-    "business",
-    "tech"
+    "business"
    ],
    "relevant": true,
-   "checked": "2026-11-28T15:15:50Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21449,14 +21442,14 @@
    "headline_en": "US proposes new tariffs on 14 trading partners, including China and the EU",
    "headline_fi": "BBC: Yhdysvallat valmistautuu julkistamaan uusia tuontitulleja jo tänään",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:26Z",
+   "last_seen": "2026-11-28T18:32:48Z",
    "weekly": [
     0,
     0,
     0,
-    75
+    77
    ],
-   "this_week": 75,
+   "this_week": 77,
    "velocity": 11.2,
    "markets": {
     "de": 6,
@@ -21515,10 +21508,10 @@
    "id": "4305",
    "first_seen": "2026-11-23T14:36:50Z",
    "headline": "12 cost-effective ways to keep your home warm as energy bills set to jump 26% in January",
-   "headline_en": "Energy bills set to soar as Ofgem predicted to raise price cap by 26% from January",
+   "headline_en": "12 cost-effective ways to keep your home warm as energy bills set to jump 26% in January",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:29Z",
+   "last_seen": "2026-11-28T18:32:53Z",
    "weekly": [
     0,
     3,
@@ -21526,44 +21519,47 @@
     45
    ],
    "this_week": 45,
-   "velocity": 2.25,
+   "velocity": 11.25,
    "markets": {
-    "uk": 9
+    "uk": 8,
+    "intl": 2
    },
    "outlets": 4,
    "samples": [
     {
-     "t": "Energy bills set to soar as Ofgem predicted to raise price cap by 26% from January",
-     "u": "https://www.independent.co.uk/news/uk/home-news/energy-price-cap-ofgem-january-2027-announcement-predictions-b3090781.html",
+     "t": "12 cost-effective ways to keep your home warm as energy bills set to jump 26% in January",
+     "u": "https://www.independent.co.uk/life-style/ofgem-wales-scotland-england-switch-b3091470.html",
      "d": "independent.co.uk",
      "c": "uk",
      "l": "en",
-     "p": "2026-11-24T15:38:06Z"
+     "p": "2026-11-25T13:46:37Z"
     },
     {
-     "t": "Energy bills will soar – here’s how to cut costs this winter",
-     "u": "https://www.independent.co.uk/news/uk/home-news/energy-bills-cut-heating-costs-winter-experts-b3089656.html",
-     "d": "independent.co.uk",
-     "c": "uk",
+     "t": "UK households to suffer energy bill shock caused by Middle East crisis | The National",
+     "u": "https://www.thenationalnews.com/news/uk/2026/11/25/uk-households-to-suffer-energy-bill-shock-caused-by-middle-east-crisis/",
+     "d": "thenationalnews.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-11-23T08:29:20Z"
+     "p": "2026-11-25T10:43:18Z"
     },
     {
-     "t": "Centrica boss says he is 'hugely concerned' over impact of soaring energy bills",
-     "u": "https://www.bbc.co.uk/news/articles/c6jre7gpdw13o",
-     "d": "bbc.co.uk",
-     "c": "uk",
+     "t": "UK household energy bills to soar 26% from January",
+     "u": "https://www.ft.com/content/e9dea6f2-dcf8-4ec5-96ec-0415694bf897",
+     "d": "ft.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-11-22T13:50:21Z"
+     "p": "2026-11-25T07:13:39Z"
     }
    ],
    "abroad_first": "2026-11-22T11:24:22Z",
-   "markets_abroad": 1,
+   "markets_abroad": 2,
    "subjects": [
-    "sustainability",
-    "policy"
+    "sustainability"
    ],
-   "relevant": true
+   "relevant": true,
+   "checked": "2026-11-28T21:45:40Z",
+   "check_how": "url",
+   "check_error": null
   },
   "4531": {
    "id": "4531",
@@ -21572,7 +21568,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:20:19Z",
+   "last_seen": "2026-11-28T18:34:00Z",
    "weekly": [
     15,
     10,
@@ -21625,7 +21621,7 @@
    "headline_en": "Hostage situation reported in Colombia as armed men flee into supermarket",
    "headline_fi": "Ryöstöyritys pahasti pieleen: 25 ihmistä pidetään panttivankina ruokakaupassa Kolumbiassa",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:19Z",
+   "last_seen": "2026-11-28T18:34:00Z",
    "weekly": [
     0,
     0,
@@ -21633,14 +21629,13 @@
     27
    ],
    "this_week": 27,
-   "velocity": 2.4,
+   "velocity": 5.4,
    "markets": {
-    "fi": 3,
-    "se": 1,
-    "intl": 2,
-    "uk": 2
+    "fi": 2,
+    "se": 2,
+    "intl": 1
    },
-   "outlets": 8,
+   "outlets": 5,
    "samples": [
     {
      "t": "Pågående gisslandrama i Colombia",
@@ -21659,16 +21654,16 @@
      "p": "2026-11-24T21:04:46Z"
     },
     {
-     "t": "Colombia police responding to hostage incident in Colombia's Cartagena",
-     "u": "https://www.reuters.com/world/americas/colombias-cartagena-airport-briefly-suspends-landings-due-security-incident-2026-11-24/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T16:59:48Z"
+     "t": "Gisslandramat i Colombia över",
+     "u": "https://www.dn.se/direkt/2026-11-25/gisslandramat-i-colombia-over/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-11-25T05:31:46Z"
     }
    ],
    "abroad_first": "2026-11-24T16:59:48Z",
-   "markets_abroad": 3,
+   "markets_abroad": 2,
    "subjects": [
     "business"
    ],
@@ -21690,10 +21685,10 @@
    "id": "4414",
    "first_seen": "2026-11-25T15:57:12Z",
    "headline": "Péter Magyar in der Ukraine: Ein Neustart mit Selenskyj",
-   "headline_en": "Hungarian prime minister set to meet Zelenskiy in western Ukraine on Tuesday",
+   "headline_en": "Magyar and Zelenskyy open new chapter in Ukraine-Hungary relations",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:39Z",
+   "last_seen": "2026-11-28T18:34:19Z",
    "weekly": [
     0,
     0,
@@ -21701,37 +21696,37 @@
     19
    ],
    "this_week": 19,
-   "velocity": 1.8,
+   "velocity": 3.8,
    "markets": {
-    "intl": 5,
-    "uk": 2,
-    "de": 2
+    "de": 4,
+    "intl": 4,
+    "uk": 2
    },
    "outlets": 7,
    "samples": [
     {
-     "t": "Hungarian prime minister set to meet Zelenskiy in western Ukraine on Tuesday",
-     "u": "https://www.reuters.com/world/hungarian-prime-minister-set-meet-zelenskiy-western-ukraine-tuesday-2026-11-24/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T05:15:00Z"
+     "t": "Péter Magyar in der Ukraine: Ein Neustart mit Selenskyj",
+     "u": "https://www.faz.net/aktuell/politik/ausland/peter-magyar-in-der-ukraine-ein-neustart-mit-selenskyj-201716621.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-25T20:13:39Z"
     },
     {
-     "t": "Hungary’s Magyar says he will visit Ukraine in a sign of mending relations",
-     "u": "https://www.independent.co.uk/news/peter-magyar-ukraine-hungary-viktor-orban-budapest-b3089983.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T14:49:32Z"
-    },
-    {
-     "t": "Zelensky, Hungary's Magyar could meet 'soon' during planned visits to Ukraine's Zakarpattia, source says",
-     "u": "https://kyivindependent.com/zelensky-hungarys-magyar-could-meet-soon-during-planned-visits-to-ukraines-zakarpattia-source-says/",
-     "d": "kyivindependent.com",
+     "t": "Magyar and Zelenskyy open new chapter in Ukraine-Hungary relations",
+     "u": "https://www.euronews.com/2026/11/25/peter-magyar-and-volodymyr-zelenskyy-open-new-chapter-in-ukraine-hungary-relations",
+     "d": "euronews.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-11-23T16:31:32Z"
+     "p": "2026-11-25T09:35:40Z"
+    },
+    {
+     "t": "Hungary's Magyar meets Zelenskyy in Ukraine",
+     "u": "https://www.euronews.com/2026/11/24/hungarys-magyar-meets-zelenskyy-in-ukraine-in-sharp-break-with-orban-era",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-24T09:57:14Z"
     }
    ],
    "abroad_first": "2026-11-23T13:09:29Z",
@@ -21740,7 +21735,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T15:15:50Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21751,7 +21746,7 @@
    "headline_en": "Poundland collapses into administration",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:24Z",
+   "last_seen": "2026-11-28T18:32:45Z",
    "weekly": [
     10,
     11,
@@ -21797,42 +21792,33 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-28T15:15:50Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
   "4401": {
    "id": "4401",
    "first_seen": "2026-11-25T15:57:05Z",
-   "headline": "Shanghai party pledges loyalty to Beijing as top official faces investigation",
-   "headline_en": "Shanghai party pledges loyalty to Beijing as top official faces investigation",
+   "headline": "Xi probes Shanghai boss, widening biggest shakeup in decades",
+   "headline_en": "Xi probes Shanghai boss, widening biggest shakeup in decades",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:34Z",
+   "last_seen": "2026-11-28T18:33:00Z",
    "weekly": [
     0,
     0,
     0,
-    22
+    25
    ],
-   "this_week": 22,
-   "velocity": 2.4,
+   "this_week": 25,
+   "velocity": 5,
    "markets": {
-    "intl": 4,
+    "intl": 5,
     "de": 3,
-    "uk": 2,
-    "us": 1
+    "uk": 2
    },
-   "outlets": 9,
+   "outlets": 8,
    "samples": [
-    {
-     "t": "Shanghai party pledges loyalty to Beijing as top official faces investigation",
-     "u": "https://www.channelnewsasia.com/east-asia/china-shanghai-loyalty-chen-jining-investigation-6579886",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T00:47:06Z"
-    },
     {
      "t": "Xi probes Shanghai boss, widening biggest shakeup in decades",
      "u": "https://www.japantimes.co.jp/news/2026/11/25/asia-pacific/politics/xi-shanghai-boss-shakeup/",
@@ -21842,21 +21828,29 @@
      "p": "2026-11-25T00:38:00Z"
     },
     {
-     "t": "China's probes Shanghai party chief Chen Jining over corruption",
-     "u": "https://www.aljazeera.com/news/2026/11/24/xis-anti-corruption-campaign-targets-shanghai-party-chief-chen-jining",
-     "d": "aljazeera.com",
-     "c": "intl",
+     "t": "Chen Jining: Chinas Antikorruptionsbehörde ermittelt gegen Shanghais KP-Chef",
+     "u": "https://www.spiegel.de/ausland/chen-jining-chinas-antikorruptionsbehoerde-ermittelt-gegen-shanghais-kp-chef-a-e43b07b9-34da-4daf-8b2e-f1a9c96e6e35",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-25T05:41:00Z"
+    },
+    {
+     "t": "China: Xi Jinping's anti-corruption campaign ensnares rising star and Shanghai party chief Chen Jining",
+     "u": "https://www.bbc.co.uk/news/articles/c6y80kk4zmdno",
+     "d": "bbc.co.uk",
+     "c": "uk",
      "l": "en",
-     "p": "2026-11-24T15:26:50Z"
+     "p": "2026-11-25T05:37:25Z"
     }
    ],
    "abroad_first": "2026-11-24T13:02:31Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T15:15:50Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21993,7 +21987,7 @@
    "headline_en": "At least 490,000 Russian soldiers killed in Ukraine, data leak reveals",
    "headline_fi": "Tuore arvio: Yli 700 000 venäläistä kuollut sodassa",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:24Z",
+   "last_seen": "2026-11-28T18:32:46Z",
    "weekly": [
     2,
     17,
@@ -22133,14 +22127,14 @@
    "headline_en": "Macy's Thanksgiving Day Parade postponed, as New York braces for huge storm",
    "headline_fi": "New Yorkissa perinteistä kiitospäivän paraatia lykätään lähestyvän myräkän vuoksi",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:22Z",
+   "last_seen": "2026-11-28T18:32:43Z",
    "weekly": [
     0,
     0,
     0,
-    56
+    68
    ],
-   "this_week": 56,
+   "this_week": 68,
    "velocity": 4.4,
    "markets": {
     "intl": 3,
@@ -22188,11 +22182,11 @@
    "headline_en": "Mariella Frostrup’s Loose Women colleague ‘triggered’ by I’m A Celeb bust-up with AJ Odudu",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:29Z",
+   "last_seen": "2026-11-28T18:32:51Z",
    "weekly": [
     0,
     0,
-    1,
+    2,
     19
    ],
    "this_week": 19,
@@ -22239,7 +22233,7 @@
    "headline_en": "Egypt: At least 30 dead after fuel truck overturns near Cairo",
    "headline_fi": "Yli 30 kuoli säiliöauton kaatumisesta leimahtaneessa tulipalossa Egyptissä",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:01Z",
+   "last_seen": "2026-11-28T18:33:47Z",
    "weekly": [
     0,
     0,
@@ -22292,10 +22286,10 @@
    "id": "4404",
    "first_seen": "2026-11-25T15:57:07Z",
    "headline": "Kilmar Abrego Garcia, wrongfully deported from US, arrives in Spain",
-   "headline_en": "Kilmar Abrego Garcia self-deports to Spain after lengthy US legal battle",
-   "headline_fi": "Salvadorilainen Kilmar Ábrego García lähtee Yhdysvalloista Espanjaan",
+   "headline_en": "Kilmar Abrego Garcia, wrongfully deported from US, arrives in Spain",
+   "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:16Z",
+   "last_seen": "2026-11-28T18:33:58Z",
    "weekly": [
     0,
     0,
@@ -22303,44 +22297,59 @@
     17
    ],
    "this_week": 17,
-   "velocity": 1.4,
+   "velocity": 3.4,
    "markets": {
     "intl": 2,
-    "us": 1,
+    "de": 3,
     "uk": 3,
-    "fi": 1
+    "us": 2
    },
-   "outlets": 7,
+   "outlets": 9,
    "samples": [
     {
-     "t": "Kilmar Abrego Garcia self-deports to Spain after lengthy US legal battle",
-     "u": "https://www.aljazeera.com/news/2026/11/25/kilmar-abrego-garcia-self-deports-to-spain-after-lengthy-us-legal-battle",
+     "t": "Kilmar Abrego Garcia, wrongfully deported from US, arrives in Spain",
+     "u": "https://www.aljazeera.com/news/2026/11/25/kilmar-abrego-garcia-wrongfully-deported-from-us-arrives-in-spain",
      "d": "aljazeera.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-11-25T02:40:59Z"
+     "p": "2026-11-25T15:34:59Z"
     },
     {
-     "t": "Abrego Garcia Will Voluntarily Leave U.S., Ending 20-Month Legal Ordeal",
-     "u": "https://www.nytimes.com/2026/11/24/us/politics/abrego-garcia-leave-deportation.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-24T22:42:27Z"
+     "t": "Kilmar Ábrego García verlässt die USA - und das Heimatschutzministerium tritt nach",
+     "u": "https://www.spiegel.de/ausland/kilmar-abrego-garcia-verlaesst-die-usa-und-das-heimatschutzministerium-tritt-nach-a-01c108d7-5a9f-43f5-b571-5d8f4d311d49",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-25T06:18:00Z"
     },
     {
-     "t": "Kilmar Ábrego García leaving US for Spain, bringing deportation battle to an end",
-     "u": "https://www.bbc.com/news/articles/c6808pyy5dl9o",
-     "d": "bbc.com",
+     "t": "Democrats say Trump risked US security over Nvidia as Huang apologises | First Thing",
+     "u": "https://www.theguardian.com/us-news/2026/nov/25/first-thing-democrats-trump-risked-us-security-nvidia-huang-apologises",
+     "d": "theguardian.com",
      "c": "uk",
      "l": "en",
-     "p": "2026-11-25T01:51:19Z"
+     "p": "2026-11-25T12:14:52Z"
     }
    ],
    "abroad_first": "2026-11-24T18:08:00Z",
-   "markets_abroad": 3,
-   "subjects": [],
-   "relevant": false
+   "markets_abroad": 4,
+   "subjects": [
+    "policy",
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-11-28T21:45:40Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-11-25T00:33:34Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20258803",
+    "t": "Salvadorilainen Kilmar Ábrego García lähtee Yhdysvalloista Espanjaan",
+    "s": 0.876
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-11-28T21:45:40Z"
   },
   "4341": {
    "id": "4341",
@@ -22418,7 +22427,7 @@
    "headline_en": "Duran Duran guitarist Andy Taylor, sound of the 1980s, dies at 65",
    "headline_fi": "Duran Duranin kitaristi Andy Taylor on kuollut",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:49Z",
+   "last_seen": "2026-11-28T18:33:38Z",
    "weekly": [
     0,
     0,
@@ -22469,18 +22478,18 @@
   "4495": {
    "id": "4495",
    "first_seen": "2026-11-26T16:46:20Z",
-   "headline": "Sähkön hinta pomppaa torstaina, Olkiluoto 3 pysähdyksissä",
+   "headline": "Pörssisähkön hinta halpenee tuntuvasti lauantaina",
    "headline_en": null,
    "headline_fi": "Sähkön hinta pomppaa torstaina, Olkiluoto 3 pysähdyksissä",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:01Z",
+   "last_seen": "2026-11-28T18:33:27Z",
    "weekly": [
     0,
     0,
     0,
-    21
+    23
    ],
-   "this_week": 21,
+   "this_week": 23,
    "velocity": 2.8,
    "markets": {
     "fi": 10
@@ -22502,7 +22511,7 @@
    "headline_en": "Henry Patten ditches World No 1 doubles partner to form all-British pair with Neal Skupski",
    "headline_fi": "Harri Heliövaaralle shokkiuutinen: nelinpelipari jätti",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:20:16Z",
+   "last_seen": "2026-11-28T18:33:57Z",
    "weekly": [
     3,
     1,
@@ -22538,14 +22547,14 @@
    "headline_en": null,
    "headline_fi": "Ruotsissa keskustan johto haluaa äänestää Ulf Kristerssonin pääministeriksi",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:21Z",
+   "last_seen": "2026-11-28T18:32:42Z",
    "weekly": [
     55,
     108,
     78,
-    169
+    196
    ],
-   "this_week": 169,
+   "this_week": 196,
    "velocity": 2.2266666666666666,
    "markets": {
     "se": 5,
@@ -22588,18 +22597,18 @@
   "4601": {
    "id": "4601",
    "first_seen": "2026-11-27T17:35:17Z",
-   "headline": "DN erfar: överenskommelse mellan de borgerliga partierna",
+   "headline": "Onko tämä paras talousuutinen Suomelle koko vuonna?",
    "headline_en": "Spain's Pablo Hernández de Cos wins race to be next ECB president",
    "headline_fi": "Pablo Hernández de Cos on nousemassa Euroopan keskuspankin pääjohtajaksi",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:36Z",
+   "last_seen": "2026-11-28T18:33:03Z",
    "weekly": [
     13,
     7,
     10,
-    39
+    52
    ],
-   "this_week": 39,
+   "this_week": 52,
    "velocity": 3.9,
    "markets": {
     "de": 5,
@@ -22659,14 +22668,14 @@
    "headline_en": "Trump says he urged Putin to 'pull back' military aggression in Europe",
    "headline_fi": "Trump ja Rutte vaativat Venäjää olemaan laajentamatta sotaa Ukrainassa",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:38Z",
+   "last_seen": "2026-11-28T18:33:05Z",
    "weekly": [
     0,
     0,
     0,
-    28
+    30
    ],
-   "this_week": 28,
+   "this_week": 30,
    "velocity": 5.6,
    "markets": {
     "de": 4,
@@ -22767,14 +22776,14 @@
    "headline_en": "South Korea's central bank raises rates, upgrades 2027 growth outlook",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:01Z",
+   "last_seen": "2026-11-28T18:33:33Z",
    "weekly": [
     0,
     0,
     0,
-    24
+    25
    ],
-   "this_week": 24,
+   "this_week": 25,
    "velocity": 1.8,
    "markets": {
     "intl": 9
@@ -22821,14 +22830,14 @@
    "headline_en": "Billionaire financier Todd Boehly strikes deal for Lukoil assets",
    "headline_fi": "Trumpin tukema miljardööri sopi venäläisen öljyjätti Lukoilin ulkomaisen omaisuuden ostamisesta",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:20:08Z",
+   "last_seen": "2026-11-28T18:33:31Z",
    "weekly": [
     3,
     0,
     1,
-    18
+    21
    ],
-   "this_week": 18,
+   "this_week": 21,
    "velocity": 18,
    "markets": {
     "de": 1,
@@ -22890,7 +22899,7 @@
    "headline_en": "FIFA says personal and business information stolen in cyberattack",
    "headline_fi": "Fifa hakkeroinnin kohteena",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:31Z",
+   "last_seen": "2026-11-28T18:32:57Z",
    "weekly": [
     0,
     0,
@@ -22959,14 +22968,14 @@
    "headline_en": "Five European nations buy combat vehicles from BAE Systems, Finland says",
    "headline_fi": "Suomi ostaa Ruotsista 160 rynnäkköpanssarivaunua 2,8 miljardilla eurolla",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:28Z",
+   "last_seen": "2026-11-28T18:32:50Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    20
    ],
-   "this_week": 18,
+   "this_week": 20,
    "velocity": 3.4,
    "markets": {
     "se": 2,
@@ -23189,14 +23198,14 @@
    "headline_en": "Crew member dies after diesel tanker sinks off Ibiza; Spain launches pollution plan",
    "headline_fi": "Rahtialus upposi Ibizalla - yksi kuollut",
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:47Z",
+   "last_seen": "2026-11-28T18:33:15Z",
    "weekly": [
     0,
     0,
     0,
-    22
+    27
    ],
-   "this_week": 22,
+   "this_week": 27,
    "velocity": 4.2,
    "markets": {
     "intl": 3,
@@ -23240,18 +23249,18 @@
   "4509": {
    "id": "4509",
    "first_seen": "2026-11-26T16:46:28Z",
-   "headline": "All flights suspended as budget airline Norse Atlantic flags bankruptcy risk",
+   "headline": "Business-Liveticker: Rheinmetall-Mitarbeiter durch Drohnenangriff in Kuwait getötet",
    "headline_en": "Another European airline warns its financial situation is ‘critical’",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:28Z",
+   "last_seen": "2026-11-28T18:32:51Z",
    "weekly": [
     0,
     0,
     0,
-    24
+    30
    ],
-   "this_week": 24,
+   "this_week": 30,
    "velocity": 1,
    "markets": {
     "uk": 2,
@@ -23287,10 +23296,8 @@
    ],
    "abroad_first": "2026-11-25T08:18:06Z",
    "markets_abroad": 3,
-   "subjects": [
-    "business"
-   ],
-   "relevant": true,
+   "subjects": [],
+   "relevant": false,
    "checked": "2026-11-28T09:01:01Z",
    "check_how": "url",
    "check_error": null,
@@ -23311,14 +23318,14 @@
    "headline_en": "Spain's likely rightward shift",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:22Z",
+   "last_seen": "2026-11-28T18:32:42Z",
    "weekly": [
     1,
     3,
-    5,
-    17
+    7,
+    30
    ],
-   "this_week": 17,
+   "this_week": 30,
    "velocity": 9,
    "markets": {
     "intl": 7,
@@ -23359,7 +23366,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T15:15:50Z",
+   "checked": "2026-11-28T21:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23370,14 +23377,14 @@
    "headline_en": null,
    "headline_fi": "Nyt kuohuu: Ulos jätetty Ari Luusua valittaa",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:19:59Z",
+   "last_seen": "2026-11-28T18:33:20Z",
    "weekly": [
     6,
     0,
     3,
-    32
+    39
    ],
-   "this_week": 32,
+   "this_week": 39,
    "velocity": 10.666666666666666,
    "markets": {
     "fi": 9,
@@ -23406,7 +23413,7 @@
    "headline_en": "The network of greed behind Hong Kong's deadliest fire in decades | South China Morning Post",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:20:03Z",
+   "last_seen": "2026-11-28T18:33:48Z",
    "weekly": [
     4,
     0,
@@ -23461,14 +23468,14 @@
    "headline_en": "Iranian drone attack kills 2 Italians in Kuwait",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:19:35Z",
+   "last_seen": "2026-11-28T18:33:01Z",
    "weekly": [
     0,
     0,
     0,
-    16
+    26
    ],
-   "this_week": 16,
+   "this_week": 26,
    "velocity": 2.8,
    "markets": {
     "de": 2,
@@ -23507,6 +23514,473 @@
    "subjects": [
     "geopolitics"
    ],
+   "relevant": false
+  },
+  "4010": {
+   "id": "4010",
+   "first_seen": "2026-11-17T10:28:01Z",
+   "headline": "Bundeshaushalt 2027: Wie hoch die neuen Schulden wirklich sind",
+   "headline_en": "Germany's record budget exposes a coalition on the brink",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-11-28T18:33:05Z",
+   "weekly": [
+    0,
+    4,
+    2,
+    26
+   ],
+   "this_week": 26,
+   "velocity": 1.8333333333333333,
+   "markets": {
+    "de": 10
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Bundeshaushalt 2027: Wie hoch die neuen Schulden wirklich sind",
+     "u": "https://www.wiwo.de/politik/deutschland/bundeshaushalt-2027-wie-hoch-die-neuen-schulden-wirklich-sind/100272370.html",
+     "d": "wiwo.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-25T06:13:14Z"
+    },
+    {
+     "t": "Germany's record budget exposes a coalition on the brink",
+     "u": "https://www.dw.com/en/561-billion-and-still-not-enough-germanys-2027-budget-exposes-a-coalition-on-the-brink/a-80052664",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-11-25T16:06:09Z"
+    },
+    {
+     "t": "Etat 2027: Was an dieser Bundestagswoche besonders ist",
+     "u": "https://www.handelsblatt.com/politik/deutschland/etat-2027-was-an-dieser-bundestagswoche-besonders-ist/100272229.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-24T03:30:07Z"
+    }
+   ],
+   "abroad_first": "2026-11-17T10:28:01Z",
+   "markets_abroad": 1,
+   "subjects": [
+    "business"
+   ],
+   "relevant": true
+  },
+  "4614": {
+   "id": "4614",
+   "first_seen": "2026-11-27T17:35:25Z",
+   "headline": "Software giant SAP weighs major job cuts as AI transforms sector, sources say",
+   "headline_en": "SAP considers at least 10,000 job cuts in AI restructuring, Bloomberg reports",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-11-28T18:33:10Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    21
+   ],
+   "this_week": 21,
+   "velocity": 1.6,
+   "markets": {
+    "intl": 5,
+    "de": 3
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "SAP considers at least 10,000 job cuts in AI restructuring, Bloomberg reports",
+     "u": "https://www.channelnewsasia.com/business/sap-considers-least-10000-job-cuts-in-ai-restructuring-bloomberg-reports-6585781",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-26T16:33:33Z"
+    },
+    {
+     "t": "SAP reportedly considering at least 10,000 job cuts in AI restructuring",
+     "u": "https://www.channelnewsasia.com/business/sap-job-cuts-ai-restructuring-6585781",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-26T16:33:00Z"
+    },
+    {
+     "t": "Kreise: SAP erwägt Abbau von rund 10 Prozent aller Stellen",
+     "u": "https://www.manager-magazin.de/unternehmen/tech/kreise-sap-erwaegt-abbau-von-rund-10-prozent-aller-stellen-a-815f754c-c751-4119-9fc5-9383d029928c",
+     "d": "manager-magazin.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-26T16:48:00Z"
+    }
+   ],
+   "abroad_first": "2026-11-26T16:32:50Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "business",
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-11-28T21:45:40Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-11-27T05:40:03Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20259285",
+    "t": "SAP suunnittelee 10 000 työpaikan vähentämistä tekoälyn vuoksi",
+    "s": 0.923
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-11-28T21:45:40Z"
+  },
+  "4555": {
+   "id": "4555",
+   "first_seen": "2026-11-26T16:47:00Z",
+   "headline": "Trump's friendship with Putin isn't 'strange' - it's much worse than that",
+   "headline_en": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his 'friend'; Kyiv deploys new laser weapon",
+   "headline_fi": "Trump julkaisi ilmeisesti tekoälyllä muokatun kuvan, jossa julisti ystävyyttään Putiniin",
+   "state": "acceleration",
+   "last_seen": "2026-11-28T18:32:44Z",
+   "weekly": [
+    0,
+    0,
+    8,
+    20
+   ],
+   "this_week": 20,
+   "velocity": 1.6666666666666667,
+   "markets": {
+    "uk": 2,
+    "fi": 1,
+    "se": 1,
+    "de": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his 'friend'; Kyiv deploys new laser weapon",
+     "u": "https://www.theguardian.com/world/2026/nov/28/ukraine-war-briefing-zelenskyy-criticises-trump-for-calling-putin-his-friend-kyiv-deploys-new-laser-weapon",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-28T03:19:04Z"
+    },
+    {
+     "t": "27 november: Nattens nyheter",
+     "u": "https://www.svt.se/nyheter/utrikes/27-november-nattens-nyheter-6qkqo0",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-11-27T03:59:55Z"
+    },
+    {
+     "t": "Nato-Chef: \"Auf die Probe gestellt\" - Mark Rutte lobt Trumps Umgang mit Putin",
+     "u": "https://www.welt.de/politik/article6b071a32bb5effe8198cd747/nato-chef-auf-die-probe-gestellt-mark-rutte-lobt-trumps-umgang-mit-putin.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-25T18:01:53Z"
+    }
+   ],
+   "abroad_first": "2026-11-25T18:01:53Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics",
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-11-28T21:45:40Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "4608": {
+   "id": "4608",
+   "first_seen": "2026-11-27T17:35:23Z",
+   "headline": "Japan Tobacco shares surge on talk it may acquire part of Imperial",
+   "headline_en": "Japan Tobacco shares climb on talk that it may be part of Imperial Brands takeover",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-11-28T18:32:40Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 2,
+   "markets": {
+    "intl": 8,
+    "us": 1,
+    "de": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Japan Tobacco shares climb on talk that it may be part of Imperial Brands takeover",
+     "u": "https://www.channelnewsasia.com/business/japan-tobacco-shares-climb-talk-it-may-be-part-imperial-brands-takeover-6586256",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-27T00:40:16Z"
+    },
+    {
+     "t": "Japan Tobacco up 2% on Imperial Brands takeover talk",
+     "u": "https://www.channelnewsasia.com/business/japan-tobacco-up-2-imperial-brands-takeover-talk-6586256",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-27T00:40:16Z"
+    },
+    {
+     "t": "Japan Tobacco shares surge on talk it may acquire part of Imperial",
+     "u": "https://www.channelnewsasia.com/business/japan-tobacco-shares-surge-talk-it-may-acquire-part-imperial-6586256",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-27T00:40:16Z"
+    }
+   ],
+   "abroad_first": "2026-11-26T12:41:53Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-11-28T21:45:40Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-11-27T14:53:11Z",
+    "d": "kauppalehti.fi",
+    "u": "https://www.kauppalehti.fi/uutiset/a/e2e117ba-6d97-4922-9cc0-5ea23142bc0f",
+    "t": "PÖRSSIT: Nvidia laskee Wall Streetin noustessa - Elon Musk lupasi osakkeita lapsille",
+    "s": 0.852
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-11-28T21:45:40Z"
+  },
+  "4613": {
+   "id": "4613",
+   "first_seen": "2026-11-27T17:35:25Z",
+   "headline": "Besiktas-Anhänger nach Festnahmen in Batumi wieder freigelassen",
+   "headline_en": "Georgian police clash with Turkiye's Besiktas fans over Palestinian flag",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-11-28T18:33:09Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 1.8,
+   "markets": {
+    "intl": 2,
+    "se": 2,
+    "uk": 1,
+    "us": 1,
+    "de": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Georgian police clash with Turkiye's Besiktas fans over Palestinian flag",
+     "u": "https://www.aljazeera.com/sports/2026/11/26/georgian-police-clash-with-turkiyes-besiktas-fans-over-palestinian-flag",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-26T23:37:17Z"
+    },
+    {
+     "t": "Fotboll: Total kalabalik i Europa League - skandalscener på läktaren",
+     "u": "https://www.svt.se/sport/fotboll/total-kalabalik-i-europa-league-skandalscener-pa-laktaren",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-11-26T21:34:27Z"
+    },
+    {
+     "t": "Crowd trouble at Besiktas v Hapoel Be'er-Sheva leads to diplomatic incident",
+     "u": "https://www.theguardian.com/football/2026/nov/26/crowd-trouble-besiktas-hapoel-beer-sheva-diplomatic-incident-israel-palestine",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-26T20:47:37Z"
+    }
+   ],
+   "abroad_first": "2026-11-26T19:21:51Z",
+   "markets_abroad": 5,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-11-28T21:45:40Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "4635": {
+   "id": "4635",
+   "first_seen": "2026-11-27T17:35:52Z",
+   "headline": "Heftiger Sturm an Thanksgiving: Hunderttausende in den USA ohne Strom",
+   "headline_en": "Thanksgiving storm knocks out power, disrupts flights on US East Coast",
+   "headline_fi": "Myrsky sotkee kiitospäivän viettoa Yhdysvalloissa: tulvia ja sähkökatkoja",
+   "state": "emergence",
+   "last_seen": "2026-11-28T18:32:42Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 1,
+   "markets": {
+    "de": 2,
+    "intl": 2,
+    "fi": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Heftiger Sturm an Thanksgiving: Hunderttausende in den USA ohne Strom",
+     "u": "https://www.nzz.ch/panorama/hunderttausende-amerikaner-an-thanksgiving-ohne-strom-ld.10075959",
+     "d": "nzz.ch",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-26T20:13:40Z"
+    },
+    {
+     "t": "Thanksgiving storm knocks out power, disrupts flights on US East Coast",
+     "u": "https://www.reuters.com/business/environment/thanksgiving-storm-knocks-out-power-disrupts-flights-us-east-coast-2026-11-26/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-26T19:54:10Z"
+    },
+    {
+     "t": "Thanksgiving storm knocks out power, disrupts flights on US East Coast",
+     "u": "https://www.channelnewsasia.com/world/thanksgiving-weather-storms-us-power-flights-6585971",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-26T20:59:52Z"
+    }
+   ],
+   "abroad_first": "2026-11-26T19:54:10Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "sustainability"
+   ],
+   "relevant": false
+  },
+  "4615": {
+   "id": "4615",
+   "first_seen": "2026-11-27T17:35:26Z",
+   "headline": "Man found guilty of attempted murder of seven people on LNER train",
+   "headline_en": "Man found guilty of attempted murder of seven people on LNER train",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-11-28T18:32:57Z",
+   "weekly": [
+    6,
+    3,
+    2,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 6.5,
+   "markets": {
+    "uk": 8,
+    "intl": 2
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Man found guilty of attempted murder of seven people on LNER train",
+     "u": "https://www.theguardian.com/uk-news/2026/nov/26/anthony-williams-guilty-attempted-murder-lner-train",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-26T15:37:36Z"
+    },
+    {
+     "t": "Jury out in Huntingdon train attack attempted murder trial",
+     "u": "https://www.bbc.com/news/articles/cqn70z6e5d3jo",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-23T15:24:33Z"
+    },
+    {
+     "t": "Jury out in Huntingdon train attack attempted murder trial",
+     "u": "https://www.bbc.co.uk/news/articles/cqn70z6e5d3jo",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-23T15:24:33Z"
+    }
+   ],
+   "abroad_first": "2026-11-23T15:24:33Z",
+   "markets_abroad": 2,
+   "subjects": [],
+   "relevant": false
+  },
+  "4408": {
+   "id": "4408",
+   "first_seen": "2026-11-25T15:57:09Z",
+   "headline": "Meet the Nirps*: The young people not in relationships, or having any sex",
+   "headline_en": "Meet the Nirps*: The young people not in relationships, or having any sex",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-11-28T18:32:41Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.4,
+   "markets": {
+    "uk": 8,
+    "intl": 1,
+    "de": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Meet the Nirps*: The young people not in relationships, or having any sex",
+     "u": "https://www.independent.co.uk/life-style/relationships-sex-young-people-committed-dating-b3090817.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-25T15:00:00Z"
+    },
+    {
+     "t": "Contraceptive pill usage in Great Britain fell drastically in last decade, research finds",
+     "u": "https://www.theguardian.com/society/2026/nov/26/contraceptive-pill-usage-in-great-britain-fell-drastically-in-last-decade-research-finds",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-26T13:00:51Z"
+    },
+    {
+     "t": "Why aren't we having more sex? - podcast",
+     "u": "https://www.theguardian.com/news/audio/2026/nov/27/why-arent-we-having-more-sex-podcast",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-27T03:00:51Z"
+    }
+   ],
+   "abroad_first": "2026-11-24T23:30:00Z",
+   "markets_abroad": 3,
+   "subjects": [],
    "relevant": false
   }
  }
