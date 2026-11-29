@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-11-29T13:30:55Z",
+  "last_run": "2026-11-29T16:45:38Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 29,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -1543,7 +1543,6 @@
   "2790": {
    "id": "2790",
    "first_seen": "2026-10-24T09:42:34Z",
-   "headline": "Israel desplaza a miles de palestinos de Hebrón tras mortal ataque",
    "state": "acceleration",
    "last_seen": "2026-10-30T13:40:25Z",
    "weekly": [
@@ -1560,45 +1559,14 @@
     "intl": 4
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Israel desplaza a miles de palestinos de Hebrón tras mortal ataque",
-     "u": "https://www.dw.com/es/israel-desplaza-a-miles-de-palestinos-de-hebr%C3%B3n-tras-mortal-ataque/a-79752970",
-     "d": "dw.com",
-     "c": "de",
-     "l": "es",
-     "p": "2026-10-24T21:44:54Z"
-    },
-    {
-     "t": "Исроил кучлари Хевронда уйларни бузар экан, юзлаб фаластинлик оилалар бошпанасиз қолди. - BBC News O'zbek",
-     "u": "https://www.bbc.com/uzbek/articles/cjy569pq5q2po/cyr",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ru",
-     "p": "2026-10-25T11:35:50Z"
-    },
-    {
-     "t": "عراقچی: چه جنگ بشود و چه نشود، سیاست‌های ما سرجای خودشان هستند",
-     "u": "https://www.dw.com/fa-ir/%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%DA%86%D9%87-%D8%AC%D9%86%DA%AF-%D8%A8%D8%B4%D9%88%D8%AF-%D9%88-%DA%86%D9%87-%D9%86%D8%B4%D9%88%D8%AF-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA%D9%87%D8%A7%DB%8C-%D9%85%D8%A7-%D8%B3%D8%B1%D8%AC%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF%D8%B4%D8%A7%D9%86-%D9%87%D8%B3%D8%AA%D9%86%D8%AF/live-79753491",
-     "d": "dw.com",
-     "c": "de",
-     "l": "fa",
-     "p": "2026-10-25T06:12:19Z"
-    }
-   ],
    "abroad_first": "2026-10-24T09:14:40Z",
-   "headline_en": "Around 1,200 Palestinians are displaced in Hebron as Israel begins military operation",
-   "headline_fi": null,
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-24T14:14:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012364670.html",
-    "t": "Tämä on tilanne Länsirannalla | Israelin armeija ratsaa koteja, 1 200 palestiinalaista häädetty",
-    "s": 0.865
+    "d": "hs.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -2074,7 +2042,6 @@
   "2797": {
    "id": "2797",
    "first_seen": "2026-10-24T09:42:38Z",
-   "headline": "Meghan kände till misstankar - bröt med sin far för att skydda barnen",
    "state": "acceleration",
    "last_seen": "2026-10-30T13:39:31Z",
    "weekly": [
@@ -2095,45 +2062,14 @@
     "es": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Meghan kände till misstankar - bröt med sin far för att skydda barnen",
-     "u": "https://www.dn.se/varlden/meghan-kande-till-misstankar-brot-med-sin-far-for-att-skydda-barnen/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-10-26T15:19:08Z"
-    },
-    {
-     "t": "All about the late Roslyn Loveless, ex-wife of Meghan Markle's father, Thomas Snr",
-     "u": "https://www.scmp.com/magazines/style/people/celebrities/article/3372301/all-about-late-roslyn-loveless-ex-wife-meghan-markles-father-thomas-snr",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-27T11:00:07Z"
-    },
-    {
-     "t": "Thomas Markle allegations: What we know after new Meghan letter emerges",
-     "u": "https://www.independent.co.uk/news/uk/home-news/meghan-markle-father-dad-thomas-allegations-latest-b3073253.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-26T10:18:32Z"
-    }
-   ],
    "abroad_first": "2026-10-24T01:07:21Z",
-   "headline_en": "All about the late Roslyn Loveless, ex-wife of Meghan Markle's father, Thomas Snr",
-   "headline_fi": "Raju väite: Meghan lähetti vakavien syytöksien keskellä olevalle isälleen kirjeen - ilmoitti, ettei tämä kuule hänestä enää koskaan",
    "markets_abroad": 6,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-23T10:34:52Z",
-    "d": "mtvuutiset.fi",
-    "u": "https://www.mtvuutiset.fi/artikkeli/the-sun-herttuatar-meghanin-isaa-epaillaan-lapsipornon-hallussapidosta/9410890",
-    "t": "The Sun: Herttuatar Meghanin isää epäillään lapsipornon hallussapidosta",
-    "s": 0.88
+    "d": "mtvuutiset.fi"
    },
    "fi_count": 6,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -2213,7 +2149,6 @@
   "2789": {
    "id": "2789",
    "first_seen": "2026-10-24T09:42:33Z",
-   "headline": "Hitler's Eagle's Nest retreat catches fire, police say",
    "state": "acceleration",
    "last_seen": "2026-10-30T13:40:45Z",
    "weekly": [
@@ -2231,45 +2166,14 @@
     "uk": 2
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Hitler's Eagle's Nest retreat catches fire, police say",
-     "u": "https://www.dw.com/en/hitlers-eagles-nest-retreat-catches-fire-police-say/a-79747820",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-10-24T02:40:05Z"
-    },
-    {
-     "t": "Germany news: Merz calls for coalition unity at CSU party conference",
-     "u": "https://www.dw.com/en/germany-news-merz-calls-for-unity-at-csu-party-conference/live-79749353",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-10-24T10:10:23Z"
-    },
-    {
-     "t": "ہٹلر کے 'ایگلز نیسٹ' میں آتش زدگی، مشتبہ ملزم گرفتار",
-     "u": "https://www.dw.com/ur/%D8%AC%D8%B1%D9%85%D9%86%DB%8C-%DA%A9%DB%92-%D8%B5%D9%88%D8%A8%DB%92-%D8%A8%D8%A7%D9%88%DB%8C%D8%B1%DB%8C%D8%A7-%D9%85%DB%8C%DA%BA-%D9%86%D8%A7%D8%B2%DB%8C-%D8%AF%D9%88%D8%B1-%DA%A9%DB%8C-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%B9%D9%85%D8%A7%D8%B1%D8%AA-%DA%A9%DB%8C%DB%81%D9%84-%D8%A7%D8%B4%D9%B9%D8%A7%D8%A6%D9%86-%DB%81%D8%A7%D8%A4%D8%B3-%D9%85%DB%8C%DA%BA-%D8%AC%D9%85%D8%B9%DB%92-%DA%A9%DB%8C-%D8%B4%D8%A8-%D8%A2%DA%AF-%D9%84%DA%AF-%DA%AF%D8%A6%DB%8C/a-79749357",
-     "d": "dw.com",
-     "c": "de",
-     "l": "urd",
-     "p": "2026-10-24T11:04:25Z"
-    }
-   ],
    "abroad_first": "2026-10-24T02:40:05Z",
-   "headline_en": "Hitler's Eagle's Nest retreat catches fire, police say",
-   "headline_fi": "Hitlerin entisessä vuororistohuvilassa suuri tulipalo",
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-23T21:47:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012364122.html",
-    "t": "Bild: Hitlerin Kotkanpesä liekeissä",
-    "s": 0.872
+    "d": "is.fi"
    },
    "fi_count": 8,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -16366,7 +16270,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -16859,7 +16763,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -18215,7 +18119,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -18735,7 +18639,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21434,7 +21338,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21560,7 +21464,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21738,7 +21642,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21795,7 +21699,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21853,7 +21757,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23127,7 +23031,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23359,7 +23263,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23685,7 +23589,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23812,7 +23716,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24095,9 +23999,136 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-29T10:15:42Z",
+   "checked": "2026-11-29T16:45:38Z",
    "check_how": "url",
    "check_error": null
+  },
+  "4540": {
+   "id": "4540",
+   "first_seen": "2026-11-26T16:46:52Z",
+   "headline": "Israeli justice system at tipping point as judges call for end to Netanyahu trial",
+   "headline_en": "Israeli judges recommend prosecutors drop one bribery case against Netanyahu",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-11-29T07:04:23Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 1.4,
+   "markets": {
+    "intl": 3,
+    "uk": 1,
+    "us": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Israeli judges recommend prosecutors drop one bribery case against Netanyahu",
+     "u": "https://www.channelnewsasia.com/world/israeli-judges-recommend-prosecutors-drop-one-bribery-case-against-netanyahu-6582791",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-25T21:24:07Z"
+    },
+    {
+     "t": "Israeli judges recommend prosecutors drop one bribery case against Netanyahu",
+     "u": "https://www.reuters.com/legal/government/israeli-judges-recommend-prosecutors-drop-one-bribery-case-against-netanyahu-2026-11-25/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-25T15:12:00Z"
+    },
+    {
+     "t": "Israeli judges advise prosecutors to drop some charges against Netanyahu",
+     "u": "https://www.ft.com/content/db700af5-22b2-4903-ae2e-124513681071",
+     "d": "ft.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-25T23:18:48Z"
+    }
+   ],
+   "abroad_first": "2026-11-25T15:12:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-11-29T16:45:38Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "4483": {
+   "id": "4483",
+   "first_seen": "2026-11-26T16:46:13Z",
+   "headline": "Luottoluokittaja harkitsee Nvidian luokituksen laskua",
+   "headline_en": "S&P puts Nvidia’s AA credit rating on downgrade watch over governance",
+   "headline_fi": "Luottoluokittaja harkitsee Nvidian luokituksen laskua",
+   "state": "emergence",
+   "last_seen": "2026-11-29T07:04:16Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 2,
+   "markets": {
+    "fi": 2,
+    "intl": 1,
+    "uk": 1,
+    "us": 4,
+    "de": 2
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "S&P puts Nvidia’s AA credit rating on downgrade watch over governance",
+     "u": "https://thenextweb.com/news/nvidia-credit-rating-sp-creditwatch-governance",
+     "d": "thenextweb.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-26T14:56:46Z"
+    },
+    {
+     "t": "Nvidia rally runs out of steam as Wall Street battles AI jitters",
+     "u": "https://www.cityam.com/nvidia-rally-runs-out-of-steam-as-wall-street-battles-ai-jitters/",
+     "d": "cityam.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-26T14:30:25Z"
+    },
+    {
+     "t": "S&P warns Nvidia credit rating could be cut over 'rising' management and governance risk",
+     "u": "https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-11-26T02:57:32Z"
+    }
+   ],
+   "abroad_first": "2026-11-25T00:00:00Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-11-29T16:45:38Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-11-25T19:19:16Z",
+    "d": "kauppalehti.fi",
+    "u": "https://www.kauppalehti.fi/uutiset/a/f2b2e61f-c24b-4561-a3ad-4f91464ce3c4",
+    "t": "Luottoluokittaja harkitsee Nvidian luokituksen laskua",
+    "s": null
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-11-29T16:45:38Z"
   }
  }
 }
