@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-11-29T00:45:42Z",
+  "last_run": "2026-11-29T04:01:02Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -16069,7 +16069,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -16366,7 +16366,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -16859,7 +16859,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -18215,7 +18215,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -18735,7 +18735,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -19121,7 +19121,7 @@
    "headline_en": "Spacecraft arrive at Mercury after eight years – but there’s a glitch",
    "headline_fi": "BepiColombo saapunut Merkuriuksen kiertoradalle",
    "state": "acceleration",
-   "last_seen": "2026-11-28T06:20:17Z",
+   "last_seen": "2026-11-28T18:33:58Z",
    "weekly": [
     0,
     0,
@@ -20043,7 +20043,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -20644,7 +20644,7 @@
    "headline_en": "Asian stocks roar back as Jensen Huang's Nvidia return reignites the AI trade",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:58Z",
+   "last_seen": "2026-11-28T18:34:37Z",
    "weekly": [
     0,
     0,
@@ -21084,7 +21084,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:21:04Z",
+   "last_seen": "2026-11-28T18:34:43Z",
    "weekly": [
     0,
     0,
@@ -21431,7 +21431,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21557,7 +21557,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21735,7 +21735,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21792,7 +21792,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21850,7 +21850,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23035,7 +23035,7 @@
    "headline_en": "U.S. reaffirms alliance cooperation after S. Korea's Lee picks new foreign, unification ministers, spy chief",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-28T06:20:05Z",
+   "last_seen": "2026-11-28T18:33:50Z",
    "weekly": [
     0,
     0,
@@ -23366,7 +23366,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23692,7 +23692,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23819,7 +23819,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-28T21:45:40Z",
+   "checked": "2026-11-29T04:01:02Z",
    "check_how": "url",
    "check_error": null
   },
