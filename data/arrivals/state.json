@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-11-30T11:30:59Z",
+  "last_run": "2026-11-30T14:45:46Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 32,
+  "similar_left": 38,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -231,7 +231,6 @@
   "2875": {
    "id": "2875",
    "first_seen": "2026-10-25T10:24:41Z",
-   "headline": "Serbia's student movement: How and why students brought down Vučić",
    "state": "acceleration",
    "last_seen": "2026-10-31T14:15:52Z",
    "weekly": [
@@ -250,45 +249,14 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Serbia's student movement: How and why students brought down Vučić",
-     "u": "https://www.bbc.co.uk/news/articles/c574pvy82k0mo",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-26T00:31:51Z"
-    },
-    {
-     "t": "Lista de Estudiantes, el movimiento serbio que pone fin a la era Vucic",
-     "u": "https://www.dw.com/es/lista-de-estudiantes-el-movimiento-que-logr%C3%B3-poner-fin-a-m%C3%A1s-de-una-d%C3%A9cada-de-poder-de-vucic-en-serbia/a-79768866",
-     "d": "dw.com",
-     "c": "de",
-     "l": "es",
-     "p": "2026-10-26T17:35:59Z"
-    },
-    {
-     "t": "Wie es in Serbien einem Haufen Studierenden gelang, Aleksandar Vucic zu stürzen",
-     "u": "https://www.nzz.ch/pro/wahlen-in-serbien-die-gruende-fuer-den-erfolg-der-studentenbewegung-ld.10045795",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-28T04:30:00Z"
-    }
-   ],
    "abroad_first": "2026-10-25T06:47:09Z",
-   "headline_en": "Serbia's student movement: How and why students brought down Vučić",
-   "headline_fi": "Putin kärsi tappion Serbiassa - Venäjän mediassa alkoi heti poru ja syyttely",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-25T06:17:26Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20253170",
-    "t": "Euroopan mini-Venäjä äänestää tänään - nuoret yrittävät tehdä sen, mihin kukaan ei ole pystynyt 14 vuoteen",
-    "s": 0.866
+    "d": "yle.fi"
    },
    "fi_count": 7,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -680,7 +648,6 @@
   "2874": {
    "id": "2874",
    "first_seen": "2026-10-25T10:24:40Z",
-   "headline": "US-Wahlkampf: Auftritt bei Trump: Audi will neues Werk in den USA bauen",
    "state": "acceleration",
    "last_seen": "2026-10-31T14:16:16Z",
    "weekly": [
@@ -696,35 +663,7 @@
     "fi": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "US-Wahlkampf: Auftritt bei Trump: Audi will neues Werk in den USA bauen",
-     "u": "https://www.wiwo.de/unternehmen/us-wahlkampf-auftritt-bei-trump-audi-will-neues-werk-in-den-usa-bauen/100264730.html",
-     "d": "wiwo.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-25T14:51:34Z"
-    },
-    {
-     "t": "Wahlkampfauftritt mit Trump: Audi-Chef kündigt Bau von neuem US-Werk an",
-     "u": "https://www.derstandard.at/story/3000000345865/auf-trump-wahlkampftour-audi-k252ndigt-suv-werk-in-den-usa-an",
-     "d": "derstandard.at",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-25T06:45:55Z"
-    },
-    {
-     "t": "Döllner-Auftritt mit Trump: Audi-Aufsichtsrat beruft Sondersitzung ein",
-     "u": "https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-beruft-sondersitzung-ein-a-8adc16a9-5c4e-47d1-a6bd-bf3efdc45c7f",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T16:41:00Z"
-    }
-   ],
    "abroad_first": "2026-10-25T01:23:43Z",
-   "headline_en": null,
-   "headline_fi": "Saksa | Audin toimitusjohtajaa arvostellaan ankarasti Trumpin tukemisesta",
    "markets_abroad": 1,
    "subjects": [
     "geopolitics"
@@ -1647,7 +1586,6 @@
   "2574": {
    "id": "2574",
    "first_seen": "2026-10-21T19:43:01Z",
-   "headline": "MLB World Series: How does baseball compare with other US sports?",
    "state": "acceleration",
    "last_seen": "2026-10-31T14:16:14Z",
    "weekly": [
@@ -1665,35 +1603,7 @@
     "intl": 1
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Baseball: 58 Jahre Warten hat ein Ende - Brewers gewinnen World Series",
-     "u": "https://www.welt.de/sport/article6ae2cd692b12699033dfd9a7/baseball-58-jahre-warten-hat-ein-ende-brewers-gewinnen-world-series.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T04:46:47Z"
-    },
-    {
-     "t": "Milwaukee vs. Tampa: A World Series Playlist",
-     "u": "https://www.nytimes.com/2026/10/27/arts/music/amplifier-playlist-world-series-doechii-violent-femmes.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-27T18:00:03Z"
-    },
-    {
-     "t": "The 2027 Way-Too-Early MLB Power Rankings: Where does your team stand now?",
-     "u": "https://www.nytimes.com/athletic/7729846/2026/10/28/early-2027-mlb-offseason-power-rankings-brewers-dodgers-yankees/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-29T03:27:43Z"
-    }
-   ],
    "abroad_first": "2026-10-21T19:43:01Z",
-   "headline_en": "Milwaukee vs. Tampa: A World Series Playlist",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
@@ -1704,7 +1614,6 @@
   "3064": {
    "id": "3064",
    "first_seen": "2026-10-28T12:22:55Z",
-   "headline": "Video: Trump Fires Back After Obama's 'Cheesecake Factory' Jab",
    "state": "acceleration",
    "last_seen": "2026-10-31T14:16:09Z",
    "weekly": [
@@ -1723,45 +1632,14 @@
     "es": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Video: Trump Fires Back After Obama's 'Cheesecake Factory' Jab",
-     "u": "https://www.nytimes.com/video/us/politics/100000011238617/obama-trump-cheesecake-factory.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-27T08:05:03Z"
-    },
-    {
-     "t": "Bessent dines at Cheesecake Factory, slams Obama over Trump joke",
-     "u": "https://www.cnbc.com/2026/10/26/bessent-obama-cheesecake-trump-election.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-26T21:38:17Z"
-    },
-    {
-     "t": "Video: Obama Doubles Down on 'Cheesecake Factory' Jab",
-     "u": "https://www.nytimes.com/video/us/politics/100000011246519/obama-cheesecake-factory-trump.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-29T21:41:49Z"
-    }
-   ],
    "abroad_first": "2026-10-25T13:59:00Z",
-   "headline_en": "Video: Trump Fires Back After Obama's 'Cheesecake Factory' Jab",
-   "headline_fi": "Presidentti Trump tulistui täysin Obaman kommenteista - puhkesi kuuden minuutin tilitykseen",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-27T06:56:09Z",
-    "d": "mtvuutiset.fi",
-    "u": "https://www.mtvuutiset.fi/artikkeli/bensan-hinta-rajahti-trump-puhui-aivan-muusta-minulla-on-hauskaa-se-rentouttaa/9412332",
-    "t": "Bensan hinta räjähti, Trump puhui aivan muusta: \"Minulla on hauskaa, se rentouttaa\"",
-    "s": 0.861
+    "d": "mtvuutiset.fi"
    },
    "fi_count": 4,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -3968,7 +3846,6 @@
   "2932": {
    "id": "2932",
    "first_seen": "2026-10-26T10:56:25Z",
-   "headline": "Angeblicher Drahtzieher der Mailänder Krawalle verhaftet",
    "state": "acceleration",
    "last_seen": "2026-10-31T14:17:24Z",
    "weekly": [
@@ -3985,45 +3862,14 @@
     "fi": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Angeblicher Drahtzieher der Mailänder Krawalle verhaftet",
-     "u": "https://www.faz.net/aktuell/politik/ausland/angeblicher-drahtzieher-der-mailaender-krawalle-verhaftet-accg-201619501.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-25T13:42:27Z"
-    },
-    {
-     "t": "Demonstrationen: Ausschreitungen bei Protesten in europäischen Ländern",
-     "u": "https://www.handelsblatt.com/politik/international/demonstrationen-ausschreitungen-bei-protesten-in-europaeischen-laendern/100264771.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-25T12:36:28Z"
-    },
-    {
-     "t": "Proteste: Mindestens 1000 Festnahmen bei erneuter Krawalle in Frankreich - Chaos in Barcelona",
-     "u": "https://www.handelsblatt.com/politik/international/proteste-mindestens-1000-festnahmen-bei-erneuter-krawalle-in-frankreich-chaos-in-barcelona/100264699.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-25T07:24:00Z"
-    }
-   ],
    "abroad_first": "2026-10-25T00:41:05Z",
-   "headline_en": null,
-   "headline_fi": "Lähes 130 kiinni mielenosoituksessa Barcelonassa - kauppojen ryöstelyä organisoitiin viestiryhmissä",
    "markets_abroad": 2,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-25T10:24:22Z",
-    "d": "mtvuutiset.fi",
-    "u": "https://www.mtvuutiset.fi/artikkeli/lahes-130-kiinni-mielenosoituksessa-barcelonassa-kauppojen-ryostelya-organisoitiin-viestiryhmissa/9411670",
-    "t": "Lähes 130 kiinni mielenosoituksessa Barcelonassa - kauppojen ryöstelyä organisoitiin viestiryhmissä",
-    "s": null
+    "d": "mtvuutiset.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -21230,24 +21076,24 @@
   "4432": {
    "id": "4432",
    "first_seen": "2026-11-25T15:57:22Z",
-   "headline": "SDP:n Nikkanen: EIT:n ratkaisusta selkänojaa – rajaturvallisuuslaki on perusteltu ja oikeutettu",
+   "headline": "Kommentti: Professori, joka ei ymmärrä turvallisuuden merkitystä",
    "headline_en": null,
-   "headline_fi": "SDP:n Nikkanen: EIT:n ratkaisusta selkänojaa – rajaturvallisuuslaki on perusteltu ja oikeutettu",
+   "headline_fi": "Kommentti: Professori, joka ei ymmärrä turvallisuuden merkitystä",
    "state": "emergence",
-   "last_seen": "2026-11-26T04:38:36Z",
+   "last_seen": "2026-11-30T07:45:39Z",
    "weekly": [
     0,
     0,
     0,
-    13
+    16
    ],
-   "this_week": 13,
-   "velocity": 2.6,
+   "this_week": 16,
+   "velocity": 3,
    "markets": {
-    "fi": 6,
-    "de": 4
+    "fi": 7,
+    "de": 3
    },
-   "outlets": 8,
+   "outlets": 7,
    "samples": [
     {
      "t": "Instrumentalisierte Migration: Menschenrechtsgerichtshof grenzt Schutz bei Pushbacks ein",
@@ -23467,7 +23313,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-11-30T08:15:45Z",
+   "checked": "2026-11-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23959,7 +23805,7 @@
    "headline_en": "Germany news: Catholic church ordered to pay record abuse settlement",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-11-29T19:20:11Z",
+   "last_seen": "2026-11-30T07:46:13Z",
    "weekly": [
     0,
     0,
@@ -24005,7 +23851,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-30T05:15:41Z",
+   "checked": "2026-11-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24064,7 +23910,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-30T08:15:45Z",
+   "checked": "2026-11-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24075,7 +23921,7 @@
    "headline_en": "S&P puts Nvidia’s AA credit rating on downgrade watch over governance",
    "headline_fi": "Luottoluokittaja harkitsee Nvidian luokituksen laskua",
    "state": "emergence",
-   "last_seen": "2026-11-29T07:04:16Z",
+   "last_seen": "2026-11-30T07:46:04Z",
    "weekly": [
     0,
     0,
@@ -24083,15 +23929,15 @@
     16
    ],
    "this_week": 16,
-   "velocity": 2,
+   "velocity": 3.2,
    "markets": {
-    "fi": 2,
-    "intl": 1,
-    "uk": 1,
+    "fi": 1,
+    "intl": 2,
     "us": 4,
-    "de": 2
+    "de": 2,
+    "uk": 1
    },
-   "outlets": 7,
+   "outlets": 9,
    "samples": [
     {
      "t": "S&P puts Nvidia’s AA credit rating on downgrade watch over governance",
@@ -24102,20 +23948,20 @@
      "p": "2026-11-26T14:56:46Z"
     },
     {
-     "t": "Nvidia rally runs out of steam as Wall Street battles AI jitters",
-     "u": "https://www.cityam.com/nvidia-rally-runs-out-of-steam-as-wall-street-battles-ai-jitters/",
-     "d": "cityam.com",
-     "c": "uk",
+     "t": "S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch",
+     "u": "https://www.channelnewsasia.com/business/s-and-p-nvidia-board-compromised-rating-downgrade-watch-6582441",
+     "d": "channelnewsasia.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-11-26T14:30:25Z"
+     "p": "2026-11-26T05:17:58Z"
     },
     {
-     "t": "S&P warns Nvidia credit rating could be cut over 'rising' management and governance risk",
-     "u": "https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html",
-     "d": "cnbc.com",
+     "t": "Jensen Huang says he doesn't believe in succession planning. Nvidia's board has a job to do.",
+     "u": "https://www.businessinsider.com/jensen-huangs-succession-message-nvidia-we-dont-need-plan-b-2026-11",
+     "d": "businessinsider.com",
      "c": "us",
      "l": "en",
-     "p": "2026-11-26T02:57:32Z"
+     "p": "2026-11-25T00:00:00Z"
     }
    ],
    "abroad_first": "2026-11-25T00:00:00Z",
@@ -24191,7 +24037,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-11-30T08:15:45Z",
+   "checked": "2026-11-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24367,7 +24213,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-30T08:15:45Z",
+   "checked": "2026-11-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24424,7 +24270,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-11-30T08:15:45Z",
+   "checked": "2026-11-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24666,6 +24512,67 @@
    "markets_abroad": 1,
    "subjects": [],
    "relevant": false
+  },
+  "4506": {
+   "id": "4506",
+   "first_seen": "2026-11-26T16:46:26Z",
+   "headline": "'Russia wants more than Ukraine,' says Germany's Merz as he defends aid for Kyiv",
+   "headline_en": "'Russia wants more than Ukraine,' says Germany's Merz as he defends aid for Kyiv",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-11-30T07:45:56Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "intl": 3,
+    "de": 4,
+    "uk": 1,
+    "us": 1,
+    "se": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "'Russia wants more than Ukraine,' says Germany's Merz as he defends aid for Kyiv",
+     "u": "https://www.japantimes.co.jp/news/2026/11/26/world/politics/russia-ukraine-germany-merz-aid/",
+     "d": "japantimes.co.jp",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-26T00:56:00Z"
+    },
+    {
+     "t": "Ukraine: Poland to create no-fly zone near Ukraine border",
+     "u": "https://www.dw.com/en/ukraine-poland-to-set-up-no-fly-zone-near-ukraine-border/live-80047122",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-11-25T12:39:34Z"
+    },
+    {
+     "t": "Ukraine war briefing: Stop using tear gas on battlefield, dozens of countries tell Russia",
+     "u": "https://www.theguardian.com/world/2026/nov/26/ukraine-war-briefing-stop-using-tear-gas-on-battlefield-dozens-of-countries-tell-russia",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-26T02:32:23Z"
+    }
+   ],
+   "abroad_first": "2026-11-25T05:38:00Z",
+   "markets_abroad": 5,
+   "subjects": [
+    "geopolitics",
+    "sustainability"
+   ],
+   "relevant": true,
+   "checked": "2026-11-30T14:45:46Z",
+   "check_how": "url",
+   "check_error": null
   }
  }
 }
