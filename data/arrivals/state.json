@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-01T09:30:57Z",
+  "last_run": "2026-12-01T12:30:58Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 32,
+  "similar_left": 35,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -16052,7 +16052,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-01T06:15:47Z",
+   "checked": "2026-12-01T12:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -17901,7 +17901,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-01T06:15:47Z",
+   "checked": "2026-12-01T12:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -18419,7 +18419,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T06:15:47Z",
+   "checked": "2026-12-01T12:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21242,7 +21242,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-01T06:15:47Z",
+   "checked": "2026-12-01T12:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21477,7 +21477,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-01T06:15:47Z",
+   "checked": "2026-12-01T12:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21535,7 +21535,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T06:15:47Z",
+   "checked": "2026-12-01T12:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22808,7 +22808,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-01T06:15:47Z",
+   "checked": "2026-12-01T12:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23045,7 +23045,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-01T06:15:47Z",
+   "checked": "2026-12-01T12:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23382,9 +23382,18 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-01T06:15:47Z",
+   "checked": "2026-12-01T12:30:58Z",
    "check_how": "url",
-   "check_error": null
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-11-27T07:38:29Z",
+    "d": "mtvuutiset.fi",
+    "u": "https://www.mtvuutiset.fi/artikkeli/zelenskyi-bbc-lla-vertaa-trumpin-kommenttia-hitleriin/9426912",
+    "t": "Zelenskyi BBC:llä: Vertaa Trumpin kommenttia Hitleriin",
+    "s": null
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-01T12:30:58Z"
   },
   "4608": {
    "id": "4608",
@@ -23509,7 +23518,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T06:15:47Z",
+   "checked": "2026-12-01T12:30:58Z",
    "check_how": "url",
    "check_error": null
   },
