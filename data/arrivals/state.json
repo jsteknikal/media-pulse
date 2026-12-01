@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-01T12:30:58Z",
+  "last_run": "2026-12-01T15:31:00Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 35,
+  "similar_left": 36,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24,7 +24,6 @@
   "2984": {
    "id": "2984",
    "first_seen": "2026-10-27T11:36:35Z",
-   "headline": "Flavio Bolsonaro pakeni Brasiliasta - saa viisumin Yhdysvalloista",
    "state": "acceleration",
    "last_seen": "2026-11-01T14:46:45Z",
    "weekly": [
@@ -43,45 +42,14 @@
     "intl": 3
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "کمیته انتخابات اسرائیل درخواست نتانیاهو برای تمدید رای‌گیری را رد کرد",
-     "u": "https://www.dw.com/fa-ir/%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA-%D9%86%D8%AA%D8%A7%D9%86%DB%8C%D8%A7%D9%87%D9%88-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%85%D8%AF%DB%8C%D8%AF-%D8%B1%D8%A7%DB%8C%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B1%D8%A7-%D8%B1%D8%AF-%DA%A9%D8%B1%D8%AF/live-79771784",
-     "d": "dw.com",
-     "c": "de",
-     "l": "fa",
-     "p": "2026-10-27T06:12:57Z"
-    },
-    {
-     "t": "Uppgifter: Bolsonaro flyr från Brasilien",
-     "u": "https://www.di.se/nyheter/uppgifter-bolsonaro-flyr-fran-brasilien/",
-     "d": "di.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-10-27T17:51:49Z"
-    },
-    {
-     "t": "Flavio Bolsonaro: Ko je poraženi Lulin rival i zašto je napustio Brazil",
-     "u": "https://www.bbc.com/serbian/articles/ckjwe8n4g5wpo/lat",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "srp",
-     "p": "2026-10-28T18:42:49Z"
-    }
-   ],
    "abroad_first": "2026-10-25T21:31:12Z",
-   "headline_en": "A timeline of Brazilian Senator Flavio Bolsonaro's wild journey to the United States",
-   "headline_fi": "Flavio Bolsonaro pakeni Brasiliasta - saa viisumin Yhdysvalloista",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-27T22:41:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012371333.html",
-    "t": "Flavio Bolsonaro pakeni Brasiliasta - saa viisumin Yhdysvalloista",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -810,7 +778,6 @@
   "2338": {
    "id": "2338",
    "first_seen": "2026-10-17T12:55:38Z",
-   "headline": "Pre-IPO Crypto Futures Are Valuing Anthropic At $1.88 Trillion",
    "state": "acceleration",
    "last_seen": "2026-11-01T14:47:17Z",
    "weekly": [
@@ -828,45 +795,14 @@
     "uk": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Pre-IPO Crypto Futures Are Valuing Anthropic At $1.88 Trillion",
-     "u": "https://www.forbes.com/sites/ninabambysheva/2026/10/27/pre-ipo-crypto-futures-are-valuing-anthropic-at-188-trillion/",
-     "d": "forbes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-27T00:00:00Z"
-    },
-    {
-     "t": "Anthropic: KI-Entwickler beantragt Börsengang in den USA",
-     "u": "https://www.spiegel.de/wirtschaft/unternehmen/anthropic-ki-entwickler-beantragt-boersengang-in-den-usa-a-3ac6664b-b904-4a48-92c0-174f43d49312",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-26T20:36:00Z"
-    },
-    {
-     "t": "9 juicy numbers that define Anthropic's mega-IPO",
-     "u": "https://www.businessinsider.com/anthropic-ipo-key-numbers-valuation-revenue-losses-lockup-schedule-spending-2026-10",
-     "d": "businessinsider.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-27T00:00:00Z"
-    }
-   ],
    "abroad_first": "2026-10-17T12:55:38Z",
-   "headline_en": "Pre-IPO Crypto Futures Are Valuing Anthropic At $1.88 Trillion",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-26T15:35:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/visio/art-2000012366450.html",
-    "t": "Tekoäly | Anthropic julkaisi pörssiesitteensä: Hurjaa kasvua, hurjia riskejä",
-    "s": 0.862
+    "d": "hs.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1715,7 +1651,6 @@
   "3000": {
    "id": "3000",
    "first_seen": "2026-10-27T11:36:46Z",
-   "headline": "Microsoft offers buyouts to around 60,000 employees, reports say",
    "state": "emergence",
    "last_seen": "2026-11-01T14:47:34Z",
    "weekly": [
@@ -1735,45 +1670,14 @@
     "se": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Microsoft offers buyouts to around 60,000 employees, reports say",
-     "u": "https://techcrunch.com/2026/10/26/microsoft-offers-buyouts-to-around-60000-employees-reports-say/",
-     "d": "techcrunch.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-26T15:58:25Z"
-    },
-    {
-     "t": "Microsoft posts $33.6bn profit after offering buyouts to one in four workers",
-     "u": "https://www.bbc.com/news/articles/c6m24klyjr8no",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-29T00:36:12Z"
-    },
-    {
-     "t": "Tech's relief rally extends as attention turns to tough decisions for the Fed",
-     "u": "https://www.cnbc.com/2026/10/27/tech-rally-fed-decision.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-27T12:09:19Z"
-    }
-   ],
    "abroad_first": "2026-10-26T15:48:00Z",
-   "headline_en": "Microsoft offers buyouts to around 60,000 employees, reports say",
-   "headline_fi": "Microsoft tarjoaa vapaaehtoisia irtisanoutumispaketteja noin 60 000 työntekijälle",
    "markets_abroad": 5,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-26T18:31:44Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20253458",
-    "t": "Microsoft tarjoaa vapaaehtoisia irtisanoutumispaketteja noin 60 000 työntekijälle",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 5,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -2961,7 +2865,6 @@
   "2983": {
    "id": "2983",
    "first_seen": "2026-10-27T11:36:35Z",
-   "headline": "Tidigare FBI-chefen James Comey åtalas för tredje gången",
    "state": "emergence",
    "last_seen": "2026-11-01T14:47:12Z",
    "weekly": [
@@ -2980,45 +2883,14 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Бывшему директору ФБР Коми в третий раз предъявили обвинения",
-     "u": "https://www.bbc.com/russian/articles/c6ev370mjpz7o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ru",
-     "p": "2026-10-27T03:24:11Z"
-    },
-    {
-     "t": "US-Justizministerium klagt Ex-FBI-Chef Comey zum dritten Mal an",
-     "u": "https://www.spiegel.de/ausland/usa-unter-donald-trump-ex-fbi-chef-james-comey-zum-dritten-mal-angeklagt-a-16e626c6-2982-491e-9e29-2f9f5c2d7f0b",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-26T23:34:00Z"
-    },
-    {
-     "t": "コーミー元FBI長官に3回目の刑事訴追　防衛情報を流出させたと米司法省",
-     "u": "https://www.bbc.com/japanese/articles/crkg71q02g2wo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ja",
-     "p": "2026-10-27T01:59:35Z"
-    }
-   ],
    "abroad_first": "2026-10-26T21:43:33Z",
-   "headline_en": "Ex-FBI chief James Comey faces federal charges for third time",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-27T05:40:39Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/7-10107607",
-    "t": "Tidigare FBI-chefen James Comey åtalas för tredje gången",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -3163,7 +3035,6 @@
   "2997": {
    "id": "2997",
    "first_seen": "2026-10-27T11:36:43Z",
-   "headline": "Harry Kane ends England's 25-year wait for a men's Ballon d'Or",
    "state": "acceleration",
    "last_seen": "2026-11-01T14:48:02Z",
    "weekly": [
@@ -3182,45 +3053,14 @@
     "us": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Harry Kane ends England's 25-year wait for a men's Ballon d'Or",
-     "u": "https://www.theguardian.com/football/2026/oct/26/harry-kane-ends-englands-25-year-wait-for-a-mens-ballon-dor",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-26T23:11:22Z"
-    },
-    {
-     "t": "Alexia Putellas wins the Ballon d'Or Féminin and Arsenal's derby triumph: Women's Football Weekly - podcast",
-     "u": "https://www.theguardian.com/football/audio/2026/oct/27/alexia-putellas-wins-the-ballon-dor-feminin-and-arsenals-derby-triumph-womens-football-weekly",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-27T15:33:31Z"
-    },
-    {
-     "t": "پایان حسرت ۲۵ ساله انگلیس؛ هری کین، بازیکن \"جام ندیده\" که برنده توپ طلا شد",
-     "u": "https://www.bbc.com/persian/articles/c6x2wrrglzxpo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "fa",
-     "p": "2026-10-27T13:52:18Z"
-    }
-   ],
    "abroad_first": "2026-10-26T22:36:40Z",
-   "headline_en": "Harry Kane ends England's 25-year wait for a men's Ballon d'Or",
-   "headline_fi": "Harry Kane ja Alexia Putellas valittiin maailman parhaiksi jalkapalloilijoiksi",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-26T22:55:25Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20253445",
-    "t": "Harry Kane ja Alexia Putellas valittiin maailman parhaiksi jalkapalloilijoiksi",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -3424,7 +3264,6 @@
   "3280": {
    "id": "3280",
    "first_seen": "2026-11-01T02:37:11Z",
-   "headline": "\"تحالف مكة\" وإيران ـ الاتفاق على مواصلة الحوار من أجل خفض التصعيد",
    "state": "acceleration",
    "last_seen": "2026-11-01T14:47:38Z",
    "weekly": [
@@ -3442,35 +3281,7 @@
     "us": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "\"تحالف مكة\" وإيران ـ الاتفاق على مواصلة الحوار من أجل خفض التصعيد",
-     "u": "https://www.dw.com/ar/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D9%86-%D9%85%D9%86-%D8%AF%D9%88%D9%84-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D9%85%D9%83%D8%A9-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D9%88%D8%A7%D8%B5%D9%84%D9%88%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA/live-79759742",
-     "d": "dw.com",
-     "c": "de",
-     "l": "ar",
-     "p": "2026-10-26T08:21:53Z"
-    },
-    {
-     "t": "Most Gulf bourses advance as Saudi defence pact countries push for peace",
-     "u": "https://www.reuters.com/world/middle-east/gulf-bourses-rise-saudi-defence-pact-countries-push-peace-2026-10-27/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-27T08:01:30Z"
-    },
-    {
-     "t": "Egypt's parliament authorizes military support for Saudi Arabia to defend against Houthi attacks",
-     "u": "https://www.independent.co.uk/news/egypt-saudi-arabia-houthi-mohammed-morsi-iran-b3073554.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-26T14:46:07Z"
-    }
-   ],
    "abroad_first": "2026-10-26T08:21:53Z",
-   "headline_en": "Most Gulf bourses advance as Saudi defence pact countries push for peace",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-07T23:45:36Z",
    "check_how": "url",
@@ -3483,7 +3294,6 @@
   "2976": {
    "id": "2976",
    "first_seen": "2026-10-26T23:23:23Z",
-   "headline": "How the streets and social media drove Lula to a historic comeback in Brazil",
    "state": "acceleration",
    "last_seen": "2026-11-01T14:47:06Z",
    "weekly": [
@@ -3502,45 +3312,14 @@
     "es": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "How the streets and social media drove Lula to a historic comeback in Brazil",
-     "u": "https://www.theguardian.com/world/2026/oct/26/lula-victory-brazil-bolsonaro-analysis",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-26T17:56:50Z"
-    },
-    {
-     "t": "Trump calls Lula's election win in Brazil 'rigged' after his ally refused to concede",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-brazil-election-rigged-lula-flavio-bolsonaro-b3073751.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-26T20:22:32Z"
-    },
-    {
-     "t": "The WhatsApp 'general' behind Lula's election comeback in Brazil",
-     "u": "https://www.aljazeera.com/news/2026/10/27/the-whatsapp-general-behind-lulas-election-comeback-in-brazil",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-27T18:35:05Z"
-    }
-   ],
    "abroad_first": "2026-10-26T13:54:50Z",
-   "headline_en": "How the streets and social media drove Lula to a historic comeback in Brazil",
-   "headline_fi": null,
    "markets_abroad": 5,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-27T19:22:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012368976.html",
-    "t": "Lulan historiallinen kirivoitto | Miljoonien brasilialaisten ajattelu muuttui kolmessa viikossa, mutta miksi?",
-    "s": 0.857
+    "d": "hs.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -3755,7 +3534,6 @@
   "2990": {
    "id": "2990",
    "first_seen": "2026-10-27T11:36:37Z",
-   "headline": "Los mercados de Brasil se desploman tras la victoria de Lula",
    "state": "emergence",
    "last_seen": "2026-11-01T14:47:50Z",
    "weekly": [
@@ -3773,35 +3551,7 @@
     "uk": 3
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Los mercados de Brasil se desploman tras la victoria de Lula",
-     "u": "https://www.nytimes.com/es/2026/10/26/espanol/negocios/brasil-resultados-bolsa-mercados.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "es",
-     "p": "2026-10-26T15:16:59Z"
-    },
-    {
-     "t": "Börsens svar på Lulas vinst: Tio procents ras",
-     "u": "https://www.dn.se/direkt/2026-10-26/borsens-svar-pa-lulas-vinst-tio-procents-ras/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-10-26T14:08:48Z"
-    },
-    {
-     "t": "Lula-Wiederwahl: Brasiliens Börse stellt sich auf Unruhe ein",
-     "u": "https://www.faz.net/aktuell/finanzen/finanzmarkt/lula-wiederwahl-brasiliens-boerse-stellt-sich-auf-unruhe-ein-accg-201621022.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-26T14:20:41Z"
-    }
-   ],
    "abroad_first": "2026-10-26T14:08:48Z",
-   "headline_en": "Markets are dismayed by Lula's surprise win -- and for good reason",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-06T10:15:37Z",
    "check_how": "url",
@@ -4207,7 +3957,6 @@
   "2999": {
    "id": "2999",
    "first_seen": "2026-10-27T11:36:45Z",
-   "headline": "Trump administration illegally fired James Comey's daughter, judge rules",
    "state": "emergence",
    "last_seen": "2026-11-01T14:47:04Z",
    "weekly": [
@@ -4224,35 +3973,7 @@
     "intl": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Trump administration illegally fired James Comey's daughter, judge rules",
-     "u": "https://www.bbc.com/news/articles/ck78px6glw3lo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-26T19:27:21Z"
-    },
-    {
-     "t": "Judge declares Maurene Comey's firing illegal and tears into Trump admin",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/maurene-comey-unlawfully-fired-trump-b3073627.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-26T16:21:41Z"
-    },
-    {
-     "t": "Maurene Comey: Trump-Regierung erleidet Niederlage im Fall von Staatsanwältin",
-     "u": "https://www.spiegel.de/ausland/maurene-comey-trump-regierung-erleidet-niederlage-im-fall-von-staatsanwaeltin-a-d5b42497-24fe-4f78-9c79-28d11b8af704",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-26T18:03:00Z"
-    }
-   ],
    "abroad_first": "2026-10-26T15:51:52Z",
-   "headline_en": "Trump administration illegally fired James Comey's daughter, judge rules",
-   "headline_fi": null,
    "markets_abroad": 3,
    "subjects": [
     "geopolitics",
@@ -5802,7 +5523,6 @@
   "2978": {
    "id": "2978",
    "first_seen": "2026-10-26T23:23:27Z",
-   "headline": "'It's a better experience': shoppers praise Oxford Street pedestrianisation",
    "state": "acceleration",
    "last_seen": "2026-11-01T14:48:11Z",
    "weekly": [
@@ -5820,35 +5540,7 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "'It's a better experience': shoppers praise Oxford Street pedestrianisation",
-     "u": "https://www.theguardian.com/cities/2026/oct/27/shoppers-praise-oxford-street-pedestrianisation",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-27T06:00:04Z"
-    },
-    {
-     "t": "Londons Oxford Street wird zur Fußgängerzone",
-     "u": "https://www.faz.net/aktuell/gesellschaft/londons-oxford-street-wird-zur-fussgaengerzone-accg-201620713.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-26T03:50:37Z"
-    },
-    {
-     "t": "Oxford Street pedestrianisation plan comes into play as critics warn of 'rushed' changes",
-     "u": "https://www.independent.co.uk/news/uk/home-news/oxford-street-pedestrianisation-map-primark-london-b3073191.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-26T06:44:40Z"
-    }
-   ],
    "abroad_first": "2026-10-26T03:50:37Z",
-   "headline_en": "'It's a better experience': shoppers praise Oxford Street pedestrianisation",
-   "headline_fi": null,
    "markets_abroad": 4,
    "subjects": [],
    "relevant": false
@@ -21663,7 +21355,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T09:30:57Z",
+   "checked": "2026-12-01T15:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23197,7 +22889,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-01T09:30:57Z",
+   "checked": "2026-12-01T15:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23254,7 +22946,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-01T09:30:57Z",
+   "checked": "2026-12-01T15:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23859,7 +23551,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T09:30:57Z",
+   "checked": "2026-12-01T15:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23986,7 +23678,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-01T09:30:57Z",
+   "checked": "2026-12-01T15:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24165,7 +23857,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T09:30:57Z",
+   "checked": "2026-12-01T15:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24645,7 +24337,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T09:30:57Z",
+   "checked": "2026-12-01T15:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24895,7 +24587,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-01T09:30:57Z",
+   "checked": "2026-12-01T15:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25024,7 +24716,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-01T09:30:57Z",
+   "checked": "2026-12-01T15:31:00Z",
    "check_how": "url",
    "check_error": null
   },
