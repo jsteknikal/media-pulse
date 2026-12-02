@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-02T20:15:44Z",
+  "last_run": "2026-12-02T23:30:52Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 39,
+  "similar_left": 35,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -17192,14 +17192,14 @@
    "headline_en": "What now for the EU budget after a chaotic, inconclusive summit?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:53Z",
+   "last_seen": "2026-12-02T21:29:44Z",
    "weekly": [
     0,
     0,
-    21,
-    53
+    22,
+    52
    ],
-   "this_week": 53,
+   "this_week": 52,
    "velocity": 3.235294117647059,
    "markets": {
     "intl": 3,
@@ -18140,7 +18140,7 @@
    "headline_en": "'A lonely road': Catherine joins cancer support group in new documentary",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:13Z",
+   "last_seen": "2026-12-02T21:30:06Z",
    "weekly": [
     0,
     1,
@@ -20156,14 +20156,14 @@
    "headline_en": null,
    "headline_fi": "Hurja ruotsalaisnäytös Rukalla - venäläistähti kolkutteli palkintokoroketta",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:45Z",
+   "last_seen": "2026-12-02T21:30:07Z",
    "weekly": [
     1,
     2,
     26,
-    78
+    79
    ],
-   "this_week": 78,
+   "this_week": 79,
    "velocity": 3.3333333333333335,
    "markets": {
     "fi": 7
@@ -20830,11 +20830,11 @@
    "headline_en": "US regulators approve SpaceX plan to send a million data satellites to space",
    "headline_fi": "Musk haluaa lähettää avaruuteen miljoona satelliittia - nyt tuli varoituksia",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:30Z",
+   "last_seen": "2026-12-02T21:30:08Z",
    "weekly": [
     2,
     0,
-    13,
+    14,
     37
    ],
    "this_week": 37,
@@ -21095,7 +21095,7 @@
    "headline_en": "Major storm batters US on Thanksgiving holiday",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:53Z",
+   "last_seen": "2026-12-02T21:29:44Z",
    "weekly": [
     0,
     0,
@@ -21200,14 +21200,14 @@
    "headline_en": "Egypt mourns dozens of deaths in horrific road accident | The National",
    "headline_fi": "Yli 30 kuoli säiliöauton kaatumisesta leimahtaneessa tulipalossa Egyptissä",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:05:17Z",
+   "last_seen": "2026-12-02T21:31:15Z",
    "weekly": [
     0,
     0,
-    9,
-    21
+    10,
+    20
    ],
-   "this_week": 21,
+   "this_week": 20,
    "velocity": 2.3333333333333335,
    "markets": {
     "de": 1,
@@ -21463,7 +21463,7 @@
    "headline_en": null,
    "headline_fi": "Olkiluoto 3 taas kiinni",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:59Z",
+   "last_seen": "2026-12-02T21:29:51Z",
    "weekly": [
     0,
     0,
@@ -21518,14 +21518,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:31Z",
+   "last_seen": "2026-12-02T21:29:17Z",
    "weekly": [
     120,
     87,
     127,
-    262
+    265
    ],
-   "this_week": 262,
+   "this_week": 265,
    "velocity": 2.8658536585365852,
    "markets": {
     "se": 6,
@@ -21572,7 +21572,7 @@
    "headline_en": "Spain's Pablo Hernández de Cos wins race to be next ECB president",
    "headline_fi": "Onko tämä paras talousuutinen Suomelle koko vuonna?",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:45Z",
+   "last_seen": "2026-12-02T21:29:33Z",
    "weekly": [
     12,
     13,
@@ -21640,7 +21640,7 @@
    "headline_en": "Trump says he urged Putin to 'pull back' military aggression in Europe",
    "headline_fi": "Trump ja Rutte lähettivät yhteisen viestin Venäjälle - lausunnoissa merkittävä ero",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:05:03Z",
+   "last_seen": "2026-12-02T21:31:00Z",
    "weekly": [
     0,
     0,
@@ -21709,14 +21709,14 @@
    "headline_en": null,
    "headline_fi": "Nordea kieltää etätyöt",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:43Z",
+   "last_seen": "2026-12-02T21:29:23Z",
    "weekly": [
     0,
     0,
     0,
-    46
+    48
    ],
-   "this_week": 46,
+   "this_week": 48,
    "velocity": 8,
    "markets": {
     "fi": 9,
@@ -21747,7 +21747,7 @@
    "headline_en": "South Korea's central bank raises rates, upgrades 2027 growth outlook",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:44Z",
+   "last_seen": "2026-12-02T21:30:40Z",
    "weekly": [
     0,
     0,
@@ -21870,7 +21870,7 @@
    "headline_en": "FIFA says personal and business information stolen in cyberattack",
    "headline_fi": "Fifa hakkeroinnin kohteena",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:50Z",
+   "last_seen": "2026-12-02T21:30:47Z",
    "weekly": [
     0,
     0,
@@ -22115,7 +22115,7 @@
    "headline_en": "⁠Gérard Depardieu to face trial on charges ‌of raping ​actor Charlotte ⁠Arnould",
    "headline_fi": "Gérard Depardieun ahdinko syvenee: nyt häntä uhkaa 15 vuoden vankeus",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:05:09Z",
+   "last_seen": "2026-12-02T21:31:07Z",
    "weekly": [
     0,
     8,
@@ -22170,7 +22170,7 @@
    "headline_en": "Crew member dies after diesel tanker sinks off Ibiza; Spain launches pollution plan",
    "headline_fi": "Rahtialus upposi Ibizalla - yksi kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:38Z",
+   "last_seen": "2026-12-02T21:29:26Z",
    "weekly": [
     0,
     0,
@@ -22225,14 +22225,14 @@
    "headline_en": "All flights suspended as budget airline Norse Atlantic flags bankruptcy risk",
    "headline_fi": "Norjalainen halpalentoyhtiö meni konkurssiin - Kaikki lennot peruttu",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:55Z",
+   "last_seen": "2026-12-02T21:30:52Z",
    "weekly": [
     0,
     0,
-    3,
-    28
+    4,
+    27
    ],
-   "this_week": 28,
+   "this_week": 27,
    "velocity": 9.333333333333334,
    "markets": {
     "de": 1,
@@ -22293,14 +22293,14 @@
    "headline_en": "Spain's conservatives, far-right on course to win snap election",
    "headline_fi": "Kommentti: Adios, Pedro - Espanja kääntyy oikealle",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:50Z",
+   "last_seen": "2026-12-02T21:29:39Z",
    "weekly": [
     3,
     3,
     16,
-    257
+    266
    ],
-   "this_week": 257,
+   "this_week": 266,
    "velocity": 16.0625,
    "markets": {
     "de": 3,
@@ -22442,7 +22442,7 @@
    "headline_en": "Iran denies launching drone attack that killed Italians in Kuwait",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:56Z",
+   "last_seen": "2026-12-02T21:30:53Z",
    "weekly": [
     0,
     0,
@@ -22492,7 +22492,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-02T17:01:08Z",
+   "checked": "2026-12-02T23:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22549,7 +22549,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-02T17:01:08Z",
+   "checked": "2026-12-02T23:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22560,7 +22560,7 @@
    "headline_en": "Software giant SAP weighs major job cuts as AI transforms sector, sources say",
    "headline_fi": "SAP suunnittelee 10 000 työpaikan vähentämistä tekoälyn vuoksi",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:55Z",
+   "last_seen": "2026-12-02T21:30:52Z",
    "weekly": [
     0,
     0,
@@ -22628,7 +22628,7 @@
    "headline_en": "Trump's friendship with Putin isn't 'strange' - it's much worse than that",
    "headline_fi": "Trump julkaisi \"yhteislausunnosta\" Naton kanssa version, johon lisäili asioita",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:21Z",
+   "last_seen": "2026-12-02T21:30:18Z",
    "weekly": [
     0,
     0,
@@ -22697,7 +22697,7 @@
    "headline_en": "Japan Tobacco shares surge on talk it may acquire part of Imperial",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:51Z",
+   "last_seen": "2026-12-02T21:30:48Z",
    "weekly": [
     0,
     0,
@@ -22824,7 +22824,7 @@
    "headline_en": "Thanksgiving storm leaves half a million without power",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:51Z",
+   "last_seen": "2026-12-02T21:30:48Z",
    "weekly": [
     0,
     0,
@@ -22877,20 +22877,20 @@
    "headline_en": "Man found guilty of attempted murder of seven people on LNER train",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-11-29T19:19:47Z",
+   "last_seen": "2026-12-02T21:30:02Z",
    "weekly": [
     6,
-    3,
     2,
-    17
+    2,
+    18
    ],
-   "this_week": 17,
-   "velocity": 6.5,
+   "this_week": 18,
+   "velocity": 5,
    "markets": {
     "uk": 8,
     "intl": 2
    },
-   "outlets": 6,
+   "outlets": 5,
    "samples": [
     {
      "t": "Man found guilty of attempted murder of seven people on LNER train",
@@ -22901,20 +22901,20 @@
      "p": "2026-11-26T15:37:36Z"
     },
     {
-     "t": "Jury out in Huntingdon train attack attempted murder trial",
-     "u": "https://www.bbc.com/news/articles/cqn70z6e5d3jo",
-     "d": "bbc.com",
-     "c": "uk",
+     "t": "UK man found guilty of attempted murder charges over mass train stabbing",
+     "u": "https://www.reuters.com/world/uk/uk-man-found-guilty-attempted-murder-charges-over-mass-train-stabbing-2026-11-26/",
+     "d": "reuters.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-11-23T15:24:33Z"
+     "p": "2026-11-26T15:51:48Z"
     },
     {
-     "t": "Jury out in Huntingdon train attack attempted murder trial",
-     "u": "https://www.bbc.co.uk/news/articles/cqn70z6e5d3jo",
-     "d": "bbc.co.uk",
+     "t": "Huntingdon train attack survivor tells how fellow passenger saved her life",
+     "u": "https://www.independent.co.uk/news/uk/home-news/huntingdon-train-attack-anthony-williams-b3092585.html",
+     "d": "independent.co.uk",
      "c": "uk",
      "l": "en",
-     "p": "2026-11-23T15:24:33Z"
+     "p": "2026-11-27T08:28:33Z"
     }
    ],
    "abroad_first": "2026-11-23T15:24:33Z",
@@ -23234,14 +23234,14 @@
    "headline_en": "UK benefits department hit by cyber incident, takes services offline",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:40Z",
+   "last_seen": "2026-12-02T21:29:13Z",
    "weekly": [
     0,
     0,
     0,
-    30
+    32
    ],
-   "this_week": 30,
+   "this_week": 32,
    "velocity": 5.8,
    "markets": {
     "intl": 3,
@@ -23281,7 +23281,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-02T17:01:08Z",
+   "checked": "2026-12-02T23:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23292,7 +23292,7 @@
    "headline_en": "Hackers breach U.S. Air Force flagship Cloud One computing platform",
    "headline_fi": "Reuters: Tietomurto Yhdysvaltain ilmavoimien keskeiselle alustalle",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:05Z",
+   "last_seen": "2026-12-02T21:29:57Z",
    "weekly": [
     0,
     0,
@@ -23358,18 +23358,18 @@
   "4744": {
    "id": "4744",
    "first_seen": "2026-11-29T07:03:47Z",
-   "headline": "BSW-Gründerin Wagenknecht will Zusammenarbeit, aber \"keinen Schmusekurs\" mit der AfD",
+   "headline": "AfD: \"Mit mir wird zu rechnen sein\" - Tino Chrupalla bringt sich als AfD-Spitzenkandidat in Sachsen ins Spiel",
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:04Z",
+   "last_seen": "2026-12-02T21:29:55Z",
    "weekly": [
     0,
-    3,
+    4,
     5,
-    30
+    32
    ],
-   "this_week": 30,
+   "this_week": 32,
    "velocity": 6,
    "markets": {
     "de": 10
@@ -23409,18 +23409,18 @@
   "4784": {
    "id": "4784",
    "first_seen": "2026-11-30T07:44:55Z",
-   "headline": "Yonhap News Summary",
+   "headline": "Nordkorea und China: Nordkoreas Machthaber Kim in Peking eingetroffen",
    "headline_en": "Yonhap News Summary",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:35Z",
+   "last_seen": "2026-12-02T21:29:22Z",
    "weekly": [
     0,
     0,
     0,
-    83
+    105
    ],
-   "this_week": 83,
+   "this_week": 105,
    "velocity": 4.8,
    "markets": {
     "intl": 6,
@@ -23460,7 +23460,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-02T17:01:08Z",
+   "checked": "2026-12-02T23:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23471,14 +23471,14 @@
    "headline_en": "Philippine families seek justice as Duterte's ICC trial set to open",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:48Z",
+   "last_seen": "2026-12-02T21:29:36Z",
    "weekly": [
     0,
     0,
     0,
-    63
+    66
    ],
-   "this_week": 63,
+   "this_week": 66,
    "velocity": 4.6,
    "markets": {
     "intl": 6,
@@ -23539,7 +23539,7 @@
    "headline_en": "Did Iran use Musk's Starlink in attacks against US forces?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:16Z",
+   "last_seen": "2026-12-02T21:30:13Z",
    "weekly": [
     0,
     0,
@@ -23606,7 +23606,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:06Z",
+   "last_seen": "2026-12-02T21:29:58Z",
    "weekly": [
     1,
     13,
@@ -23659,7 +23659,7 @@
    "headline_en": "Protests in Tirana escalate",
    "headline_fi": "Mielenosoittajat heittivät poliisia polttopulloilla, poliisi vastasi vesitykeillä",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:33Z",
+   "last_seen": "2026-12-02T21:30:30Z",
    "weekly": [
     0,
     0,
@@ -23727,14 +23727,14 @@
    "headline_en": "Germany news: Parliament approves €556 billion 2027 budget",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:08Z",
+   "last_seen": "2026-12-02T21:30:01Z",
    "weekly": [
     0,
     0,
     0,
-    32
+    33
    ],
-   "this_week": 32,
+   "this_week": 33,
    "velocity": 5.2,
    "markets": {
     "de": 10
@@ -23841,7 +23841,7 @@
    "headline_en": "Switzerland votes to ease weapons export rules",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:34Z",
+   "last_seen": "2026-12-02T21:29:20Z",
    "weekly": [
     0,
     0,
@@ -23894,14 +23894,14 @@
    "headline_en": "Taipei mayor re-elected in tight election race",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:18Z",
+   "last_seen": "2026-12-02T21:30:09Z",
    "weekly": [
     1,
     0,
     6,
-    39
+    40
    ],
-   "this_week": 39,
+   "this_week": 40,
    "velocity": 10.25,
    "markets": {
     "de": 3,
@@ -23941,7 +23941,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-02T17:01:08Z",
+   "checked": "2026-12-02T23:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24019,10 +24019,10 @@
    "headline_en": "Spain heads to polls with far right in sight of power",
    "headline_fi": "Espanja äänestää historiallisissa vaaleissa - tämä niistä pitää tietää",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:41Z",
+   "last_seen": "2026-12-02T21:30:37Z",
    "weekly": [
-    14,
-    4,
+    15,
+    3,
     5,
     29
    ],
@@ -24088,14 +24088,14 @@
    "headline_en": "Marina Hyde hits back at Huw Edwards comments: ‘Means a lot coming from a convicted child sex offender’",
    "headline_fi": "Tuomitusta BBC:n entisestä ykköskasvosta julkaistaan dokumentti - tyrmistynyt vastaanotto",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:34Z",
+   "last_seen": "2026-12-02T21:29:21Z",
    "weekly": [
     0,
     0,
     0,
-    41
+    48
    ],
-   "this_week": 41,
+   "this_week": 48,
    "velocity": 4.6,
    "markets": {
     "uk": 9,
@@ -24142,7 +24142,7 @@
    "headline_en": "EU budget and Ukraine aid headed for collision at turbulent summit",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:42Z",
+   "last_seen": "2026-12-02T21:30:39Z",
    "weekly": [
     0,
     0,
@@ -24191,7 +24191,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-02T17:01:08Z",
+   "checked": "2026-12-02T23:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24331,7 +24331,7 @@
    "headline_en": "Argentina fails to block UK-led oil drilling off Falkland Islands",
    "headline_fi": "Tuomioistuin hylkäsi Argentiinan pyynnön keskeyttää Britannian öljynporauksen Falklandinsaarten lähellä",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:30Z",
+   "last_seen": "2026-12-02T21:30:27Z",
    "weekly": [
     1,
     0,
@@ -24387,14 +24387,14 @@
    "headline_en": "Judge pauses Fort Hood attacker Nidal Hasan's planned execution",
    "headline_fi": "Nidal Hasanin teloitusta lykätään - Trumpin hallinto vastustaa",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:32Z",
+   "last_seen": "2026-12-02T21:29:18Z",
    "weekly": [
     0,
     0,
     6,
-    24
+    32
    ],
-   "this_week": 24,
+   "this_week": 32,
    "velocity": 4,
    "markets": {
     "se": 1,
@@ -24505,18 +24505,18 @@
   "4836": {
    "id": "4836",
    "first_seen": "2026-12-01T08:19:17Z",
-   "headline": "Dario Amodei is back with a new 4,300-word essay. Here are 5 takeaways.",
+   "headline": "The age of AI uncertainty",
    "headline_en": "‘Tipping point’: Burnham warns humans losing control of AI",
    "headline_fi": "FT: Anthropic lykkää seuraavan tekoälymallin julkaisua ensi vuoteen",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:48Z",
+   "last_seen": "2026-12-02T21:29:37Z",
    "weekly": [
     0,
     0,
     0,
-    24
+    31
    ],
-   "this_week": 24,
+   "this_week": 31,
    "velocity": 3,
    "markets": {
     "uk": 3,
@@ -24715,14 +24715,14 @@
    "headline_en": "Israel approves pilot entry of foreign force in Gaza for 'disarming Hamas'",
    "headline_fi": "Israel sallii kansainvälisten joukkojen tulon Gazaan Yhdysvaltain painostuksen jälkeen",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:51Z",
+   "last_seen": "2026-12-02T21:29:39Z",
    "weekly": [
     0,
     0,
     0,
-    19
+    20
    ],
-   "this_week": 19,
+   "this_week": 20,
    "velocity": 1.4,
    "markets": {
     "intl": 5,
@@ -24782,7 +24782,7 @@
    "headline_en": "Sarkozy's five-year jail term over Libya funding scandal upheld by appeals court | The National",
    "headline_fi": "Ranskan ex-presidentti tuomittiin viiden vuoden vankeuteen",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:25Z",
+   "last_seen": "2026-12-02T21:30:22Z",
    "weekly": [
     0,
     0,
@@ -24837,7 +24837,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:49Z",
+   "last_seen": "2026-12-02T21:29:38Z",
    "weekly": [
     8,
     3,
@@ -24888,14 +24888,14 @@
    "headline_en": "Live updates: Schumer and Van Hollen are facing off in a vote to become Senate Democratic leader",
    "headline_fi": "Schumer jatkaa Yhdysvaltain senaatin demokraattijohtajana",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:36Z",
+   "last_seen": "2026-12-02T21:29:22Z",
    "weekly": [
     3,
     27,
     9,
-    31
+    37
    ],
-   "this_week": 31,
+   "this_week": 37,
    "velocity": 3.4444444444444446,
    "markets": {
     "us": 3,
@@ -24952,18 +24952,18 @@
   "4832": {
    "id": "4832",
    "first_seen": "2026-12-01T08:19:15Z",
-   "headline": "Ny upptäckt: Brist i datasäkerheten kan hota banksäkerheten i framtiden",
+   "headline": "Anthropic unveils algorithm that could theoretically break post-quantum enc",
    "headline_en": "Anthropic's models uncover potential cybersecurity weakness",
    "headline_fi": "Anthropic kertoo löytäneensä teoreettisen aukon internetiä suojelevassa salauksessa",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:38Z",
+   "last_seen": "2026-12-02T21:29:26Z",
    "weekly": [
     0,
     0,
     0,
-    28
+    41
    ],
-   "this_week": 28,
+   "this_week": 41,
    "velocity": 1.6,
    "markets": {
     "de": 3,
@@ -25020,18 +25020,18 @@
   "4936": {
    "id": "4936",
    "first_seen": "2026-12-02T09:04:00Z",
-   "headline": "Germany: Ford to end vehicle production in Cologne",
+   "headline": "Ford stops car production in Germany after nearly a century",
    "headline_en": "Germany: Ford to end vehicle production in Cologne",
    "headline_fi": "Uusi isku Saksan autoteollisuudelle - Ford sulkee tehtaansa",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:00Z",
+   "last_seen": "2026-12-02T21:29:14Z",
    "weekly": [
     0,
     0,
     0,
-    26
+    43
    ],
-   "this_week": 26,
+   "this_week": 43,
    "velocity": 5.2,
    "markets": {
     "de": 7,
@@ -25091,14 +25091,14 @@
    "headline_en": null,
    "headline_fi": "Suden kiintiömetsästys alkaa",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:42Z",
+   "last_seen": "2026-12-02T21:29:14Z",
    "weekly": [
     0,
     1,
     1,
-    21
+    26
    ],
-   "this_week": 21,
+   "this_week": 26,
    "velocity": 11,
    "markets": {
     "fi": 10
@@ -25119,7 +25119,7 @@
    "headline_en": "Pakistan will send troops, support Saudi Arabia after Houthi attacks",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:12Z",
+   "last_seen": "2026-12-02T21:30:05Z",
    "weekly": [
     6,
     0,
@@ -25166,7 +25166,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-02T17:01:08Z",
+   "checked": "2026-12-02T23:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25177,14 +25177,14 @@
    "headline_en": "Netflix fined by Italian court over David statue penis joke",
    "headline_fi": "Italia pillastui penisvitsistä",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:46Z",
+   "last_seen": "2026-12-02T21:29:34Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    19
    ],
-   "this_week": 18,
+   "this_week": 19,
    "velocity": 3.6,
    "markets": {
     "de": 3,
@@ -25245,14 +25245,14 @@
    "headline_en": "Legendary actor Michael Caine dies at 93",
    "headline_fi": "Näyttelijä Michael Caine on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:33Z",
+   "last_seen": "2026-12-02T21:29:19Z",
    "weekly": [
     0,
     0,
     0,
-    36
+    39
    ],
-   "this_week": 36,
+   "this_week": 39,
    "velocity": 7.2,
    "markets": {
     "de": 3,
@@ -25301,7 +25301,7 @@
    "headline_en": null,
    "headline_fi": "Video Sonja Leinamosta levisi miljoonille katsojille - suomalainen shokissa: \"Hullua",
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:04:32Z",
+   "last_seen": "2026-12-02T21:30:29Z",
    "weekly": [
     0,
     2,
@@ -25345,9 +25345,9 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T09:03:42Z",
+   "last_seen": "2026-12-02T21:29:30Z",
    "weekly": [
-    11,
+    8,
     13,
     1,
     20
@@ -25388,14 +25388,14 @@
    "headline_en": "Germany: Trier shuts Christmas market over security threat",
    "headline_fi": "Saksan poliisi sulki Trierin joulumarkkinat mahdollisen turvallisuusuhan vuoksi",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:04:03Z",
+   "last_seen": "2026-12-02T21:29:54Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    19
    ],
-   "this_week": 18,
+   "this_week": 19,
    "velocity": 1.6,
    "markets": {
     "de": 7,
@@ -25440,7 +25440,7 @@
    "headline_en": "Poland's Nawrocki vetoes two bills on abortion restrictions",
    "headline_fi": "Puolan presidentti esti veto-oikeudellaan aborttioikeuden laajentamisen",
    "state": "emergence",
-   "last_seen": "2026-12-02T09:03:55Z",
+   "last_seen": "2026-12-02T21:29:46Z",
    "weekly": [
     0,
     0,
@@ -25477,6 +25477,210 @@
    "markets_abroad": 2,
    "subjects": [],
    "relevant": false
+  },
+  "4954": {
+   "id": "4954",
+   "first_seen": "2026-12-02T21:29:15Z",
+   "headline": "Berkshire Hathaway says Warren Buffett has passed away at 96",
+   "headline_en": "Berkshire Hathaway says Warren Buffett has passed away at 96",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-02T21:29:15Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    33
+   ],
+   "this_week": 33,
+   "velocity": 6.6,
+   "markets": {
+    "intl": 4,
+    "uk": 3,
+    "de": 2,
+    "us": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Berkshire Hathaway says Warren Buffett has passed away at 96",
+     "u": "https://www.reuters.com/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-01T23:05:40Z"
+    },
+    {
+     "t": "Legendary investor Warren Buffett dies at age 96",
+     "u": "https://www.cityam.com/legendary-investor-warren-buffett-dies-at-age-96/",
+     "d": "cityam.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-02T07:43:00Z"
+    },
+    {
+     "t": "Legendärer US-Investor: \"Orakel von Omaha\": Wie Warren Buffett zur Legende wurde",
+     "u": "https://www.wiwo.de/technologie/digitale-welt/legendaerer-us-investor-orakel-von-omaha-wie-warren-buffett-zur-legende-wurde/100274278.html",
+     "d": "wiwo.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-02T00:00:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-01T23:05:40Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-02T23:30:52Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-01T23:13:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/taloussanomat/art-2000012451068.html",
+    "t": "Sijoittajalegenda Warren Buffett on kuollut",
+    "s": 0.84
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-02T23:30:52Z"
+  },
+  "4925": {
+   "id": "4925",
+   "first_seen": "2026-12-02T09:03:55Z",
+   "headline": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+   "headline_en": "Israeli settlers target churches in attacks on Palestinian villages",
+   "headline_fi": "Juutalaiset siirtokuntalaiset häpäisivät kirkkoja Länsirannalla",
+   "state": "emergence",
+   "last_seen": "2026-12-02T21:29:46Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 3.2,
+   "markets": {
+    "intl": 5,
+    "de": 4,
+    "fi": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Israeli settlers target churches in attacks on Palestinian villages",
+     "u": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-01T09:43:10Z"
+    },
+    {
+     "t": "Israeli settlers set fire to churches in occupied West Bank",
+     "u": "https://www.euronews.com/2026/12/01/israeli-settlers-set-fire-to-churches-and-priests-vehicle-in-occupied-west-bank",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-01T09:26:03Z"
+    },
+    {
+     "t": "Israeli settlers target Christian sites in the West Bank",
+     "u": "https://www.dw.com/en/israeli-settlers-target-christian-sites-in-the-west-bank/video-80112123",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-01T20:27:56Z"
+    }
+   ],
+   "abroad_first": "2026-12-01T09:26:03Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-02T23:30:52Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-01T15:36:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/ulkomaat/art-2000012449122.html",
+    "t": "Juutalaiset siirtokuntalaiset häpäisivät kirkkoja Länsirannalla",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-02T23:30:52Z"
+  },
+  "4693": {
+   "id": "4693",
+   "first_seen": "2026-11-28T18:32:46Z",
+   "headline": "OpenAI: ChatGPT-Entwickler reicht offenbar Gegenklage gegen Apple ein",
+   "headline_en": "AI Weekly: Huang's Nvidia return, Musk's mega donation",
+   "headline_fi": "OpenAI haastoi Applen oikeuteen",
+   "state": "emergence",
+   "last_seen": "2026-12-02T21:29:27Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 3.4,
+   "markets": {
+    "de": 2,
+    "intl": 3,
+    "fi": 2,
+    "uk": 3
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "OpenAI: ChatGPT-Entwickler reicht offenbar Gegenklage gegen Apple ein",
+     "u": "https://www.wiwo.de/unternehmen/it/openai-chatgpt-entwickler-reicht-offenbar-gegenklage-gegen-apple-ein/100273852.html",
+     "d": "wiwo.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-30T15:31:00Z"
+    },
+    {
+     "t": "AI Weekly: Huang's Nvidia return, Musk's mega donation",
+     "u": "https://www.reuters.com/video/watch/idRW168727112026RP1/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-30T11:23:34Z"
+    },
+    {
+     "t": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+     "u": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-28T11:35:34Z"
+    }
+   ],
+   "abroad_first": "2026-11-27T20:40:51Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "tech",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-02T23:30:52Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-11-28T00:40:00Z",
+    "d": "hs.fi",
+    "u": "https://www.hs.fi/visio/art-2000012443707.html",
+    "t": "OpenAI haastoi Applen oikeuteen",
+    "s": null
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-02T23:30:52Z"
   }
  }
 }
