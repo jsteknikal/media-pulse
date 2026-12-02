@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-02T01:15:40Z",
+  "last_run": "2026-12-02T04:15:41Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 38,
+  "similar_left": 35,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -2810,7 +2810,6 @@
   "3196": {
    "id": "3196",
    "first_seen": "2026-10-30T13:39:23Z",
-   "headline": "Tausende bei Demo in Frankfurt - Pyrotechnik sorgt für Stopp",
    "state": "emergence",
    "last_seen": "2026-11-02T03:02:42Z",
    "weekly": [
@@ -2826,35 +2825,7 @@
     "intl": 1
    },
    "outlets": 3,
-   "samples": [
-    {
-     "t": "Gen-Z-Protest auch für Frankfurt angekündigt",
-     "u": "https://www.welt.de/regionales/hessen/article6ae2b0c22b12699033dfd906/gen-z-protest-auch-fuer-frankfurt-angekuendigt.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T02:34:42Z"
-    },
-    {
-     "t": "Gen-Z-Demo in Frankfurt: Polizei bereitet sich mit Großaufgebot vor",
-     "u": "https://www.faz.net/aktuell/rhein-main/frankfurt/gen-z-demo-in-frankfurt-polizei-bereitet-sich-mit-grossaufgebot-vor-201632828.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T14:50:19Z"
-    },
-    {
-     "t": "Was erwartet Frankfurt am bundesweiten Protesttag?",
-     "u": "https://www.welt.de/regionales/hessen/article6ae2b0c22b12699033dfd906/was-erwartet-frankfurt-am-bundesweiten-protesttag.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T02:34:42Z"
-    }
-   ],
    "abroad_first": "2026-10-27T16:32:35Z",
-   "headline_en": null,
-   "headline_fi": null,
    "markets_abroad": 2,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
@@ -5455,7 +5426,6 @@
   "3005": {
    "id": "3005",
    "first_seen": "2026-10-27T11:36:48Z",
-   "headline": "Applen uudet Iphone Duot hajoavat käsiin",
    "state": "acceleration",
    "last_seen": "2026-11-02T03:03:18Z",
    "weekly": [
@@ -5473,35 +5443,7 @@
     "intl": 3
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Apple's iPhone Duo is getting roasted over screen cracks",
-     "u": "https://www.businessinsider.com/apple-iphone-duo-memes-screen-crack-2026-10",
-     "d": "businessinsider.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-27T00:00:00Z"
-    },
-    {
-     "t": "Gelbe Streifen und Aussetzer: Apples iPhone Duo hat ein Displayproblem",
-     "u": "https://www.diepresse.com/41394147/gelbe-streifen-und-aussetzer-apples-iphone-duo-hat-ein-displayproblem",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-27T10:17:08Z"
-    },
-    {
-     "t": "iPhone Duo Screen Crack Makes Surprise Apple Repair Price Even Worse",
-     "u": "https://www.forbes.com/sites/jaymcgregor/2026/10/27/iphone-duo-screen-crack-problem-repair-price-apple-care/",
-     "d": "forbes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-27T00:00:00Z"
-    }
-   ],
    "abroad_first": "2026-10-26T17:11:46Z",
-   "headline_en": "Apple's iPhone Duo is getting roasted over screen cracks",
-   "headline_fi": "Applen uudet Iphone Duot hajoavat käsiin",
    "markets_abroad": 3,
    "subjects": [
     "tech"
@@ -5512,10 +5454,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-26T18:14:29Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/ca83f3e8-4af4-40da-8683-337286c642ad",
-    "t": "Applelle iso takaisku - Odotettu hittituote hajosi käyttäjien käsiin heti kättelyssä",
-    "s": 0.887
+    "d": "kauppalehti.fi"
    },
    "fi_count": 4,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -21312,7 +21251,7 @@
    "headline_en": "Houthis threaten Saudi ports over coalition's Hodeidah evacuation order",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-01T08:19:31Z",
+   "last_seen": "2026-12-01T20:42:21Z",
    "weekly": [
     0,
     0,
@@ -21359,7 +21298,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T15:31:00Z",
+   "checked": "2026-12-02T04:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22893,7 +22832,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-01T22:01:05Z",
+   "checked": "2026-12-02T04:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22950,7 +22889,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-01T22:01:05Z",
+   "checked": "2026-12-02T04:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23165,7 +23104,7 @@
    "headline_en": "Besiktas vs Hapoel Europa League game interrupted after police clashes over Palestine banner",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-01T08:20:32Z",
+   "last_seen": "2026-12-01T20:43:28Z",
    "weekly": [
     0,
     0,
@@ -23214,7 +23153,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T18:45:44Z",
+   "checked": "2026-12-02T04:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23330,7 +23269,7 @@
    "headline_en": "Meet the Nirps*: The young people not in relationships, or having any sex",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-01T08:19:45Z",
+   "last_seen": "2026-12-01T20:42:40Z",
    "weekly": [
     0,
     0,
@@ -23507,7 +23446,7 @@
    "headline_en": "Israeli justice system at tipping point as judges call for end to Netanyahu trial",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-01T08:20:02Z",
+   "last_seen": "2026-12-01T20:43:03Z",
    "weekly": [
     0,
     0,
@@ -23555,7 +23494,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T15:31:00Z",
+   "checked": "2026-12-02T04:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23682,7 +23621,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-01T22:01:05Z",
+   "checked": "2026-12-02T04:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23861,7 +23800,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T22:01:05Z",
+   "checked": "2026-12-02T04:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24341,7 +24280,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-01T22:01:05Z",
+   "checked": "2026-12-02T04:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24591,7 +24530,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-01T22:01:05Z",
+   "checked": "2026-12-02T04:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24720,7 +24659,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-01T22:01:05Z",
+   "checked": "2026-12-02T04:15:41Z",
    "check_how": "url",
    "check_error": null
   },
