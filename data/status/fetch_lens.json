@@ -1,6 +1,6 @@
 {
- "time": "2026-12-02T18:31:05Z",
- "new_articles": 2,
+ "time": "2026-12-02T18:45:48Z",
+ "new_articles": 1,
  "sources": [
   {
    "id": "uusiouutiset",
@@ -24,13 +24,13 @@
   },
   {
    "id": "carbon-brief",
-   "state": "ok",
-   "fetched": 12,
+   "state": "failed",
+   "fetched": 0,
    "new": 0,
-   "errors": [],
-   "feeds_used": [
-    "https://www.carbonbrief.org/feed/"
-   ]
+   "errors": [
+    "https://www.carbonbrief.org/feed/: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   ],
+   "feeds_used": []
   },
   {
    "id": "climate-home",
@@ -76,7 +76,7 @@
    "id": "euobserver",
    "state": "ok",
    "fetched": 20,
-   "new": 2,
+   "new": 1,
    "errors": [],
    "feeds_used": [
     "https://euobserver.com/rss"
