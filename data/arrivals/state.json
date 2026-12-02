@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-02T13:45:48Z",
+  "last_run": "2026-12-02T17:01:08Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 39,
+  "similar_left": 37,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -61,7 +61,6 @@
   "2524": {
    "id": "2524",
    "first_seen": "2026-10-21T03:00:31Z",
-   "headline": "İsrail'de sandık çıkış anketleri: Partiler çoğunluğu sağlayamıyor",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:13:02Z",
    "weekly": [
@@ -79,45 +78,14 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "İsrail'de sandık çıkış anketleri: Partiler çoğunluğu sağlayamıyor",
-     "u": "https://www.bbc.com/turkce/articles/c6ewez914w98o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "tr",
-     "p": "2026-10-27T20:46:40Z"
-    },
-    {
-     "t": "Israel's Parties Gird for Wrangling to Form a Government, With No Clear Path",
-     "u": "https://www.nytimes.com/2026/10/28/world/middleeast/israel-government-formation-negotiation.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-28T19:51:49Z"
-    },
-    {
-     "t": "Israel election: Anti-Netanyahu bloc ahead, but no majority",
-     "u": "https://www.dw.com/en/israel-election-anti-netanyahu-bloc-ahead-but-no-majority/live-79713839",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-10-27T05:58:40Z"
-    }
-   ],
    "abroad_first": "2026-10-21T03:00:31Z",
-   "headline_en": "Israel's Parties Gird for Wrangling to Form a Government, With No Clear Path",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-27T09:13:11Z",
-    "d": "maaseuduntulevaisuus.fi",
-    "u": "https://www.maaseuduntulevaisuus.fi/uutiset/23d1e31b-d44a-421d-bf7b-ea88f1ab7a78",
-    "t": "Äänestäminen Israelin parlamenttivaaleissa alkoi",
-    "s": 0.866
+    "d": "maaseuduntulevaisuus.fi"
    },
    "fi_count": 10,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -236,7 +204,6 @@
   "2333": {
    "id": "2333",
    "first_seen": "2026-10-17T12:55:27Z",
-   "headline": "Oleshky ceasefire comes into effect in Ukraine war",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:12:59Z",
    "weekly": [
@@ -253,45 +220,14 @@
     "uk": 5
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Oleshky ceasefire comes into effect in Ukraine war",
-     "u": "https://www.dw.com/en/oleshky-ceasefire-comes-into-effect-in-ukraine-war/video-79780053",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-10-27T18:04:35Z"
-    },
-    {
-     "t": "What to Know About the Cease-Fire for a Besieged Ukrainian City",
-     "u": "https://www.nytimes.com/2026/10/26/todayspaper/oleshky-cease-fire.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-27T00:00:06Z"
-    },
-    {
-     "t": "News kompakt: Schicksalswahl in Israel",
-     "u": "https://www.dw.com/de/news-kompakt-schicksalswahl-in-israel/a-79772301",
-     "d": "dw.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-27T08:01:16Z"
-    }
-   ],
    "abroad_first": "2026-10-17T12:55:27Z",
-   "headline_en": "Oleshky ceasefire comes into effect in Ukraine war",
-   "headline_fi": null,
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-23T13:26:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012363555.html",
-    "t": "Ukrainan sota | Venäjä ja Ukraina ovat sopineet tulitauosta Oleškyn kaupungissa",
-    "s": 0.891
+    "d": "hs.fi"
    },
    "fi_count": 10,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -815,7 +751,6 @@
   "3057": {
    "id": "3057",
    "first_seen": "2026-10-28T12:22:51Z",
-   "headline": "Kylian Mbappé faces China backlash as sponsors cut ties over viral meme",
    "state": "emergence",
    "last_seen": "2026-11-02T15:12:55Z",
    "weekly": [
@@ -835,45 +770,14 @@
     "fi": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Kylian Mbappé faces China backlash as sponsors cut ties over viral meme",
-     "u": "https://www.cnbc.com/2026/10/28/china-mbappe-football-sponsor-meme-controversy.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-28T03:33:53Z"
-    },
-    {
-     "t": "姆巴佩就\"中国独裁者\"言论道歉 赛事、广告\"全面叫停",
-     "u": "https://www.dw.com/zh/%E5%A7%86%E5%B7%B4%E4%BD%A9%E5%B0%B1%E4%B8%AD%E5%9B%BD%E7%8B%AC%E8%A3%81%E8%80%85%E8%A8%80%E8%AE%BA%E9%81%93%E6%AD%89-%E8%B5%9B%E4%BA%8B%E5%B9%BF%E5%91%8A%E5%85%A8%E9%9D%A2%E5%8F%AB%E5%81%9C/a-79779570",
-     "d": "dw.com",
-     "c": "de",
-     "l": "zh",
-     "p": "2026-10-27T15:59:59Z"
-    },
-    {
-     "t": "Darajar Mbappe ta zube a China, bisa barkwanci kan shugaba, Mao Zedong - BBC News Hausa",
-     "u": "https://www.bbc.com/hausa/articles/c820v37de6vgo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "tgl",
-     "p": "2026-10-29T17:43:31Z"
-    }
-   ],
    "abroad_first": "2026-10-27T09:37:35Z",
-   "headline_en": "Kylian Mbappé faces China backlash as sponsors cut ties over viral meme",
-   "headline_fi": "Analyysi: Kiina raivostui Kylian Mbappelle - kohussa on yksi erikoinen piirre",
    "markets_abroad": 5,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-27T06:26:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/eurosarjat/art-2000012368780.html",
-    "t": "Tämä kommentti oli liikaa - Kylian Mbappén sponsorit lähtivät",
-    "s": 0.902
+    "d": "is.fi"
    },
    "fi_count": 5,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1213,7 +1117,6 @@
   "2982": {
    "id": "2982",
    "first_seen": "2026-10-27T11:36:34Z",
-   "headline": "پایان حسرت ۲۵ ساله انگلیس؛ هری کین، بازیکن \"جام ندیده\" که برنده توپ طلا شد",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:13:30Z",
    "weekly": [
@@ -1232,45 +1135,14 @@
     "us": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "پایان حسرت ۲۵ ساله انگلیس؛ هری کین، بازیکن \"جام ندیده\" که برنده توپ طلا شد",
-     "u": "https://www.bbc.com/persian/articles/c6x2wrrglzxpo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "fa",
-     "p": "2026-10-27T13:52:18Z"
-    },
-    {
-     "t": "\"نهاية اللعنة\"..كيف تفاعلت الصحف الدولية مع فوز كين بالكرة الذهبية!",
-     "u": "https://www.dw.com/ar/%D9%88%D8%AF%D8%A7%D8%B9%D8%A7-%D9%84%D9%84%D8%B9%D9%86%D8%A9-%D9%87%D8%A7%D8%B1%D9%8A-%D9%83%D9%8A%D9%86-%D9%8A%D8%A8%D9%84%D8%BA-%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AC%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%88%D9%8A/a-79774131",
-     "d": "dw.com",
-     "c": "de",
-     "l": "ar",
-     "p": "2026-10-27T11:25:43Z"
-    },
-    {
-     "t": "73 голи за сезон: англієць Гаррі Кейн отримав \"Золотий м'яч\"",
-     "u": "https://www.dw.com/uk/persij-angliec-za-25-rokiv-garri-kejn-otrimav-zolotij-mac/a-79773250",
-     "d": "dw.com",
-     "c": "de",
-     "l": "uk",
-     "p": "2026-10-27T10:25:34Z"
-    }
-   ],
    "abroad_first": "2026-10-27T00:20:14Z",
-   "headline_en": "Ballon d'Or is crowning moment for Kane, true reflection of remarkable career",
-   "headline_fi": "Harry Kane nousi maailman parhaaksi 73 maalilla - asiantuntija arvostelee valinnan maalikeskeisyyttä",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-26T22:55:25Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20253445",
-    "t": "Harry Kane ja Alexia Putellas valittiin maailman parhaiksi jalkapalloilijoiksi",
-    "s": 0.873
+    "d": "yle.fi"
    },
    "fi_count": 5,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1349,7 +1221,6 @@
   "2909": {
    "id": "2909",
    "first_seen": "2026-10-25T10:26:03Z",
-   "headline": "Anthropic's IPO is risky business",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:13:20Z",
    "weekly": [
@@ -1367,45 +1238,14 @@
     "fi": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Anthropic's IPO is risky business",
-     "u": "https://www.cnbc.com/2026/10/27/anthropic-five-surprising-risks-s1.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-27T11:00:01Z"
-    },
-    {
-     "t": "Anthropic halka arz ediliyor: 'İnsanlık için varoluşsal risk' uyarısı",
-     "u": "https://www.bbc.com/turkce/articles/cqx28d4p72l4o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "tr",
-     "p": "2026-10-27T01:23:52Z"
-    },
-    {
-     "t": "Anthropic has 7 cofounders. Dario and Daniela Amodei say one trait is key to making that work.",
-     "u": "https://www.businessinsider.com/dario-daniela-amodei-running-anthropic-cofounders-trust-honesty-2026-10",
-     "d": "businessinsider.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-27T00:00:00Z"
-    }
-   ],
    "abroad_first": "2026-10-25T10:26:03Z",
-   "headline_en": "Anthropic's IPO is risky business",
-   "headline_fi": "Tekoäly | Anthropic julkaisi pörssiesitteensä: Hurjaa kasvua, hurjia riskejä",
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-26T15:35:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/visio/art-2000012366450.html",
-    "t": "Tekoäly | Anthropic julkaisi pörssiesitteensä: Hurjaa kasvua, hurjia riskejä",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -2287,7 +2127,6 @@
   "2918": {
    "id": "2918",
    "first_seen": "2026-10-26T10:56:06Z",
-   "headline": "Hyväksikäytön uhri Miia Sillman hämmästyi Makwan Amirkhanin puolustuksen puheista - \"On tuntunut pahalta",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:13:19Z",
    "weekly": [
@@ -2302,9 +2141,6 @@
     "fi": 10
    },
    "outlets": 3,
-   "samples": [],
-   "headline_en": null,
-   "headline_fi": "Pekka Lehtinen: Makwan Amirkhanin ja Mira Luodin oikeudenkäynnissä erittäin poikkeuksellisia piirteitä",
    "abroad_first": "2026-10-26T10:56:06Z",
    "markets_abroad": 0,
    "subjects": [],
@@ -2753,7 +2589,6 @@
   "3095": {
    "id": "3095",
    "first_seen": "2026-10-28T12:23:22Z",
-   "headline": "Merz courts Asian investors as he insists Europe remains a safe bet",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:13:32Z",
    "weekly": [
@@ -2769,35 +2604,7 @@
     "de": 9
    },
    "outlets": 3,
-   "samples": [
-    {
-     "t": "Merz courts Asian investors as he insists Europe remains a safe bet",
-     "u": "https://www.euronews.com/2026/10/27/merz-courts-asian-investors-as-he-insists-europe-remains-a-safe-bet",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-27T08:17:44Z"
-    },
-    {
-     "t": "Merz in Asien: \"Wir erleben das Entstehen einer neuen Weltordnung",
-     "u": "https://www.handelsblatt.com/politik/deutschland/merz-in-asien-wir-erleben-das-entstehen-einer-neuen-weltordnung/100263307.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-27T12:04:30Z"
-    },
-    {
-     "t": "एशिया और यूरोप को कितना करीब लाएगा चांसलर मैर्त्स का दौरा",
-     "u": "https://www.dw.com/hi/germany-eu-stable-investment-stops-despite-upheaval-says-merz/a-79775581",
-     "d": "dw.com",
-     "c": "de",
-     "l": "hi",
-     "p": "2026-10-27T12:26:10Z"
-    }
-   ],
    "abroad_first": "2026-10-26T13:32:43Z",
-   "headline_en": "Merz courts Asian investors as he insists Europe remains a safe bet",
-   "headline_fi": null,
    "markets_abroad": 2,
    "checked": "2026-11-09T00:01:01Z",
    "check_how": "url",
@@ -3439,7 +3246,6 @@
   "3058": {
    "id": "3058",
    "first_seen": "2026-10-28T12:22:52Z",
-   "headline": "Frontex als \"zentrale Abschiebeagentur\"? Das bedeutet der EU-Kommissionsvorschlag",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:13:35Z",
    "weekly": [
@@ -3455,45 +3261,14 @@
     "intl": 3
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Frontex als \"zentrale Abschiebeagentur\"? Das bedeutet der EU-Kommissionsvorschlag",
-     "u": "https://www.derstandard.at/story/3000000346102/frontex-als-zentrale-abschiebeagentur-das-bedeutet-der-eu-kommissionsvorschlag",
-     "d": "derstandard.at",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-27T12:32:02Z"
-    },
-    {
-     "t": "Planned overhaul of Frontex sparks backlash in Brussels",
-     "u": "https://www.euronews.com/2026/10/29/europes-own-ice-inside-brussels-plans-to-triple-frontex-and-expand-deportation-powers",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-29T13:12:53Z"
-    },
-    {
-     "t": "\"فرونتكس\" ـ من حرس لحدود أوروبا إلى مركز عمليات لترحيل اللاجئين",
-     "u": "https://www.dw.com/ar/%D9%81%D8%B1%D9%88%D9%86%D8%AA%D9%83%D8%B3-%D9%85%D9%86-%D8%AD%D8%B1%D8%B3-%D8%AD%D8%AF%D9%88%D8%AF-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D8%A5%D9%84%D9%89-%D9%88%D9%83%D8%A7%D9%84%D8%A9-%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9-%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B9%D9%86%D9%8A-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D9%88%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9/a-79780937",
-     "d": "dw.com",
-     "c": "de",
-     "l": "ar",
-     "p": "2026-10-27T19:18:27Z"
-    }
-   ],
    "abroad_first": "2026-10-27T12:32:02Z",
-   "headline_en": "Planned overhaul of Frontex sparks backlash in Brussels",
-   "headline_fi": null,
    "markets_abroad": 2,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-27T13:12:57Z",
-    "d": "maaseuduntulevaisuus.fi",
-    "u": "https://www.maaseuduntulevaisuus.fi/uutiset/20bac9c9-f6d1-410d-96c9-ec1cd1eb59d2",
-    "t": "EU-komissio haluaa vahvistaa rajaturvallisuusvirasto Frontexin asemaa - \"Geopoliittiset tapahtumat koettelevat rajaturvallisuutta",
-    "s": 0.854
+    "d": "maaseuduntulevaisuus.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -3860,7 +3635,6 @@
   "3001": {
    "id": "3001",
    "first_seen": "2026-10-27T11:36:47Z",
-   "headline": "Why Jordan has struck Syria: What we know",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:14:01Z",
    "weekly": [
@@ -3878,35 +3652,7 @@
     "uk": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Why Jordan has struck Syria: What we know",
-     "u": "https://www.aljazeera.com/news/2026/10/27/why-jordan-has-struck-syria-what-we-know",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-27T10:46:53Z"
-    },
-    {
-     "t": "'Unacceptable violation': Syria condemns Jordan airstrikes",
-     "u": "https://www.euronews.com/2026/10/27/unacceptable-violation-syria-condemns-jordan-airstrikes",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-27T14:42:02Z"
-    },
-    {
-     "t": "Eisenkot: israelerna saknar förtroende för Netanyahu",
-     "u": "https://www.dn.se/direkt/mellanostern/2026-10-27/eisenkot-israelerna-saknar-fortroende-for-netanyahu/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-10-27T20:27:57Z"
-    }
-   ],
    "abroad_first": "2026-10-27T01:31:00Z",
-   "headline_en": "Why Jordan has struck Syria: What we know",
-   "headline_fi": null,
    "markets_abroad": 4,
    "subjects": [
     "geopolitics"
@@ -3917,10 +3663,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-26T22:03:29Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20253466",
-    "t": "Jordania iski kirkkoiskusta epäillyn ryhmittymän asemiin Syyriassa",
-    "s": 0.887
+    "d": "yle.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -4319,7 +4062,6 @@
   "2994": {
    "id": "2994",
    "first_seen": "2026-10-27T11:36:40Z",
-   "headline": "सऊदी अरब और अमेरिका से क़रीबी के बावजूद ईरान पाकिस्तान पर भरोसा क्यों करता है?",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:13:58Z",
    "weekly": [
@@ -4336,35 +4078,7 @@
     "intl": 4
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "सऊदी अरब और अमेरिका से क़रीबी के बावजूद ईरान पाकिस्तान पर भरोसा क्यों करता है?",
-     "u": "https://www.bbc.com/hindi/articles/cmp3g2k653wlo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "hi",
-     "p": "2026-10-27T03:18:23Z"
-    },
-    {
-     "t": "Is Iran headed to war or peace after Mecca alliance meeting?",
-     "u": "https://www.dw.com/en/is-iran-headed-to-war-or-peace-after-mecca-alliance-meeting/a-79788256",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-10-28T14:20:29Z"
-    },
-    {
-     "t": "حوثی حملوں کے بیچ سعودی وزیر دفاع کی تہران آمد: مکہ دفاعی معاہدے کے ارکان کی ایرانی حکام سے ملاقات 'غیر معمولی' کیوں قرار دی جا رہی ہے؟",
-     "u": "https://www.bbc.com/urdu/articles/cme3xe3v2p97o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "urd",
-     "p": "2026-10-27T03:02:52Z"
-    }
-   ],
    "abroad_first": "2026-10-26T07:20:44Z",
-   "headline_en": "Is Iran headed to war or peace after Mecca alliance meeting?",
-   "headline_fi": null,
    "markets_abroad": 3,
    "subjects": [
     "geopolitics"
@@ -4375,10 +4089,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-26T18:56:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012368406.html",
-    "t": "Lähi-itä | Pelko USA:n uusista iskuista kasvaa, myös Iranin kerrottu suunnittelevan surmia",
-    "s": 0.841
+    "d": "hs.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -4386,7 +4097,6 @@
   "2992": {
    "id": "2992",
    "first_seen": "2026-10-27T11:36:38Z",
-   "headline": "Jay-Z to headline next year's Super Bowl halftime show",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:13:58Z",
    "weekly": [
@@ -4406,35 +4116,7 @@
     "es": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Jay-Z to headline next year's Super Bowl halftime show",
-     "u": "https://www.reuters.com/business/media-telecom/jay-z-headline-next-years-super-bowl-halftime-show-2026-10-27/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-27T02:22:08Z"
-    },
-    {
-     "t": "Jay-Z to headline 2027 Super Bowl half-time show",
-     "u": "https://www.theguardian.com/music/2026/oct/27/jay-z-to-headline-2027-super-bowl-half-time-show",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-27T02:10:08Z"
-    },
-    {
-     "t": "Jay-Z, organizer of Super Bowl headliners, to lead halftime show himself",
-     "u": "https://www.nytimes.com/athletic/7685074/2026/10/26/super-bowl-halftime-show-jay-z-rapper/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-27T02:05:46Z"
-    }
-   ],
    "abroad_first": "2026-10-27T02:05:46Z",
-   "headline_en": "Jay-Z to headline next year's Super Bowl halftime show",
-   "headline_fi": "Jay Z on Super Bowlin puoliaikashow'n pääesiintyjä",
    "markets_abroad": 5,
    "subjects": [],
    "relevant": false
@@ -5047,7 +4729,6 @@
   "3071": {
    "id": "3071",
    "first_seen": "2026-10-28T12:23:00Z",
-   "headline": "Kokoomuksen Saxberg: HSL lippuhintojen korotukset jäävät maltillisiksi – lasten kertalippujen hinnat säilyvät ennallaan",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:12:54Z",
    "weekly": [
@@ -5062,9 +4743,6 @@
     "fi": 10
    },
    "outlets": 5,
-   "samples": [],
-   "headline_en": "Video: This week in Finland, 30 October 2026",
-   "headline_fi": "Kokoomuksen Saxberg: HSL lippuhintojen korotukset jäävät maltillisiksi – lasten kertalippujen hinnat säilyvät ennallaan",
    "abroad_first": "2026-10-28T12:23:00Z",
    "markets_abroad": 0,
    "subjects": [
@@ -5375,7 +5053,6 @@
   "3290": {
    "id": "3290",
    "first_seen": "2026-11-01T14:46:46Z",
-   "headline": "Metall- und Elektroindustrie: Warnstreiks der IG Metall kurz nach Mitternacht gestartet",
    "state": "acceleration",
    "last_seen": "2026-11-02T15:12:57Z",
    "weekly": [
@@ -5390,35 +5067,7 @@
     "de": 9
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Metall- und Elektroindustrie: Warnstreiks der IG Metall kurz nach Mitternacht gestartet",
-     "u": "https://www.handelsblatt.com/politik/deutschland/metall-und-elektroindustrie-warnstreiks-der-ig-metall-kurz-nach-mitternacht-gestartet/100266374.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-01T00:41:16Z"
-    },
-    {
-     "t": "Metall und Elektro: IG Metall lehnt erstes Angebot ab - Warnstreiks kommen",
-     "u": "https://www.handelsblatt.com/politik/deutschland/metall-und-elektro-ig-metall-lehnt-erstes-angebot-ab-warnstreiks-kommen/100265295.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-27T13:57:55Z"
-    },
-    {
-     "t": "Warnstreiks der IG Metall kurz nach Mitternacht angelaufen",
-     "u": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6ae679aaaedea8cd9ffc0153/warnstreiks-der-ig-metall-kurz-nach-mitternacht-angelaufen.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-31T23:28:42Z"
-    }
-   ],
    "abroad_first": "2026-10-27T02:35:42Z",
-   "headline_en": null,
-   "headline_fi": null,
    "markets_abroad": 1,
    "subjects": [],
    "relevant": false
@@ -22843,7 +22492,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-02T10:30:59Z",
+   "checked": "2026-12-02T17:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22900,7 +22549,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-02T10:30:59Z",
+   "checked": "2026-12-02T17:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23115,7 +22764,7 @@
    "headline_en": "Besiktas vs Hapoel Europa League game interrupted after police clashes over Palestine banner",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-01T20:43:28Z",
+   "last_seen": "2026-12-02T09:05:04Z",
    "weekly": [
     0,
     0,
@@ -23164,7 +22813,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-02T04:15:41Z",
+   "checked": "2026-12-02T17:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23632,7 +23281,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-02T10:30:59Z",
+   "checked": "2026-12-02T17:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23811,7 +23460,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-02T10:30:59Z",
+   "checked": "2026-12-02T17:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24292,7 +23941,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-02T10:30:59Z",
+   "checked": "2026-12-02T17:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24542,7 +24191,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-02T10:30:59Z",
+   "checked": "2026-12-02T17:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25517,7 +25166,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-02T10:30:59Z",
+   "checked": "2026-12-02T17:01:08Z",
    "check_how": "url",
    "check_error": null
   },
