@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-03T15:15:54Z",
+  "last_run": "2026-12-03T18:31:00Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 38,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -1701,7 +1701,6 @@
   "3049": {
    "id": "3049",
    "first_seen": "2026-10-28T12:22:45Z",
-   "headline": "Israelin vaalit: Kaikki äänet laskettu - pattitilanne jatkuu",
    "state": "acceleration",
    "last_seen": "2026-11-03T15:44:40Z",
    "weekly": [
@@ -1720,45 +1719,14 @@
     "de": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "No clear winner in Israeli election with nearly 90 percent of votes counted",
-     "u": "https://www.aljazeera.com/news/2026/10/29/no-clear-winner-in-israeli-election-with-nearly-90-percent-of-votes-counted",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-29T00:01:07Z"
-    },
-    {
-     "t": "Israel election 2026 live: Betting markets predicting stunning Netanyahu defeat despite Trump’s backing",
-     "u": "https://www.independent.co.uk/news/world/middle-east/israel-elections-2026-trump-iran-netanyahu-results-live-updates-b3074001.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-27T09:33:32Z"
-    },
-    {
-     "t": "No Clear Winner in Israel Election, Final Results Show",
-     "u": "https://www.nytimes.com/2026/10/29/world/middleeast/israel-election-results-netanyahu-eisenkot.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-29T23:07:49Z"
-    }
-   ],
    "abroad_first": "2026-10-27T05:59:13Z",
-   "headline_en": "No clear winner in Israeli election with nearly 90 percent of votes counted",
-   "headline_fi": "Israelin vaalit: Kaikki äänet laskettu - pattitilanne jatkuu",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-27T17:25:00Z",
-    "d": "mtvuutiset.fi",
-    "u": "https://www.mtvuutiset.fi/artikkeli/tiukka-vaalitulos-voi-tarkoittaa-israelissa-kuukausien-epatietoisuutta/9412522",
-    "t": "Tiukka vaalitulos voi tarkoittaa Israelissa kuukausien epätietoisuutta",
-    "s": null
+    "d": "mtvuutiset.fi"
    },
    "fi_count": 10,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1964,7 +1932,6 @@
   "3044": {
    "id": "3044",
    "first_seen": "2026-10-28T12:22:42Z",
-   "headline": "Carabao Cup: Fleetwood Town's Conor Haughey on winning penalty and viral post-match interview",
    "state": "acceleration",
    "last_seen": "2026-11-03T15:44:56Z",
    "weekly": [
@@ -1979,35 +1946,7 @@
     "uk": 10
    },
    "outlets": 3,
-   "samples": [
-    {
-     "t": "Carabao Cup: Fleetwood Town's Conor Haughey on winning penalty and viral post-match interview",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c6m2dr41x9vko",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-28T16:50:58Z"
-    },
-    {
-     "t": "Fleetwood Town: League Two club fearless for EFL Cup quarter-final after Arsenal upset",
-     "u": "https://www.bbc.co.uk/sport/football/articles/cqgkv2vxeengo",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-28T00:39:30Z"
-    },
-    {
-     "t": "Carabao Cup: Fleetwood 1-1 Arsenal (5-3 pens): League Two outfit stun Premier League champions",
-     "u": "https://www.bbc.co.uk/sport/football/live/cwgkveyrgpndt",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-26T03:00:58Z"
-    }
-   ],
    "abroad_first": "2026-10-26T03:00:58Z",
-   "headline_en": "Carabao Cup: Fleetwood Town's Conor Haughey on winning penalty and viral post-match interview",
-   "headline_fi": null,
    "markets_abroad": 1,
    "subjects": [],
    "relevant": false
@@ -2344,7 +2283,6 @@
   "3127": {
    "id": "3127",
    "first_seen": "2026-10-29T13:06:06Z",
-   "headline": "Labour is still searching for an energy fix for a new world",
    "state": "emergence",
    "last_seen": "2026-11-03T15:45:13Z",
    "weekly": [
@@ -2359,35 +2297,7 @@
     "uk": 10
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Labour is still searching for an energy fix for a new world",
-     "u": "https://www.theguardian.com/money/2026/oct/28/budget-energy-economic-growth-cutting-prices",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-28T19:11:36Z"
-    },
-    {
-     "t": "John Healey unveils £100 for energy bills and bank tax in first Budget",
-     "u": "https://www.bbc.com/news/articles/cqpvgxz3y49go",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-28T18:45:09Z"
-    },
-    {
-     "t": "Your pay, energy bills and cash Isa: How the Budget affects you",
-     "u": "https://www.bbc.co.uk/news/articles/cr0j05vxlwjzo",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-28T13:45:04Z"
-    }
-   ],
    "abroad_first": "2026-10-28T13:45:04Z",
-   "headline_en": "Labour is still searching for an energy fix for a new world",
-   "headline_fi": null,
    "markets_abroad": 1,
    "subjects": [
     "sustainability",
@@ -3939,7 +3849,6 @@
   "3133": {
    "id": "3133",
    "first_seen": "2026-10-29T13:06:08Z",
-   "headline": "Brandenburg: Angriff an der Tränke - Kind wird im Wildpark von Wölfen schwer verletzt",
    "state": "emergence",
    "last_seen": "2026-11-03T15:45:25Z",
    "weekly": [
@@ -3957,35 +3866,7 @@
     "uk": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Brandenburg: Angriff an der Tränke - Kind wird im Wildpark von Wölfen schwer verletzt",
-     "u": "https://www.welt.de/vermischtes/article6ae1d86ce1acc6033d3ae8d4/brandenburg-angriff-an-der-traenke-kind-wird-im-wildpark-von-woelfen-schwer-verletzt.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-28T11:48:19Z"
-    },
-    {
-     "t": "Bil har voltat - långa köer i Göteborg",
-     "u": "https://www.dn.se/direkt/2026-10-29/bil-har-voltat-langa-koer-i-goteborg/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-10-29T12:25:23Z"
-    },
-    {
-     "t": "German wolf attack: Girl seriously injured at wildlife park",
-     "u": "https://www.bbc.com/news/articles/c678prm55gzzo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-28T22:08:52Z"
-    }
-   ],
    "abroad_first": "2026-10-28T11:48:19Z",
-   "headline_en": "German wolf attack: Girl seriously injured at wildlife park",
-   "headline_fi": "Susi hyökkäsi 8-vuotiaan tytön kimppuun villieläinpuistossa",
    "markets_abroad": 3,
    "subjects": [
     "business"
@@ -3996,10 +3877,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-28T16:01:46Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20253905",
-    "t": "Susi hyökkäsi lapsen kimppuun saksalaisessa eläinpuistossa",
-    "s": 0.871
+    "d": "yle.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -4007,7 +3885,6 @@
   "3134": {
    "id": "3134",
    "first_seen": "2026-10-29T13:06:09Z",
-   "headline": "Dolores Huerta, California labor leader and civil rights champion, dies aged 96",
    "state": "emergence",
    "last_seen": "2026-11-03T15:45:23Z",
    "weekly": [
@@ -4026,35 +3903,7 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Dolores Huerta, California labor leader and civil rights champion, dies aged 96",
-     "u": "https://www.theguardian.com/us-news/2026/oct/28/dolores-huerta-dead-california",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-28T16:40:16Z"
-    },
-    {
-     "t": "Explosive book targets Jared Kushner's role in US foreign policy | First Thing",
-     "u": "https://www.theguardian.com/us-news/2026/oct/29/first-thing-book-jared-kushner-role-us-foreign-policy",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-29T12:29:15Z"
-    },
-    {
-     "t": "Dolores Huerta, Who Founded United Farm Workers With Cesar Chavez, Dies",
-     "u": "https://www.nytimes.com/2026/10/28/us/dolores-huerta-dead.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-28T15:30:51Z"
-    }
-   ],
    "abroad_first": "2026-10-28T15:30:51Z",
-   "headline_en": "Dolores Huerta, California labor leader and civil rights champion, dies aged 96",
-   "headline_fi": "Maatilojen työntekijöitä puolustanut yhdysvaltalainen Dolores Huerta kuoli 96-vuotiaana",
    "markets_abroad": 4,
    "subjects": [],
    "relevant": false
@@ -4945,7 +4794,6 @@
   "3148": {
    "id": "3148",
    "first_seen": "2026-10-29T13:06:19Z",
-   "headline": "Perez brings Formula One to Mexico City streets before home milestone",
    "state": "emergence",
    "last_seen": "2026-11-03T15:45:02Z",
    "weekly": [
@@ -4964,35 +4812,7 @@
     "de": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Perez brings Formula One to Mexico City streets before home milestone",
-     "u": "https://www.reuters.com/sports/formula1/perez-brings-formula-one-mexico-city-streets-before-home-milestone-2026-10-28/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-28T23:49:23Z"
-    },
-    {
-     "t": "Sergio Pérez signs contract extension with Cadillac until 2029",
-     "u": "https://www.nytimes.com/athletic/7731879/2026/10/28/sergio-perez-cadillac-contract-extension-f1/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-28T15:00:01Z"
-    },
-    {
-     "t": "Sergio Perez signs multi-year extension with Cadillac",
-     "u": "https://www.bbc.co.uk/sport/formula1/articles/cqde852ww04ko",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-28T16:10:07Z"
-    }
-   ],
    "abroad_first": "2026-10-28T15:00:01Z",
-   "headline_en": "Perez brings Formula One to Mexico City streets before home milestone",
-   "headline_fi": "Sergio Pérez sai monivuotisen F1-jatkon - Valtteri Bottaksesta ei mainita sanaakaan",
    "markets_abroad": 4,
    "subjects": [],
    "relevant": false
@@ -5000,7 +4820,6 @@
   "3043": {
    "id": "3043",
    "first_seen": "2026-10-28T12:22:40Z",
-   "headline": "Cyclone Arnab makes landfall in India with 140kmph winds as 180,000 evacuated",
    "state": "acceleration",
    "last_seen": "2026-11-03T15:44:59Z",
    "weekly": [
@@ -5017,35 +4836,7 @@
     "de": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "வங்கக்கடலில் உருவான அர்னாப் புயல் - தமிழ்நாட்டில் என்ன நிலவரம்?",
-     "u": "https://www.bbc.com/tamil/articles/cmx23wzl54dqo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "tam",
-     "p": "2026-10-26T04:29:13Z"
-    },
-    {
-     "t": "साइक्लोन अर्नब की वजह से आंध्र प्रदेश में स्कूल-कॉलेज बंद, और कहां-कहां असर?",
-     "u": "https://www.bbc.com/hindi/articles/cmrey0zx4rl9o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "hi",
-     "p": "2026-10-26T16:07:05Z"
-    },
-    {
-     "t": "India evacuates tens of thousands as 'very severe' Cyclone Arnab nears",
-     "u": "https://www.aljazeera.com/news/2026/10/27/india-evacuates-tens-of-thousands-as-very-severe-cyclone-arnab-nears",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-27T08:02:37Z"
-    }
-   ],
    "abroad_first": "2026-10-26T04:29:13Z",
-   "headline_en": "India evacuates tens of thousands as 'very severe' Cyclone Arnab nears",
-   "headline_fi": null,
    "markets_abroad": 3,
    "subjects": [],
    "relevant": false
@@ -22492,7 +22283,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-03T12:15:44Z",
+   "checked": "2026-12-03T18:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22549,7 +22340,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-03T12:15:44Z",
+   "checked": "2026-12-03T18:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23281,7 +23072,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-03T12:15:44Z",
+   "checked": "2026-12-03T18:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23950,7 +23741,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-03T12:15:44Z",
+   "checked": "2026-12-03T18:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24199,7 +23990,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-03T12:15:44Z",
+   "checked": "2026-12-03T18:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25175,7 +24966,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-03T06:01:05Z",
+   "checked": "2026-12-03T18:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25940,7 +25731,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-03T12:15:44Z",
+   "checked": "2026-12-03T18:31:00Z",
    "check_how": "url",
    "check_error": null
   },
