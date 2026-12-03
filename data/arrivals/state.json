@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-03T02:45:46Z",
+  "last_run": "2026-12-03T06:01:05Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 39,
+  "similar_left": 38,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -22492,7 +22492,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-02T23:30:52Z",
+   "checked": "2026-12-03T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22549,7 +22549,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-02T23:30:52Z",
+   "checked": "2026-12-03T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23281,7 +23281,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-02T23:30:52Z",
+   "checked": "2026-12-03T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23460,7 +23460,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-02T23:30:52Z",
+   "checked": "2026-12-03T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23941,7 +23941,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-02T23:30:52Z",
+   "checked": "2026-12-03T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24191,7 +24191,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-02T23:30:52Z",
+   "checked": "2026-12-03T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25166,7 +25166,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-02T23:30:52Z",
+   "checked": "2026-12-03T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25681,6 +25681,62 @@
    },
    "fi_count": 2,
    "arrived_at": "2026-12-02T23:30:52Z"
+  },
+  "4869": {
+   "id": "4869",
+   "first_seen": "2026-12-01T20:42:02Z",
+   "headline": "SDP:n Hanna Laine-Nousimaa: Ikäihmisiä ajetaan ulosottoon terveydenhuollon maksuilla – hallituksen on kannettava vastuunsa",
+   "headline_en": null,
+   "headline_fi": "SDP:n Paula Werning: Nyt menee jo yli – hallitus murentaa järjestöjen työtä ja ihmisten turvaverkkoja",
+   "state": "emergence",
+   "last_seen": "2026-12-02T21:29:12Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 1.8,
+   "markets": {
+    "fi": 9
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-01T20:42:02Z",
+   "markets_abroad": 0,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true
+  },
+  "4910": {
+   "id": "4910",
+   "first_seen": "2026-12-02T09:03:39Z",
+   "headline": "SDP:n Juha Viitala: Hallituksen järjestöleikkaukset osuvat suoraan ihmisten saamaan apuun – yli 900 henkilötyövuotta vaarassa",
+   "headline_en": null,
+   "headline_fi": "SDP:n Juha Viitala: Hallituksen järjestöleikkaukset osuvat suoraan ihmisten saamaan apuun – yli 900 henkilötyövuotta vaarassa",
+   "state": "acceleration",
+   "last_seen": "2026-12-02T21:29:12Z",
+   "weekly": [
+    0,
+    1,
+    1,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 14,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-02T09:03:39Z",
+   "markets_abroad": 0,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true
   }
  }
 }
