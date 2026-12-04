@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-04T13:15:47Z",
+  "last_run": "2026-12-04T16:30:56Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 34,
+  "similar_left": 41,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -305,7 +305,6 @@
   "3126": {
    "id": "3126",
    "first_seen": "2026-10-29T13:06:04Z",
-   "headline": "Former minister feared dead after 69 killed in Spain’s high-speed train crash",
    "state": "acceleration",
    "last_seen": "2026-11-04T16:18:58Z",
    "weekly": [
@@ -322,45 +321,14 @@
     "fi": 3
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Former minister feared dead after 69 killed in Spain’s high-speed train crash",
-     "u": "https://www.independent.co.uk/news/world/europe/spain-train-crash-death-toll-toledo-b3075541.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-29T11:52:57Z"
-    },
-    {
-     "t": "İspanya'da tren faciası: Sanchez üzerindeki baskı artıyor",
-     "u": "https://www.dw.com/tr/i%CC%87spanyada-tren-facias%C4%B1-sanchez-%C3%BCzerindeki-bask%C4%B1-art%C4%B1yor/a-79795787",
-     "d": "dw.com",
-     "c": "de",
-     "l": "tr",
-     "p": "2026-10-29T12:09:17Z"
-    },
-    {
-     "t": "Accident ferroviaire en Espagne : quelle pourrait être la cause de la collision ?",
-     "u": "https://www.bbc.com/afrique/articles/ckd6dl93pv03o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "fr",
-     "p": "2026-10-29T16:53:16Z"
-    }
-   ],
    "abroad_first": "2026-10-29T11:52:57Z",
-   "headline_en": "Former minister feared dead after 69 killed in Spain’s high-speed train crash",
-   "headline_fi": "Lehti sai haltuunsa hyytävän tallenteen Espanjan junaturmasta - liikenteenohjaaja lausui kohtalokkaat sanat kello 8.36",
    "markets_abroad": 2,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-28T17:32:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012373455.html",
-    "t": "Näin Espanjan järkyttävä junaturma tapahtui",
-    "s": 0.893
+    "d": "is.fi"
    },
    "fi_count": 10,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -417,7 +385,6 @@
   "2795": {
    "id": "2795",
    "first_seen": "2026-10-24T09:42:37Z",
-   "headline": "Dan vai Daniel Sullivan? Demokraatit etsivät tarkoituksella ehdokasta äänestäjien pään menoksi",
    "state": "acceleration",
    "last_seen": "2026-11-04T16:18:59Z",
    "weekly": [
@@ -435,45 +402,14 @@
     "de": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Alaska Senate election: Governor orders probe of alleged effort to recruit second Dan Sullivan",
-     "u": "https://www.cnbc.com/2026/10/29/alaska-senate-governor-investigation-sullivan-peltola-doj.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-29T17:31:15Z"
-    },
-    {
-     "t": "Minnesota Governor 2026: Live Election Results, Klobuchar vs. Demuth",
-     "u": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-minnesota-governor.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-03T14:35:42Z"
-    },
-    {
-     "t": "Judge tosses Justice Department lawsuit over Alaska’s two Dan Sullivans on the Senate ballot",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/alaska-senate-dan-sullivan-peltola-lawsuit-b3077367.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-02T09:26:24Z"
-    }
-   ],
    "abroad_first": "2026-10-24T09:42:37Z",
-   "headline_en": "Alaska Senate election: Governor orders probe of alleged effort to recruit second Dan Sullivan",
-   "headline_fi": "Dan vai Daniel Sullivan? Demokraatit etsivät tarkoituksella ehdokasta äänestäjien pään menoksi",
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-24T02:42:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012364130.html",
-    "t": "Trump yrittää kumota vaalituloksen, jos republikaaniehdokas häviää - taustalla poikkeuksellinen nimikiista",
-    "s": 0.909
+    "d": "is.fi"
    },
    "fi_count": 10,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -858,7 +794,6 @@
   "2302": {
    "id": "2302",
    "first_seen": "2026-10-16T12:18:36Z",
-   "headline": "Trump administration takes California ballot fight to Supreme Court",
    "state": "acceleration",
    "last_seen": "2026-11-04T16:19:12Z",
    "weekly": [
@@ -876,45 +811,14 @@
     "uk": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Trump administration takes California ballot fight to Supreme Court",
-     "u": "https://www.reuters.com/world/trump-administration-takes-california-ballot-fight-supreme-court-2026-11-02/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-02T11:32:00Z"
-    },
-    {
-     "t": "Trump administration asks Supreme Court to hear California mail-in ballot appeal",
-     "u": "https://www.cnbc.com/2026/11/02/supreme-court-california-mail-ballots-election.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-02T16:34:43Z"
-    },
-    {
-     "t": "الانتخابات النصفية الأمريكية.. صراع هيمنة بين الجمهوريين والديمقراطيين",
-     "u": "https://www.dw.com/ar/%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%B5%D9%81%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%B5%D8%B1%D8%A7%D8%B9-%D9%87%D9%8A%D9%85%D9%86%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86/live-79833775",
-     "d": "dw.com",
-     "c": "de",
-     "l": "ar",
-     "p": "2026-11-02T21:32:24Z"
-    }
-   ],
    "abroad_first": "2026-10-16T12:18:36Z",
-   "headline_en": "Trump administration takes California ballot fight to Supreme Court",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-27T09:02:28Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/7-10107250",
-    "t": "Analys: Om republikanerna förlorar valet kan det få följder för oss",
-    "s": 0.873
+    "d": "yle.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -997,7 +901,6 @@
   "3190": {
    "id": "3190",
    "first_seen": "2026-10-30T13:39:19Z",
-   "headline": "Emmerdale actor remembers 'wonderful' mentor Sir Patrick Stewart",
    "state": "emergence",
    "last_seen": "2026-11-04T16:19:24Z",
    "weekly": [
@@ -1016,45 +919,14 @@
     "intl": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Emmerdale actor remembers 'wonderful' mentor Sir Patrick Stewart",
-     "u": "https://www.bbc.co.uk/news/articles/c3zxj2yjdj5zo",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-30T17:35:56Z"
-    },
-    {
-     "t": "Star Trek actor Sir Patrick Stewart dies aged 86",
-     "u": "https://www.bbc.co.uk/news/articles/cm20v3029p5xo",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-29T20:20:35Z"
-    },
-    {
-     "t": "Muere Patrick Stewart, actor iconico de 'Star Trek' y 'X-Men'",
-     "u": "https://www.nytimes.com/es/2026/10/29/espanol/cultura/muere-patrick-stewart-x-men-star-trek.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "es",
-     "p": "2026-10-29T21:26:39Z"
-    }
-   ],
    "abroad_first": "2026-10-29T19:54:33Z",
-   "headline_en": "Emmerdale actor remembers 'wonderful' mentor Sir Patrick Stewart",
-   "headline_fi": "Näistä rooleista Patrick Stewart muistetaan",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-29T20:06:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/viihde/art-2000012376741.html",
-    "t": "Ikoninen Star Trek -näyttelijä on kuollut",
-    "s": 0.858
+    "d": "is.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1597,7 +1469,6 @@
   "3109": {
    "id": "3109",
    "first_seen": "2026-10-28T12:23:31Z",
-   "headline": "EU-Kanada-Gipfel: Zoff um zwei Worte: Von der Leyen ignoriert Wunsch von Merz",
    "state": "acceleration",
    "last_seen": "2026-11-04T16:19:42Z",
    "weekly": [
@@ -1614,45 +1485,14 @@
     "fi": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "EU-Kanada-Gipfel: Zoff um zwei Worte: Von der Leyen ignoriert Wunsch von Merz",
-     "u": "https://www.handelsblatt.com/politik/international/eu-kanada-gipfel-zoff-um-zwei-worte-von-der-leyen-ignoriert-wunsch-von-merz/100266279.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-31T01:19:37Z"
-    },
-    {
-     "t": "Canada 'associate membership' spurs battle of words with EU capitals",
-     "u": "https://www.euronews.com/2026/10/27/von-der-leyens-canada-associate-membership-spurs-battle-of-words-with-eu-capitals",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-27T15:44:50Z"
-    },
-    {
-     "t": "Is von der Leyen's 'associate membership' for Canada already dead?",
-     "u": "https://www.euronews.com/2026/10/29/is-von-der-leyens-associate-membership-for-canada-already-dead",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-29T11:22:21Z"
-    }
-   ],
    "abroad_first": "2026-10-27T15:44:50Z",
-   "headline_en": "Canada 'associate membership' spurs battle of words with EU capitals",
-   "headline_fi": "Raportti: Lätkä, mineraalit ja Arktis – Suomalaiset ottaisivat Kanadan avosylin vastaan, kelpaisi jopa EU:n jäseneksi",
    "markets_abroad": 2,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-28T16:59:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012373607.html",
-    "t": "Kanadan liitännäisjäsenyys EU:ssa kariutui",
-    "s": 0.846
+    "d": "hs.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1773,7 +1613,6 @@
   "3193": {
    "id": "3193",
    "first_seen": "2026-10-30T13:39:20Z",
-   "headline": "Ukraine war live: Kyiv 'pauses oil strikes' under pressure from Trump",
    "state": "emergence",
    "last_seen": "2026-11-04T16:19:53Z",
    "weekly": [
@@ -1791,45 +1630,14 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Ukraine war live: Kyiv 'pauses oil strikes' under pressure from Trump",
-     "u": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-uk-oil-refineries-b3076107.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-30T04:47:55Z"
-    },
-    {
-     "t": "دستکم سیزده کشته حمله پهپادی روسیه به ایستگاه قطاری در اوکراین",
-     "u": "https://www.bbc.com/persian/articles/ckly06j4dqdxo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "fa",
-     "p": "2026-10-29T14:44:10Z"
-    },
-    {
-     "t": "Ukraine: 13 killed in Russian drone strike on train station",
-     "u": "https://www.dw.com/en/ukraine-13-killed-in-russian-drone-strike-on-crowded-dnipro-train-station/a-79795076",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-10-29T11:33:16Z"
-    }
-   ],
    "abroad_first": "2026-10-29T10:20:40Z",
-   "headline_en": "Ukraine war live: Kyiv 'pauses oil strikes' under pressure from Trump",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-29T18:27:53Z",
-    "d": "mtvuutiset.fi",
-    "u": "https://www.mtvuutiset.fi/artikkeli/19-ukrainalaisen-elama-paattyi-tanaan-asemalaiturille-kadulle-ja-kotiin-he-olivat-tavallisia-ihmisia/9413800",
-    "t": "19 ukrainalaisen elämä päättyi tänään asemalaiturille, kadulle ja kotiin - \"He olivat tavallisia ihmisiä\"",
-    "s": 0.872
+    "d": "mtvuutiset.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1841,7 +1649,6 @@
   "3138": {
    "id": "3138",
    "first_seen": "2026-10-29T13:06:12Z",
-   "headline": "Vance richtet Schreiben an Hardliner in Teheran",
    "state": "acceleration",
    "last_seen": "2026-11-04T16:18:55Z",
    "weekly": [
@@ -1858,35 +1665,7 @@
     "uk": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Vance richtet Schreiben an Hardliner in Teheran",
-     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/vance-richtet-schreiben-an-hardliner-in-teheran-201632910.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T15:51:39Z"
-    },
-    {
-     "t": "What we know of Vance's letter to Rezaei, as Trump warns Gulf to 'prepare'",
-     "u": "https://www.aljazeera.com/news/2026/10/29/what-we-know-of-vances-letter-to-rezaei-as-trump-warns-gulf-to-prepare",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-29T11:41:44Z"
-    },
-    {
-     "t": "Gold slips as markets assess Fed signals, await US inflation data",
-     "u": "https://www.reuters.com/world/india/gold-slips-markets-assess-fed-signals-await-us-inflation-data-2026-10-29/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-29T04:25:05Z"
-    }
-   ],
    "abroad_first": "2026-10-28T22:17:37Z",
-   "headline_en": "What we know of Vance's letter to Rezaei, as Trump warns Gulf to 'prepare'",
-   "headline_fi": null,
    "markets_abroad": 3,
    "checked": "2026-11-09T13:01:01Z",
    "check_how": "url",
@@ -2009,7 +1788,6 @@
   "3238": {
    "id": "3238",
    "first_seen": "2026-10-31T02:08:34Z",
-   "headline": "King Charles addresses summit as campaigners intensify demands for apology for slavery",
    "state": "acceleration",
    "last_seen": "2026-11-04T16:19:02Z",
    "weekly": [
@@ -2025,35 +1803,7 @@
     "de": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "BBC World Service - Global News Podcast, Dozens killed in train crash in Spain",
-     "u": "https://www.bbc.co.uk/programmes/p0pk3hmm",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-28T00:00:00Z"
-    },
-    {
-     "t": "History of slavery raised as King Charles visits Caribbean",
-     "u": "https://www.bbc.co.uk/newsround/articles/cq8ezjdrwdy7o",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-29T12:16:05Z"
-    },
-    {
-     "t": "King Charles III arrives in Bahamas for official Caribbean trip as slavery reparation demands grow",
-     "u": "https://www.independent.co.uk/news/charles-iii-caribbean-bahamas-san-juan-puerto-rico-b3074485.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-27T20:58:27Z"
-    }
-   ],
    "abroad_first": "2026-10-27T07:14:28Z",
-   "headline_en": "BBC World Service - Global News Podcast, Dozens killed in train crash in Spain",
-   "headline_fi": null,
    "markets_abroad": 2,
    "checked": "2026-11-10T01:15:38Z",
    "check_how": "url",
@@ -2443,7 +2193,6 @@
   "3178": {
    "id": "3178",
    "first_seen": "2026-10-30T01:28:56Z",
-   "headline": "Ko dobija, a ko gubi izbore sredine mandata u Americi",
    "state": "acceleration",
    "last_seen": "2026-11-04T16:19:06Z",
    "weekly": [
@@ -2460,35 +2209,7 @@
     "intl": 1
    },
    "outlets": 3,
-   "samples": [
-    {
-     "t": "Midterms: O que são as eleições de meio de mandato dos EUA e por que elas podem selar futuro de Trump?",
-     "u": "https://www.bbc.com/portuguese/articles/cwg7xpyd1jrgo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "pt",
-     "p": "2026-10-31T20:33:05Z"
-    },
-    {
-     "t": "Ko dobija, a ko gubi izbore sredine mandata u Americi",
-     "u": "https://www.bbc.com/serbian/articles/c3pwgzgw9rg8o/lat",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "srp",
-     "p": "2026-10-29T10:47:55Z"
-    },
-    {
-     "t": "Проміжні вибори до Конгресу США: чому вони важливі для Трампа",
-     "u": "https://www.dw.com/uk/promizni-vibori-do-kongresu-ssa-comu-voni-vazlivi-dla-trampa/a-79799398",
-     "d": "dw.com",
-     "c": "de",
-     "l": "uk",
-     "p": "2026-10-29T16:11:01Z"
-    }
-   ],
    "abroad_first": "2026-10-27T17:36:49Z",
-   "headline_en": "US midterms: What you need to know",
-   "headline_fi": null,
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
@@ -2884,7 +2605,6 @@
   "3194": {
    "id": "3194",
    "first_seen": "2026-10-30T13:39:21Z",
-   "headline": "The two pragmatists leading the race to run the ECB",
    "state": "acceleration",
    "last_seen": "2026-11-04T16:19:04Z",
    "weekly": [
@@ -2902,45 +2622,14 @@
     "es": 3
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "The two pragmatists leading the race to run the ECB",
-     "u": "https://www.ft.com/content/281690fe-ac0c-43f1-9a36-a3e6b5ee175d",
-     "d": "ft.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-29T14:04:42Z"
-    },
-    {
-     "t": "Avrupa Merkez Bankası Başkanı Lagarde istifa etti",
-     "u": "https://www.dw.com/tr/avrupa-merkez-bankas%C4%B1-ba%C5%9Fkan%C4%B1-christine-lagarde-istifa-etti/a-79795668",
-     "d": "dw.com",
-     "c": "de",
-     "l": "tr",
-     "p": "2026-10-29T11:58:15Z"
-    },
-    {
-     "t": "Die Nachfolge von Christine Lagarde an der Spitze der EZB wird wohl zum Duell zweier Kandidaten: Spanier gegen Niederländer",
-     "u": "https://www.nzz.ch/wirtschaft/die-nachfolge-von-christine-lagarde-an-der-spitze-der-ezb-wird-wohl-zum-duell-zweier-kandidaten-spanier-gegen-niederlaender-ld.10049327",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-31T04:30:00Z"
-    }
-   ],
    "abroad_first": "2026-10-29T10:10:40Z",
-   "headline_en": "The two pragmatists leading the race to run the ECB",
-   "headline_fi": "Euroopan keskuspankin pääjohtaja jättää tehtävänsä",
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-29T10:54:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/taloussanomat/art-2000012375081.html",
-    "t": "Euroopan keskuspankin pääjohtaja jättää tehtävänsä",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -3380,7 +3069,6 @@
   "3181": {
    "id": "3181",
    "first_seen": "2026-10-30T13:39:13Z",
-   "headline": "DoorDash to Buy Instacart for $17 Billion, Uniting 2 Delivery Giants",
    "state": "acceleration",
    "last_seen": "2026-11-04T16:19:48Z",
    "weekly": [
@@ -3397,35 +3085,7 @@
     "intl": 2
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "DoorDash to Buy Instacart for $17 Billion, Uniting 2 Delivery Giants",
-     "u": "https://www.nytimes.com/2026/10/29/technology/doordash-instacart-acquisition-delivery.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-29T11:32:42Z"
-    },
-    {
-     "t": "DoorDash to buy Instacart for $17bn in major grocery delivery consolidation",
-     "u": "https://www.theguardian.com/business/2026/oct/29/doordash-buys-instacart-grocery-delivery",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-29T13:41:43Z"
-    },
-    {
-     "t": "What DoorDash says its $17 billion deal for Instacart means for delivery workers",
-     "u": "https://www.businessinsider.com/doordash-to-acquire-instacart-maintain-brand-identity-2026-10",
-     "d": "businessinsider.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-29T00:00:00Z"
-    }
-   ],
    "abroad_first": "2026-10-29T00:00:00Z",
-   "headline_en": "DoorDash to Buy Instacart for $17 Billion, Uniting 2 Delivery Giants",
-   "headline_fi": null,
    "markets_abroad": 3,
    "subjects": [
     "business"
@@ -3436,10 +3096,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-29T12:12:50Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/1d78f2d6-2fa5-489c-8819-b1a90210095c",
-    "t": "Woltin ostanut Doordash teki yli 15 miljardin euron kaupan",
-    "s": 0.876
+    "d": "kauppalehti.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -3447,7 +3104,6 @@
   "3313": {
    "id": "3313",
    "first_seen": "2026-11-02T03:02:59Z",
-   "headline": "Lulu Ranne STT:stä: \"Aika ajoi sen ohi",
    "state": "emergence",
    "last_seen": "2026-11-04T16:19:44Z",
    "weekly": [
@@ -3462,9 +3118,6 @@
     "fi": 10
    },
    "outlets": 6,
-   "samples": [],
-   "headline_en": "Finnish news agency STT to cease operations with loss of 89 jobs",
-   "headline_fi": "Lulu Ranne STT:stä: \"Aika ajoi sen ohi",
    "abroad_first": "2026-11-02T03:02:59Z",
    "markets_abroad": 0,
    "subjects": [
@@ -4049,7 +3702,6 @@
   "3203": {
    "id": "3203",
    "first_seen": "2026-10-30T13:39:27Z",
-   "headline": "Useita ihmisiä kuollut italialaisen helikopterin maahansyöksyssä",
    "state": "emergence",
    "last_seen": "2026-11-04T16:19:55Z",
    "weekly": [
@@ -4069,35 +3721,7 @@
     "es": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "A helicopter with the EU force in Bosnia crashes, killing 4 people and injuring 11",
-     "u": "https://www.independent.co.uk/news/bosnia-sarajevo-european-union-italian-nato-b3075968.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-29T19:19:56Z"
-    },
-    {
-     "t": "Bosnien: Mehrere Tote bei Absturz von italienischem Armeehubschrauber",
-     "u": "https://www.spiegel.de/ausland/bosnien-mehrere-tote-bei-absturz-von-italienischem-armeehubschrauber-a-9102dfb9-a450-4091-b0f0-a57c2a86bfb8",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T18:35:00Z"
-    },
-    {
-     "t": "Four dead as Italian military helicopter crashes during EU mission in Bosnia",
-     "u": "https://www.independent.co.uk/news/world/europe/bosnia-helicopter-crash-eu-force-italy-military-b3075958.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-29T19:15:48Z"
-    }
-   ],
    "abroad_first": "2026-10-29T18:35:00Z",
-   "headline_en": "A helicopter with the EU force in Bosnia crashes, killing 4 people and injuring 11",
-   "headline_fi": "Useita ihmisiä kuollut italialaisen helikopterin maahansyöksyssä",
    "markets_abroad": 5,
    "subjects": [
     "geopolitics"
@@ -4107,7 +3731,6 @@
   "3128": {
    "id": "3128",
    "first_seen": "2026-10-29T13:06:06Z",
-   "headline": "Pensioners bet on a lifetime cruise. They ended up in a Cambodian scam town",
    "state": "acceleration",
    "last_seen": "2026-11-04T16:18:48Z",
    "weekly": [
@@ -4125,35 +3748,7 @@
     "de": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Pensioners bet on a lifetime cruise. They ended up in a Cambodian scam town",
-     "u": "https://www.ft.com/content/e64a4e33-c69b-4582-9e89-ac1b23ba1a3f",
-     "d": "ft.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-30T16:37:08Z"
-    },
-    {
-     "t": "Odyssey 'Endless Cruise' Ship Stranded in Cambodia May Be Headed for Auction Block",
-     "u": "https://www.nytimes.com/2026/11/02/travel/odyssey-cruise-ship-cambodia-auction.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-02T21:18:59Z"
-    },
-    {
-     "t": "Stranded Cambodia cruise ship ‘asked passengers for fuel money’ as crew members still not paid",
-     "u": "https://www.independent.co.uk/travel/cruise/cambodia-cruise-ship-villa-vie-residences-odyssey-b3075431.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-29T10:15:45Z"
-    }
-   ],
    "abroad_first": "2026-10-29T00:00:00Z",
-   "headline_en": "Pensioners bet on a lifetime cruise. They ended up in a Cambodian scam town",
-   "headline_fi": null,
    "markets_abroad": 4,
    "subjects": [
     "business"
@@ -4164,10 +3759,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-28T19:25:39Z",
-    "d": "mtvuutiset.fi",
-    "u": "https://www.mtvuutiset.fi/artikkeli/tyly-loppu-unelmalle-risteilylaivan-asukkailta-lahti-koti-alta-syy-ikavan-tuttu/9413316",
-    "t": "Tyly loppu unelmalle: Risteilylaivan asukkailta lähti koti alta - syy ikävän tuttu",
-    "s": 0.856
+    "d": "mtvuutiset.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -4477,7 +4069,6 @@
   "3218": {
    "id": "3218",
    "first_seen": "2026-10-30T13:39:44Z",
-   "headline": "US economy grows faster than expected in report out just ahead of elections",
    "state": "emergence",
    "last_seen": "2026-11-04T16:19:21Z",
    "weekly": [
@@ -4496,35 +4087,7 @@
     "intl": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Dow Jones, S&P 500, Nasdaq: Wall Street notiert im Minus - Alphabet verliert zweistellig",
-     "u": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-jones-sp-500-nasdaq-wall-street-notiert-im-minus-alphabet-verliert-zweistellig/100265906.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T13:42:03Z"
-    },
-    {
-     "t": "US-Wirtschaftswachstum beschleunigt sich stärker als erwartet",
-     "u": "https://www.spiegel.de/wirtschaft/unternehmen/usa-wirtschaftswachstum-beschleunigt-sich-staerker-als-erwartet-a-99cd2228-fe47-4a38-aefa-fdc51abace41",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T15:35:00Z"
-    },
-    {
-     "t": "US economy grows faster than expected in report out just ahead of elections",
-     "u": "https://www.theguardian.com/business/2026/oct/29/economy-growth-third-quarter",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-29T13:09:00Z"
-    }
-   ],
    "abroad_first": "2026-10-29T12:31:22Z",
-   "headline_en": "US economy grows faster than expected in report out just ahead of elections",
-   "headline_fi": "USA:n talouskasvu ylitti odotukset kulutuksen ja AI-investointien vetämänä",
    "markets_abroad": 4,
    "subjects": [
     "business"
@@ -4535,10 +4098,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-29T13:31:48Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20254091",
-    "t": "USA:n talouskasvu ylitti odotukset kulutuksen ja AI-investointien vetämänä",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -5546,9 +5106,6 @@
   "3179": {
    "id": "3179",
    "first_seen": "2026-10-30T13:39:12Z",
-   "headline": "Meinung: Mercedes' Hokuspokus, Volkswagens Milliardenverlust und das tatsächliche Elend der offenen Immobilienfonds",
-   "headline_en": "Germany news: Volkswagen posts 3rd quarter losses of nearly €6 bln",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-04T16:19:51Z",
    "weekly": [
@@ -5565,32 +5122,6 @@
     "uk": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Meinung: Mercedes' Hokuspokus, Volkswagens Milliardenverlust und das tatsächliche Elend der offenen Immobilienfonds",
-     "u": "https://www.manager-magazin.de/ueber-uns/mercedes-hokuspokus-volkswagens-debakel-und-vonovias-bremsbemuehungen-a-abb9b7b0-b87d-4e21-9c75-fb6ffc97b2e5",
-     "d": "manager-magazin.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T15:20:00Z"
-    },
-    {
-     "t": "Sanierungsplan bei VW: Milliardenverlust zeigt Handlungsbedarf auf",
-     "u": "https://www.nzz.ch/wirtschaft/der-milliardenverlust-von-vw-erhoeht-den-spardruck-im-konzern-ld.10048102",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T11:23:51Z"
-    },
-    {
-     "t": "VW-Quartalszahlen: Die Gründe für den Milliardenverlust bei Volkswagen",
-     "u": "https://www.wiwo.de/unternehmen/auto/vw-quartalszahlen-die-gruende-fuer-den-milliardenverlust-bei-volkswagen/100265812.html",
-     "d": "wiwo.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T17:21:00Z"
-    }
-   ],
    "abroad_first": "2026-10-29T06:40:19Z",
    "markets_abroad": 3,
    "subjects": [
@@ -15091,7 +14622,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-04T10:15:41Z",
+   "checked": "2026-12-04T16:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -20285,7 +19816,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-04T10:15:41Z",
+   "checked": "2026-12-04T16:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -20520,7 +20051,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-04T10:15:41Z",
+   "checked": "2026-12-04T16:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -20578,7 +20109,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-04T10:15:41Z",
+   "checked": "2026-12-04T16:30:56Z",
    "check_how": "url",
    "check_error": null
   },
