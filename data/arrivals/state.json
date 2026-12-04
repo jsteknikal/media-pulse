@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-04T04:01:03Z",
+  "last_run": "2026-12-04T07:15:39Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 39,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -3475,7 +3475,6 @@
   "3298": {
    "id": "3298",
    "first_seen": "2026-11-01T14:46:50Z",
-   "headline": "إيران والولايات المتحدة: إنقاذ طاقم سفينة قبالة سواحل عُمان، وتوقف ثلاث ناقلات أخرى في مضيق هرمز - BBC News عربي",
    "state": "acceleration",
    "last_seen": "2026-11-04T04:09:49Z",
    "weekly": [
@@ -3494,35 +3493,7 @@
     "de": 4
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "إيران والولايات المتحدة: إنقاذ طاقم سفينة قبالة سواحل عُمان، وتوقف ثلاث ناقلات أخرى في مضيق هرمز - BBC News عربي",
-     "u": "https://www.bbc.com/arabic/articles/cw1l32qpjldeo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ar",
-     "p": "2026-10-30T17:41:57Z"
-    },
-    {
-     "t": "Tre fartyg har gått på minor i Hormuz",
-     "u": "https://www.dn.se/direkt/mellanostern/2026-10-29/tre-fartyg-har-gatt-pa-minor-i-hormuz/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-10-29T09:19:18Z"
-    },
-    {
-     "t": "The Kuwait Oil Tanker Company (KOTC) tanker Al Dasma was reported by Pakistan-based Navarea IX as on fire and adrift in the Strait of Hormuz, 11 nautical miles west of Bukha, Oman.",
-     "u": "https://www.rivieramm.com/news-content-hub/news-content-hub/reports-at-least-one-vessel-sunk-in-hormuz-as-competing-claims-cloud-clarity-90422",
-     "d": "rivieramm.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-29T17:51:41Z"
-    }
-   ],
    "abroad_first": "2026-10-29T06:26:10Z",
-   "headline_en": "The Kuwait Oil Tanker Company (KOTC) tanker Al Dasma was reported by Pakistan-based Navarea IX as on fire and adrift in the Strait of Hormuz, 11 nautical miles west of Bukha, Oman.",
-   "headline_fi": null,
    "markets_abroad": 5,
    "subjects": [
     "geopolitics",
@@ -3534,10 +3505,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-31T17:30:42Z",
-    "d": "mtvuutiset.fi",
-    "u": "https://www.mtvuutiset.fi/artikkeli/iran-tankkeri-roihuaa-kielletylla-alueella/9414590",
-    "t": "Iran: Tankkeri roihuaa \"kielletyllä alueella",
-    "s": 0.856
+    "d": "mtvuutiset.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -22283,7 +22251,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-04T00:45:57Z",
+   "checked": "2026-12-04T07:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22340,7 +22308,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-04T00:45:57Z",
+   "checked": "2026-12-04T07:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23072,7 +23040,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-04T00:45:57Z",
+   "checked": "2026-12-04T07:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23740,7 +23708,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-04T00:45:57Z",
+   "checked": "2026-12-04T07:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23989,7 +23957,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-04T00:45:57Z",
+   "checked": "2026-12-04T07:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24966,7 +24934,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-03T18:31:00Z",
+   "checked": "2026-12-04T07:15:39Z",
    "check_how": "url",
    "check_error": null
   },
