@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-04T16:30:56Z",
+  "last_run": "2026-12-04T19:45:40Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 36,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -21782,7 +21782,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-04T13:15:47Z",
+   "checked": "2026-12-04T19:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21839,7 +21839,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-04T13:15:47Z",
+   "checked": "2026-12-04T19:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22572,7 +22572,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-04T13:15:47Z",
+   "checked": "2026-12-04T19:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23237,7 +23237,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-04T13:15:47Z",
+   "checked": "2026-12-04T19:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23484,7 +23484,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-04T13:15:47Z",
+   "checked": "2026-12-04T19:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25233,7 +25233,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-04T13:15:47Z",
+   "checked": "2026-12-04T19:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25869,7 +25869,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-04T13:15:47Z",
+   "checked": "2026-12-04T19:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26064,9 +26064,120 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-04T13:15:47Z",
+   "checked": "2026-12-04T19:45:40Z",
    "check_how": "url",
    "check_error": null
+  },
+  "5004": {
+   "id": "5004",
+   "first_seen": "2026-12-03T09:51:37Z",
+   "headline": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+   "headline_en": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-04T10:34:38Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 3,
+   "markets": {
+    "intl": 3,
+    "us": 7
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+     "u": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-03T02:18:48Z"
+    },
+    {
+     "t": "Supreme Court Takes On State and Local AR-15 Bans in Major Gun Rights Case",
+     "u": "https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/",
+     "d": "time.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-02T12:00:10Z"
+    },
+    {
+     "t": "Live Updates: Supreme Court Considers Bans on AR-15-Style Rifles",
+     "u": "https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-02T14:05:41Z"
+    }
+   ],
+   "abroad_first": "2026-11-28T23:20:00Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "policy",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-04T19:45:40Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "4882": {
+   "id": "4882",
+   "first_seen": "2026-12-01T20:42:28Z",
+   "headline": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
+   "headline_en": "Lebanon arrests Syria ex-general Bassam al-Hassan",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-04T10:34:14Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 1,
+   "markets": {
+    "uk": 1,
+    "intl": 3,
+    "us": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Lebanon arrests Syria ex-general Bassam al-Hassan",
+     "u": "https://www.bbc.com/news/articles/cmly74nvjglzo",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-30T19:37:09Z"
+    },
+    {
+     "t": "Lebanon arrests former Assad adviser wanted over 2013 chemical attacks | The National",
+     "u": "https://www.thenationalnews.com/news/mena/2026/11/30/lebanon-arrests-former-assad-adviser-wanted-over-2013-chemical-attacks/",
+     "d": "thenationalnews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-30T16:48:42Z"
+    },
+    {
+     "t": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
+     "u": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-11-30T19:28:35Z"
+    }
+   ],
+   "abroad_first": "2026-11-30T15:35:47Z",
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
   }
  }
 }
