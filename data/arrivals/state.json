@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-04T22:45:43Z",
+  "last_run": "2026-12-05T02:01:00Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 34,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -21583,11 +21583,11 @@
    "headline_en": "Spain's conservatives, far-right on course to win snap election",
    "headline_fi": "Kommentti: Adios, Pedro - Espanja kääntyy oikealle",
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:47Z",
+   "last_seen": "2026-12-04T23:05:07Z",
    "weekly": [
     3,
     7,
-    35,
+    36,
     258
    ],
    "this_week": 258,
@@ -21782,7 +21782,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-04T19:45:40Z",
+   "checked": "2026-12-05T02:01:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21839,7 +21839,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-04T19:45:40Z",
+   "checked": "2026-12-05T02:01:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22524,14 +22524,14 @@
    "headline_en": "Pensions and benefits services still down after 'cyber incident'",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:25Z",
+   "last_seen": "2026-12-04T23:04:41Z",
    "weekly": [
     0,
     0,
-    12,
-    23
+    13,
+    22
    ],
-   "this_week": 23,
+   "this_week": 22,
    "velocity": 1.9166666666666667,
    "markets": {
     "uk": 6,
@@ -22572,7 +22572,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-04T19:45:40Z",
+   "checked": "2026-12-05T02:01:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22704,14 +22704,14 @@
    "headline_en": "North Korea's Kim Jong-un takes overnight train to China for first state visit",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:10Z",
+   "last_seen": "2026-12-04T23:04:30Z",
    "weekly": [
     0,
     0,
     0,
-    157
+    163
    ],
-   "this_week": 157,
+   "this_week": 163,
    "velocity": 25.8,
    "markets": {
     "de": 2,
@@ -22771,14 +22771,14 @@
    "headline_en": "What you need to know about former Philippine president Rodrigo Duterte's ICC trial",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:14Z",
+   "last_seen": "2026-12-04T23:04:33Z",
    "weekly": [
     0,
     0,
     11,
-    60
+    61
    ],
-   "this_week": 60,
+   "this_week": 61,
    "velocity": 5.454545454545454,
    "markets": {
     "uk": 5,
@@ -22838,7 +22838,7 @@
    "headline_en": "Did Iran use Musk's Starlink in attacks against US forces?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T10:35:44Z",
+   "last_seen": "2026-12-04T23:06:05Z",
    "weekly": [
     0,
     0,
@@ -22958,7 +22958,7 @@
    "headline_en": "Protests in Tirana escalate",
    "headline_fi": "Mielenosoittajat heittivät poliisia polttopulloilla, poliisi vastasi vesitykeillä",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:35:52Z",
+   "last_seen": "2026-12-04T23:06:13Z",
    "weekly": [
     0,
     0,
@@ -23026,7 +23026,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:35:38Z",
+   "last_seen": "2026-12-04T23:05:59Z",
    "weekly": [
     0,
     0,
@@ -23138,7 +23138,7 @@
    "headline_en": "Switzerland votes to ease weapons export rules",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:35:08Z",
+   "last_seen": "2026-12-04T23:05:32Z",
    "weekly": [
     0,
     0,
@@ -23191,7 +23191,7 @@
    "headline_en": "Taipei mayor re-elected in tight election race",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:35:42Z",
+   "last_seen": "2026-12-04T23:06:03Z",
    "weekly": [
     0,
     0,
@@ -23237,7 +23237,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-04T19:45:40Z",
+   "checked": "2026-12-05T02:01:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23315,7 +23315,7 @@
    "headline_en": "Spain heads to polls with far right in sight of power",
    "headline_fi": "Espanja äänestää historiallisissa vaaleissa - tämä niistä pitää tietää",
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:35:56Z",
+   "last_seen": "2026-12-04T23:06:16Z",
    "weekly": [
     18,
     0,
@@ -23382,14 +23382,14 @@
    "headline_en": "UK's Channel 4 pulls Huw Edwards documentary after criticism",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:35:00Z",
+   "last_seen": "2026-12-04T23:05:25Z",
    "weekly": [
     0,
     0,
-    4,
-    58
+    5,
+    57
    ],
-   "this_week": 58,
+   "this_week": 57,
    "velocity": 59,
    "markets": {
     "intl": 1,
@@ -23484,7 +23484,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-04T19:45:40Z",
+   "checked": "2026-12-05T02:01:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23624,7 +23624,7 @@
    "headline_en": "Argentina fails to block UK-led oil drilling off Falkland Islands",
    "headline_fi": "Tuomioistuin hylkäsi Argentiinan pyynnön keskeyttää Britannian öljynporauksen Falklandinsaarten lähellä",
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:19Z",
+   "last_seen": "2026-12-04T23:04:37Z",
    "weekly": [
     1,
     1,
@@ -23679,14 +23679,14 @@
    "headline_en": "Judge pauses Fort Hood attacker Nidal Hasan's planned execution",
    "headline_fi": "Nidal Hasanin teloitusta lykätään - Trumpin hallinto vastustaa",
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:34Z",
+   "last_seen": "2026-12-04T23:04:52Z",
    "weekly": [
     0,
     1,
     8,
-    55
+    65
    ],
-   "this_week": 55,
+   "this_week": 65,
    "velocity": 4,
    "markets": {
     "se": 1,
@@ -23801,7 +23801,7 @@
    "headline_en": "Bernie Sanders calls AI a national emergency, urges bold action",
    "headline_fi": "FT: Anthropic lykkää seuraavan tekoälymallin julkaisua",
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:51Z",
+   "last_seen": "2026-12-04T23:05:11Z",
    "weekly": [
     0,
     3,
@@ -24007,7 +24007,7 @@
    "headline_en": "Israel approves pilot entry of foreign force in Gaza for 'disarming Hamas'",
    "headline_fi": "Israel kertoo päästävänsä kansainväliset joukot Gazaan",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:30Z",
+   "last_seen": "2026-12-04T23:04:47Z",
    "weekly": [
     0,
     0,
@@ -24075,7 +24075,7 @@
    "headline_en": "Sarkozy's five-year jail term over Libya funding scandal upheld by appeals court | The National",
    "headline_fi": "Ranskan ex-presidentti tuomittiin viiden vuoden vankeuteen",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:52Z",
+   "last_seen": "2026-12-04T23:05:12Z",
    "weekly": [
     0,
     0,
@@ -24125,18 +24125,18 @@
   "4471": {
    "id": "4471",
    "first_seen": "2026-11-25T15:57:55Z",
-   "headline": "Erster AfD-Ministerpräsident?: Offene Fragen vor Regierungschef-Wahl in Sachsen-Anhalt",
+   "headline": "Sachsen-Anhalt: Merkel warnt vor Wahl des AfD-Manns Siegmund zum Regierungschef",
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:14Z",
+   "last_seen": "2026-12-04T23:04:33Z",
    "weekly": [
     6,
     11,
     15,
-    70
+    72
    ],
-   "this_week": 70,
+   "this_week": 72,
    "velocity": 5.9,
    "markets": {
     "de": 9,
@@ -24181,11 +24181,11 @@
    "headline_en": "Live updates: Schumer and Van Hollen are facing off in a vote to become Senate Democratic leader",
    "headline_fi": "Schumer jatkaa Yhdysvaltain senaatin demokraattijohtajana",
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:36Z",
+   "last_seen": "2026-12-04T23:04:54Z",
    "weekly": [
-    18,
+    19,
     12,
-    8,
+    7,
     40
    ],
    "this_week": 40,
@@ -24245,27 +24245,34 @@
   "4832": {
    "id": "4832",
    "first_seen": "2026-12-01T08:19:15Z",
-   "headline": "Our top 10 things to watch in the stock market Thursday",
-   "headline_en": "Our top 10 things to watch in the stock market Thursday",
+   "headline": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
+   "headline_en": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-04T10:34:10Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-04T23:04:22Z",
    "weekly": [
     0,
     0,
-    0,
-    136
+    1,
+    167
    ],
-   "this_week": 136,
-   "velocity": 27.2,
+   "this_week": 167,
+   "velocity": 167,
    "markets": {
-    "us": 2,
-    "intl": 6,
-    "se": 1,
-    "de": 1
+    "us": 4,
+    "intl": 5,
+    "uk": 1
    },
-   "outlets": 9,
+   "outlets": 7,
    "samples": [
+    {
+     "t": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
+     "u": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-03T18:06:39Z"
+    },
     {
      "t": "Our top 10 things to watch in the stock market Thursday",
      "u": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
@@ -24275,24 +24282,16 @@
      "p": "2026-12-03T14:05:32Z"
     },
     {
-     "t": "Big Tech urges encryption overhaul over AI advances",
-     "u": "https://www.politico.eu/article/us-big-tech-urges-encryption-overhaul-over-ai-advances/",
-     "d": "politico.eu",
-     "c": "intl",
+     "t": "AI Is Threatening Encryption. Are Financial Institutions Ready?",
+     "u": "https://www.forbes.com/sites/jeffgapusan/2026/12/03/ai-is-threatening-encryption-are-financial-institutions-ready/",
+     "d": "forbes.com",
+     "c": "us",
      "l": "en",
-     "p": "2026-12-03T08:50:51Z"
-    },
-    {
-     "t": "US tech companies call for adoption of advanced encryption 'as soon as possible' | The National",
-     "u": "https://www.thenationalnews.com/future/technology/2026/12/03/us-tech-companies-call-for-adoption-of-advanced-encryption-as-soon-as-possible/",
-     "d": "thenationalnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-03T08:54:33Z"
+     "p": "2026-12-03T00:00:00Z"
     }
    ],
    "abroad_first": "2026-11-30T16:26:41Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [
     "tech",
     "business"
@@ -24318,14 +24317,14 @@
    "headline_en": "Germany: Ford to end vehicle production in Cologne",
    "headline_fi": "Uusi isku Saksan autoteollisuudelle - Ford sulkee tehtaansa",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:54Z",
+   "last_seen": "2026-12-04T23:05:13Z",
    "weekly": [
     0,
     0,
     0,
-    58
+    59
    ],
-   "this_week": 58,
+   "this_week": 59,
    "velocity": 5.2,
    "markets": {
     "de": 7,
@@ -24385,14 +24384,14 @@
    "headline_en": null,
    "headline_fi": "Suden kiintiömetsästys alkaa",
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:35:00Z",
+   "last_seen": "2026-12-04T23:05:19Z",
    "weekly": [
     1,
     0,
     7,
-    23
+    24
    ],
-   "this_week": 23,
+   "this_week": 24,
    "velocity": 3.2857142857142856,
    "markets": {
     "fi": 10
@@ -24469,7 +24468,7 @@
    "headline_en": "Netflix fined by Italian court over David statue penis joke",
    "headline_fi": "Italia pillastui penisvitsistä",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:35:28Z",
+   "last_seen": "2026-12-04T23:05:50Z",
    "weekly": [
     0,
     0,
@@ -24537,7 +24536,7 @@
    "headline_en": "Legendary actor Michael Caine dies at 93",
    "headline_fi": "Näyttelijä Michael Caine on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:27Z",
+   "last_seen": "2026-12-04T23:04:44Z",
    "weekly": [
     0,
     0,
@@ -24680,7 +24679,7 @@
    "headline_en": "Germany: Trier shuts Christmas market over security threat",
    "headline_fi": "Uhkatilanne sulki joulutorin Saksassa - poliisi otti epäillyn kiinni",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:35:35Z",
+   "last_seen": "2026-12-04T23:05:56Z",
    "weekly": [
     0,
     0,
@@ -24733,7 +24732,7 @@
    "headline_en": "Polish President Nawrocki vetoes liberalising abortion",
    "headline_fi": "Puolan presidentti esti veto-oikeudellaan aborttioikeuden laajentamisen",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:31Z",
+   "last_seen": "2026-12-04T23:04:48Z",
    "weekly": [
     0,
     0,
@@ -24786,14 +24785,14 @@
    "headline_en": "Berkshire Hathaway says Warren Buffett has passed away at 96",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:15Z",
+   "last_seen": "2026-12-04T23:04:26Z",
    "weekly": [
     0,
     0,
     0,
-    88
+    92
    ],
-   "this_week": 88,
+   "this_week": 92,
    "velocity": 6.6,
    "markets": {
     "intl": 4,
@@ -24854,7 +24853,7 @@
    "headline_en": "Israeli settlers target churches in attacks on Palestinian villages",
    "headline_fi": "Juutalaiset siirtokuntalaiset häpäisivät kirkkoja Länsirannalla",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:35:19Z",
+   "last_seen": "2026-12-04T23:05:42Z",
    "weekly": [
     0,
     0,
@@ -24988,21 +24987,21 @@
    "first_seen": "2026-12-01T20:42:02Z",
    "headline": "SDP:n Hanna Laine-Nousimaa: Ikäihmisiä ajetaan ulosottoon terveydenhuollon maksuilla – hallituksen on kannettava vastuunsa",
    "headline_en": null,
-   "headline_fi": "SDP:n Paula Werning: Nyt menee jo yli – hallitus murentaa järjestöjen työtä ja ihmisten turvaverkkoja",
+   "headline_fi": "SDP:n Hanna Laine-Nousimaa: Ikäihmisiä ajetaan ulosottoon terveydenhuollon maksuilla – hallituksen on kannettava vastuunsa",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:22Z",
+   "last_seen": "2026-12-04T23:04:25Z",
    "weekly": [
     0,
     0,
     0,
-    19
+    21
    ],
-   "this_week": 19,
-   "velocity": 1.8,
+   "this_week": 21,
+   "velocity": 4.2,
    "markets": {
-    "fi": 9
+    "fi": 10
    },
-   "outlets": 4,
+   "outlets": 2,
    "samples": [],
    "abroad_first": "2026-12-01T20:42:02Z",
    "markets_abroad": 0,
@@ -25014,18 +25013,18 @@
   "4910": {
    "id": "4910",
    "first_seen": "2026-12-02T09:03:39Z",
-   "headline": "Suoraa puhetta STEA-ehdotuksesta - \"Ei voi kohdella yhtenäisesti\"",
+   "headline": "SDP:n Juha Viitala: Hallituksen järjestöleikkaukset osuvat suoraan ihmisten saamaan apuun – yli 900 henkilötyövuotta vaarassa",
    "headline_en": null,
    "headline_fi": "SDP:n Juha Viitala: Hallituksen järjestöleikkaukset osuvat suoraan ihmisten saamaan apuun – yli 900 henkilötyövuotta vaarassa",
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:19Z",
+   "last_seen": "2026-12-04T23:04:25Z",
    "weekly": [
     1,
     0,
     1,
-    38
+    40
    ],
-   "this_week": 38,
+   "this_week": 40,
    "velocity": 14,
    "markets": {
     "fi": 10
@@ -25046,14 +25045,14 @@
    "headline_en": "Rubio warns of growing risk of Ukraine war spilling over into Nato soil",
    "headline_fi": "Rubiolta varoitus: Ukrainan sota uhkaa levitä",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:16Z",
+   "last_seen": "2026-12-04T23:04:26Z",
    "weekly": [
     0,
     0,
     0,
-    41
+    43
    ],
-   "this_week": 41,
+   "this_week": 43,
    "velocity": 6.4,
    "markets": {
     "intl": 3,
@@ -25233,7 +25232,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-04T19:45:40Z",
+   "checked": "2026-12-05T02:01:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25244,14 +25243,14 @@
    "headline_en": "US House passes bill to force further Epstein file releases",
    "headline_fi": "Edustajainhuone hyväksyi ehdotuksen julkaista lisää Epstein-asiakirjoja",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:21Z",
+   "last_seen": "2026-12-04T23:04:38Z",
    "weekly": [
     0,
     0,
     0,
-    37
+    40
    ],
-   "this_week": 37,
+   "this_week": 40,
    "velocity": 1.2,
    "markets": {
     "intl": 1,
@@ -25352,14 +25351,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:33Z",
+   "last_seen": "2026-12-04T23:04:51Z",
    "weekly": [
     0,
     0,
     6,
-    24
+    29
    ],
-   "this_week": 24,
+   "this_week": 29,
    "velocity": 8,
    "markets": {
     "de": 8
@@ -25403,7 +25402,7 @@
    "headline_en": "Students raised alarm over Jordanian who 'posted German Christmas market suicide attack video' | The National",
    "headline_fi": "Uhkatilanne sulki joulutorin Saksassa - poliisi otti epäillyn kiinni",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:35:19Z",
+   "last_seen": "2026-12-04T23:05:43Z",
    "weekly": [
     0,
     0,
@@ -25456,7 +25455,7 @@
    "headline_en": "Chile arrests French runners for allegedly trespassing on 600-year-old 'Giant of Tarapaca' artwork",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T10:35:11Z",
+   "last_seen": "2026-12-04T23:05:35Z",
    "weekly": [
     0,
     0,
@@ -25509,7 +25508,7 @@
    "headline_en": "Trucks queue at Russian-Latvian border after Estonia closes crossing",
    "headline_fi": "Viro sulki itärajansa - nyt Norja varautuu jouluruuhkaan",
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:11Z",
+   "last_seen": "2026-12-04T23:04:31Z",
    "weekly": [
     0,
     85,
@@ -25577,7 +25576,7 @@
    "headline_en": "Rubio warns Ukraine war risks spreading into other countries",
    "headline_fi": "Nyt tuli ehdotus: Venäjän ohjukset pitäisi ampua alas aiemmin",
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:30Z",
+   "last_seen": "2026-12-04T23:04:46Z",
    "weekly": [
     0,
     0,
@@ -25646,7 +25645,7 @@
    "headline_en": "California officials vote to strip John Wayne's name from airport",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:56Z",
+   "last_seen": "2026-12-04T23:05:16Z",
    "weekly": [
     0,
     0,
@@ -25698,7 +25697,7 @@
    "headline_en": "Mauritania: Dozens killed as migrant boat capsizes",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:33Z",
+   "last_seen": "2026-12-04T23:04:51Z",
    "weekly": [
     0,
     0,
@@ -25752,14 +25751,14 @@
    "headline_en": "What's behind Netanyahu's call for protests against Eisenkot's coalition?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:17Z",
+   "last_seen": "2026-12-04T23:04:35Z",
    "weekly": [
     109,
     13,
     33,
-    117
+    119
    ],
-   "this_week": 117,
+   "this_week": 119,
    "velocity": 3.5454545454545454,
    "markets": {
     "intl": 5,
@@ -25821,14 +25820,14 @@
    "headline_en": "Russian attack damages UK ambassador's residence in Kyiv, no injuries",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:08Z",
+   "last_seen": "2026-12-04T23:04:29Z",
    "weekly": [
     0,
     0,
     0,
-    66
+    76
    ],
-   "this_week": 66,
+   "this_week": 76,
    "velocity": 1.4,
    "markets": {
     "intl": 3,
@@ -25869,7 +25868,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-04T19:45:40Z",
+   "checked": "2026-12-05T02:01:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25880,14 +25879,14 @@
    "headline_en": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
    "headline_fi": "Norja vaihtaa yllättäen Nobelin rauhanpalkintokomitean puheenjohtajan",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:12Z",
+   "last_seen": "2026-12-04T23:04:24Z",
    "weekly": [
     0,
     0,
     0,
-    21
+    26
    ],
-   "this_week": 21,
+   "this_week": 26,
    "velocity": 4.2,
    "markets": {
     "us": 1,
@@ -25949,7 +25948,7 @@
    "headline_en": "India parliament expansion legislation raises power fears",
    "headline_fi": "Intiassa äänestettiin parlamentin laajentamisesta ja naiskiintiöstä",
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:54Z",
+   "last_seen": "2026-12-04T23:05:14Z",
    "weekly": [
     0,
     0,
@@ -26017,14 +26016,14 @@
    "headline_en": "Weakened BBC would play into Putin’s hands, Burnham warns",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T10:34:23Z",
+   "last_seen": "2026-12-04T23:04:25Z",
    "weekly": [
     0,
     0,
     3,
-    19
+    20
    ],
-   "this_week": 19,
+   "this_week": 20,
    "velocity": 6.333333333333333,
    "markets": {
     "uk": 8,
@@ -26064,25 +26063,25 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-04T19:45:40Z",
+   "checked": "2026-12-05T02:01:00Z",
    "check_how": "url",
    "check_error": null
   },
   "5004": {
    "id": "5004",
    "first_seen": "2026-12-03T09:51:37Z",
-   "headline": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+   "headline": "Are AR-15s Too Popular To Outlaw? Attorney Reacts To Supreme Court Hearing On Assault Weapons Bans",
    "headline_en": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:38Z",
+   "last_seen": "2026-12-04T23:04:57Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    21
    ],
-   "this_week": 18,
+   "this_week": 21,
    "velocity": 3,
    "markets": {
     "intl": 3,
@@ -26122,7 +26121,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-04T19:45:40Z",
+   "checked": "2026-12-05T02:01:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26130,10 +26129,10 @@
    "id": "4882",
    "first_seen": "2026-12-01T20:42:28Z",
    "headline": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
-   "headline_en": "Lebanon arrests Syria ex-general Bassam al-Hassan",
+   "headline_en": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T10:34:14Z",
+   "last_seen": "2026-12-04T23:04:33Z",
    "weekly": [
     0,
     0,
@@ -26141,14 +26140,22 @@
     18
    ],
    "this_week": 18,
-   "velocity": 1,
+   "velocity": 3.6,
    "markets": {
-    "uk": 1,
-    "intl": 3,
-    "us": 1
+    "intl": 6,
+    "uk": 2,
+    "de": 1
    },
-   "outlets": 5,
+   "outlets": 6,
    "samples": [
+    {
+     "t": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
+     "u": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-01T11:28:32Z"
+    },
     {
      "t": "Lebanon arrests Syria ex-general Bassam al-Hassan",
      "u": "https://www.bbc.com/news/articles/cmly74nvjglzo",
@@ -26164,20 +26171,84 @@
      "c": "intl",
      "l": "en",
      "p": "2026-11-30T16:48:42Z"
-    },
-    {
-     "t": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
-     "u": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-30T19:28:35Z"
     }
    ],
    "abroad_first": "2026-11-30T15:35:47Z",
    "markets_abroad": 3,
-   "subjects": [],
-   "relevant": false
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-05T02:01:00Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-01T12:57:43Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20259994",
+    "t": "Libanon luovuttaa entisen syyrialaiskenraalin Ranskaan",
+    "s": 0.878
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-05T02:01:00Z"
+  },
+  "4362": {
+   "id": "4362",
+   "first_seen": "2026-11-24T15:12:00Z",
+   "headline": "IMO Defers Decarbonization Adoption With More Discussions Set for 2027",
+   "headline_en": "IMO will not hold session to adopt net-zero climate framework this week, negotiations continue",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-04T23:04:21Z",
+   "weekly": [
+    1,
+    4,
+    7,
+    25
+   ],
+   "this_week": 25,
+   "velocity": 1.8,
+   "markets": {
+    "intl": 6,
+    "us": 2,
+    "uk": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "IMO will not hold session to adopt net-zero climate framework this week, negotiations continue",
+     "u": "https://www.rivieramm.com/news-content-hub/imo-session-to-adopt-net-zero-climate-framework-postponed-negotiations-continue-90752",
+     "d": "rivieramm.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-01T16:47:24Z"
+    },
+    {
+     "t": "IMO Faces Pivotal Week on Global Shipping Carbon Rules",
+     "u": "https://gcaptain.com/imo-faces-pivotal-week-on-global-shipping-carbon-rules/",
+     "d": "gcaptain.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-11-30T15:02:56Z"
+    },
+    {
+     "t": "Uncertainty over future shipping fuels puts wind in the sails of modern propulsion",
+     "u": "https://www.reuters.com/sustainability/climate-energy/uncertainty-over-future-shipping-fuels-puts-wind-sails-modern-propulsion--ecmii-2026-12-02/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-02T14:24:21Z"
+    }
+   ],
+   "abroad_first": "2026-11-24T15:12:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "sustainability"
+   ],
+   "relevant": true,
+   "checked": "2026-12-05T02:01:00Z",
+   "check_how": "url",
+   "check_error": null
   }
  }
 }
