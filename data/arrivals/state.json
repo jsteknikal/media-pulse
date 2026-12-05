@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-05T11:15:41Z",
+  "last_run": "2026-12-05T14:30:49Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -21583,20 +21583,20 @@
    "headline_en": "Spain's conservatives, far-right on course to win snap election",
    "headline_fi": "Kommentti: Adios, Pedro - Espanja kääntyy oikealle",
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:05:07Z",
+   "last_seen": "2026-12-05T11:25:13Z",
    "weekly": [
     3,
     7,
-    36,
-    258
+    54,
+    240
    ],
-   "this_week": 258,
-   "velocity": 16.0625,
+   "this_week": 240,
+   "velocity": 4.444444444444445,
    "markets": {
-    "de": 3,
+    "de": 5,
     "us": 1,
-    "intl": 2,
-    "uk": 3,
+    "intl": 1,
+    "uk": 2,
     "fi": 1
    },
    "outlets": 7,
@@ -21782,7 +21782,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-05T08:15:38Z",
+   "checked": "2026-12-05T14:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21839,7 +21839,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-05T08:15:38Z",
+   "checked": "2026-12-05T14:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22572,7 +22572,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-05T08:15:38Z",
+   "checked": "2026-12-05T14:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22700,53 +22700,52 @@
   "4784": {
    "id": "4784",
    "first_seen": "2026-11-30T07:44:55Z",
-   "headline": "(LEAD) Cheong Wa Dae says hopes N. Korea-China talks will contribute to peace, stability on Korean Peninsula",
-   "headline_en": "North Korea's Kim Jong-un takes overnight train to China for first state visit",
+   "headline": "Summary of inter-Korean news this week",
+   "headline_en": "Summary of inter-Korean news this week",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-04T23:04:30Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-05T11:24:12Z",
    "weekly": [
     0,
     0,
-    0,
-    163
+    4,
+    175
    ],
-   "this_week": 163,
-   "velocity": 25.8,
+   "this_week": 175,
+   "velocity": 43.75,
    "markets": {
-    "de": 2,
-    "intl": 7,
-    "es": 1
+    "intl": 9,
+    "de": 1
    },
    "outlets": 5,
    "samples": [
     {
-     "t": "Nordkorea und China: Nordkoreas Machthaber Kim in Peking eingetroffen",
-     "u": "https://www.zeit.de/politik/ausland/2026-12/kim-jong-un-china-peking-xi-jinping-staatsbesuch-gxe",
-     "d": "zeit.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-01T08:52:24Z"
-    },
-    {
-     "t": "North Korea's Kim Jong-un takes overnight train to China for first state visit",
-     "u": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-01T02:09:16Z"
-    },
-    {
-     "t": "Yonhap News Summary",
-     "u": "https://en.yna.co.kr/view/AEN20261130005351320",
+     "t": "Summary of inter-Korean news this week",
+     "u": "https://en.yna.co.kr/view/AEN20261204008400315",
      "d": "en.yna.co.kr",
      "c": "intl",
      "l": "en",
-     "p": "2026-11-30T08:00:01Z"
+     "p": "2026-12-04T07:48:55Z"
+    },
+    {
+     "t": "Summary of external news of North Korea this week",
+     "u": "https://en.yna.co.kr/view/AEN20261204008500315",
+     "d": "en.yna.co.kr",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T07:48:49Z"
+    },
+    {
+     "t": "(LEAD) Cheong Wa Dae says hopes N. Korea-China talks will contribute to peace, stability on Korean Peninsula",
+     "u": "https://en.yna.co.kr/view/AEN20261202006551315",
+     "d": "en.yna.co.kr",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-02T05:31:11Z"
     }
    ],
    "abroad_first": "2026-11-30T01:13:20Z",
-   "markets_abroad": 3,
+   "markets_abroad": 2,
    "subjects": [
     "geopolitics"
    ],
@@ -22771,11 +22770,11 @@
    "headline_en": "What you need to know about former Philippine president Rodrigo Duterte's ICC trial",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:33Z",
+   "last_seen": "2026-12-05T11:24:16Z",
    "weekly": [
     0,
     0,
-    11,
+    12,
     61
    ],
    "this_week": 61,
@@ -22837,16 +22836,16 @@
    "headline": "Did Iran use Musk's Starlink in attacks against US forces?",
    "headline_en": "Did Iran use Musk's Starlink in attacks against US forces?",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-04T23:06:05Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-05T11:25:53Z",
    "weekly": [
     0,
     0,
-    0,
-    32
+    2,
+    30
    ],
-   "this_week": 32,
-   "velocity": 6.4,
+   "this_week": 30,
+   "velocity": 15,
    "markets": {
     "intl": 5,
     "de": 4,
@@ -23138,15 +23137,15 @@
    "headline_en": "Switzerland votes to ease weapons export rules",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:05:32Z",
+   "last_seen": "2026-12-05T11:25:31Z",
    "weekly": [
     0,
     0,
-    2,
-    25
+    4,
+    23
    ],
-   "this_week": 25,
-   "velocity": 26,
+   "this_week": 23,
+   "velocity": 5.75,
    "markets": {
     "de": 7,
     "intl": 2,
@@ -23237,7 +23236,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-05T08:15:38Z",
+   "checked": "2026-12-05T14:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23382,14 +23381,14 @@
    "headline_en": "UK's Channel 4 pulls Huw Edwards documentary after criticism",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:05:25Z",
+   "last_seen": "2026-12-05T11:24:04Z",
    "weekly": [
     0,
     0,
-    5,
-    57
+    8,
+    56
    ],
-   "this_week": 57,
+   "this_week": 56,
    "velocity": 59,
    "markets": {
     "intl": 1,
@@ -23484,7 +23483,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-05T08:15:38Z",
+   "checked": "2026-12-05T14:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23675,37 +23674,28 @@
   "4530": {
    "id": "4530",
    "first_seen": "2026-11-26T16:46:44Z",
-   "headline": "Judge pauses Fort Hood attacker Nidal Hasan's planned execution",
+   "headline": "Texasin Fort Hoodin ampujan teloitukselle vetoomustuomioistuimen lupa edetä",
    "headline_en": "Judge pauses Fort Hood attacker Nidal Hasan's planned execution",
-   "headline_fi": "Nidal Hasanin teloitusta lykätään - Trumpin hallinto vastustaa",
+   "headline_fi": "Texasin Fort Hoodin ampujan teloitukselle vetoomustuomioistuimen lupa edetä",
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:52Z",
+   "last_seen": "2026-12-05T11:23:53Z",
    "weekly": [
     0,
     1,
     8,
-    65
+    91
    ],
-   "this_week": 65,
-   "velocity": 4,
+   "this_week": 91,
+   "velocity": 11.375,
    "markets": {
-    "se": 1,
-    "fi": 1,
+    "fi": 3,
     "uk": 3,
-    "de": 3,
-    "intl": 1,
-    "us": 1
+    "intl": 2,
+    "de": 1,
+    "se": 1
    },
-   "outlets": 9,
+   "outlets": 10,
    "samples": [
-    {
-     "t": "USA stoppar avrättning av Fort Hood-skytten tillfälligt",
-     "u": "https://www.svt.se/nyheter/utrikes/usa-stoppar-avrattning-av-fort-hood-skytten-tillfalligt",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-30T22:58:42Z"
-    },
     {
      "t": "Judge pauses Fort Hood attacker Nidal Hasan's planned execution",
      "u": "https://www.bbc.com/news/articles/cw30gv1myq3vo",
@@ -23715,18 +23705,28 @@
      "p": "2026-11-30T22:26:46Z"
     },
     {
-     "t": "US-Bundesrichter stoppt Hinrichtung von Nidal Hasan: Der schmale Grat der Gerechtigkeit",
-     "u": "https://www.nzz.ch/feuilleton/die-mehrheit-der-staaten-hat-die-todesstrafe-abgeschafft-eine-minderheit-wendet-sie-noch-an-mit-wachsender-haerte-ld.10079014",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-02T04:30:00Z"
+     "t": "Judges pauses firing squad execution of Fort Hood gunman | The National",
+     "u": "https://www.thenationalnews.com/news/us/2026/11/30/fort-hood-shooter-execution-stopped/",
+     "d": "thenationalnews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-11-30T23:58:24Z"
+    },
+    {
+     "t": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+     "u": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T20:29:29Z"
     }
    ],
    "abroad_first": "2026-11-25T03:10:50Z",
-   "markets_abroad": 5,
-   "subjects": [],
-   "relevant": false,
+   "markets_abroad": 4,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true,
    "checked": "2026-12-01T22:01:05Z",
    "check_how": "url",
    "check_error": null,
@@ -23801,14 +23801,14 @@
    "headline_en": "Bernie Sanders calls AI a national emergency, urges bold action",
    "headline_fi": "FT: Anthropic lykkää seuraavan tekoälymallin julkaisua",
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:05:11Z",
+   "last_seen": "2026-12-05T11:24:31Z",
    "weekly": [
     0,
     3,
     1,
-    42
+    45
    ],
-   "this_week": 42,
+   "this_week": 45,
    "velocity": 39,
    "markets": {
     "intl": 3,
@@ -24007,7 +24007,7 @@
    "headline_en": "Israel approves pilot entry of foreign force in Gaza for 'disarming Hamas'",
    "headline_fi": "Israel kertoo päästävänsä kansainväliset joukot Gazaan",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:47Z",
+   "last_seen": "2026-12-05T11:25:00Z",
    "weekly": [
     0,
     0,
@@ -24075,7 +24075,7 @@
    "headline_en": "Sarkozy's five-year jail term over Libya funding scandal upheld by appeals court | The National",
    "headline_fi": "Ranskan ex-presidentti tuomittiin viiden vuoden vankeuteen",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:05:12Z",
+   "last_seen": "2026-12-05T11:25:16Z",
    "weekly": [
     0,
     0,
@@ -24129,14 +24129,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:33Z",
+   "last_seen": "2026-12-05T11:24:17Z",
    "weekly": [
-    6,
-    11,
-    15,
-    72
+    8,
+    13,
+    28,
+    70
    ],
-   "this_week": 72,
+   "this_week": 70,
    "velocity": 5.9,
    "markets": {
     "de": 9,
@@ -24181,20 +24181,19 @@
    "headline_en": "Live updates: Schumer and Van Hollen are facing off in a vote to become Senate Democratic leader",
    "headline_fi": "Schumer jatkaa Yhdysvaltain senaatin demokraattijohtajana",
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:54Z",
+   "last_seen": "2026-12-05T11:24:30Z",
    "weekly": [
-    19,
-    12,
-    7,
-    40
+    21,
+    11,
+    6,
+    43
    ],
-   "this_week": 40,
-   "velocity": 3.4444444444444446,
+   "this_week": 43,
+   "velocity": 7.166666666666667,
    "markets": {
-    "us": 3,
+    "us": 4,
     "uk": 4,
-    "fi": 2,
-    "intl": 1
+    "fi": 2
    },
    "outlets": 7,
    "samples": [
@@ -24224,7 +24223,7 @@
     }
    ],
    "abroad_first": "2026-11-29T18:33:17Z",
-   "markets_abroad": 3,
+   "markets_abroad": 2,
    "subjects": [
     "tech"
    ],
@@ -24249,14 +24248,14 @@
    "headline_en": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:22Z",
+   "last_seen": "2026-12-05T11:23:51Z",
    "weekly": [
     0,
     0,
-    1,
-    167
+    2,
+    223
    ],
-   "this_week": 167,
+   "this_week": 223,
    "velocity": 167,
    "markets": {
     "us": 4,
@@ -24313,41 +24312,42 @@
   "4936": {
    "id": "4936",
    "first_seen": "2026-12-02T09:04:00Z",
-   "headline": "DSV’s €14bn Schenker bet just hit a Ford in the road",
-   "headline_en": "Germany: Ford to end vehicle production in Cologne",
-   "headline_fi": "Uusi isku Saksan autoteollisuudelle - Ford sulkee tehtaansa",
+   "headline": "Ford stops car production in Germany after nearly a century",
+   "headline_en": "Ford stops car production in Germany after nearly a century",
+   "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T23:05:13Z",
+   "last_seen": "2026-12-05T11:24:32Z",
    "weekly": [
     0,
     0,
     0,
-    59
+    62
    ],
-   "this_week": 59,
-   "velocity": 5.2,
+   "this_week": 62,
+   "velocity": 12.4,
    "markets": {
+    "us": 1,
+    "uk": 1,
     "de": 7,
-    "fi": 2,
-    "us": 1
+    "fi": 1
    },
-   "outlets": 7,
+   "outlets": 8,
    "samples": [
     {
-     "t": "Germany: Ford to end vehicle production in Cologne",
-     "u": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444",
-     "d": "dw.com",
-     "c": "de",
+     "t": "Ford stops car production in Germany after nearly a century",
+     "u": "https://www.cnbc.com/2026/12/01/ford-stops-car-production-in-germany-after-nearly-a-century-.html",
+     "d": "cnbc.com",
+     "c": "us",
      "l": "en",
-     "p": "2026-12-01T09:51:39Z"
+     "p": "2026-12-01T12:02:50Z"
     },
     {
-     "t": "Ford beendet Autoproduktion in Köln - rund ‌2300 Arbeitsplätze ​betroffen",
-     "u": "https://www.spiegel.de/wirtschaft/ford-beendet-autoproduktion-in-koeln-rund-2300-arbeitsplaetze-betroffen-a-e5fd05ba-5415-4bd7-95ef-632a65bd12c2",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-01T09:46:00Z"
+     "t": "DSV’s €14bn Schenker bet just hit a Ford in the road",
+     "u": "https://theloadstar.com/dsvs-e14bn-schenker-bet-just-hit-a-ford-in-the-road/",
+     "d": "theloadstar.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-02T07:59:50Z"
     },
     {
      "t": "Rufe aikin kamfanin kera motocin Ford a Jamus",
@@ -24359,11 +24359,9 @@
     }
    ],
    "abroad_first": "2026-12-01T09:30:00Z",
-   "markets_abroad": 2,
-   "subjects": [
-    "business"
-   ],
-   "relevant": true,
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false,
    "checked": "2026-12-02T10:30:59Z",
    "check_how": "url",
    "check_error": null,
@@ -24384,14 +24382,14 @@
    "headline_en": null,
    "headline_fi": "Suden kiintiömetsästys alkaa",
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:05:19Z",
+   "last_seen": "2026-12-05T11:25:22Z",
    "weekly": [
     1,
     0,
-    7,
-    24
+    8,
+    23
    ],
-   "this_week": 24,
+   "this_week": 23,
    "velocity": 3.2857142857142856,
    "markets": {
     "fi": 10
@@ -24468,22 +24466,23 @@
    "headline_en": "Netflix fined by Italian court over David statue penis joke",
    "headline_fi": "Italia pillastui penisvitsistä",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:05:50Z",
+   "last_seen": "2026-12-05T11:24:39Z",
    "weekly": [
     0,
     0,
     0,
-    19
+    20
    ],
-   "this_week": 19,
-   "velocity": 3.6,
+   "this_week": 20,
+   "velocity": 4,
    "markets": {
     "de": 3,
     "uk": 2,
     "intl": 2,
-    "fi": 2
+    "fi": 2,
+    "us": 1
    },
-   "outlets": 8,
+   "outlets": 9,
    "samples": [
     {
      "t": "Netflix fined by Italian court over David statue penis joke",
@@ -24511,7 +24510,7 @@
     }
    ],
    "abroad_first": "2026-11-30T19:45:38Z",
-   "markets_abroad": 3,
+   "markets_abroad": 4,
    "subjects": [
     "policy"
    ],
@@ -24533,10 +24532,10 @@
    "id": "4902",
    "first_seen": "2026-12-02T09:03:33Z",
    "headline": "Er war Batmans Butler: Oscar-Preisträger Michael Caine ist tot",
-   "headline_en": "Legendary actor Michael Caine dies at 93",
-   "headline_fi": "Näyttelijä Michael Caine on kuollut",
+   "headline_en": "Sandra Bullock, Mike Myers and more pay tribute to Michael Caine: 'He was a god in my house'",
+   "headline_fi": "Michael Caine on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:44Z",
+   "last_seen": "2026-12-05T11:24:58Z",
    "weekly": [
     0,
     0,
@@ -24544,14 +24543,15 @@
     52
    ],
    "this_week": 52,
-   "velocity": 7.2,
+   "velocity": 10.4,
    "markets": {
-    "de": 3,
+    "de": 2,
+    "uk": 4,
+    "fi": 2,
     "es": 1,
-    "fi": 3,
-    "uk": 3
+    "intl": 1
    },
-   "outlets": 10,
+   "outlets": 9,
    "samples": [
     {
      "t": "Er war Batmans Butler: Oscar-Preisträger Michael Caine ist tot",
@@ -24570,16 +24570,16 @@
      "p": "2026-12-02T02:01:00Z"
     },
     {
-     "t": "Legendary actor Michael Caine dies at 93",
-     "u": "https://english.elpais.com/culture/2026-12-01/legendary-actor-michael-caine-dies-at-93.html",
-     "d": "english.elpais.com",
-     "c": "es",
+     "t": "Sandra Bullock, Mike Myers and more pay tribute to Michael Caine: 'He was a god in my house'",
+     "u": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes",
+     "d": "theguardian.com",
+     "c": "uk",
      "l": "en",
-     "p": "2026-12-01T17:55:26Z"
+     "p": "2026-12-01T19:56:32Z"
     }
    ],
    "abroad_first": "2026-12-01T16:59:35Z",
-   "markets_abroad": 3,
+   "markets_abroad": 4,
    "subjects": [
     "geopolitics"
    ],
@@ -24679,7 +24679,7 @@
    "headline_en": "Germany: Trier shuts Christmas market over security threat",
    "headline_fi": "Uhkatilanne sulki joulutorin Saksassa - poliisi otti epäillyn kiinni",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:05:56Z",
+   "last_seen": "2026-12-05T11:25:49Z",
    "weekly": [
     0,
     0,
@@ -24732,7 +24732,7 @@
    "headline_en": "Polish President Nawrocki vetoes liberalising abortion",
    "headline_fi": "Puolan presidentti esti veto-oikeudellaan aborttioikeuden laajentamisen",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:48Z",
+   "last_seen": "2026-12-05T11:25:00Z",
    "weekly": [
     0,
     0,
@@ -24785,14 +24785,14 @@
    "headline_en": "Berkshire Hathaway says Warren Buffett has passed away at 96",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:26Z",
+   "last_seen": "2026-12-05T11:24:07Z",
    "weekly": [
     0,
     0,
     0,
-    92
+    99
    ],
-   "this_week": 92,
+   "this_week": 99,
    "velocity": 6.6,
    "markets": {
     "intl": 4,
@@ -24849,33 +24849,41 @@
   "4925": {
    "id": "4925",
    "first_seen": "2026-12-02T09:03:55Z",
-   "headline": "Israeli extremists set fire to churches in West Bank, drawing outrage",
-   "headline_en": "Israeli settlers target churches in attacks on Palestinian villages",
-   "headline_fi": "Juutalaiset siirtokuntalaiset häpäisivät kirkkoja Länsirannalla",
+   "headline": "Video. West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
+   "headline_en": "Video. West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
+   "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T23:05:42Z",
+   "last_seen": "2026-12-05T11:24:44Z",
    "weekly": [
     0,
     0,
     0,
-    22
+    24
    ],
-   "this_week": 22,
-   "velocity": 3.2,
+   "this_week": 24,
+   "velocity": 4.8,
    "markets": {
-    "intl": 5,
-    "de": 4,
-    "fi": 1
+    "intl": 6,
+    "uk": 1,
+    "de": 3
    },
-   "outlets": 7,
+   "outlets": 6,
    "samples": [
     {
-     "t": "Israeli settlers target churches in attacks on Palestinian villages",
-     "u": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages",
-     "d": "aljazeera.com",
+     "t": "Video. West Bank: Christian village lights Christmas tree in Taybeh days after church arson attack",
+     "u": "https://www.euronews.com/video/2026/12/04/west-bank-christian-village-lights-christmas-tree-in-taybeh-days-after-church-arson-attack",
+     "d": "euronews.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-01T09:43:10Z"
+     "p": "2026-12-04T10:31:15Z"
+    },
+    {
+     "t": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+     "u": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-01T11:36:02Z"
     },
     {
      "t": "Israeli settlers set fire to churches in occupied West Bank",
@@ -24884,18 +24892,10 @@
      "c": "intl",
      "l": "en",
      "p": "2026-12-01T09:26:03Z"
-    },
-    {
-     "t": "Israeli settlers target Christian sites in the West Bank",
-     "u": "https://www.dw.com/en/israeli-settlers-target-christian-sites-in-the-west-bank/video-80112123",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-12-01T20:27:56Z"
     }
    ],
    "abroad_first": "2026-12-01T09:26:03Z",
-   "markets_abroad": 2,
+   "markets_abroad": 3,
    "subjects": [
     "geopolitics"
    ],
@@ -24989,7 +24989,7 @@
    "headline_en": null,
    "headline_fi": "SDP:n Hanna Laine-Nousimaa: Ikäihmisiä ajetaan ulosottoon terveydenhuollon maksuilla – hallituksen on kannettava vastuunsa",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:25Z",
+   "last_seen": "2026-12-05T11:24:06Z",
    "weekly": [
     0,
     0,
@@ -25014,29 +25014,27 @@
    "id": "4910",
    "first_seen": "2026-12-02T09:03:39Z",
    "headline": "SDP:n Juha Viitala: Hallituksen järjestöleikkaukset osuvat suoraan ihmisten saamaan apuun – yli 900 henkilötyövuotta vaarassa",
-   "headline_en": null,
+   "headline_en": "Finland's health and social sector NGOs face uncertain future as funding cuts imminent",
    "headline_fi": "SDP:n Juha Viitala: Hallituksen järjestöleikkaukset osuvat suoraan ihmisten saamaan apuun – yli 900 henkilötyövuotta vaarassa",
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:25Z",
+   "last_seen": "2026-12-05T11:24:05Z",
    "weekly": [
     1,
     0,
     1,
-    40
+    43
    ],
-   "this_week": 40,
-   "velocity": 14,
+   "this_week": 43,
+   "velocity": 43,
    "markets": {
     "fi": 10
    },
-   "outlets": 4,
+   "outlets": 5,
    "samples": [],
    "abroad_first": "2026-12-02T09:03:39Z",
    "markets_abroad": 0,
-   "subjects": [
-    "policy"
-   ],
-   "relevant": true
+   "subjects": [],
+   "relevant": false
   },
   "5001": {
    "id": "5001",
@@ -25045,14 +25043,14 @@
    "headline_en": "Rubio warns of growing risk of Ukraine war spilling over into Nato soil",
    "headline_fi": "Rubiolta varoitus: Ukrainan sota uhkaa levitä",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:26Z",
+   "last_seen": "2026-12-05T11:23:50Z",
    "weekly": [
     0,
     0,
     0,
-    43
+    69
    ],
-   "this_week": 43,
+   "this_week": 69,
    "velocity": 6.4,
    "markets": {
     "intl": 3,
@@ -25232,7 +25230,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-05T08:15:38Z",
+   "checked": "2026-12-05T14:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25243,14 +25241,14 @@
    "headline_en": "US House passes bill to force further Epstein file releases",
    "headline_fi": "Edustajainhuone hyväksyi ehdotuksen julkaista lisää Epstein-asiakirjoja",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:38Z",
+   "last_seen": "2026-12-05T11:24:21Z",
    "weekly": [
     0,
     0,
     0,
-    40
+    43
    ],
-   "this_week": 40,
+   "this_week": 43,
    "velocity": 1.2,
    "markets": {
     "intl": 1,
@@ -25351,7 +25349,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:51Z",
+   "last_seen": "2026-12-05T11:25:03Z",
    "weekly": [
     0,
     0,
@@ -25508,14 +25506,14 @@
    "headline_en": "Trucks queue at Russian-Latvian border after Estonia closes crossing",
    "headline_fi": "Viro sulki itärajansa - nyt Norja varautuu jouluruuhkaan",
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:31Z",
+   "last_seen": "2026-12-05T11:24:13Z",
    "weekly": [
     0,
-    85,
-    22,
-    74
+    87,
+    21,
+    76
    ],
-   "this_week": 74,
+   "this_week": 76,
    "velocity": 2.92,
    "markets": {
     "intl": 2,
@@ -25576,14 +25574,14 @@
    "headline_en": "Rubio warns Ukraine war risks spreading into other countries",
    "headline_fi": "Nyt tuli ehdotus: Venäjän ohjukset pitäisi ampua alas aiemmin",
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:46Z",
+   "last_seen": "2026-12-05T11:24:47Z",
    "weekly": [
     0,
     0,
     3,
-    25
+    27
    ],
-   "this_week": 25,
+   "this_week": 27,
    "velocity": 8,
    "markets": {
     "uk": 1,
@@ -25641,52 +25639,55 @@
   "4905": {
    "id": "4905",
    "first_seen": "2026-12-02T09:03:36Z",
-   "headline": "Orange County Strips John Wayne’s Name From Airport",
-   "headline_en": "California officials vote to strip John Wayne's name from airport",
-   "headline_fi": null,
+   "headline": "Streit um Umbenennung: Trump hält an John-Wayne-Flughafen fest - und widmet dem Western-Star einen Wald",
+   "headline_en": "Trump Administration Vows to Save John Wayne's Name in Airport Standoff",
+   "headline_fi": "John Waynen nimi poistetaan lentokentän nimestä - syynä tähden rasistiset lausunnot",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:05:16Z",
+   "last_seen": "2026-12-05T11:23:55Z",
    "weekly": [
     0,
     0,
     0,
-    23
+    28
    ],
-   "this_week": 23,
-   "velocity": 1,
+   "this_week": 28,
+   "velocity": 5.6,
    "markets": {
-    "uk": 3,
-    "intl": 2
+    "de": 2,
+    "us": 3,
+    "fi": 2,
+    "uk": 2,
+    "intl": 1
    },
-   "outlets": 4,
+   "outlets": 8,
    "samples": [
     {
-     "t": "California officials vote to strip John Wayne's name from airport",
-     "u": "https://www.bbc.com/news/articles/cqe85ngn8g7mo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-01T22:06:50Z"
+     "t": "Streit um Umbenennung: Trump hält an John-Wayne-Flughafen fest - und widmet dem Western-Star einen Wald",
+     "u": "https://www.welt.de/vermischtes/article6b1362305dd56e60f2c8de7a/streit-um-umbenennung-trump-haelt-an-john-wayne-flughafen-fest-und-widmet-dem-western-star-einen-wald.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-05T02:11:01Z"
     },
     {
-     "t": "Kash Patel’s fiancee loses it over possible renaming of John Wayne Airport",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/john-wayne-airport-alexis-wilkins-b3094063.html",
-     "d": "independent.co.uk",
-     "c": "uk",
+     "t": "Trump Administration Vows to Save John Wayne's Name in Airport Standoff",
+     "u": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+     "d": "nytimes.com",
+     "c": "us",
      "l": "en",
-     "p": "2026-11-30T17:41:45Z"
+     "p": "2026-12-04T22:40:33Z"
     },
     {
-     "t": "John Wayne's name could be removed from California airport",
-     "u": "https://www.bbc.com/news/articles/ckregx21n237o",
-     "d": "bbc.com",
-     "c": "uk",
+     "t": "Orange County Strips John Wayne’s Name From Airport",
+     "u": "https://time.com/article/2026/12/02/california-john-wayne-orange-county-airport-name-change-racism-democrats-republicans/",
+     "d": "time.com",
+     "c": "us",
      "l": "en",
-     "p": "2026-11-30T23:35:44Z"
+     "p": "2026-12-02T11:15:00Z"
     }
    ],
    "abroad_first": "2026-11-30T17:41:45Z",
-   "markets_abroad": 2,
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   },
@@ -25694,10 +25695,10 @@
    "id": "4932",
    "first_seen": "2026-12-02T09:03:58Z",
    "headline": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
-   "headline_en": "Mauritania: Dozens killed as migrant boat capsizes",
+   "headline_en": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:51Z",
+   "last_seen": "2026-12-05T11:25:02Z",
    "weekly": [
     0,
     0,
@@ -25705,15 +25706,32 @@
     19
    ],
    "this_week": 19,
-   "velocity": 2,
+   "velocity": 3.8,
    "markets": {
-    "de": 3,
-    "se": 1,
-    "intl": 1,
-    "uk": 1
+    "us": 1,
+    "intl": 2,
+    "de": 2,
+    "uk": 1,
+    "se": 1
    },
-   "outlets": 6,
+   "outlets": 7,
    "samples": [
+    {
+     "t": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
+     "u": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-01T23:32:43Z"
+    },
+    {
+     "t": "At least 150 dead as migrant boat carrying 300 capsizes off Mauritani",
+     "u": "https://www.euronews.com/2026/12/02/at-least-150-migrants-dead-as-boat-carrying-300-capsizes-off-mauritania-officials-say",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-02T07:40:46Z"
+    },
     {
      "t": "Mauritania: Dozens killed as migrant boat capsizes",
      "u": "https://www.dw.com/en/dozens-dead-after-migrant-boat-bound-for-spain-capsizes-off-mauritania/a-80108922",
@@ -25721,26 +25739,10 @@
      "c": "de",
      "l": "en",
      "p": "2026-12-01T15:52:40Z"
-    },
-    {
-     "t": "Boot mit Migranten vor Mauretanien gekentert - Mehr als 100 Tote",
-     "u": "https://www.diepresse.com/41513591/boot-mit-migranten-vor-mauretanien-gekentert-mehr-als-100-tote",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-01T15:51:07Z"
-    },
-    {
-     "t": "Över 200 migranter döda i båtolycka utanför Afrika",
-     "u": "https://www.dn.se/varlden/over-2-000-migranter-doda-i-batolycka-utanfor-afrika/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-12-01T19:22:20Z"
     }
    ],
    "abroad_first": "2026-12-01T13:42:33Z",
-   "markets_abroad": 4,
+   "markets_abroad": 5,
    "subjects": [],
    "relevant": false
   },
@@ -25751,14 +25753,14 @@
    "headline_en": "What's behind Netanyahu's call for protests against Eisenkot's coalition?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:35Z",
+   "last_seen": "2026-12-05T11:24:18Z",
    "weekly": [
-    109,
-    13,
-    33,
-    119
+    85,
+    9,
+    52,
+    109
    ],
-   "this_week": 119,
+   "this_week": 109,
    "velocity": 3.5454545454545454,
    "markets": {
     "intl": 5,
@@ -25817,60 +25819,69 @@
    "id": "4944",
    "first_seen": "2026-12-02T09:04:07Z",
    "headline": "Deutsche Botschaft beschädigt: Außenminister Wadephul lässt...",
-   "headline_en": "Russian attack damages UK ambassador's residence in Kyiv, no injuries",
-   "headline_fi": null,
+   "headline_en": "Ukraine: Pistorius warns Putin over 'provocative' strike near embassy",
+   "headline_fi": "Venäjä iski kansallisoopperaan Kiovassa",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:29Z",
+   "last_seen": "2026-12-05T11:24:10Z",
    "weekly": [
     0,
     0,
     0,
-    76
+    77
    ],
-   "this_week": 76,
-   "velocity": 1.4,
+   "this_week": 77,
+   "velocity": 15.4,
    "markets": {
-    "intl": 3,
-    "uk": 2,
-    "se": 1,
-    "de": 1
+    "de": 7,
+    "uk": 1,
+    "fi": 1,
+    "intl": 1
    },
-   "outlets": 6,
+   "outlets": 9,
    "samples": [
     {
-     "t": "Russian attack damages UK ambassador's residence in Kyiv, no injuries",
-     "u": "https://www.reuters.com/world/russian-attack-damages-uk-ambassadors-residence-kyiv-no-injuries-2026-12-01/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-01T07:40:00Z"
+     "t": "Deutsche Botschaft beschädigt: Außenminister Wadephul lässt...",
+     "u": "https://www.diepresse.com/41518381/deutsche-botschaft-beschaedigt-aussenminister-wadephul-laesst-vertreter",
+     "d": "diepresse.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-03T10:42:10Z"
     },
     {
-     "t": "UK ambassador's residence in Kyiv hit by shrapnel in Russian attack",
-     "u": "https://www.bbc.com/news/articles/c9vg28l85ev1o",
-     "d": "bbc.com",
-     "c": "uk",
+     "t": "Ukraine: Pistorius warns Putin over 'provocative' strike near embassy",
+     "u": "https://www.dw.com/en/ukraine-pistorius-warns-putin-over-provocative-strike-near-embassy/live-80126045",
+     "d": "dw.com",
+     "c": "de",
      "l": "en",
-     "p": "2026-12-01T12:56:47Z"
+     "p": "2026-12-03T08:14:54Z"
     },
     {
-     "t": "UK residence in Kyiv struck by shrapnel from Russian attack",
-     "u": "https://www.politico.eu/article/uk-residence-kyiv-struck-by-russian-attack/",
-     "d": "politico.eu",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-01T13:33:32Z"
+     "t": "Ukraine-Krieg: Deutsche Botschaft in Kiew beschädigt - Bundesregierung bestellt russischen Botschafter ein",
+     "u": "https://www.welt.de/politik/ausland/article6b112072353db69bd541f2bd/ukraine-krieg-deutsche-botschaft-in-kiew-beschaedigt-bundesregierung-bestellt-russischen-botschafter-ein.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-03T07:57:24Z"
     }
    ],
    "abroad_first": "2026-12-01T07:40:00Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-05T08:15:38Z",
+   "checked": "2026-12-05T14:30:49Z",
    "check_how": "url",
-   "check_error": null
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-02T19:16:00Z",
+    "d": "hs.fi",
+    "u": "https://www.hs.fi/maailma/art-2000012453486.html",
+    "t": "Venäjä iski kansallisoopperaan Kiovassa",
+    "s": null
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-05T14:30:49Z"
   },
   "5078": {
    "id": "5078",
@@ -25879,14 +25890,14 @@
    "headline_en": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
    "headline_fi": "Norja vaihtaa yllättäen Nobelin rauhanpalkintokomitean puheenjohtajan",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:24Z",
+   "last_seen": "2026-12-05T11:23:59Z",
    "weekly": [
     0,
     0,
     0,
-    26
+    28
    ],
-   "this_week": 26,
+   "this_week": 28,
    "velocity": 4.2,
    "markets": {
     "us": 1,
@@ -25945,10 +25956,10 @@
    "id": "4924",
    "first_seen": "2026-12-02T09:03:54Z",
    "headline": "Delimitation bill: Narendra Modi government's bills to expand parliament passed by Lok Sabha",
-   "headline_en": "India parliament expansion legislation raises power fears",
+   "headline_en": "Delimitation bill: Narendra Modi government's bills to expand parliament passed by Lok Sabha",
    "headline_fi": "Intiassa äänestettiin parlamentin laajentamisesta ja naiskiintiöstä",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:05:14Z",
+   "last_seen": "2026-12-05T11:25:19Z",
    "weekly": [
     0,
     0,
@@ -25956,31 +25967,17 @@
     19
    ],
    "this_week": 19,
-   "velocity": 1.6,
+   "velocity": 3.8,
    "markets": {
+    "uk": 2,
+    "us": 2,
     "intl": 3,
-    "fi": 1,
-    "us": 1,
-    "uk": 3
+    "de": 1,
+    "se": 1,
+    "fi": 1
    },
    "outlets": 7,
    "samples": [
-    {
-     "t": "India parliament expansion legislation raises power fears",
-     "u": "https://www.channelnewsasia.com/asia/india-parliament-expansion-legislation-raises-power-fears-6595506",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-01T08:25:24Z"
-    },
-    {
-     "t": "India's lower house passes landmark legislation to expand Parliament",
-     "u": "https://apnews.com/article/india-parliament-reform-modi-expand-lok-sabha-053a707b12e36b66d565e14feedeecd4",
-     "d": "apnews.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-01T13:43:13Z"
-    },
     {
      "t": "Delimitation bill: Narendra Modi government's bills to expand parliament passed by Lok Sabha",
      "u": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o",
@@ -25988,10 +25985,26 @@
      "c": "uk",
      "l": "en",
      "p": "2026-12-01T13:35:54Z"
+    },
+    {
+     "t": "Modi's push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
+     "u": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-03T10:46:10Z"
+    },
+    {
+     "t": "India's electoral reforms promise bigger parliament, but implementation hurdles remain, say analysts",
+     "u": "https://www.channelnewsasia.com/asia/india-delimitation-bill-lok-sabha-expanded-parliament-analysts-6599116",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-02T11:26:59Z"
     }
    ],
    "abroad_first": "2026-11-30T16:11:39Z",
-   "markets_abroad": 3,
+   "markets_abroad": 5,
    "subjects": [
     "policy"
    ],
@@ -26016,14 +26029,14 @@
    "headline_en": "Weakened BBC would play into Putin’s hands, Burnham warns",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:25Z",
+   "last_seen": "2026-12-05T11:24:06Z",
    "weekly": [
     0,
     0,
     3,
-    20
+    24
    ],
-   "this_week": 20,
+   "this_week": 24,
    "velocity": 6.333333333333333,
    "markets": {
     "uk": 8,
@@ -26063,7 +26076,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-05T08:15:38Z",
+   "checked": "2026-12-05T14:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26074,7 +26087,7 @@
    "headline_en": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:57Z",
+   "last_seen": "2026-12-05T11:25:07Z",
    "weekly": [
     0,
     0,
@@ -26121,7 +26134,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-05T08:15:38Z",
+   "checked": "2026-12-05T14:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26132,14 +26145,14 @@
    "headline_en": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T23:04:33Z",
+   "last_seen": "2026-12-05T11:24:16Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    19
    ],
-   "this_week": 18,
+   "this_week": 19,
    "velocity": 3.6,
    "markets": {
     "intl": 6,
@@ -26199,14 +26212,14 @@
    "headline_en": "IMO will not hold session to adopt net-zero climate framework this week, negotiations continue",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-04T23:04:21Z",
+   "last_seen": "2026-12-05T11:24:00Z",
    "weekly": [
     1,
     4,
     7,
-    25
+    32
    ],
-   "this_week": 25,
+   "this_week": 32,
    "velocity": 1.8,
    "markets": {
     "intl": 6,
@@ -26246,9 +26259,460 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-05T08:15:38Z",
+   "checked": "2026-12-05T14:30:49Z",
    "check_how": "url",
    "check_error": null
+  },
+  "5165": {
+   "id": "5165",
+   "first_seen": "2026-12-05T11:23:59Z",
+   "headline": "Nuklearforschung: Fünf Tote bei Unfall in russischem Atom-Zentrum",
+   "headline_en": "Five dead at Russian nuclear arms research facility after ammunition explosion",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-05T11:23:59Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    66
+   ],
+   "this_week": 66,
+   "velocity": 13.2,
+   "markets": {
+    "de": 6,
+    "se": 1,
+    "intl": 2,
+    "uk": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Nuklearforschung: Fünf Tote bei Unfall in russischem Atom-Zentrum",
+     "u": "https://www.wiwo.de/politik/ausland/nuklearforschung-fuenf-tote-bei-unfall-in-russischem-atom-zentrum/100275040.html",
+     "d": "wiwo.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-04T10:34:35Z"
+    },
+    {
+     "t": "Fem döda efter explosion med \"allvarliga konsekvenser\" på rysk kärnanläggning",
+     "u": "https://www.dn.se/varlden/fem-doda-efter-explosion-med-allvarliga-konsekvenser-pa-rysk-karnanlaggning/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-04T15:36:55Z"
+    },
+    {
+     "t": "Fünf Tote nach \"schwerem Zwischenfall\" in russischer Atomanlage",
+     "u": "https://www.derstandard.at/jetzt/livebericht/3000000352625/fuenf-tote-nach-schwerem-zwischenfall-in-russischer-atomanlage",
+     "d": "derstandard.at",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-04T10:06:29Z"
+    }
+   ],
+   "abroad_first": "2026-12-04T08:55:19Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "sustainability",
+    "geopolitics",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-05T14:30:49Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-04T08:37:22Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/7-10109878",
+    "t": "Nödsituation på kärnanläggning i Ryssland",
+    "s": 0.863
+   },
+   "fi_count": 8,
+   "arrived_at": "2026-12-05T14:30:49Z"
+  },
+  "5082": {
+   "id": "5082",
+   "first_seen": "2026-12-04T10:34:15Z",
+   "headline": "Poliisi kertoo, miten Karfin perhe otettiin kiinni Norjassa - yleisövihje johti jäljille",
+   "headline_en": null,
+   "headline_fi": "Karfin perhe löytynyt",
+   "state": "acceleration",
+   "last_seen": "2026-12-05T11:23:54Z",
+   "weekly": [
+    0,
+    2,
+    3,
+    38
+   ],
+   "this_week": 38,
+   "velocity": 4.5,
+   "markets": {
+    "fi": 8,
+    "se": 1
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "Finländsk storfamilj borta i två år - hittad i Norge",
+     "u": "https://www.dn.se/direkt/2026-12-03/finlandsk-storfamilj-borta-i-tva-ar-hittad-i-norge/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-03T17:38:27Z"
+    }
+   ],
+   "abroad_first": "2026-12-03T17:38:27Z",
+   "markets_abroad": 1,
+   "subjects": [
+    "sustainability"
+   ],
+   "relevant": true
+  },
+  "5154": {
+   "id": "5154",
+   "first_seen": "2026-12-05T11:23:54Z",
+   "headline": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
+   "headline_en": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
+   "headline_fi": "Trumpin entinen neuvonantaja John Bolton tuomittiin kuudeksi kuukaudeksi vankeuteen",
+   "state": "emergence",
+   "last_seen": "2026-12-05T11:23:54Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    35
+   ],
+   "this_week": 35,
+   "velocity": 7,
+   "markets": {
+    "de": 2,
+    "uk": 3,
+    "fi": 1,
+    "se": 1,
+    "us": 1,
+    "intl": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
+     "u": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-04T18:41:10Z"
+    },
+    {
+     "t": "World in Brief: Markets drop on AI fears; American jobs fall, too",
+     "u": "https://www.economist.com/the-world-in-brief/2026/12/04/11f2d7ec-8e0a-4821-a85a-99574af776d7",
+     "d": "economist.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-05T02:51:20Z"
+    },
+    {
+     "t": "Trump enemy John Bolton heads to prison for mishandling classified documents",
+     "u": "https://www.independent.co.uk/news/world/americas/us-politics/john-bolton-prison-trump-classified-documents-b3097088.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-04T18:37:44Z"
+    }
+   ],
+   "abroad_first": "2026-12-04T00:00:00Z",
+   "markets_abroad": 5,
+   "subjects": [
+    "business",
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-12-05T14:30:49Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-04T19:25:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/ulkomaat/art-2000012458844.html",
+    "t": "Trumpin ex-luottomies tuomittiin vankeuteen",
+    "s": 0.879
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-05T14:30:49Z"
+  },
+  "5072": {
+   "id": "5072",
+   "first_seen": "2026-12-04T10:34:08Z",
+   "headline": "Macron, Burnham and the unlikely phone call",
+   "headline_en": "Fake call between Macron and Burnham feeds Putin's propaganda pantomime",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-05T11:23:50Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    34
+   ],
+   "this_week": 34,
+   "velocity": 1.8,
+   "markets": {
+    "se": 1,
+    "intl": 4,
+    "uk": 2,
+    "de": 2
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Ryssland kallar upp sändebud efter påstått samtal",
+     "u": "https://www.dn.se/direkt/ukraina/2026-12-03/ryssland-kallar-upp-sandebud-efter-pastatt-samtal/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-03T16:59:51Z"
+    },
+    {
+     "t": "Fake call between Macron and Burnham feeds Putin's propaganda pantomime",
+     "u": "https://www.politico.eu/article/fake-call-between-emmanuel-macron-andy-burnham-feeds-putin-propaganda-machine/",
+     "d": "politico.eu",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-03T21:07:23Z"
+    },
+    {
+     "t": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+     "u": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-03T18:48:17Z"
+    }
+   ],
+   "abroad_first": "2026-12-03T15:42:15Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-05T14:30:49Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-04T11:47:54Z",
+    "d": "mtvuutiset.fi",
+    "u": "https://www.mtvuutiset.fi/artikkeli/nain-kreml-nosti-tokeron-huijausviestin-venajan-viralliseksi-totuudeksi-kahdessa-paivassa/9430094",
+    "t": "Näin Kreml nosti tökerön huijausviestin Venäjän viralliseksi totuudeksi kahdessa päivässä",
+    "s": 0.857
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-05T14:30:49Z"
+  },
+  "5162": {
+   "id": "5162",
+   "first_seen": "2026-12-05T11:23:57Z",
+   "headline": "USA: Schwache US-Arbeitsmarktdaten dämpfen Zinserwartungen",
+   "headline_en": "World in Brief: American jobs fall unexpectedly; markets drop too",
+   "headline_fi": "Yhdysvaltojen työmarkkinoilla menossa suuri mullistus",
+   "state": "emergence",
+   "last_seen": "2026-12-05T11:23:57Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    33
+   ],
+   "this_week": 33,
+   "velocity": 6.6,
+   "markets": {
+    "de": 2,
+    "uk": 4,
+    "intl": 3,
+    "fi": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "USA: Schwache US-Arbeitsmarktdaten dämpfen Zinserwartungen",
+     "u": "https://www.handelsblatt.com/politik/international/usa-schwache-us-arbeitsmarktdaten-daempfen-zinserwartungen/100275150.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-04T13:56:33Z"
+    },
+    {
+     "t": "World in Brief: American jobs fall unexpectedly; markets drop too",
+     "u": "https://www.economist.com/the-world-in-brief/2026/12/04/0f9b9a10-6e63-4a00-a28d-4a540309351f",
+     "d": "economist.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-04T00:00:00Z"
+    },
+    {
+     "t": "US job market shrinks as economy loses 6,000 jobs",
+     "u": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T15:30:01Z"
+    }
+   ],
+   "abroad_first": "2026-12-04T00:00:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "business",
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-12-05T14:30:49Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-04T13:33:57Z",
+    "d": "kauppalehti.fi",
+    "u": "https://www.kauppalehti.fi/uutiset/a/1a10d9d8-7d0b-4e89-97c4-4609e2e084af",
+    "t": "Ruma luku USA:n työllisyysraportista",
+    "s": 0.847
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-05T14:30:49Z"
+  },
+  "4830": {
+   "id": "4830",
+   "first_seen": "2026-12-01T08:19:14Z",
+   "headline": "Suomalainen Sanna edelleen ICE:n pidättämänä - häiden vuosipäivä lähestyy, aviomies suree",
+   "headline_en": null,
+   "headline_fi": "Sanna viikkotolkulla ICE:n säilössä, sisko MTV:lle - \"Kohdellaan kuin pahinta rikollista\"",
+   "state": "acceleration",
+   "last_seen": "2026-12-05T11:24:30Z",
+   "weekly": [
+    0,
+    0,
+    1,
+    20
+   ],
+   "this_week": 20,
+   "velocity": 17,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-01T08:19:14Z",
+   "markets_abroad": 0,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true
+  },
+  "4940": {
+   "id": "4940",
+   "first_seen": "2026-12-02T09:04:02Z",
+   "headline": "Rydman linjaa leikkausten perusteita: Homous ei ole sairaus",
+   "headline_en": null,
+   "headline_fi": "Rydman linjaa leikkausten perusteita: Homous ei ole sairaus",
+   "state": "emergence",
+   "last_seen": "2026-12-05T11:24:34Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    19
+   ],
+   "this_week": 19,
+   "velocity": 3.8,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 5,
+   "samples": [],
+   "abroad_first": "2026-12-02T09:04:02Z",
+   "markets_abroad": 0,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true
+  },
+  "5014": {
+   "id": "5014",
+   "first_seen": "2026-12-03T09:51:45Z",
+   "headline": "Padelhallista päiväkotiin - S-ryhmä on kohujohtaja Kivelän aikana laajentunut Pohjois-Karjalassa valtavasti",
+   "headline_en": null,
+   "headline_fi": "Padelhallista päiväkotiin - S-ryhmä on kohujohtaja Kivelän aikana laajentunut Pohjois-Karjalassa valtavasti",
+   "state": "emergence",
+   "last_seen": "2026-12-05T11:24:23Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    22
+   ],
+   "this_week": 22,
+   "velocity": 2,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 6,
+   "samples": [],
+   "abroad_first": "2026-12-03T09:51:45Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "5080": {
+   "id": "5080",
+   "first_seen": "2026-12-04T10:34:13Z",
+   "headline": "Kim Jong-Un hyllar landets relation med Kina",
+   "headline_en": "Edmundo González: exiled opposition leader returns to Venezuela",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-05T11:24:15Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    19
+   ],
+   "this_week": 19,
+   "velocity": 2,
+   "markets": {
+    "uk": 2,
+    "intl": 3,
+    "us": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Edmundo González: exiled opposition leader returns to Venezuela",
+     "u": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-04T04:22:31Z"
+    },
+    {
+     "t": "Venezuela opposition's Edmundo Gonzalez to return from exile after 2 years",
+     "u": "https://www.scmp.com/news/world/americas/article/3376783/venezuela-oppositions-edmundo-gonzalez-return-exile-after-2-years",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-03T18:53:03Z"
+    },
+    {
+     "t": "Venezuelan opposition leader Gonzalez returning home from Spain",
+     "u": "https://www.reuters.com/world/americas/venezuelan-opposition-leader-gonzalez-returning-home-spain-2026-12-03/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-03T15:58:36Z"
+    }
+   ],
+   "abroad_first": "2026-12-03T15:58:36Z",
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
   }
  }
 }
