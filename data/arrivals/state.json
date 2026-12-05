@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-05T17:30:52Z",
+  "last_run": "2026-12-05T20:45:37Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 42,
+  "similar_left": 34,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -19949,7 +19949,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-05T11:15:41Z",
+   "checked": "2026-12-05T20:45:37Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21622,7 +21622,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-05T14:30:49Z",
+   "checked": "2026-12-05T20:45:37Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21679,7 +21679,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-05T14:30:49Z",
+   "checked": "2026-12-05T20:45:37Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22412,7 +22412,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-05T14:30:49Z",
+   "checked": "2026-12-05T20:45:37Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23076,7 +23076,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-05T14:30:49Z",
+   "checked": "2026-12-05T20:45:37Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23323,7 +23323,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-05T14:30:49Z",
+   "checked": "2026-12-05T20:45:37Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25070,7 +25070,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-05T14:30:49Z",
+   "checked": "2026-12-05T20:45:37Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25240,7 +25240,7 @@
    "headline_en": "Students raised alarm over Jordanian who 'posted German Christmas market suicide attack video' | The National",
    "headline_fi": "Uhkatilanne sulki joulutorin Saksassa - poliisi otti epäillyn kiinni",
    "state": "emergence",
-   "last_seen": "2026-12-04T23:05:43Z",
+   "last_seen": "2026-12-05T11:25:39Z",
    "weekly": [
     0,
     0,
@@ -25293,7 +25293,7 @@
    "headline_en": "Chile arrests French runners for allegedly trespassing on 600-year-old 'Giant of Tarapaca' artwork",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-04T23:05:35Z",
+   "last_seen": "2026-12-05T11:25:33Z",
    "weekly": [
     0,
     0,
@@ -25916,7 +25916,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-05T14:30:49Z",
+   "checked": "2026-12-05T20:45:37Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25974,7 +25974,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-05T14:30:49Z",
+   "checked": "2026-12-05T20:45:37Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26099,7 +26099,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-05T14:30:49Z",
+   "checked": "2026-12-05T20:45:37Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26553,6 +26553,64 @@
    "markets_abroad": 3,
    "subjects": [],
    "relevant": false
+  },
+  "4992": {
+   "id": "4992",
+   "first_seen": "2026-12-03T09:51:26Z",
+   "headline": "Över 5 000 dödförklaras i Nepal",
+   "headline_en": "Trump administration follows Michelle Obama’s efforts to make school lunches healthier",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-05T11:24:28Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 1.4,
+   "markets": {
+    "uk": 2,
+    "us": 4,
+    "de": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Trump administration follows Michelle Obama’s efforts to make school lunches healthier",
+     "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-rfk-jr-maha-ultra-processed-foods-school-lunch-b3095789.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-02T22:48:04Z"
+    },
+    {
+     "t": "Supreme Court Seems Skeptical of Bans on AR-15-Style Guns",
+     "u": "https://www.nytimes.com/2026/12/02/briefing/supreme-court-seems-skeptical-of-bans-on-ar-15-style-guns.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-02T22:55:10Z"
+    },
+    {
+     "t": "'Real food on children's plates': RFK Jr proposes new standards for US school lunches",
+     "u": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-02T23:31:34Z"
+    }
+   ],
+   "abroad_first": "2026-12-02T21:28:02Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-05T20:45:37Z",
+   "check_how": "url",
+   "check_error": null
   }
  }
 }
