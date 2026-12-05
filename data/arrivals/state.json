@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-05T14:30:49Z",
+  "last_run": "2026-12-05T17:30:52Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 31,
+  "similar_left": 42,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -1024,7 +1024,6 @@
   "3243": {
    "id": "3243",
    "first_seen": "2026-10-31T14:15:50Z",
-   "headline": "Lavrov: Venäjän kanta ei ole muuttunut",
    "state": "emergence",
    "last_seen": "2026-11-05T16:47:02Z",
    "weekly": [
@@ -1043,45 +1042,14 @@
     "de": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "US cancels G20 photo after EU diplomats object to Russia's Lavrov",
-     "u": "https://www.euronews.com/2026/10/30/eu-diplomats-object-to-g20-photo-with-lavrov-prompting-us-cancellation",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-30T17:03:13Z"
-    },
-    {
-     "t": "रूसी विदेश मंत्री की मौजूदगी को लेकर जी-20 की बैठक में हुआ ये विवाद",
-     "u": "https://www.bbc.com/hindi/articles/cj5ynrrn4vw2o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "hi",
-     "p": "2026-10-31T03:09:21Z"
-    },
-    {
-     "t": "Скандал на G20: з Лавровим не захотіли фотографуватися",
-     "u": "https://www.bbc.com/ukrainian/articles/cm1dwy70n6pyo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "uk",
-     "p": "2026-10-31T14:50:43Z"
-    }
-   ],
    "abroad_first": "2026-10-30T11:44:00Z",
-   "headline_en": "US cancels G20 photo after EU diplomats object to Russia's Lavrov",
-   "headline_fi": "Lavrov: Venäjän kanta ei ole muuttunut",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-30T16:00:07Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20254335",
-    "t": "USA:n isännöimän G20-kokouksen yhteiskuva peruttiin Venäjän vuoksi",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 6,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -2378,7 +2346,6 @@
   "3244": {
    "id": "3244",
    "first_seen": "2026-10-31T14:15:51Z",
-   "headline": "Pope Leo XIV has voted in US midterm elections, Vatican says",
    "state": "emergence",
    "last_seen": "2026-11-05T16:46:36Z",
    "weekly": [
@@ -2396,45 +2363,14 @@
     "us": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Pope Leo XIV has voted in US midterm elections, Vatican says",
-     "u": "https://www.euronews.com/2026/10/30/pope-leo-xiv-has-voted-in-us-midterm-elections-vatican-says",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-30T13:59:38Z"
-    },
-    {
-     "t": "ローマ教皇、米中間選挙で初の郵便投票　出身地シカゴに提出",
-     "u": "https://www.reuters.com/jp/world/us/4K2VLE7FXVJVHBVXNW3E72A4GU-2026-11-02/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-02T03:04:38Z"
-    },
-    {
-     "t": "Vatikan bestätigt: Papst hat seine Stimme für die Midterms abgegeben",
-     "u": "https://www.spiegel.de/ausland/midterms-papst-leo-xiv-hat-seine-stimme-abgegeben-a-1697d962-e6ce-4ca2-849a-4b15c23a3e6f",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-30T17:55:00Z"
-    }
-   ],
    "abroad_first": "2026-10-30T10:55:00Z",
-   "headline_en": "Pope Leo XIV has voted in US midterm elections, Vatican says",
-   "headline_fi": "Ensimmäistä kertaa historiassa: Paavi äänesti Yhdysvaltain vaaleissa",
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-31T15:36:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012380012.html",
-    "t": "Paavi Leo teki historiaa ja äänesti",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -2942,7 +2878,6 @@
   "3191": {
    "id": "3191",
    "first_seen": "2026-10-30T13:39:19Z",
-   "headline": "Trump på fråga om inställda resor: \"Du är äcklig",
    "state": "acceleration",
    "last_seen": "2026-11-05T16:47:07Z",
    "weekly": [
@@ -2962,45 +2897,14 @@
     "de": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Trump på fråga om inställda resor: \"Du är äcklig",
-     "u": "https://www.dn.se/direkt/2026-10-30/trump-pa-fraga-om-installda-resor-du-ar-acklig/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-10-30T15:45:38Z"
-    },
-    {
-     "t": "Trump retoma sus mítines en Iowa y Kansas, tras una abrupta cancelación casi a las puertas de las 'midterms'",
-     "u": "https://elpais.com/us/2026-10-30/trump-retoma-sus-mitines-en-iowa-y-kansas-tras-una-abrupta-cancelacion-casi-a-las-puertas-de-las-midterms.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-10-30T17:36:26Z"
-    },
-    {
-     "t": "Trump reverses decision to cancel Kansas and Iowa rallies ahead of midterms",
-     "u": "https://www.theguardian.com/us-news/2026/oct/30/trump-midterm-rallies-kansas-iowa",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-30T15:28:49Z"
-    }
-   ],
    "abroad_first": "2026-10-30T04:14:00Z",
-   "headline_en": "Trump reverses decision to cancel Kansas and Iowa rallies ahead of midterms",
-   "headline_fi": null,
    "markets_abroad": 6,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-30T17:18:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012379145.html",
-    "t": "Trump haukkui rajusti toimittajan ulkonäköä: \"Laita itsesi kuntoon",
-    "s": 0.875
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -3887,7 +3791,6 @@
   "3189": {
    "id": "3189",
    "first_seen": "2026-10-30T13:39:19Z",
-   "headline": "Chiphersteller: Intel-Prognose enttäuscht - Aktie bricht um ein Fünftel ein",
    "state": "acceleration",
    "last_seen": "2026-11-05T16:46:55Z",
    "weekly": [
@@ -3904,35 +3807,7 @@
     "us": 2
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Chiphersteller: Intel-Prognose enttäuscht - Aktie bricht um ein Fünftel ein",
-     "u": "https://www.handelsblatt.com/technik/it-internet/chiphersteller-intel-prognose-enttaeuscht-aktie-bricht-um-ein-fuenftel-ein/100266014.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-29T20:41:17Z"
-    },
-    {
-     "t": "Dow Jones, S&P 500, Nasdaq: Nasdaq 100 auf Talfahrt - Intel-Aktie verliert 29 Prozent",
-     "u": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-jones-sp-500-nasdaq-nasdaq-100-auf-talfahrt-intel-aktie-verliert-29-prozent/100266181.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-30T19:30:00Z"
-    },
-    {
-     "t": "Dow Jones, S&P 500, Nasdaq: \"Absolut brutale Woche\" für Tech-Investoren - Nasdaq rutscht ab",
-     "u": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-jones-sp-500-nasdaq-absolut-brutale-woche-fuer-tech-investoren-nasdaq-rutscht-ab/100266181.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-30T13:52:06Z"
-    }
-   ],
    "abroad_first": "2026-10-29T20:41:17Z",
-   "headline_en": "Forbes Daily: Google Parent Alphabet Shares Tank After Earnings Miss",
-   "headline_fi": "Tekno-osakkeet rytisivät Yhdysvalloissa - Päästrategi näkee laskussa ostopaikan",
    "markets_abroad": 2,
    "subjects": [
     "tech",
@@ -3945,10 +3820,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-30T17:12:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/visio/art-2000012379101.html",
-    "t": "Intelin osake syöksyi yli 28 prosenttia",
-    "s": 0.852
+    "d": "hs.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -4253,7 +4125,6 @@
   "3260": {
    "id": "3260",
    "first_seen": "2026-10-31T14:16:03Z",
-   "headline": "Russian independent newspaper Novaya Gazeta to shut down",
    "state": "emergence",
    "last_seen": "2026-11-05T16:46:37Z",
    "weekly": [
@@ -4271,35 +4142,7 @@
     "fi": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Russia's top independent newspaper shuts down, blaming pressure from authorities",
-     "u": "https://www.independent.co.uk/news/novaya-gazeta-russia-kremlin-mikhail-gorbachev-moscow-b3076418.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-30T14:00:04Z"
-    },
-    {
-     "t": "Russian independent newspaper Novaya Gazeta to shut down",
-     "u": "https://www.euronews.com/2026/10/30/russian-independent-newspaper-novaya-gazeta-says-it-will-shut-down-following-pressure-from",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-30T15:08:00Z"
-    },
-    {
-     "t": "\"ما را کشتند\"؛ تعطیلی روزنامه مستقل \"نوایا گازتا\" زیر فشار دولت روسیه",
-     "u": "https://www.bbc.com/persian/articles/c6d93p7vjp95o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "fa",
-     "p": "2026-10-30T14:42:39Z"
-    }
-   ],
    "abroad_first": "2026-10-30T13:43:29Z",
-   "headline_en": "Russia's top independent newspaper shuts down, blaming pressure from authorities",
-   "headline_fi": "Analyysi: Entistä sakeammaksi menee - Venäjän viimeinen riippumaton lehti suljetaan",
    "markets_abroad": 3,
    "subjects": [
     "geopolitics",
@@ -4311,10 +4154,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-30T17:49:57Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20254313",
-    "t": "Analyysi: Entistä sakeammaksi menee - Venäjän viimeinen riippumaton lehti suljetaan",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -14622,7 +14462,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-05T11:15:41Z",
+   "checked": "2026-12-05T17:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -19816,7 +19656,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-05T11:15:41Z",
+   "checked": "2026-12-05T17:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -20051,7 +19891,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-05T11:15:41Z",
+   "checked": "2026-12-05T17:30:52Z",
    "check_how": "url",
    "check_error": null
   },
