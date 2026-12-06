@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-06T03:15:44Z",
+  "last_run": "2026-12-06T06:30:49Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 34,
+  "similar_left": 43,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -513,7 +513,6 @@
   "3404": {
    "id": "3404",
    "first_seen": "2026-11-04T16:18:50Z",
-   "headline": "US-Senat: Talarico mit historischem Erfolg in Texas, Demokraten holen Senat",
    "state": "acceleration",
    "last_seen": "2026-11-06T05:08:26Z",
    "weekly": [
@@ -532,45 +531,14 @@
     "de": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "We're watching several areas in Texas as polls close there.",
-     "u": "https://www.nytimes.com/live/2026/11/03/us/midterms-2026-election-day-trump/were-watching-several-areas-in-texas-as-polls-close-there",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-04T00:55:02Z"
-    },
-    {
-     "t": "Massachusetts U.S. Senate 2026: Live Midterm Election Results, Markey vs. Deaton",
-     "u": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-massachusetts-us-senate.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-03T14:35:54Z"
-    },
-    {
-     "t": "\"Terremoto electoral\" en Texas: quién es James Talarico, el primer demócrata que gana un lugar en el Senado desde 1988",
-     "u": "https://www.bbc.com/mundo/articles/cwg7xk8ljmdyo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "es",
-     "p": "2026-11-04T04:19:23Z"
-    }
-   ],
    "abroad_first": "2026-10-31T12:51:04Z",
-   "headline_en": "We're watching several areas in Texas as polls close there.",
-   "headline_fi": "Trumpin kohtalonhetket? IS raportoi välivaaleista läpi yön - studio perkaa tuloksia kello 7 alkaen",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-11-03T18:46:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012386565.html",
-    "t": "Trumpin kohtalonhetket? IS raportoi välivaaleista läpi yön - studio perkaa tuloksia kello 7 alkaen",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -7653,9 +7621,6 @@
   "3407": {
    "id": "3407",
    "first_seen": "2026-11-04T16:18:52Z",
-   "headline": "Intel's Website Gets An AI-Era Makeover",
-   "headline_en": "Democrat Amy Acton beats Republican Vivek Ramaswamy in Ohio governor's race",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-06T05:08:37Z",
    "weekly": [
@@ -7673,32 +7638,6 @@
     "us": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Democrat Amy Acton beats Republican Vivek Ramaswamy in Ohio governor's race",
-     "u": "https://www.aljazeera.com/news/2026/11/4/democrat-amy-acton-beats-republican-vivek-ramaswamy-in-ohio-governors-race",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-04T04:25:54Z"
-    },
-    {
-     "t": "Amy Acton rides reviled Vivek Ramaswamy attack ad to stunning Ohio gov victory",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/amy-acton-ohio-governor-vivek-ramaswamy-ad-b3078743.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T04:06:43Z"
-    },
-    {
-     "t": "US midterms: Democrats gain control of Senate",
-     "u": "https://www.dw.com/en/us-midterms-democrats-gain-control-of-senate/live-79829440",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-03T10:16:26Z"
-    }
-   ],
    "abroad_first": "2026-11-03T10:16:26Z",
    "markets_abroad": 4,
    "subjects": [
@@ -19656,7 +19595,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-06T00:01:02Z",
+   "checked": "2026-12-06T06:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -19891,7 +19830,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-06T00:01:02Z",
+   "checked": "2026-12-06T06:30:49Z",
    "check_how": "url",
    "check_error": null
   },
