@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-06T15:45:41Z",
+  "last_run": "2026-12-06T18:45:41Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 35,
+  "similar_left": 43,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -98,7 +98,6 @@
   "3184": {
    "id": "3184",
    "first_seen": "2026-10-30T13:39:15Z",
-   "headline": "FBI macht Nordkorea für Milliardendiebstahl bei Binance verantwortlich",
    "state": "acceleration",
    "last_seen": "2026-11-06T17:16:02Z",
    "weekly": [
@@ -116,45 +115,14 @@
     "us": 3
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "FBI macht Nordkorea für Milliardendiebstahl bei Binance verantwortlich",
-     "u": "https://www.faz.net/aktuell/finanzen/fbi-macht-nordkorea-fuer-milliardendiebstahl-bei-binance-verantwortlich-accg-201640102.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-01T01:11:11Z"
-    },
-    {
-     "t": "FBI confirms North Korea behind biggest crypto heist in history",
-     "u": "https://www.independent.co.uk/tech/fbi-north-korea-binance-crypto-heist-b3076990.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-01T03:05:54Z"
-    },
-    {
-     "t": "Binance: FBI sieht nordkoreanische Hacker hinter Krypto-Diebstahl",
-     "u": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/binance-fbi-sieht-nordkoreanische-hacker-hinter-krypto-diebstahl/100266403.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-01T06:33:08Z"
-    }
-   ],
    "abroad_first": "2026-10-30T13:39:15Z",
-   "headline_en": "FBI confirms North Korea behind biggest crypto heist in history",
-   "headline_fi": "Pohjois-Korea kiistää FBI:n syytökset kryptovaluuttavarkaudesta",
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-30T04:47:33Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/7f692d51-f324-43f3-9385-0f0b9d3f314d",
-    "t": "Valtava kryptomurto - Bitcoineja vaarassa miljardien edestä",
-    "s": 0.901
+    "d": "kauppalehti.fi"
    },
    "fi_count": 4,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -240,7 +208,6 @@
   "2688": {
    "id": "2688",
    "first_seen": "2026-10-22T20:37:37Z",
-   "headline": "Demonstrationen: Gen-Z-Demos: Erst friedlicher Protest, dann Zwischenfälle",
    "state": "acceleration",
    "last_seen": "2026-11-06T17:16:12Z",
    "weekly": [
@@ -257,45 +224,14 @@
     "uk": 1
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Demonstrationen: Gen-Z-Demos: Erst friedlicher Protest, dann Zwischenfälle",
-     "u": "https://www.handelsblatt.com/politik/deutschland/demonstrationen-gen-z-demos-erst-friedlicher-protest-dann-zwischenfaelle/100266315.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-31T20:35:04Z"
-    },
-    {
-     "t": "Massive Gen Z protests sweep cities across Germany",
-     "u": "https://www.dw.com/en/massive-gen-z-protests-sweep-cities-across-germany/live-79814694",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-10-31T09:47:23Z"
-    },
-    {
-     "t": "A third weekend of protests in France as youth-led rallies sweep Europe",
-     "u": "https://www.cnbc.com/2026/10/31/a-third-weekend-of-protests-as-youth-led-rallies-sweep-europe.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-31T22:57:22Z"
-    }
-   ],
    "abroad_first": "2026-10-22T20:37:37Z",
-   "headline_en": "Massive Gen Z protests sweep cities across Germany",
-   "headline_fi": null,
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-11-01T04:19:22Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/7-10107927",
-    "t": "Gen Z-protesterna spårade ur i Tyskland",
-    "s": 0.843
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -800,7 +736,6 @@
   "3245": {
    "id": "3245",
    "first_seen": "2026-10-31T14:15:52Z",
-   "headline": "La crisis del Constitucional refleja la polarización extrema en Polonia a un año de las legislativas",
    "state": "acceleration",
    "last_seen": "2026-11-06T17:15:49Z",
    "weekly": [
@@ -819,45 +754,14 @@
     "fi": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "La crisis del Constitucional refleja la polarización extrema en Polonia a un año de las legislativas",
-     "u": "https://elpais.com/internacional/2026-11-02/la-crisis-del-constitucional-refleja-la-polarizacion-extrema-en-polonia-a-un-ano-de-las-legislativas.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-11-02T04:30:01Z"
-    },
-    {
-     "t": "Polen: Der Streit um Polens Verfassungsgericht eskaliert gefährlich",
-     "u": "https://www.handelsblatt.com/politik/international/polen-der-streit-um-polens-verfassungsgericht-eskaliert-gefaehrlich/100266434.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-01T13:07:02Z"
-    },
-    {
-     "t": "Umstrittener Justizumbau: Heftiger Machtkampf um Polens Verfassungsgericht entbrannt",
-     "u": "https://www.wiwo.de/politik/ausland/umstrittener-justizumbau-heftiger-machtkampf-um-polens-verfassungsgericht-entbrannt/100266277.html",
-     "d": "wiwo.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-31T03:46:15Z"
-    }
-   ],
    "abroad_first": "2026-10-30T14:18:00Z",
-   "headline_en": "Crisis over top court shapes Poland's battle lines before 2027 election",
-   "headline_fi": "Kommentti: Euroopan peruskivi murenee - raivo kasvaa Puolassa",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-31T02:05:14Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20254353",
-    "t": "Puolassa poliittinen kamppailu kiristynyt, mellakkapoliisit määrätty Varsovan kaduille",
-    "s": 0.848
+    "d": "yle.fi"
    },
    "fi_count": 6,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1774,7 +1678,6 @@
   "3242": {
    "id": "3242",
    "first_seen": "2026-10-31T14:15:50Z",
-   "headline": "Ukraine's Zelenskyy praises US over $2.1bn Patriot missile deal but warns it could take years",
    "state": "acceleration",
    "last_seen": "2026-11-06T17:16:32Z",
    "weekly": [
@@ -1794,45 +1697,14 @@
     "us": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Ukraine's Zelenskyy praises US over $2.1bn Patriot missile deal but warns it could take years",
-     "u": "https://www.theguardian.com/world/2026/oct/31/ukraines-zelenskyy-praises-us-over-21bn-patriot-missile-deal-but-warns-it-could-take-years",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-31T02:18:17Z"
-    },
-    {
-     "t": "US greenlights $2.1bn Patriot missile sale to Ukraine",
-     "u": "https://www.aljazeera.com/news/2026/10/31/us-greenlights-2-1bn-patriot-missile-sale-to-ukraine",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-10-31T04:51:25Z"
-    },
-    {
-     "t": "アメリカ、ウクライナへのパトリオットミサイル500発の売却を承認",
-     "u": "https://www.bbc.com/japanese/articles/c6y0e21x2xlwo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ja",
-     "p": "2026-10-31T02:55:31Z"
-    }
-   ],
    "abroad_first": "2026-10-30T04:10:00Z",
-   "headline_en": "Ukraine's Zelenskyy praises US over $2.1bn Patriot missile deal but warns it could take years",
-   "headline_fi": "Ukraina voi joutua odottamaan Patriot-ohjuksia vuosia",
    "markets_abroad": 5,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-30T20:09:58Z",
-    "d": "mtvuutiset.fi",
-    "u": "https://www.mtvuutiset.fi/artikkeli/reuters-yhdysvaltain-ulkoministeriolta-vihreaa-valoa-patriot-kaupalle-ukrainaan/9414356",
-    "t": "Yhdysvaltain ulkoministeriöltä vihreää valoa Patriot-kaupalle Ukrainaan",
-    "s": 0.858
+    "d": "mtvuutiset.fi"
    },
    "fi_count": 4,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -2383,7 +2255,6 @@
   "3240": {
    "id": "3240",
    "first_seen": "2026-10-31T14:15:49Z",
-   "headline": "Algerien schickt erstmals seit 50 Jahren Truppen ins Ausland - nach Niger",
    "state": "acceleration",
    "last_seen": "2026-11-06T17:15:58Z",
    "weekly": [
@@ -2401,35 +2272,7 @@
     "se": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Algerien schickt erstmals seit 50 Jahren Truppen ins Ausland - nach Niger",
-     "u": "https://www.spiegel.de/ausland/algerien-schickt-erstmals-seit-50-jahren-truppen-ins-ausland-nach-niger-a-0f473d2b-0932-48f3-b966-c9352474a948",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-31T15:06:00Z"
-    },
-    {
-     "t": "Sahara occidental : Le Maroc célèbre la fin de la mission de l'ONU, la MINURSO.",
-     "u": "https://www.bbc.com/afrique/articles/cwp9geeyyjnxo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "fr",
-     "p": "2026-11-03T15:46:45Z"
-    },
-    {
-     "t": "UN-Friedenseinsatz im Westsahara-Konflikt vor dem Aus",
-     "u": "https://www.dw.com/de/un-friedenseinsatz-im-westsahara-konflikt-vor-dem-aus/a-79815024",
-     "d": "dw.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-31T12:01:52Z"
-    }
-   ],
    "abroad_first": "2026-10-30T22:06:17Z",
-   "headline_en": "US, Russia block rival Western Sahara resolutions",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-13T04:15:36Z",
    "check_how": "url",
@@ -3466,7 +3309,6 @@
   "3309": {
    "id": "3309",
    "first_seen": "2026-11-01T14:47:03Z",
-   "headline": "FSB: USA varoitti terroriuhasta Moskovassa",
    "state": "emergence",
    "last_seen": "2026-11-06T17:16:48Z",
    "weekly": [
@@ -3482,35 +3324,7 @@
     "de": 6
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Германия предупредила граждан ФРГ в РФ об угрозе теракта в \"Царицыно\"",
-     "u": "https://www.dw.com/ru/germania-predupredila-grazdan-frg-v-rf-ob-opasnosti-terakta-v-caricyno/a-79821837",
-     "d": "dw.com",
-     "c": "de",
-     "l": "ru",
-     "p": "2026-11-01T12:55:46Z"
-    },
-    {
-     "t": "США попередили про загрозу теракту в Москві",
-     "u": "https://www.dw.com/uk/ssa-poperedili-pro-zagrozu-teraktu-v-muzeizapovidniku-caricino-v-moskvi/a-79817651",
-     "d": "dw.com",
-     "c": "de",
-     "l": "uk",
-     "p": "2026-10-31T16:21:27Z"
-    },
-    {
-     "t": "США предупредили об угрозе теракта в музее \"Царицыно\" в Москве",
-     "u": "https://www.dw.com/ru/ssa-predupredili-rossijskie-specsluzby-ob-ugroze-terakta-v-muzeezapovednike-caricyno-v-moskve-31-oktabra-2026-goda-i-prizvali-izbegat-etogo-mesta/a-79816846",
-     "d": "dw.com",
-     "c": "de",
-     "l": "ru",
-     "p": "2026-10-31T14:55:50Z"
-    }
-   ],
    "abroad_first": "2026-10-31T14:55:50Z",
-   "headline_en": null,
-   "headline_fi": "FSB: USA varoitti terroriuhasta Moskovassa",
    "markets_abroad": 1,
    "subjects": [
     "geopolitics"
@@ -3796,7 +3610,6 @@
   "3303": {
    "id": "3303",
    "first_seen": "2026-11-01T14:46:58Z",
-   "headline": "F1-kuski heivattiin sivuun: ei mitään perusteluja",
    "state": "emergence",
    "last_seen": "2026-11-06T17:16:34Z",
    "weekly": [
@@ -3814,35 +3627,7 @@
     "uk": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Esteban Ocon denies violent altercation with Haas team boss behind his Mexico F1 benching",
-     "u": "https://www.nytimes.com/athletic/7742551/2026/10/31/f1-esteban-ocon-haas-mexico/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-31T23:48:43Z"
-    },
-    {
-     "t": "Lewis Hamilton auf Pole-Position bei Formel-1-Rennen in Mexiko",
-     "u": "https://www.faz.net/aktuell/sport/formel-1/lewis-hamilton-auf-pole-position-bei-formel-1-rennen-in-mexiko-201640027.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-31T22:33:29Z"
-    },
-    {
-     "t": "F1: Haas bring in Ryo Hirakawa for Esteban Ocon for Mexico City Grand Prix",
-     "u": "https://www.bbc.com/sport/formula1/articles/crwydk35zlnvo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-31T15:05:11Z"
-    }
-   ],
    "abroad_first": "2026-10-31T14:51:39Z",
-   "headline_en": "Esteban Ocon denies violent altercation with Haas team boss behind his Mexico F1 benching",
-   "headline_fi": "F1-kuski heivattiin sivuun: ei mitään perusteluja",
    "markets_abroad": 3,
    "subjects": [],
    "relevant": false
@@ -3970,7 +3755,6 @@
   "3308": {
    "id": "3308",
    "first_seen": "2026-11-01T14:47:02Z",
-   "headline": "Venäjä: Yhdysvallat varoitti Moskovaan suunnitellusta terrori-iskusta",
    "state": "emergence",
    "last_seen": "2026-11-06T17:16:49Z",
    "weekly": [
@@ -3987,35 +3771,7 @@
     "se": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "美国驻俄使馆因恐袭线索发布预警",
-     "u": "https://www.dw.com/zh/%E7%BE%8E%E5%9B%BD%E9%A9%BB%E4%BF%84%E4%BD%BF%E9%A6%86%E5%9B%A0%E6%81%90%E8%A2%AD%E7%BA%BF%E7%B4%A2%E5%8F%91%E5%B8%83%E9%A2%84%E8%AD%A6/a-79823025",
-     "d": "dw.com",
-     "c": "de",
-     "l": "zh",
-     "p": "2026-11-01T14:45:44Z"
-    },
-    {
-     "t": "USA varnar för terrorplaner i Moskva",
-     "u": "https://www.dn.se/direkt/2026-10-31/usa-varnar-for-terrorplaner-i-moskva/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-10-31T15:31:24Z"
-    },
-    {
-     "t": "Russland: US-Botschaft in Moskau warnt vor \"Zwischenfall mit massenhaften Verlusten\"",
-     "u": "https://www.spiegel.de/ausland/russland-us-botschaft-in-moskau-warnt-vor-zwischenfall-mit-massenhaften-verlusten-a-6ce8ee5c-3969-43a6-b7c7-b3795a8dc942",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-31T16:07:00Z"
-    }
-   ],
    "abroad_first": "2026-10-31T15:31:24Z",
-   "headline_en": null,
-   "headline_fi": "Venäjä: Yhdysvallat varoitti Moskovaan suunnitellusta terrori-iskusta",
    "markets_abroad": 2,
    "subjects": [
     "geopolitics"
@@ -4026,10 +3782,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-31T15:15:24Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20254402",
-    "t": "RIA: Venäjä saanut USA:lta varoituksen Moskovaan kohdistuvasta terrori-iskusta",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 7,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -4037,7 +3790,6 @@
   "3286": {
    "id": "3286",
    "first_seen": "2026-11-01T14:46:44Z",
-   "headline": "Lewis Hamilton enjoys Mexico City Grand Prix pole as Kimi Antonelli aims to clinch title",
    "state": "emergence",
    "last_seen": "2026-11-06T17:16:45Z",
    "weekly": [
@@ -4057,35 +3809,7 @@
     "fi": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Lewis Hamilton enjoys Mexico City Grand Prix pole as Kimi Antonelli aims to clinch title",
-     "u": "https://www.bbc.co.uk/sport/formula1/articles/cje36e0gze4ko",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-01T00:35:28Z"
-    },
-    {
-     "t": "Lewis Hamilton storms to first Ferrari pole at F1 Mexican Grand Prix with Antonelli fifth",
-     "u": "https://www.theguardian.com/sport/2026/oct/31/lewis-hamilton-storms-to-first-ferrari-pole-at-f1-mexican-grand-prix-with-antonelli-fifth",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-31T23:03:18Z"
-    },
-    {
-     "t": "Lewis Hamilton declares love for F1 racing after clinching first pole for Ferrari",
-     "u": "https://www.scmp.com/sport/formula-one-f1/article/3372862/lewis-hamilton-declares-love-f1-racing-after-clinching-maiden-pole-ferrari",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-01T02:38:13Z"
-    }
-   ],
    "abroad_first": "2026-10-31T22:27:26Z",
-   "headline_en": "Lewis Hamilton enjoys Mexico City Grand Prix pole as Kimi Antonelli aims to clinch title",
-   "headline_fi": "Lewis Hamilton teki historiaa Ferrarilla - Valtteri Bottakselle karmea nöyryytys",
    "markets_abroad": 5,
    "subjects": [],
    "relevant": false
@@ -4298,7 +4022,6 @@
   "3285": {
    "id": "3285",
    "first_seen": "2026-11-01T14:46:42Z",
-   "headline": "Donald Trump und die Jeffrey-Epstein-Files: Gericht stoppt Klage gegen Zeitung",
    "state": "emergence",
    "last_seen": "2026-11-06T17:16:44Z",
    "weekly": [
@@ -4318,35 +4041,7 @@
     "se": 3
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Donald Trump und die Jeffrey-Epstein-Files: Gericht stoppt Klage gegen Zeitung",
-     "u": "https://www.spiegel.de/ausland/donald-trump-und-die-jeffrey-epstein-files-gericht-stoppt-klage-gegen-zeitung-a-e1ce2fc6-447c-4034-ae98-d34fcc6eec5b",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-31T21:36:00Z"
-    },
-    {
-     "t": "Judge Tosses Trump's $10 Billion Suit Against The Wall Street Journal",
-     "u": "https://www.nytimes.com/2026/10/31/business/media/trump-wsj-defamation-suit-10-billion.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-10-31T20:22:01Z"
-    },
-    {
-     "t": "Суд у США остаточно відхилив позов Трампа до видання WSJ",
-     "u": "https://www.dw.com/uk/sud-u-ssa-ostatocno-vidhiliv-pozov-trampa-do-wsj-u-spravi-pro-naklep/a-79824772",
-     "d": "dw.com",
-     "c": "de",
-     "l": "uk",
-     "p": "2026-11-01T21:06:50Z"
-    }
-   ],
    "abroad_first": "2026-10-31T20:22:01Z",
-   "headline_en": "Judge Tosses Trump's $10 Billion Suit Against The Wall Street Journal",
-   "headline_fi": "Tuomari hylkäsi lopullisesti Trumpin kanteen The Wall Street Journalia vastaan",
    "markets_abroad": 5,
    "subjects": [
     "business"
@@ -4357,10 +4052,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-10-31T21:50:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012380403.html",
-    "t": "Tuomari hylkäsi lopullisesti Trumpin kanteen The Wall Street Journalia vastaan",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -5241,9 +4933,6 @@
   "3449": {
    "id": "3449",
    "first_seen": "2026-11-05T16:46:16Z",
-   "headline": "Historiallinen käänne: Texas käänsi Trumpille selkänsä",
-   "headline_en": "Datacenters were on the ballot. US voters rejected them",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-06T17:15:43Z",
    "weekly": [
@@ -5260,32 +4949,6 @@
     "us": 6
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Datacenters were on the ballot. US voters rejected them",
-     "u": "https://www.theguardian.com/us-news/2026/nov/04/datacenters-midterm-elections",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-05T01:30:14Z"
-    },
-    {
-     "t": "US voters rejected AI data centres in 40 of 41 ballot measures",
-     "u": "https://thenextweb.com/news/data-centres-us-midterms-ballot-measures",
-     "d": "thenextweb.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-05T11:46:57Z"
-    },
-    {
-     "t": "Voters Rejected A.I. in the Midterms. Now Comes an Era of Scrutiny.",
-     "u": "https://www.nytimes.com/2026/11/04/technology/midterm-elections-ai-data-centers.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-04T19:39:54Z"
-    }
-   ],
    "abroad_first": "2026-11-03T00:00:00Z",
    "markets_abroad": 3,
    "subjects": [
@@ -19595,7 +19258,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-06T12:30:56Z",
+   "checked": "2026-12-06T18:45:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -19830,7 +19493,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-06T12:30:56Z",
+   "checked": "2026-12-06T18:45:41Z",
    "check_how": "url",
    "check_error": null
   },
