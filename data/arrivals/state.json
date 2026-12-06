@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-06T06:30:49Z",
+  "last_run": "2026-12-06T09:30:52Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 32,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -19888,7 +19888,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-06T03:15:44Z",
+   "checked": "2026-12-06T09:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21561,7 +21561,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-06T03:15:44Z",
+   "checked": "2026-12-06T09:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21618,7 +21618,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-06T03:15:44Z",
+   "checked": "2026-12-06T09:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22351,7 +22351,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-06T03:15:44Z",
+   "checked": "2026-12-06T09:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23016,7 +23016,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-06T03:15:44Z",
+   "checked": "2026-12-06T09:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23263,7 +23263,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-06T03:15:44Z",
+   "checked": "2026-12-06T09:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25011,7 +25011,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-06T03:15:44Z",
+   "checked": "2026-12-06T09:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25857,7 +25857,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-06T03:15:44Z",
+   "checked": "2026-12-06T09:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25915,7 +25915,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-06T03:15:44Z",
+   "checked": "2026-12-06T09:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26040,7 +26040,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-06T03:15:44Z",
+   "checked": "2026-12-06T09:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26549,9 +26549,196 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-06T03:15:44Z",
+   "checked": "2026-12-06T09:30:52Z",
    "check_how": "url",
    "check_error": null
+  },
+  "5084": {
+   "id": "5084",
+   "first_seen": "2026-12-04T10:34:17Z",
+   "headline": "Dow, S&P 500, Nasdaq: Wall Street nach Jobdaten uneinheitlich - Nvidia-Aktie fällt",
+   "headline_en": "Tesla and SpaceX aren't merging yet. 'We cannot guarantee that we will.'",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-05T23:58:02Z",
+   "weekly": [
+    2,
+    0,
+    4,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 3.25,
+   "markets": {
+    "us": 5,
+    "uk": 1,
+    "intl": 3,
+    "de": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Tesla and SpaceX aren't merging yet. 'We cannot guarantee that we will.'",
+     "u": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+     "d": "techcrunch.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-03T21:58:21Z"
+    },
+    {
+     "t": "Elon Musk’s Tesla and SpaceX $3.5 trillion merger talks advance",
+     "u": "https://www.independent.co.uk/tech/elon-musk-tesla-spacex-merger-talks-b3096558.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-03T22:42:38Z"
+    },
+    {
+     "t": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+     "u": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-03T21:36:46Z"
+    }
+   ],
+   "abroad_first": "2026-12-03T00:00:00Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "tech",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-06T09:30:52Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "5092": {
+   "id": "5092",
+   "first_seen": "2026-12-04T10:34:24Z",
+   "headline": "Facebook und Instagram: EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbung",
+   "headline_en": "EU accuses Meta of failing to protect users of its sites from scam ads",
+   "headline_fi": "Huijaukset rehottavat somessa - EU uhkaa Metaa jopa yli 10 miljardin euron sakolla",
+   "state": "emergence",
+   "last_seen": "2026-12-05T23:57:46Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 3.2,
+   "markets": {
+    "de": 3,
+    "uk": 1,
+    "intl": 2,
+    "us": 1,
+    "fi": 1,
+    "se": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Facebook und Instagram: EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbung",
+     "u": "https://www.wiwo.de/politik/europa/facebook-und-instagram-eu-droht-meta-mit-milliardenstrafe-wegen-betruegerischer-werbung/100274801.html",
+     "d": "wiwo.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-03T12:51:43Z"
+    },
+    {
+     "t": "EU accuses Meta of failing to protect users of its sites from scam ads",
+     "u": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-03T14:51:54Z"
+    },
+    {
+     "t": "EU accuses Meta of failing to protect social media users from scam ads",
+     "u": "https://www.scmp.com/news/world/europe/article/3376774/eu-accuses-meta-failing-protect-social-media-users-scam-ads",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-03T14:41:31Z"
+    }
+   ],
+   "abroad_first": "2026-12-03T11:12:42Z",
+   "markets_abroad": 5,
+   "subjects": [
+    "business",
+    "tech",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-06T09:30:52Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-03T11:56:53Z",
+    "d": "kauppalehti.fi",
+    "u": "https://www.kauppalehti.fi/uutiset/a/061b2a73-edaf-4b4d-b116-5bb35e27e5e4",
+    "t": "EU koventaa otteitaan: Metalle uhkaa napsahtaa miljardiluokan sakko",
+    "s": 0.894
+   },
+   "fi_count": 4,
+   "arrived_at": "2026-12-06T09:30:52Z"
+  },
+  "5076": {
+   "id": "5076",
+   "first_seen": "2026-12-04T10:34:11Z",
+   "headline": "Supersized El Niño to persist into 2027, prolonging extreme weather risk, WMO says",
+   "headline_en": "Supersized El Niño to persist into 2027, prolonging extreme weather risk, WMO says",
+   "headline_fi": "Jopa satoja tuhansia tappava ilmiö pitkittyy kuukausilla",
+   "state": "acceleration",
+   "last_seen": "2026-12-05T23:57:56Z",
+   "weekly": [
+    1,
+    0,
+    2,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 6.5,
+   "markets": {
+    "intl": 4,
+    "de": 1,
+    "fi": 2,
+    "es": 1,
+    "uk": 2
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Supersized El Niño to persist into 2027, prolonging extreme weather risk, WMO says",
+     "u": "https://www.channelnewsasia.com/world/el-nino-climate-change-wmo-record-weather-6602976",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-03T16:43:25Z"
+    },
+    {
+     "t": "Record-breaking El Nino to last through March 2027",
+     "u": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-03T12:25:34Z"
+    },
+    {
+     "t": "UN warns 'strongest El Nino on record' to persist well into next year",
+     "u": "https://www.scmp.com/news/world/article/3376765/un-warns-strongest-el-nino-record-persist-well-next-year",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-03T13:30:10Z"
+    }
+   ],
+   "abroad_first": "2026-12-03T09:18:37Z",
+   "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
   }
  }
 }
