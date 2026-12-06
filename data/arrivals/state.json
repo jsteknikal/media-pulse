@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-06T18:45:41Z",
+  "last_run": "2026-12-06T21:45:41Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -24844,7 +24844,7 @@
    "headline_en": "Students raised alarm over Jordanian who 'posted German Christmas market suicide attack video' | The National",
    "headline_fi": "Uhkatilanne sulki joulutorin Saksassa - poliisi otti epäillyn kiinni",
    "state": "emergence",
-   "last_seen": "2026-12-05T23:59:23Z",
+   "last_seen": "2026-12-06T12:12:47Z",
    "weekly": [
     0,
     0,
@@ -26029,14 +26029,14 @@
    "headline_en": null,
    "headline_fi": "Sanna viikkotolkulla ICE:n säilössä, sisko MTV:lle - \"Kohdellaan kuin pahinta rikollista\"",
    "state": "acceleration",
-   "last_seen": "2026-12-05T23:58:13Z",
+   "last_seen": "2026-12-06T12:11:52Z",
    "weekly": [
     0,
     0,
-    1,
-    20
+    3,
+    18
    ],
-   "this_week": 20,
+   "this_week": 18,
    "velocity": 17,
    "markets": {
     "fi": 10
@@ -26161,10 +26161,10 @@
    "id": "4992",
    "first_seen": "2026-12-03T09:51:26Z",
    "headline": "Över 5 000 dödförklaras i Nepal",
-   "headline_en": "Trump administration follows Michelle Obama’s efforts to make school lunches healthier",
+   "headline_en": "Opinion | Three Writers Debate Ultraprocessed Food",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-05T23:58:11Z",
+   "last_seen": "2026-12-06T12:11:49Z",
    "weekly": [
     0,
     0,
@@ -26172,14 +26172,22 @@
     18
    ],
    "this_week": 18,
-   "velocity": 1.4,
+   "velocity": 3.6,
    "markets": {
-    "uk": 2,
     "us": 4,
-    "de": 1
+    "uk": 1,
+    "se": 1
    },
-   "outlets": 5,
+   "outlets": 4,
    "samples": [
+    {
+     "t": "Opinion | Three Writers Debate Ultraprocessed Food",
+     "u": "https://www.nytimes.com/2026/12/04/opinion/ultraprocessed-foods-maha-rfk-jr.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-04T18:19:19Z"
+    },
     {
      "t": "Trump administration follows Michelle Obama’s efforts to make school lunches healthier",
      "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-rfk-jr-maha-ultra-processed-foods-school-lunch-b3095789.html",
@@ -26189,29 +26197,21 @@
      "p": "2026-12-02T22:48:04Z"
     },
     {
-     "t": "Supreme Court Seems Skeptical of Bans on AR-15-Style Guns",
-     "u": "https://www.nytimes.com/2026/12/02/briefing/supreme-court-seems-skeptical-of-bans-on-ar-15-style-guns.html",
+     "t": "Trump Administration Proposals Could Lead to Broad Changes to American Diets",
+     "u": "https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html",
      "d": "nytimes.com",
      "c": "us",
      "l": "en",
-     "p": "2026-12-02T22:55:10Z"
-    },
-    {
-     "t": "'Real food on children's plates': RFK Jr proposes new standards for US school lunches",
-     "u": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-02T23:31:34Z"
+     "p": "2026-12-02T21:36:12Z"
     }
    ],
-   "abroad_first": "2026-12-02T21:28:02Z",
+   "abroad_first": "2026-12-02T00:00:00Z",
    "markets_abroad": 3,
    "subjects": [
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-06T09:30:52Z",
+   "checked": "2026-12-06T21:45:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26222,7 +26222,7 @@
    "headline_en": "Tesla and SpaceX aren't merging yet. 'We cannot guarantee that we will.'",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-05T23:58:02Z",
+   "last_seen": "2026-12-06T12:11:42Z",
    "weekly": [
     2,
     0,
@@ -26271,7 +26271,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-06T09:30:52Z",
+   "checked": "2026-12-06T21:45:41Z",
    "check_how": "url",
    "check_error": null
   },
