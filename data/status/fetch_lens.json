@@ -1,6 +1,6 @@
 {
- "time": "2026-12-07T03:47:46Z",
- "new_articles": 0,
+ "time": "2026-12-07T04:01:00Z",
+ "new_articles": 3,
  "sources": [
   {
    "id": "uusiouutiset",
@@ -34,13 +34,13 @@
   },
   {
    "id": "climate-home",
-   "state": "ok",
-   "fetched": 40,
+   "state": "failed",
+   "fetched": 0,
    "new": 0,
-   "errors": [],
-   "feeds_used": [
-    "https://www.climatechangenews.com/feed/"
-   ]
+   "errors": [
+    "https://www.climatechangenews.com/feed/: TimeoutError: The read operation timed out"
+   ],
+   "feeds_used": []
   },
   {
    "id": "esg-today",
@@ -56,7 +56,7 @@
    "id": "esg-news",
    "state": "ok",
    "fetched": 50,
-   "new": 0,
+   "new": 3,
    "errors": [],
    "feeds_used": [
     "https://esgnews.com/feed/"
