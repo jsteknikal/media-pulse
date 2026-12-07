@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-07T19:45:39Z",
+  "last_run": "2026-12-07T23:01:01Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 33,
+  "similar_left": 43,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -20429,14 +20429,14 @@
    "headline_en": "Five European nations buy combat vehicles from BAE Systems, Finland says",
    "headline_fi": "Suomi ostaa Ruotsista 160 rynnäkköpanssarivaunua 2,8 miljardilla eurolla",
    "state": "acceleration",
-   "last_seen": "2026-12-01T20:43:04Z",
+   "last_seen": "2026-12-02T21:30:45Z",
    "weekly": [
     0,
     0,
-    1,
-    20
+    4,
+    17
    ],
-   "this_week": 20,
+   "this_week": 17,
    "velocity": 20,
    "markets": {
     "se": 2,
@@ -25967,7 +25967,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T16:45:38Z",
+   "checked": "2026-12-07T23:01:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26027,7 +26027,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-07T16:45:38Z",
+   "checked": "2026-12-07T23:01:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26745,7 +26745,7 @@
    "headline_en": "Planes drop leaflets over Cuba's Havana calling for free elections",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-07T00:32:01Z",
+   "last_seen": "2026-12-07T12:46:01Z",
    "weekly": [
     0,
     0,
@@ -27228,6 +27228,116 @@
    ],
    "abroad_first": "2026-12-06T14:15:50Z",
    "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "4928": {
+   "id": "4928",
+   "first_seen": "2026-12-02T09:03:56Z",
+   "headline": "Utrikesminister Maria Malmer Stenergard (M) lämnar politiken",
+   "headline_en": null,
+   "headline_fi": "Ruotsin ulkoministeri Maria Malmer Stenergard jättää politiikan",
+   "state": "emergence",
+   "last_seen": "2026-12-07T12:45:54Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.2,
+   "markets": {
+    "se": 3,
+    "fi": 2
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "Utrikesminister Maria Malmer Stenergard (M) lämnar politiken",
+     "u": "https://www.svt.se/nyheter/inrikes/utrikesminister-maria-malmer-stenergard-m-lamnar-politiken",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-01T18:30:16Z"
+    },
+    {
+     "t": "Maria Malmer Stenergard lämnar politiken: \"Vemodigt",
+     "u": "https://www.dn.se/sverige/maria-malmer-stenergard-lamnar-politiken-vemodigt/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-01T18:12:02Z"
+    },
+    {
+     "t": "Di:s avslöjande bekräftas: Ebba Busch ny utrikesminister",
+     "u": "https://www.di.se/nyheter/di-s-avslojande-bekraftas-ebba-busch-ny-utrikesminister/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-04T08:32:26Z"
+    }
+   ],
+   "abroad_first": "2026-12-01T18:12:02Z",
+   "markets_abroad": 1,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true
+  },
+  "5156": {
+   "id": "5156",
+   "first_seen": "2026-12-05T11:23:55Z",
+   "headline": "Kuuban ilmatilaa loukannut pienkone pudotti lentolehtisiä Havanan keskustaan - maan johto raivostui",
+   "headline_en": "Planes drop leaflets over Cuba's Havana calling for free elections",
+   "headline_fi": "Kuuban ilmatilaa loukannut pienkone pudotti lentolehtisiä Havanan keskustaan - maan johto raivostui",
+   "state": "emergence",
+   "last_seen": "2026-12-07T12:45:20Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 2.4,
+   "markets": {
+    "se": 2,
+    "intl": 3,
+    "fi": 1,
+    "de": 2,
+    "uk": 1,
+    "es": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Mystiska flygblad över Havanna - kräver demokrati",
+     "u": "https://www.svt.se/nyheter/utrikes/mystiska-flygblad-over-havanna-kraver-demokrati",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-05T03:35:36Z"
+    },
+    {
+     "t": "Planes drop leaflets over Cuba's Havana calling for free elections",
+     "u": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T17:46:23Z"
+    },
+    {
+     "t": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+     "u": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T21:31:42Z"
+    }
+   ],
+   "abroad_first": "2026-12-04T17:14:47Z",
+   "markets_abroad": 5,
    "subjects": [],
    "relevant": false
   }
