@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-07T04:15:41Z",
+  "last_run": "2026-12-07T07:30:51Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 44,
+  "similar_left": 34,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -19258,7 +19258,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-07T01:01:05Z",
+   "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -19551,7 +19551,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-07T01:01:05Z",
+   "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21224,7 +21224,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-07T01:01:05Z",
+   "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22014,7 +22014,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T01:01:05Z",
+   "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22679,7 +22679,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-07T01:01:05Z",
+   "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22927,7 +22927,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T01:01:05Z",
+   "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24672,7 +24672,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-07T01:01:05Z",
+   "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25517,7 +25517,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-07T01:01:05Z",
+   "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25574,7 +25574,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T01:01:05Z",
+   "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25700,7 +25700,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T01:01:05Z",
+   "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26894,7 +26894,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-07T01:01:05Z",
+   "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
   }
