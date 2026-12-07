@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-07T07:30:51Z",
+  "last_run": "2026-12-07T10:30:55Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 34,
+  "similar_left": 42,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24074,42 +24074,51 @@
    "id": "4828",
    "first_seen": "2026-11-30T20:04:00Z",
    "headline": "Samuelsson trea i sprinten",
-   "headline_en": null,
+   "headline_en": "Ebola deaths surpass 6,000 in DR Congo's worst outbreak",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-02T21:29:30Z",
+   "last_seen": "2026-12-05T23:59:28Z",
    "weekly": [
     8,
     13,
-    1,
-    20
+    3,
+    17
    ],
-   "this_week": 20,
-   "velocity": 9,
+   "this_week": 17,
+   "velocity": 4.25,
    "markets": {
-    "de": 2
+    "de": 4,
+    "intl": 1
    },
-   "outlets": 2,
+   "outlets": 4,
    "samples": [
     {
-     "t": "Ebolaausbruch in Zentralafrika: Mehr als 12.000 bestätigte Ebolafälle in DR Kongo",
-     "u": "https://www.zeit.de/gesundheit/2026-11/ebola-ausbruch-kongo-bundibugyo-virus-epidemie-gxe",
-     "d": "zeit.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-26T09:22:13Z"
-    },
-    {
-     "t": "Epidemie im Osten des Kongo: Zahl der bestätigten Ebolafälle steigt auf über 12.000",
-     "u": "https://www.spiegel.de/wissenschaft/medizin/ebola-zahl-der-bestaetigten-faelle-im-kongo-steigt-auf-ueber-12-000-a-8f653ddc-cb17-407b-bdb8-322251b30bc4",
+     "t": "Ebola im Kongo: Tests mit neuem Impfstoff gestartet",
+     "u": "https://www.spiegel.de/wissenschaft/ebola-im-kongo-tests-mit-neuem-impfstoff-gestartet-a-8bed8e54-e94c-43e5-a2b7-5ce8a92a987e",
      "d": "spiegel.de",
      "c": "de",
      "l": "de",
-     "p": "2026-11-26T10:47:00Z"
+     "p": "2026-12-01T14:23:00Z"
+    },
+    {
+     "t": "Ebola in der Demokratische Republik Kongo: Tests mit neuem Impfstoff gestartet",
+     "u": "https://www.spiegel.de/wissenschaft/ebola-in-der-demokratische-republik-kongo-tests-mit-neuem-impfstoff-gestartet-a-8bed8e54-e94c-43e5-a2b7-5ce8a92a987e",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-01T14:23:00Z"
+    },
+    {
+     "t": "Ebola-Epidemie im Kongo: Mehr als 6000 Tote",
+     "u": "https://www.faz.net/aktuell/gesellschaft/gesundheit/ebola-epidemie-im-kongo-mehr-als-6000-tote-accg-201728890.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-30T01:30:23Z"
     }
    ],
    "abroad_first": "2026-11-26T09:22:13Z",
-   "markets_abroad": 1,
+   "markets_abroad": 2,
    "subjects": [],
    "relevant": false
   },
@@ -25399,16 +25408,16 @@
    "headline": "Delimitation bill: Narendra Modi government's bills to expand parliament passed by Lok Sabha",
    "headline_en": "Delimitation bill: Narendra Modi government's bills to expand parliament passed by Lok Sabha",
    "headline_fi": "Intiassa äänestettiin parlamentin laajentamisesta ja naiskiintiöstä",
-   "state": "emergence",
-   "last_seen": "2026-12-06T12:12:30Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-07T00:33:19Z",
    "weekly": [
     0,
     0,
-    0,
-    19
+    2,
+    17
    ],
-   "this_week": 19,
-   "velocity": 3.8,
+   "this_week": 17,
+   "velocity": 8.5,
    "markets": {
     "uk": 2,
     "us": 2,
@@ -26209,7 +26218,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T04:15:41Z",
+   "checked": "2026-12-07T10:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26220,14 +26229,14 @@
    "headline_en": "Tesla and SpaceX aren't merging yet. 'We cannot guarantee that we will.'",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-06T12:11:42Z",
+   "last_seen": "2026-12-07T00:32:37Z",
    "weekly": [
     2,
     0,
-    4,
-    18
+    5,
+    17
    ],
-   "this_week": 18,
+   "this_week": 17,
    "velocity": 3.25,
    "markets": {
     "us": 5,
@@ -26269,7 +26278,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-06T21:45:41Z",
+   "checked": "2026-12-07T10:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26897,6 +26906,186 @@
    "checked": "2026-12-07T07:30:51Z",
    "check_how": "url",
    "check_error": null
+  },
+  "5088": {
+   "id": "5088",
+   "first_seen": "2026-12-04T10:34:20Z",
+   "headline": "'Harvest now, decrypt later': the AI and quantum hacking threat, explained",
+   "headline_en": "I’m The Independent’s Technology Editor – ask me anything about AI and internet encryption",
+   "headline_fi": "Internetin tuomiopäivä voi olla pian todellisuutta - tiedonmurut salaisesta kokouksesta huolestuttavia: \"Tämä ei ole enää harjoitus",
+   "state": "emergence",
+   "last_seen": "2026-12-07T00:31:48Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 1.4,
+   "markets": {
+    "uk": 2,
+    "de": 1,
+    "us": 2,
+    "fi": 1,
+    "intl": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "I’m The Independent’s Technology Editor – ask me anything about AI and internet encryption",
+     "u": "https://www.independent.co.uk/tech/independent-s-technology-editor-ask-anything-ai-encryption-b3096417.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-03T17:54:50Z"
+    },
+    {
+     "t": "Internetsicherheit: NSA warnt vor \"erheblicher Bedrohung für Kryptografie-Systeme\"",
+     "u": "https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-warnt-vor-erheblicher-bedrohung-fuer-kryptografie-systeme-a-d977eb3a-bd92-40c1-9cd6-2ae5662a3179",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-03T08:38:00Z"
+    },
+    {
+     "t": "What to Know About the Growing AI Encryption Threat",
+     "u": "https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/",
+     "d": "time.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-03T18:15:12Z"
+    }
+   ],
+   "abroad_first": "2026-12-03T07:26:28Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-12-07T10:30:55Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-03T08:06:20Z",
+    "d": "kauppalehti.fi",
+    "u": "https://www.kauppalehti.fi/uutiset/a/368bd6e4-aa97-4259-b52f-14a1cc5fc572",
+    "t": "Tekoäly-yhtiöt varoittavat kiireellisestä uhasta",
+    "s": 0.841
+   },
+   "fi_count": 5,
+   "arrived_at": "2026-12-07T10:30:55Z"
+  },
+  "5160": {
+   "id": "5160",
+   "first_seen": "2026-12-05T11:23:56Z",
+   "headline": "Busch om ambassadfrågan: Driver regeringens hållning",
+   "headline_en": "Planes drop leaflets over Cuba's Havana calling for free elections",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-07T00:32:01Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 2.4,
+   "markets": {
+    "intl": 3,
+    "uk": 1,
+    "es": 1,
+    "se": 2,
+    "de": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Planes drop leaflets over Cuba's Havana calling for free elections",
+     "u": "https://www.scmp.com/news/world/americas/article/3376933/planes-drop-leaflets-over-cubas-havana-calling-free-elections",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T17:46:23Z"
+    },
+    {
+     "t": "Cuba condemns plane dropping leaflets for 'violation' of airspace",
+     "u": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-04T20:54:46Z"
+    },
+    {
+     "t": "Plane drops leaflets over Havana calling for end of the communist regime",
+     "u": "https://english.elpais.com/international/2026-12-04/plane-drops-leaflets-over-havana-calling-for-end-of-the-communist-regime.html",
+     "d": "english.elpais.com",
+     "c": "es",
+     "l": "en",
+     "p": "2026-12-04T18:26:35Z"
+    }
+   ],
+   "abroad_first": "2026-12-04T17:14:47Z",
+   "markets_abroad": 5,
+   "subjects": [],
+   "relevant": false
+  },
+  "4741": {
+   "id": "4741",
+   "first_seen": "2026-11-29T07:03:41Z",
+   "headline": "News kompakt: Tödlicher Angriff auf Gaza-Helfer",
+   "headline_en": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "headline_fi": "Israelin isku surmasi kaksi Lääkärit ilman rajoja -järjestön työntekijää Gazassa",
+   "state": "acceleration",
+   "last_seen": "2026-12-04T23:06:23Z",
+   "weekly": [
+    1,
+    0,
+    1,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 17,
+   "markets": {
+    "de": 3,
+    "uk": 2,
+    "intl": 3,
+    "fi": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "News kompakt: Tödlicher Angriff auf Gaza-Helfer",
+     "u": "https://www.dw.com/de/news-kompakt-t%C3%B6dlicher-angriff-auf-gaza-helfer/a-80083580",
+     "d": "dw.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-28T08:32:30Z"
+    },
+    {
+     "t": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+     "u": "https://www.bbc.com/news/articles/cm5y10yydln3o",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-28T06:52:05Z"
+    },
+    {
+     "t": "MSF condemns Israeli strike that killed two of its Gaza clinic staff",
+     "u": "https://www.dw.com/en/msf-condemns-israeli-strike-that-killed-two-of-its-gaza-clinic-staff/video-80087874",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-11-28T19:07:55Z"
+    }
+   ],
+   "abroad_first": "2026-11-28T03:45:58Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": false
   }
  }
 }
