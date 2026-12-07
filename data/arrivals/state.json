@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-07T16:45:38Z",
+  "last_run": "2026-12-07T19:45:39Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -1137,7 +1137,6 @@
   "3248": {
    "id": "3248",
    "first_seen": "2026-10-31T14:15:53Z",
-   "headline": "Carlos III describe el tráfico de esclavos como un \"capítulo vergonzoso\" de la historia del Reino Unido",
    "state": "acceleration",
    "last_seen": "2026-11-07T17:51:55Z",
    "weekly": [
@@ -1155,45 +1154,14 @@
     "de": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Andy Burnham open to calls for formal apology for Britain's role in slave trade",
-     "u": "https://www.theguardian.com/world/2026/oct/30/andy-burnham-call-formal-apology-britains-role-in-slave-trade",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-10-30T22:00:24Z"
-    },
-    {
-     "t": "Carlos III describe el tráfico de esclavos como un \"capítulo vergonzoso\" de la historia del Reino Unido",
-     "u": "https://elpais.com/internacional/2026-11-03/carlos-iii-describe-el-trafico-de-esclavos-como-un-capitulo-vergonzoso-de-la-historia-del-reino-unido.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-11-03T18:18:50Z"
-    },
-    {
-     "t": "'Shameful chapter': King Charles stops short of slavery apology in Commonwealth speech - video",
-     "u": "https://www.theguardian.com/uk-news/video/2026/nov/03/shameful-chapter-king-charles-stops-short-of-slavery-apology-in-commonwealth-speech-video",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-03T18:05:31Z"
-    }
-   ],
    "abroad_first": "2026-10-30T22:00:24Z",
-   "headline_en": "Andy Burnham open to calls for formal apology for Britain's role in slave trade",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-31T11:45:46Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/7-10107912",
-    "t": "Storbritannien säger nej till skadestånd för slaveri",
-    "s": 0.863
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1866,7 +1834,6 @@
   "3294": {
    "id": "3294",
    "first_seen": "2026-11-01T14:46:49Z",
-   "headline": "Rubio says Trump wants to end Iran war 'peacefully' even as both sides prepare for strikes",
    "state": "acceleration",
    "last_seen": "2026-11-07T17:50:59Z",
    "weekly": [
@@ -1884,45 +1851,14 @@
     "de": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Rubio says Trump wants to end Iran war 'peacefully' even as both sides prepare for strikes",
-     "u": "https://www.cnbc.com/2026/11/02/us-iran-war-trump-hormuz-rubio.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-02T02:38:07Z"
-    },
-    {
-     "t": "دونالد ترامب يلوّح باستهداف مواقع جديدة في إيران، ومجتبى خامنئي يوجه بالرد \"دون قيود جغرافية\" - BBC News عربي",
-     "u": "https://www.bbc.com/arabic/articles/c6j9kg2k9r42o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ar",
-     "p": "2026-11-01T02:00:03Z"
-    },
-    {
-     "t": "Iranian negotiators in Doha to continue talks to end the US-Iran war, official says",
-     "u": "https://www.reuters.com/world/middle-east/iranian-negotiators-doha-continue-talks-end-us-iran-war-official-says-2026-11-01/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-01T12:24:34Z"
-    }
-   ],
    "abroad_first": "2026-10-30T10:25:27Z",
-   "headline_en": "Rubio says Trump wants to end Iran war 'peacefully' even as both sides prepare for strikes",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-31T15:24:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012380013.html",
-    "t": "Media: Trump suunnittelee iskua Iraniin päivää välivaalien jälkeen",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -3453,7 +3389,6 @@
   "3345": {
    "id": "3345",
    "first_seen": "2026-11-02T15:13:15Z",
-   "headline": "Pojke skadad i motocrossolycka - får intensivvård",
    "state": "emergence",
    "last_seen": "2026-11-07T17:52:10Z",
    "weekly": [
@@ -3471,35 +3406,7 @@
     "de": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Pojke skadad i motocrossolycka - får intensivvård",
-     "u": "https://www.dn.se/direkt/2026-11-01/pojke-skadad-i-motocrossolycka-far-intensivvard/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-01T16:58:35Z"
-    },
-    {
-     "t": "Russia's FSB says minor detained over park attack threat after US tip-off",
-     "u": "https://www.reuters.com/world/russias-fsb-says-minor-detained-over-park-attack-threat-after-us-tip-off-2026-11-01/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-01T14:54:57Z"
-    },
-    {
-     "t": "Угроза теракта в \"Царицыно\": ФСБ задержала российского подростка",
-     "u": "https://www.dw.com/ru/ugroza-terakta-v-caricyno-fsb-zaderzala-rossijskogo-podrostka-vylozivsego-v-tiktok-foto-s-napominausim-oruzie-predmetom-i-foto-iz-parka-caricyno/a-79823319",
-     "d": "dw.com",
-     "c": "de",
-     "l": "ru",
-     "p": "2026-11-01T15:37:33Z"
-    }
-   ],
    "abroad_first": "2026-11-01T14:54:57Z",
-   "headline_en": "Russia's FSB says minor detained over park attack threat after US tip-off",
-   "headline_fi": "Venäjä: Alaikäinen suunnitteli terrori-iskua Moskovaan",
    "markets_abroad": 3,
    "subjects": [
     "geopolitics"
@@ -3510,10 +3417,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-01T14:20:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012380920.html",
-    "t": "FSB: Alaikäinen venäläinen pidätetty epäiltynä terrori-iskun suunnittelusta Moskovassa",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -3635,7 +3539,6 @@
   "3333": {
    "id": "3333",
    "first_seen": "2026-11-02T15:13:04Z",
-   "headline": "Iran says talks under way on two day plan to reopen Strait of Hormuz",
    "state": "acceleration",
    "last_seen": "2026-11-07T17:50:57Z",
    "weekly": [
@@ -3653,35 +3556,7 @@
     "us": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Iran says talks under way on two day plan to reopen Strait of Hormuz",
-     "u": "https://www.aljazeera.com/news/liveblog/2026/11/1/iran-war-live-araghchi-says-talks-under-way-on-2-day-plan-to-reopen-hormuz",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-01T00:00:51Z"
-    },
-    {
-     "t": "عراقچی: اگر آمریکا شروط ما را بپذیرد تنگه هرمز دو روزه باز می‌شود - BBC News فارسی",
-     "u": "https://www.bbc.com/persian/live/c6ly085882gdt",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "fa",
-     "p": "2026-11-02T00:00:00Z"
-    },
-    {
-     "t": "US-Vizepräsident Vance macht Iran ein Angebot - um neuen Krieg zu...",
-     "u": "https://www.diepresse.com/41404069/us-vizepraesident-vance-macht-iran-ein-angebot-um-neuen-krieg-zu",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-10-30T15:11:15Z"
-    }
-   ],
    "abroad_first": "2026-10-29T00:00:00Z",
-   "headline_en": "Iran says talks under way on two day plan to reopen Strait of Hormuz",
-   "headline_fi": null,
    "markets_abroad": 4,
    "subjects": [
     "geopolitics"
@@ -4553,9 +4428,6 @@
   "3491": {
    "id": "3491",
    "first_seen": "2026-11-06T05:08:57Z",
-   "headline": "Här testar SVT:s reporter Almgrens maratonfart",
-   "headline_en": "Andreas Almgren wins in New York City Marathon debut; Sheila Chepkirui reclaims title",
-   "headline_fi": "Ruotsalaistähdeltä lähes käsittämätön uroteko",
    "state": "acceleration",
    "last_seen": "2026-11-07T17:51:25Z",
    "weekly": [
@@ -4572,32 +4444,6 @@
     "us": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Här testar SVT:s reporter Almgrens maratonfart",
-     "u": "https://www.svt.se/nyheter/lokalt/jonkoping/har-testar-svts-reporter-almgrens-maratonfart",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-02T17:00:08Z"
-    },
-    {
-     "t": "Friidrott: Kalle Berglund förklarar Andreas Almgrens avgörande ryck",
-     "u": "https://www.svt.se/sport/friidrott/kalle-berglund-forklarar-andreas-almgrens-avgorande-ryck",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-02T14:22:56Z"
-    },
-    {
-     "t": "Friidrott: Andreas Almgren efter triumfen i New York: \"Det här är min största seger",
-     "u": "https://www.svt.se/sport/friidrott/andreas-almgren-efter-triumfen-i-new-york-det-har-ar-min-storsta-seger",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-01T20:12:32Z"
-    }
-   ],
    "abroad_first": "2026-11-01T16:14:11Z",
    "markets_abroad": 2,
    "subjects": [],
@@ -4636,9 +4482,6 @@
   "3338": {
    "id": "3338",
    "first_seen": "2026-11-02T15:13:07Z",
-   "headline": "Heidi Klum reveals inspiration for her most gruesome Halloween costume yet",
-   "headline_en": "Heidi Klum reveals inspiration for her most gruesome Halloween costume yet",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-07T17:52:09Z",
    "weekly": [
@@ -4657,32 +4500,6 @@
     "intl": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Heidi Klum reveals inspiration for her most gruesome Halloween costume yet",
-     "u": "https://www.independent.co.uk/tv/lifestyle/heidi-klum-halloween-costume-hand-video-b3077046.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-01T11:55:16Z"
-    },
-    {
-     "t": "Heidi Klum reveals Halloween costume as her iconic party marks 25 years",
-     "u": "https://apnews.com/article/heidi-klum-halloween-party-costume-hand-a98b859d0e60532a9f7b4ee851bc507d",
-     "d": "apnews.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-01T03:45:53Z"
-    },
-    {
-     "t": "Heidi Klum se fantasia de mão decepada para o Dia das Bruxas",
-     "u": "https://www.bbc.com/portuguese/watch/c6lyeww2lwv3o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "pt",
-     "p": "2026-11-01T20:52:54Z"
-    }
-   ],
    "abroad_first": "2026-11-01T02:36:10Z",
    "markets_abroad": 5,
    "subjects": [],
@@ -5149,9 +4966,6 @@
   "3330": {
    "id": "3330",
    "first_seen": "2026-11-02T15:13:03Z",
-   "headline": "Replacing Lamar Jackson: Five waiver-wire quarterback options and a priority trade target",
-   "headline_en": "Replacing Lamar Jackson: Five waiver-wire quarterback options and a priority trade target",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-07T17:51:45Z",
    "weekly": [
@@ -5168,32 +4982,6 @@
     "uk": 2
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Replacing Lamar Jackson: Five waiver-wire quarterback options and a priority trade target",
-     "u": "https://www.nytimes.com/athletic/7746600/2026/11/02/fantasy-football-quarterback-targets-lamar-jackson-injury/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-02T13:02:22Z"
-    },
-    {
-     "t": "Lamar Jackson's injury could doom Ravens' season. Did we just see his last snap in Baltimore?",
-     "u": "https://www.nytimes.com/athletic/7746072/2026/11/01/lamar-jackson-future-ravens-injury-bills/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-02T02:24:03Z"
-    },
-    {
-     "t": "Ravens QB Lamar Jackson needs thumb surgery, headed to IR",
-     "u": "https://www.reuters.com/sports/ravens-qb-lamar-jackson-needs-thumb-surgery-headed-ir--flm-2026-11-01/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-01T22:51:51Z"
-    }
-   ],
    "abroad_first": "2026-11-01T18:39:13Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -7225,9 +7013,6 @@
   "3535": {
    "id": "3535",
    "first_seen": "2026-11-07T05:43:36Z",
-   "headline": "Russian strikes leave thousands without power in Ukraine, says Zelenskyy",
-   "headline_en": "Russian strikes leave thousands without power in Ukraine, says Zelenskyy",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-07T17:52:03Z",
    "weekly": [
@@ -7245,32 +7030,6 @@
     "us": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Russian strikes leave thousands without power in Ukraine, says Zelenskyy",
-     "u": "https://www.politico.eu/article/russia-strikes-leave-thousands-without-power-ukraine-volodymyr-zelenskyy/",
-     "d": "politico.eu",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-01T14:48:54Z"
-    },
-    {
-     "t": "ウクライナで数十万世帯停電、ロシアの工業施設も被害　戦闘収まらず",
-     "u": "https://www.reuters.com/jp/world/ukraine/XBBBBL7KQNPE7PIEUCFXN6QZ4M-2026-11-01/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-01T22:59:12Z"
-    },
-    {
-     "t": "Russia bombards Ukraine power grid before Abu Dhabi talks; Merz urges Moscow to engage",
-     "u": "https://www.reuters.com/world/europe/russia-bombards-ukraine-power-grid-before-abu-dhabi-talks-merz-urges-moscow-2026-11-03/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-03T17:21:17Z"
-    }
-   ],
    "abroad_first": "2026-11-01T10:25:18Z",
    "markets_abroad": 4,
    "subjects": [
@@ -19258,7 +19017,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -19551,7 +19310,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21224,7 +20983,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22014,7 +21773,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22679,7 +22438,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22927,7 +22686,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24681,7 +24440,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25527,7 +25286,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25584,7 +25343,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25710,7 +25469,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26906,7 +26665,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27281,7 +27040,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T13:30:59Z",
+   "checked": "2026-12-07T19:45:39Z",
    "check_how": "url",
    "check_error": null
   },
