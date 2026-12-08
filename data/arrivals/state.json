@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-08T17:45:39Z",
+  "last_run": "2026-12-08T21:01:01Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 36,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -274,7 +274,6 @@
   "3258": {
    "id": "3258",
    "first_seen": "2026-10-31T14:16:01Z",
-   "headline": "Suomen jääkiekkoliitto kokoaa boikottirintamaa Venäjää vastaan",
    "state": "acceleration",
    "last_seen": "2026-11-08T18:25:17Z",
    "weekly": [
@@ -290,27 +289,7 @@
     "de": 2
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Ice hockey chiefs mull options on Russia reinstatement",
-     "u": "https://www.dw.com/en/ice-hockey-officials-considering-options-after-cas-order-to-reinstate-russia/a-79831451",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-02T15:34:12Z"
-    },
-    {
-     "t": "Skoda grozi wycofaniem sponsoringu MŚ w hokeju. Powodem Rosja",
-     "u": "https://www.dw.com/pl/skoda-grozi-wycofaniem-sponsoringu-m%C5%9B-w-hokeju-powodem-rosja/a-79857871",
-     "d": "dw.com",
-     "c": "de",
-     "l": "pl",
-     "p": "2026-11-04T17:23:14Z"
-    }
-   ],
    "abroad_first": "2026-10-31T14:16:01Z",
-   "headline_en": "Ice hockey chiefs mull options on Russia reinstatement",
-   "headline_fi": "IS: Jääkiekkoliitossa kuohuu Venäjä-päätöksen jälkeen - päätös Suomen MM-kisaosallistumisesta vielä tekemättä",
    "markets_abroad": 1,
    "subjects": [
     "geopolitics",
@@ -357,7 +336,6 @@
   "3289": {
    "id": "3289",
    "first_seen": "2026-11-01T14:46:46Z",
-   "headline": "Video. US midterms: Democrat Haley Stevens backs Republican Mike Rogers in Michigan Senate race",
    "state": "acceleration",
    "last_seen": "2026-11-08T18:25:29Z",
    "weekly": [
@@ -376,45 +354,14 @@
     "se": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Michigan'da Demokrat siyasetçi, Cumhuriyetçi adaya desteğini açıkladı",
-     "u": "https://www.bbc.com/turkce/articles/cq0meyy9dlrpo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "tr",
-     "p": "2026-11-01T21:10:44Z"
-    },
-    {
-     "t": "Video. US midterms: Democrat Haley Stevens backs Republican Mike Rogers in Michigan Senate race",
-     "u": "https://www.euronews.com/video/2026/11/02/us-midterms-democrat-haley-stevens-backs-republican-mike-rogers-in-michigan-senate-race",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-02T05:56:35Z"
-    },
-    {
-     "t": "Midterms Vibe Check",
-     "u": "https://www.nytimes.com/2026/11/02/briefing/midterms-vibe-check.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-02T16:00:12Z"
-    }
-   ],
    "abroad_first": "2026-11-01T14:46:46Z",
-   "headline_en": "Video. US midterms: Democrat Haley Stevens backs Republican Mike Rogers in Michigan Senate race",
-   "headline_fi": null,
    "markets_abroad": 5,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-11-02T18:19:00Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/649de82b-88de-49c6-bc5c-fb7ab4d454ed",
-    "t": "Sokkikäänne Michiganin tiukassa senaattorivaalissa",
-    "s": 0.931
+    "d": "kauppalehti.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -629,7 +576,6 @@
   "3321": {
    "id": "3321",
    "first_seen": "2026-11-02T15:12:55Z",
-   "headline": "Tech entrepreneur, wife, kids and friends among victims in Florida plane crash",
    "state": "acceleration",
    "last_seen": "2026-11-08T18:25:32Z",
    "weekly": [
@@ -648,45 +594,14 @@
     "intl": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Tech entrepreneur, wife, kids and friends among victims in Florida plane crash",
-     "u": "https://www.independent.co.uk/news/world/americas/florida-plane-crash-victims-identified-b3077901.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-02T20:56:07Z"
-    },
-    {
-     "t": "Investigators search for cause in Florida plane crash that killed all nine onboard",
-     "u": "https://www.theguardian.com/us-news/2026/nov/02/investigators-florida-plane-crash",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-02T14:17:06Z"
-    },
-    {
-     "t": "20-year-old woman was piloting plane that slammed into Florida street killing 9",
-     "u": "https://www.independent.co.uk/news/world/americas/florida-plane-crash-nathalia-filgueiras-b3077729.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-02T16:11:20Z"
-    }
-   ],
    "abroad_first": "2026-11-01T21:53:11Z",
-   "headline_en": "Tech entrepreneur, wife, kids and friends among victims in Florida plane crash",
-   "headline_fi": "Floridan turmakonetta lensi 20-vuotias Nathalia",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-11-01T21:04:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012381354.html",
-    "t": "Yksityiskone syöksyi maahan Floridassa, kyydissä yhdeksän ihmistä",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 10,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1684,7 +1599,6 @@
   "3363": {
    "id": "3363",
    "first_seen": "2026-11-03T15:44:24Z",
-   "headline": "Russian bombing of Ukrainian aid centre kills 24 people: Zelenskyy",
    "state": "emergence",
    "last_seen": "2026-11-08T18:25:36Z",
    "weekly": [
@@ -1702,45 +1616,14 @@
     "fi": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Russian bombing of Ukrainian aid centre kills 24 people: Zelenskyy",
-     "u": "https://www.aljazeera.com/news/2026/11/2/russian-bombing-of-ukrainian-aid-centre-kills-24-people-zelenskyy",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-02T18:23:02Z"
-    },
-    {
-     "t": "Ukraine-Krieg: Dutzende Tote bei Luftangriff nahe Saporischschja",
-     "u": "https://www.wiwo.de/politik/ausland/ukraine-krieg-dutzende-tote-bei-luftangriff-nahe-saporischschja/100266761.html",
-     "d": "wiwo.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-02T18:27:45Z"
-    },
-    {
-     "t": "Russian bombing of Ukrainian aid centre kills at least 26, Kyiv says",
-     "u": "https://www.theguardian.com/world/2026/nov/03/russia-bombs-ukrainian-aid-centre-komyshuvakha",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-03T01:13:52Z"
-    }
-   ],
    "abroad_first": "2026-11-02T02:48:59Z",
-   "headline_en": "Russian bombing of Ukrainian aid centre kills 24 people: Zelenskyy",
-   "headline_fi": "Ainakin 26 kuoli iskussa humanitaarisen avun jakopaikkaan",
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-11-02T18:48:51Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/7-10108013",
-    "t": "Rysk attack mot skyddscenter dödade över 20 människor",
-    "s": 0.888
+    "d": "yle.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1870,7 +1753,6 @@
   "3302": {
    "id": "3302",
    "first_seen": "2026-11-01T14:46:55Z",
-   "headline": "UK adventurer arrives home after epic 28-year trek across jungles and frozen sea",
    "state": "acceleration",
    "last_seen": "2026-11-08T18:26:07Z",
    "weekly": [
@@ -1889,45 +1771,14 @@
     "fi": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "UK adventurer arrives home after epic 28-year trek across jungles and frozen sea",
-     "u": "https://www.scmp.com/sport/other-sport/article/3373024/uk-adventurer-arrives-home-after-epic-28-year-trek-across-jungles-and-frozen-sea",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-02T13:11:09Z"
-    },
-    {
-     "t": "کارل بشبی کی 28 برس اور 50 ہزار کلو میٹر پیدل سفر کے بعد گھر واپسی",
-     "u": "https://www.bbc.com/urdu/articles/c8kgevdd100ko",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "urd",
-     "p": "2026-11-03T02:31:39Z"
-    },
-    {
-     "t": "Video. British adventurer returns home after 28-year journey around the world",
-     "u": "https://www.euronews.com/video/2026/11/02/british-adventurer-returns-home-after-28-year-journey-around-the-world",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-02T21:25:52Z"
-    }
-   ],
    "abroad_first": "2026-10-29T16:13:12Z",
-   "headline_en": "UK adventurer arrives home after epic 28-year trek across jungles and frozen sea",
-   "headline_fi": "Karl Bushby palasi kotiinsa käveltyään 58 000 kilometriä",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-10-31T19:17:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012379823.html",
-    "t": "Mies lähti kävelemään Amerikan eteläkärjestä 28 vuotta sitten, saapuu viimein kotiin Englantiin",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 4,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -2389,7 +2240,6 @@
   "3323": {
    "id": "3323",
    "first_seen": "2026-11-02T15:12:59Z",
-   "headline": "Ukraine, Russia report hacking attacks on emergency alert apps",
    "state": "acceleration",
    "last_seen": "2026-11-08T18:26:30Z",
    "weekly": [
@@ -2407,45 +2257,14 @@
     "us": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Ukraine, Russia report hacking attacks on emergency alert apps",
-     "u": "https://www.dw.com/en/ukraine-russia-report-hacking-attacks-on-emergency-alert-apps/live-79825079",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-02T02:48:59Z"
-    },
-    {
-     "t": "Fake nuclear warning from hacked app sparks unease but not panic in Ukraine",
-     "u": "https://www.bbc.com/news/articles/cwx28mngxz8do",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-02T18:34:24Z"
-    },
-    {
-     "t": "Ukraine und Russland melden Cyberangriffe auf ihre Warn-Apps",
-     "u": "https://www.spiegel.de/ausland/russland-ukraine-krieg-cyberangriffe-auf-warn-apps-in-kyjiw-und-moskau-a-38dab164-8f31-445e-9a81-c9b64004668c",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-02T02:09:00Z"
-    }
-   ],
    "abroad_first": "2026-11-01T22:28:04Z",
-   "headline_en": "Ukraine, Russia report hacking attacks on emergency alert apps",
-   "headline_fi": "Ukrainalaisten puhelimiin tuli vääriä hälytyksiä ydinuhasta - hakkerit asialla myös Venäjällä",
    "markets_abroad": 3,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-11-02T01:17:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012381383.html",
-    "t": "Kansalaisia iskuilta varoittaviin sovelluksiin hyökättiin, kertovat Ukraina ja Venäjä",
-    "s": 0.847
+    "d": "hs.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -2883,7 +2702,6 @@
   "3372": {
    "id": "3372",
    "first_seen": "2026-11-03T15:44:33Z",
-   "headline": "Marvell to buy Nvidia-backed Lumentum in a $115bn all-stock deal",
    "state": "acceleration",
    "last_seen": "2026-11-08T18:26:27Z",
    "weekly": [
@@ -2900,35 +2718,7 @@
     "de": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Marvell to buy Nvidia-backed Lumentum in a $115bn all-stock deal",
-     "u": "https://thenextweb.com/news/marvell-lumentum-acquisition-115bn-all-stock",
-     "d": "thenextweb.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-02T13:07:13Z"
-    },
-    {
-     "t": "Marvell's $115 Billion Lumentum Deal Could Reshape AI Networking",
-     "u": "https://www.forbes.com/sites/stevemcdowell/2026/11/02/marvells-115-billion-lumentum-deal-could-reshape-ai-networking/",
-     "d": "forbes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-02T00:00:00Z"
-    },
-    {
-     "t": "Jim Cramer's top 10 things to watch in the stock market Monday",
-     "u": "https://www.cnbc.com/investingclub/2026/11/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-02T13:56:54Z"
-    }
-   ],
    "abroad_first": "2026-11-02T00:00:00Z",
-   "headline_en": "Marvell to buy Nvidia-backed Lumentum in a $115bn all-stock deal",
-   "headline_fi": null,
    "markets_abroad": 3,
    "subjects": [
     "business",
@@ -2941,10 +2731,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-02T21:17:08Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/95a5d997-2319-4b09-83ca-a3b3ccb1fe83",
-    "t": "Teknologiayhtiöt painoivat Nasdaqia - Öljy halpeni reippaasti",
-    "s": 0.867
+    "d": "kauppalehti.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T15:21:46Z"
@@ -3063,7 +2850,6 @@
   "3373": {
    "id": "3373",
    "first_seen": "2026-11-03T15:44:34Z",
-   "headline": "Half-witted at best, a people-pleaser at worst: step forward, Chris Philp",
    "state": "acceleration",
    "last_seen": "2026-11-08T18:25:59Z",
    "weekly": [
@@ -3080,35 +2866,7 @@
     "de": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Half-witted at best, a people-pleaser at worst: step forward, Chris Philp",
-     "u": "https://www.theguardian.com/politics/2026/nov/02/half-witted-at-best-a-people-pleaser-at-worst-step-forward-chris-philp",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-02T19:27:09Z"
-    },
-    {
-     "t": "Care workers to be allowed to settle in UK faster under Mahmood’s watered-down plans",
-     "u": "https://www.independent.co.uk/news/uk/politics/care-worker-shabana-mahmood-ilr-migration-covid-b3077686.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-02T15:53:56Z"
-    },
-    {
-     "t": "London Playbook PM: In the Mahmood to compromise",
-     "u": "https://www.politico.eu/newsletter/london-playbook/london-playbook-pm-in-the-mahmood-to-compromise/",
-     "d": "politico.eu",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-02T17:45:00Z"
-    }
-   ],
    "abroad_first": "2026-11-01T18:48:23Z",
-   "headline_en": "Half-witted at best, a people-pleaser at worst: step forward, Chris Philp",
-   "headline_fi": null,
    "markets_abroad": 3,
    "subjects": [
     "policy"
@@ -3270,7 +3028,6 @@
   "3400": {
    "id": "3400",
    "first_seen": "2026-11-04T16:18:47Z",
-   "headline": "Champions League comebacks: What are the other best after Manchester United beat Roma",
    "state": "emergence",
    "last_seen": "2026-11-08T18:25:10Z",
    "weekly": [
@@ -3288,35 +3045,7 @@
     "us": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Champions League comebacks: What are the other best after Manchester United beat Roma",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c64g1dg0d84ko",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-03T23:25:20Z"
-    },
-    {
-     "t": "'I wasn't performing': Bruno Fernandes says Carrick was right to drop him after criticism",
-     "u": "https://www.theguardian.com/football/2026/nov/03/bruno-fernandes-manchester-united-michael-carrick-roma-champions-league",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-03T23:49:09Z"
-    },
-    {
-     "t": "Champions League: Manchester United sendet ein Lebenszeichen, PSG im Torrausch",
-     "u": "https://www.welt.de/sport/fussball/article6aea5eee9664b64e37ecc316/champions-league-manchester-united-sendet-ein-lebenszeichen-psg-im-torrausch.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-03T22:50:50Z"
-    }
-   ],
    "abroad_first": "2026-11-03T22:10:39Z",
-   "headline_en": "Champions League comebacks: What are the other best after Manchester United beat Roma",
-   "headline_fi": null,
    "markets_abroad": 4,
    "subjects": [],
    "relevant": false
@@ -3425,7 +3154,6 @@
   "3332": {
    "id": "3332",
    "first_seen": "2026-11-02T15:13:04Z",
-   "headline": "German police investigating after needles found in Halloween candy",
    "state": "acceleration",
    "last_seen": "2026-11-08T18:25:38Z",
    "weekly": [
@@ -3441,35 +3169,7 @@
     "fi": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "German police investigating after needles found in Halloween candy",
-     "u": "https://www.dw.com/en/german-police-investigating-after-needles-found-in-halloween-candy/a-79825051",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-02T01:16:30Z"
-    },
-    {
-     "t": "Alarm w Niemczech. Po Halloween dzieci znajdują igły w słodyczach",
-     "u": "https://www.dw.com/pl/alarm-w-niemczech-po-halloween-dzieci-znajduj%C4%85-ig%C5%82y-w-s%C5%82odyczach/a-79831477",
-     "d": "dw.com",
-     "c": "de",
-     "l": "pl",
-     "p": "2026-11-02T14:52:14Z"
-    },
-    {
-     "t": "Alerta en Alemania por el hallazgo de agujas en dulces de Halloween",
-     "u": "https://www.dw.com/es/alerta-en-alemania-por-el-hallazgo-de-agujas-en-dulces-de-halloween/a-79831066",
-     "d": "dw.com",
-     "c": "de",
-     "l": "es",
-     "p": "2026-11-02T14:11:29Z"
-    }
-   ],
    "abroad_first": "2026-11-01T00:58:42Z",
-   "headline_en": "German police investigating after needles found in Halloween candy",
-   "headline_fi": "9-vuotias poika haukkasi halloween-karkkia - sisältä paljastui karmea yllätys",
    "markets_abroad": 1,
    "subjects": [],
    "relevant": false
@@ -4005,9 +3705,6 @@
   "3389": {
    "id": "3389",
    "first_seen": "2026-11-03T15:44:50Z",
-   "headline": "Marius Borg Høiby ska försättas på fri fot",
-   "headline_en": null,
-   "headline_fi": "Norjassa oikeus vapautti Marius Borg Høibyn kotiarestista",
    "state": "emergence",
    "last_seen": "2026-11-08T18:26:25Z",
    "weekly": [
@@ -4024,32 +3721,6 @@
     "de": 2
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Marius Borg Høiby ska försättas på fri fot",
-     "u": "https://www.svt.se/nyheter/utrikes/marius-borg-hoiby-ska-forsattas-pa-fri-fot",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-02T16:15:13Z"
-    },
-    {
-     "t": "Sohn der norwegischen Königin: Marius Borg Høiby soll aus U-Haft entlassen werden",
-     "u": "https://www.welt.de/vermischtes/kriminalitaet/article6ae8d036482c56d13c43acfd/sohn-der-norwegischen-koenigin-marius-borg-hiby-soll-aus-u-haft-entlassen-werden.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-02T18:19:34Z"
-    },
-    {
-     "t": "Marius Borg Høiby muss doch erst mal weiter in Untersuchungshaft bleiben",
-     "u": "https://www.spiegel.de/panorama/justiz/marius-borg-hoiby-muss-doch-erst-mal-weiter-in-untersuchungshaft-bleiben-a-3e18db74-80c6-408d-ad9f-ebab87dc7866",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-04T16:42:00Z"
-    }
-   ],
    "abroad_first": "2026-11-02T16:15:13Z",
    "markets_abroad": 2,
    "subjects": [],
@@ -4059,10 +3730,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-02T16:29:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/viihde/art-2000012383691.html",
-    "t": "Marius pääsee \"käytännössä vapaaksi\" - syyttäjä valittaa",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 5,
    "arrived_at": "2026-11-05T18:30:52Z"
@@ -4250,9 +3918,6 @@
   "3326": {
    "id": "3326",
    "first_seen": "2026-11-02T15:13:01Z",
-   "headline": "Jack Campbell: Detroit Lions star continues to recover in hospital after neck injury",
-   "headline_en": "Jack Campbell: Detroit Lions star continues to recover in hospital after neck injury",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-08T18:26:06Z",
    "weekly": [
@@ -4269,32 +3934,6 @@
     "intl": 2
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Jack Campbell: Detroit Lions star continues to recover in hospital after neck injury",
-     "u": "https://www.bbc.co.uk/sport/american-football/articles/ck9qz90z951po",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-02T21:45:33Z"
-    },
-    {
-     "t": "Lions shaken after All-Pro linebacker Jack Campbell taken to hospital with 'scary' neck injury",
-     "u": "https://www.theguardian.com/sport/2026/nov/01/lions-shaken-after-all-pro-linebacker-jack-campbell-taken-to-hospital-with-scary-neck-injury",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-02T00:09:54Z"
-    },
-    {
-     "t": "Lions' Jack Campbell remains hospitalized after 'scary' neck injury but initial signs are positive",
-     "u": "https://www.theguardian.com/sport/2026/nov/02/lions-give-positive-update-on-jack-campbell-after-scary-neck-injury-sends-linebacker-to-hospital",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-02T21:15:43Z"
-    }
-   ],
    "abroad_first": "2026-11-01T20:49:44Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -4508,9 +4147,6 @@
   "3434": {
    "id": "3434",
    "first_seen": "2026-11-04T16:19:07Z",
-   "headline": "Parikymmentä vuotta vanha Nasan teleskooppi syöksyi Maan kiertoradalta",
-   "headline_en": "NASA's Swift space telescope plunges back to Earth in fiery demise",
-   "headline_fi": "Parikymmentä vuotta vanha Nasan teleskooppi syöksyi Maan kiertoradalta",
    "state": "acceleration",
    "last_seen": "2026-11-08T18:26:10Z",
    "weekly": [
@@ -4529,32 +4165,6 @@
     "intl": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "NASA's Swift space telescope plunges back to Earth in fiery demise",
-     "u": "https://www.dw.com/en/nasas-swift-space-telescope-plunges-back-to-earth-in-fiery-demise/a-79859805",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-05T04:40:26Z"
-    },
-    {
-     "t": "NASA space telescope plunges to Earth after two decades studying cosmic explosions",
-     "u": "https://apnews.com/article/swift-observatory-telescope-hubble-5c19afdd7867dc88d68ea61dba1fbaee",
-     "d": "apnews.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-04T19:41:38Z"
-    },
-    {
-     "t": "Decades-old NASA telescope heading back to Earth — to crash",
-     "u": "https://www.independent.co.uk/news/world/americas/nasa-swift-telescope-plunging-toward-earth-b3077159.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-01T18:34:01Z"
-    }
-   ],
    "abroad_first": "2026-10-31T12:03:18Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -5044,9 +4654,6 @@
   "3440": {
    "id": "3440",
    "first_seen": "2026-11-04T16:19:18Z",
-   "headline": "Merz i Zełenski w Berlinie: Europa musi mieć głos w sprawie pokoju",
-   "headline_en": "Ukraine war: Germany's Merz doubts Russia is serious about a truce",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-08T18:26:02Z",
    "weekly": [
@@ -5062,32 +4669,6 @@
     "intl": 2
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Merz i Zełenski w Berlinie: Europa musi mieć głos w sprawie pokoju",
-     "u": "https://www.dw.com/pl/ze%C5%82enski-wskazuje-trzy-warunki-rozm%C3%B3w-z-rosj%C4%85-merz-domaga-si%C4%99-udzia%C5%82u-europy/a-79844344",
-     "d": "dw.com",
-     "c": "de",
-     "l": "pl",
-     "p": "2026-11-03T16:01:30Z"
-    },
-    {
-     "t": "Ukraine war: Germany's Merz doubts Russia is serious about a truce",
-     "u": "https://www.dw.com/en/ukraine-war-merz-doubts-russia-is-serious-about-a-truce/a-79836026",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-03T08:23:12Z"
-    },
-    {
-     "t": "Merz'den Trump'a G20 çağrısı: Zelenskiy de davet edilsin",
-     "u": "https://www.dw.com/tr/zelenskiy-berlinde-merz-ile-g%C3%B6r%C3%BC%C5%9Ft%C3%BC-avrupa-m%C3%BCzakere-masas%C4%B1nda-yer-almal%C4%B1/a-79846232",
-     "d": "dw.com",
-     "c": "de",
-     "l": "tr",
-     "p": "2026-11-03T18:03:39Z"
-    }
-   ],
    "abroad_first": "2026-11-03T08:23:12Z",
    "markets_abroad": 2,
    "subjects": [
@@ -5657,9 +5238,6 @@
   "3387": {
    "id": "3387",
    "first_seen": "2026-11-03T15:44:49Z",
-   "headline": "Vägrade betala - körde på anställd",
-   "headline_en": "Wizz Air flight from London in emergency landing after bomb threat",
-   "headline_fi": "Pommiuhka keskeytti Wizz Airin lennon",
    "state": "emergence",
    "last_seen": "2026-11-08T18:25:58Z",
    "weekly": [
@@ -5677,32 +5255,6 @@
     "intl": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Flugzeug muss wegen Bombendrohung in Budapest notlanden",
-     "u": "https://www.spiegel.de/ausland/ungarn-flugzeug-muss-wegen-bombendrohung-in-budapest-notlanden-a-c17974e2-af3e-419e-a630-e8f4cde67c21",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-02T20:13:00Z"
-    },
-    {
-     "t": "Wizz Air flight from London in emergency landing after bomb threat",
-     "u": "https://www.bbc.com/news/articles/c6rryvwre0p5o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-02T14:35:38Z"
-    },
-    {
-     "t": "У Європі сім літаків за добу отримали погрози про мінування",
-     "u": "https://www.dw.com/uk/u-evropi-sim-litakiv-za-dobu-otrimali-povidomlenna-pro-zagrozu-vibuhu/a-79849019",
-     "d": "dw.com",
-     "c": "de",
-     "l": "uk",
-     "p": "2026-11-04T02:26:19Z"
-    }
-   ],
    "abroad_first": "2026-11-02T14:01:49Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -5834,9 +5386,6 @@
   "3329": {
    "id": "3329",
    "first_seen": "2026-11-02T15:13:03Z",
-   "headline": "'A matter of respect': Ferrari boss scolds Lewis Hamilton, Charles Leclerc after Mexico GP",
-   "headline_en": "'A matter of respect': Ferrari boss scolds Lewis Hamilton, Charles Leclerc after Mexico GP",
-   "headline_fi": "Ferrarilla kuohuu - tähtikuljettajat pomon puhutteluun",
    "state": "acceleration",
    "last_seen": "2026-11-08T18:25:15Z",
    "weekly": [
@@ -5855,32 +5404,6 @@
     "de": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "'A matter of respect': Ferrari boss scolds Lewis Hamilton, Charles Leclerc after Mexico GP",
-     "u": "https://www.nytimes.com/athletic/7746066/2026/11/01/lewis-hamilton-charles-leclerc-ferrari-f1-mexico-gp/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-02T01:32:13Z"
-    },
-    {
-     "t": "Ferrari drivers say Mexico row settled after talks",
-     "u": "https://www.reuters.com/sports/formula1/ferrari-drivers-say-mexico-row-settled-after-talks-2026-11-08/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-08T00:28:55Z"
-    },
-    {
-     "t": "Sao Paulo Grand Prix: Hamilton-Leclerc problem, Red Bull, McLaren and Qatar-Abu Dhabi deadline looming",
-     "u": "https://www.bbc.co.uk/sport/formula1/articles/cm62y4283534o",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-06T20:52:24Z"
-    }
-   ],
    "abroad_first": "2026-11-02T01:32:13Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -5959,9 +5482,6 @@
   "3514": {
    "id": "3514",
    "first_seen": "2026-11-06T17:15:55Z",
-   "headline": "Video: Opinion | Big Money's Playbook Finally Failed",
-   "headline_en": "Musk’s midterm candidates lost almost everywhere, Texas included",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-08T18:25:38Z",
    "weekly": [
@@ -5978,32 +5498,6 @@
     "us": 1
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Musk’s midterm candidates lost almost everywhere, Texas included",
-     "u": "https://thenextweb.com/news/musk-midterms-candidates-lost-texas-tesla-spacex-shares",
-     "d": "thenextweb.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-05T12:33:27Z"
-    },
-    {
-     "t": "As Australia ponders how to deal with a castrated Trump administration, one lesson is clear: 'It's the economy, stupid'",
-     "u": "https://www.theguardian.com/commentisfree/2026/nov/05/as-australia-ponders-how-to-deal-with-a-castrated-trump-administration-one-lesson-is-clear-its-the-economy-stupid",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T22:34:09Z"
-    },
-    {
-     "t": "アングル：マスク氏の共和党大盤振る舞いは空振り　下院3勝33敗　上院全敗か",
-     "u": "https://www.reuters.com/jp/world/us/34G5HYDGSRPT3K7VCOILCR7H7I-2026-11-06/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-06T00:02:27Z"
-    }
-   ],
    "abroad_first": "2026-11-04T00:00:00Z",
    "markets_abroad": 3,
    "subjects": [
@@ -21773,7 +21267,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-08T14:31:00Z",
+   "checked": "2026-12-08T21:01:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22452,7 +21946,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-08T14:31:00Z",
+   "checked": "2026-12-08T21:01:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24455,7 +23949,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-08T14:31:00Z",
+   "checked": "2026-12-08T21:01:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25303,7 +24797,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-08T14:31:00Z",
+   "checked": "2026-12-08T21:01:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25486,7 +24980,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-08T14:31:00Z",
+   "checked": "2026-12-08T21:01:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26691,7 +26185,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-08T14:31:00Z",
+   "checked": "2026-12-08T21:01:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27066,7 +26560,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-08T14:31:00Z",
+   "checked": "2026-12-08T21:01:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27424,7 +26918,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-08T14:31:00Z",
+   "checked": "2026-12-08T21:01:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28112,7 +27606,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-08T14:31:00Z",
+   "checked": "2026-12-08T21:01:01Z",
    "check_how": "url",
    "check_error": null
   },
