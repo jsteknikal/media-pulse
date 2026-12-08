@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-08T05:25:27Z",
+  "last_run": "2026-12-08T08:30:49Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -19017,7 +19017,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-08T02:15:40Z",
+   "checked": "2026-12-08T08:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21773,7 +21773,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-08T02:15:40Z",
+   "checked": "2026-12-08T08:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22438,7 +22438,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-08T02:15:40Z",
+   "checked": "2026-12-08T08:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24440,7 +24440,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-08T02:15:40Z",
+   "checked": "2026-12-08T08:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24661,21 +24661,23 @@
    "first_seen": "2026-12-01T08:19:21Z",
    "headline": "Löpare gripna i Chile - skändade nationalmonument",
    "headline_en": "Chile arrests French runners for allegedly trespassing on 600-year-old 'Giant of Tarapaca' artwork",
-   "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-05T23:59:17Z",
+   "headline_fi": "14 ranskalaista asteli kielletyllä alueella, saivat suuret sakot ja maahantulokiellon Chileen",
+   "state": "acceleration",
+   "last_seen": "2026-12-06T12:12:42Z",
    "weekly": [
     0,
     0,
-    0,
-    18
+    2,
+    16
    ],
-   "this_week": 18,
-   "velocity": 3.6,
+   "this_week": 16,
+   "velocity": 8,
    "markets": {
     "se": 1,
-    "de": 3,
-    "uk": 2
+    "de": 2,
+    "uk": 1,
+    "intl": 1,
+    "fi": 1
    },
    "outlets": 6,
    "samples": [
@@ -24705,7 +24707,7 @@
     }
    ],
    "abroad_first": "2026-11-29T21:06:03Z",
-   "markets_abroad": 3,
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   },
@@ -25286,7 +25288,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-08T02:15:40Z",
+   "checked": "2026-12-08T08:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25297,14 +25299,14 @@
    "headline_en": "Are AR-15s Too Popular To Outlaw? Attorney Reacts To Supreme Court Hearing On Assault Weapons Bans",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-07T12:46:58Z",
+   "last_seen": "2026-12-08T01:15:50Z",
    "weekly": [
     0,
     0,
-    2,
-    19
+    5,
+    16
    ],
-   "this_week": 19,
+   "this_week": 16,
    "velocity": 20,
    "markets": {
     "us": 8,
@@ -25343,7 +25345,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-07T19:45:39Z",
+   "checked": "2026-12-08T08:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25469,7 +25471,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-08T02:15:40Z",
+   "checked": "2026-12-08T08:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26665,7 +26667,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-08T02:15:40Z",
+   "checked": "2026-12-08T08:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27040,7 +27042,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-08T02:15:40Z",
+   "checked": "2026-12-08T08:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27398,7 +27400,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-08T02:15:40Z",
+   "checked": "2026-12-08T08:30:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27425,6 +27427,471 @@
    "samples": [],
    "abroad_first": "2026-12-08T01:14:32Z",
    "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "5007": {
+   "id": "5007",
+   "first_seen": "2026-12-03T09:51:39Z",
+   "headline": "Ford recalls 800,000 SUVs after deaths linked to exhaust part leaks",
+   "headline_en": "Ford recalls 800,000 SUVs after deaths linked to exhaust part leaks",
+   "headline_fi": "Kaksi kuoli häkämyrkytykseen Fordin autossa: yli 800 000 katumaasturia vedetty takaisin",
+   "state": "emergence",
+   "last_seen": "2026-12-08T01:15:50Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "intl": 3,
+    "de": 3,
+    "uk": 1,
+    "us": 2,
+    "fi": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Ford recalls 800,000 SUVs after deaths linked to exhaust part leaks",
+     "u": "https://www.reuters.com/video/watch/idRW281702122026RP1/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-02T17:58:41Z"
+    },
+    {
+     "t": "News kompakt: Neuer Druck auf Trump im Fall Epstein",
+     "u": "https://www.dw.com/de/neuer-druck-auf-trump-im-fall-epstein-news-kompakt-das-wichtigste-kurz-gefasst/a-80125258",
+     "d": "dw.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-03T07:59:50Z"
+    },
+    {
+     "t": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+     "u": "https://www.bbc.co.uk/news/articles/cq98x906k86go",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-02T21:35:09Z"
+    }
+   ],
+   "abroad_first": "2026-12-02T00:00:00Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "sustainability"
+   ],
+   "relevant": true,
+   "checked": "2026-12-08T08:30:49Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-02T14:45:22Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20260277",
+    "t": "Ford vetää Yhdysvalloissa takaisin yli 700 000 ajoneuvoa",
+    "s": 0.89
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-08T08:30:49Z"
+  },
+  "5090": {
+   "id": "5090",
+   "first_seen": "2026-12-04T10:34:22Z",
+   "headline": "Ministeri Rydman syytti kansliapäällikköä kapinoinnista STEA-kiistassa",
+   "headline_en": null,
+   "headline_fi": "Ministeri Rydman syytti kansliapäällikköä kapinoinnista STEA-kiistassa",
+   "state": "emergence",
+   "last_seen": "2026-12-08T01:15:08Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-04T10:34:22Z",
+   "markets_abroad": 0,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true
+  },
+  "5164": {
+   "id": "5164",
+   "first_seen": "2026-12-05T11:23:58Z",
+   "headline": "Ukraine yet to receive G20 invitation as Putin opts to send Lavrov to Miami",
+   "headline_en": "Trump says he does not think Putin will attend G20 summit",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-08T01:14:53Z",
+   "weekly": [
+    0,
+    0,
+    4,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.25,
+   "markets": {
+    "intl": 3,
+    "de": 3
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Trump says he does not think Putin will attend G20 summit",
+     "u": "https://www.reuters.com/world/trump-says-he-does-not-think-putin-will-attend-g20-summit-2026-12-04/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T21:48:11Z"
+    },
+    {
+     "t": "Putin set to skip Trump-hosted G20 summit in Florida",
+     "u": "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T20:44:14Z"
+    },
+    {
+     "t": "Putin set to skip Trump-hosted G20 summit in Florida",
+     "u": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida/",
+     "d": "japantimes.co.jp",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T23:15:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-04T15:08:17Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-08T08:30:49Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-03T18:07:13Z",
+    "d": "kauppalehti.fi",
+    "u": "https://www.kauppalehti.fi/uutiset/a/904550d4-7efb-4749-8b3b-4e73d76bfff2",
+    "t": "WSJ: Rubio varoitti Natoa suljettujen ovien takana - Putin ei halua rauhaa",
+    "s": 0.845
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-08T08:30:49Z"
+  },
+  "4838": {
+   "id": "4838",
+   "first_seen": "2026-12-01T08:19:18Z",
+   "headline": "Canadian government hit by AI-enabled hackers, may pull sites offline",
+   "headline_en": "Canadian government hit by AI-enabled hackers, may pull sites offline",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-07T12:47:20Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "intl": 5,
+    "uk": 2,
+    "de": 2,
+    "us": 1
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Canadian government hit by AI-enabled hackers, may pull sites offline",
+     "u": "https://thenextweb.com/news/canada-ai-enabled-cyberattack-government-networks",
+     "d": "thenextweb.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-01T09:14:17Z"
+    },
+    {
+     "t": "Canadian government detects suspected AI-assisted cyberattack",
+     "u": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-01T04:05:16Z"
+    },
+    {
+     "t": "Anthropic says it has found theoretical weaknesses in encryption technology",
+     "u": "https://www.bbc.com/news/articles/c6y80vl349zko",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-01T08:40:34Z"
+    }
+   ],
+   "abroad_first": "2026-12-01T01:35:00Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "tech",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-08T08:30:49Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-01T07:27:00Z",
+    "d": "tivi.fi",
+    "u": "https://www.tivi.fi/uutiset/a/ebd0296d-3551-4909-a2a7-bdc3689781c5",
+    "t": "Huolestuttava havainto Kanadassa - Sivuja laitetaan säppiin",
+    "s": 0.844
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-08T08:30:49Z"
+  },
+  "4841": {
+   "id": "4841",
+   "first_seen": "2026-12-01T08:19:20Z",
+   "headline": "Saksa varoittaa Ukrainaa iskuista venäläisaluksiin Itämerellä ja Välimerellä",
+   "headline_en": "Ukraine war briefing: Russia seizing displaced Ukrainians' homes in 'mass confiscation', UN warns",
+   "headline_fi": "Saksa varoittaa Ukrainaa iskuista venäläisaluksiin Itämerellä ja Välimerellä",
+   "state": "emergence",
+   "last_seen": "2026-12-06T12:11:26Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3,
+   "markets": {
+    "uk": 1,
+    "fi": 1,
+    "de": 5,
+    "intl": 2
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Ukraine war briefing: Russia seizing displaced Ukrainians' homes in 'mass confiscation', UN warns",
+     "u": "https://www.theguardian.com/world/2026/dec/01/ukraine-war-briefing-russia-seizing-displaced-ukrainians-homes-in-mass-confiscation-un-warns",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-01T01:41:03Z"
+    },
+    {
+     "t": "Ukrainekrieg: Merz will keine ukrainischen Angriffe in der Ostsee",
+     "u": "https://www.spiegel.de/politik/deutschland/ukraine-krieg-friedrich-merz-will-keine-ukrainischen-angriffe-in-der-ostsee-a-89db99ef-8974-4d87-a1c4-c35b9ecf0964",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-11-30T15:47:00Z"
+    },
+    {
+     "t": "Ukraine-Krieg: Berlin bremst beim Kampf gegen Putins Schattenflotte",
+     "u": "https://www.handelsblatt.com/politik/international/ukraine-krieg-berlin-bremst-beim-kampf-gegen-putins-schattenflotte/100263462.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-03T03:02:42Z"
+    }
+   ],
+   "abroad_first": "2026-11-30T08:02:37Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-08T08:30:49Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-11-30T19:40:00Z",
+    "d": "hs.fi",
+    "u": "https://www.hs.fi/politiikka/art-2000012448158.html",
+    "t": "Saksa varoittaa Ukrainaa iskuista venäläisaluksiin Itämerellä ja Välimerellä",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-08T08:30:49Z"
+  },
+  "5085": {
+   "id": "5085",
+   "first_seen": "2026-12-04T10:34:18Z",
+   "headline": "Nepal's Official Death Toll From Summer Floods Rises Past 5,000",
+   "headline_en": "Nepal's Official Death Toll From Summer Floods Rises Past 5,000",
+   "headline_fi": "Nepal julisti kuolleeksi yli 3 900 elokuun tuhoisissa tulvissa kadonnutta",
+   "state": "emergence",
+   "last_seen": "2026-12-08T01:15:24Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "us": 1,
+    "fi": 1,
+    "uk": 3,
+    "de": 2,
+    "intl": 3
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Nepal's Official Death Toll From Summer Floods Rises Past 5,000",
+     "u": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-04T09:31:57Z"
+    },
+    {
+     "t": "Thousands missing in Nepal floods dead, clearing way for financial aid",
+     "u": "https://www.independent.co.uk/news/world/asia/nepal-floods-missing-dead-compensation-b3096600.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-04T03:54:41Z"
+    },
+    {
+     "t": "Nepal erklärt fast 4000 Vermisste nach Sturzflut für tot",
+     "u": "https://www.faz.net/aktuell/gesellschaft/ungluecke/nepal-erklaert-fast-4000-vermisste-nach-sturzflut-fuer-tot-accg-201741253.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-03T12:15:38Z"
+    }
+   ],
+   "abroad_first": "2026-12-03T02:45:00Z",
+   "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
+  },
+  "5257": {
+   "id": "5257",
+   "first_seen": "2026-12-06T12:11:01Z",
+   "headline": "Mike Waltz: Who is Trump's new White House press secretary?",
+   "headline_en": "Mike Waltz: Who is Trump's new White House press secretary?",
+   "headline_fi": "Signalissa mokaillut mies Valkoisen talon lehdistösihteeriksi",
+   "state": "emergence",
+   "last_seen": "2026-12-08T01:15:00Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "uk": 3,
+    "intl": 3,
+    "fi": 3,
+    "se": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Mike Waltz: Who is Trump's new White House press secretary?",
+     "u": "https://www.bbc.com/news/articles/cwvg2vqem094o",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-05T10:04:08Z"
+    },
+    {
+     "t": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+     "u": "https://www.bbc.com/news/articles/c6894k714nelo",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-05T05:25:10Z"
+    },
+    {
+     "t": "Who is Mike Waltz, Donald Trump's new White House press secretary?",
+     "u": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-05T21:46:35Z"
+    }
+   ],
+   "abroad_first": "2026-12-05T04:54:37Z",
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "4790": {
+   "id": "4790",
+   "first_seen": "2026-11-30T07:45:00Z",
+   "headline": "Beach Boys-sångaren död",
+   "headline_en": "The Beach Boys co-founder Mike Love dies aged 85",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-05T23:59:38Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "se": 2,
+    "uk": 2,
+    "de": 1,
+    "fi": 1,
+    "us": 1,
+    "intl": 3
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Beach Boys-sångaren död",
+     "u": "https://www.dn.se/direkt/2026-11-29/beach-boys-sangaren-dod/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-11-29T04:42:09Z"
+    },
+    {
+     "t": "The Beach Boys co-founder Mike Love dies aged 85",
+     "u": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-29T05:27:49Z"
+    },
+    {
+     "t": "Beach Boys co-founder and singer, Mike Love, dies aged 85",
+     "u": "https://www.theguardian.com/culture/2026/nov/29/beach-boys-co-founder-and-singer-mike-love-dies-aged-85",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-11-29T07:05:44Z"
+    }
+   ],
+   "abroad_first": "2026-11-29T04:42:09Z",
+   "markets_abroad": 5,
    "subjects": [],
    "relevant": false
   }
