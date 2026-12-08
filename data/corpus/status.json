@@ -1,13 +1,13 @@
 {
- "last_run": "2026-12-08T23:01:00Z",
+ "last_run": "2026-12-08T23:15:40Z",
  "source": "corpus-api",
  "high_water": "2026-12-08T22:56:32Z",
  "recent": {
   "13c8688e22ea": "2026-12-08T22:56:32Z"
  },
  "pages": 1,
- "received": 12,
- "tagged": 1,
+ "received": 1,
+ "tagged": 0,
  "rebuilt": false,
  "markets": [
   "de",
