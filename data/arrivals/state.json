@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-08T14:31:00Z",
+  "last_run": "2026-12-08T17:45:39Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 26,
+  "similar_left": 43,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -25984,7 +25984,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-08T11:30:54Z",
+   "checked": "2026-12-08T17:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26044,7 +26044,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-08T11:30:54Z",
+   "checked": "2026-12-08T17:45:39Z",
    "check_how": "url",
    "check_error": null
   },
