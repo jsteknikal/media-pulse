@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-09T00:01:06Z",
+  "last_run": "2026-12-09T03:15:39Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 35,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -21267,7 +21267,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-08T21:01:01Z",
+   "checked": "2026-12-09T03:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21345,24 +21345,39 @@
    "id": "4744",
    "first_seen": "2026-11-29T07:03:47Z",
    "headline": "Abstentions could boost far-right AfD into Saxony-Anhalt's government",
-   "headline_en": null,
+   "headline_en": "Abstentions could boost far-right AfD into Saxony-Anhalt's government",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:27:22Z",
+   "last_seen": "2026-12-09T02:08:01Z",
    "weekly": [
-    9,
+    8,
     11,
-    58,
-    115
+    62,
+    112
    ],
-   "this_week": 115,
-   "velocity": 2.5,
+   "this_week": 112,
+   "velocity": 1.8064516129032258,
    "markets": {
-    "de": 9,
-    "intl": 1
+    "de": 10
    },
    "outlets": 5,
    "samples": [
+    {
+     "t": "Abstentions could boost far-right AfD into Saxony-Anhalt's government",
+     "u": "https://www.dw.com/en/abstentions-could-boost-far-right-afd-into-saxony-anhalts-government/a-80145120",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-05T10:23:06Z"
+    },
+    {
+     "t": "Die AfD bereitet sich seit Monaten auf die Regierung in Sachsen-Anhalt vor",
+     "u": "https://www.nzz.ch/deutschland/so-bereitet-sich-die-afd-auf-die-regierung-in-sachsen-anhalt-vor-ld.10079538",
+     "d": "nzz.ch",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-07T04:30:00Z"
+    },
     {
      "t": "Sachsen-Anhalt: Merkel warnt vor Wahl des AfD-Manns Siegmund zum Regierungschef",
      "u": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-merkel-warnt-vor-wahl-des-afd-manns-siegmund-zum-regierungschef/100274669.html",
@@ -21370,26 +21385,10 @@
      "c": "de",
      "l": "de",
      "p": "2026-12-03T07:05:05Z"
-    },
-    {
-     "t": "Erster AfD-Ministerpräsident?: Offene Fragen vor Regierungschef-Wahl in Sachsen-Anhalt",
-     "u": "https://www.handelsblatt.com/politik/deutschland/erster-afd-ministerpraesident-offene-fragen-vor-regierungschef-wahl-in-sachsen-anhalt/100274126.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-01T13:40:17Z"
-    },
-    {
-     "t": "Ulrich Siegmund: Wahl zum Ministerpräsidenten - so läuft es in Sachsen-Anhalt",
-     "u": "https://www.wiwo.de/politik/deutschland/ulrich-siegmund-wahl-zum-ministerpraesidenten-so-laeuft-es-in-sachsen-anhalt/100273671.html",
-     "d": "wiwo.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-04T08:11:00Z"
     }
    ],
    "abroad_first": "2026-11-27T04:00:11Z",
-   "markets_abroad": 2,
+   "markets_abroad": 1,
    "subjects": [
     "policy"
    ],
@@ -21946,7 +21945,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-08T21:01:01Z",
+   "checked": "2026-12-09T03:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22387,14 +22386,14 @@
    "headline_en": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
    "headline_fi": "Korkein oikeus päätti: Nidal Hasan teloitetaan lauantaina ampumalla",
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:28:13Z",
+   "last_seen": "2026-12-09T02:08:49Z",
    "weekly": [
     0,
-    2,
-    38,
-    131
+    8,
+    44,
+    119
    ],
-   "this_week": 131,
+   "this_week": 119,
    "velocity": 3.4473684210526314,
    "markets": {
     "us": 2,
@@ -22955,14 +22954,14 @@
    "headline_en": "Explainer: Why the race is on to protect encryption from AI and quantum computers",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:27:20Z",
+   "last_seen": "2026-12-09T02:08:03Z",
    "weekly": [
     0,
     0,
-    41,
-    292
+    50,
+    283
    ],
-   "this_week": 292,
+   "this_week": 283,
    "velocity": 6.3,
    "markets": {
     "de": 4,
@@ -23949,7 +23948,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-08T21:01:01Z",
+   "checked": "2026-12-09T03:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24542,14 +24541,14 @@
    "headline_en": "Ukraine: Pistorius warns Putin over 'provocative' strike near embassy",
    "headline_fi": "Venäjä iski kansallisoopperaan Kiovassa",
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:28:53Z",
+   "last_seen": "2026-12-09T02:09:21Z",
    "weekly": [
     0,
     0,
-    7,
-    70
+    21,
+    56
    ],
-   "this_week": 70,
+   "this_week": 56,
    "velocity": 10,
    "markets": {
     "de": 7,
@@ -24609,16 +24608,16 @@
    "headline": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
    "headline_en": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
    "headline_fi": "Norja vaihtaa yllättäen Nobelin rauhanpalkintokomitean puheenjohtajan",
-   "state": "emergence",
-   "last_seen": "2026-12-08T13:28:32Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-09T02:09:03Z",
    "weekly": [
     0,
     0,
-    0,
-    29
+    1,
+    28
    ],
-   "this_week": 29,
-   "velocity": 5.8,
+   "this_week": 28,
+   "velocity": 28,
    "markets": {
     "us": 2,
     "fi": 2,
@@ -24797,7 +24796,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-08T21:01:01Z",
+   "checked": "2026-12-09T03:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24980,7 +24979,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-08T21:01:01Z",
+   "checked": "2026-12-09T03:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24991,7 +24990,7 @@
    "headline_en": "Five dead at Russian nuclear arms research facility after ammunition explosion",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-08T13:28:41Z",
+   "last_seen": "2026-12-09T02:09:11Z",
    "weekly": [
     0,
     0,
@@ -25087,7 +25086,7 @@
    "headline_en": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
    "headline_fi": "Trumpin entinen neuvonantaja John Bolton tuomittiin kuudeksi kuukaudeksi vankeuteen",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:52Z",
+   "last_seen": "2026-12-09T02:08:32Z",
    "weekly": [
     0,
     0,
@@ -25157,7 +25156,7 @@
    "headline_en": "Macron, Burnham and the unlikely phone call",
    "headline_fi": "Kreml julkaisi törkeän väärennöksen Euroopan vahingoksi todella oudossa paikassa - Jäätävä varoitus Venäjän aikeista",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:28:02Z",
+   "last_seen": "2026-12-09T02:08:39Z",
    "weekly": [
     0,
     0,
@@ -25225,7 +25224,7 @@
    "headline_en": "World in Brief: American jobs fall unexpectedly; markets drop too",
    "headline_fi": "Yhdysvaltojen työmarkkinoilla menossa suuri mullistus",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:28:10Z",
+   "last_seen": "2026-12-09T02:08:47Z",
    "weekly": [
     0,
     0,
@@ -25377,7 +25376,7 @@
    "headline_en": "Venezuela opposition's Edmundo Gonzalez to return from exile after 2 years",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-08T13:28:34Z",
+   "last_seen": "2026-12-09T02:09:06Z",
    "weekly": [
     0,
     0,
@@ -25489,11 +25488,11 @@
    "headline_en": "Does Tesla have to dispose of its Shanghai assembly amid SpaceX merger talks?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:27:51Z",
+   "last_seen": "2026-12-09T02:08:30Z",
    "weekly": [
     2,
-    2,
-    3,
+    4,
+    1,
     20
    ],
    "this_week": 20,
@@ -25549,7 +25548,7 @@
    "headline_en": "EU accuses Meta of failing to protect users of its sites from scam ads",
    "headline_fi": "Huijaukset rehottavat somessa - EU uhkaa Metaa jopa yli 10 miljardin euron sakolla",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:28:51Z",
+   "last_seen": "2026-12-09T02:09:19Z",
    "weekly": [
     0,
     0,
@@ -25621,11 +25620,11 @@
    "headline_en": "Supersized El Niño to persist into 2027, prolonging extreme weather risk, WMO says",
    "headline_fi": "Jopa satoja tuhansia tappava ilmiö pitkittyy kuukausilla",
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:28:54Z",
+   "last_seen": "2026-12-09T02:09:22Z",
    "weekly": [
     0,
-    0,
-    2,
+    1,
+    1,
     18
    ],
    "this_week": 18,
@@ -25675,7 +25674,7 @@
    "headline_en": "'Act now' on AI weapons threat, warns UK spy chief",
    "headline_fi": "Britannian tiedustelujohtaja varoittaa \"katastrofaalisesta\" riskistä",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:22Z",
+   "last_seen": "2026-12-09T02:08:05Z",
    "weekly": [
     0,
     0,
@@ -25772,14 +25771,14 @@
    "headline_en": "Houthi attack damages Riyadh tower, storm floods Gaza tents and UAE withdraws from Sudan Quad group | The National",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:27:32Z",
+   "last_seen": "2026-12-09T02:08:13Z",
    "weekly": [
-    15,
-    2,
-    2,
-    30
+    14,
+    3,
+    9,
+    22
    ],
-   "this_week": 30,
+   "this_week": 22,
    "velocity": 7.333333333333333,
    "markets": {
     "de": 3,
@@ -25839,7 +25838,7 @@
    "headline_en": "Pakistan: Militants storm mining project and take foreign hostages",
    "headline_fi": "CNN: Pakistanin kaivoshyökkäyksessä kuoli australialainen ja eteläafrikkalaisia",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:50Z",
+   "last_seen": "2026-12-09T02:08:30Z",
    "weekly": [
     0,
     0,
@@ -25892,7 +25891,7 @@
    "headline_en": "US says American aircraft mistakenly targeted F-16 downed near Iran",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:36Z",
+   "last_seen": "2026-12-09T02:08:17Z",
    "weekly": [
     0,
     0,
@@ -25959,7 +25958,7 @@
    "headline_en": "Trump Names Michael Waltz as Next White House Press Secretary",
    "headline_fi": "Trump nimittää maan YK-lähettilään Valkoisen talon lehdistösihteeriksi",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:24Z",
+   "last_seen": "2026-12-09T02:08:07Z",
    "weekly": [
     0,
     0,
@@ -26015,7 +26014,7 @@
    "headline_en": "China tunnel fire kills 26, world's deadliest in years",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-08T13:28:26Z",
+   "last_seen": "2026-12-09T02:08:58Z",
    "weekly": [
     0,
     0,
@@ -26185,7 +26184,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-08T21:01:01Z",
+   "checked": "2026-12-09T03:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26444,14 +26443,14 @@
    "headline_en": "What 23-hour trading of US stocks means for European investors",
    "headline_fi": "Yhdysvaltain pörsseihin historiallinen muutos - Näin Nordnet, OP ja Danske reagoivat",
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:27:34Z",
+   "last_seen": "2026-12-09T02:08:15Z",
    "weekly": [
     0,
     0,
-    5,
-    35
+    6,
+    34
    ],
-   "this_week": 35,
+   "this_week": 34,
    "velocity": 6,
    "markets": {
     "intl": 4,
@@ -26560,7 +26559,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-08T21:01:01Z",
+   "checked": "2026-12-09T03:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26571,14 +26570,14 @@
    "headline_en": "Video and gallery: Finland marks 109 years of independence",
    "headline_fi": "Muistatko Linnan juhlien ikimuistoiset puvut? Jos saat tästä visasta 12/12, voit alkaa odotella omaa kutsuasi",
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:27:42Z",
+   "last_seen": "2026-12-09T02:08:21Z",
    "weekly": [
     1,
-    0,
-    15,
-    58
+    7,
+    9,
+    57
    ],
-   "this_week": 58,
+   "this_week": 57,
    "velocity": 3.8666666666666667,
    "markets": {
     "fi": 10
@@ -26599,7 +26598,7 @@
    "headline_en": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:45Z",
+   "last_seen": "2026-12-09T02:08:25Z",
    "weekly": [
     0,
     0,
@@ -26654,11 +26653,11 @@
    "headline_en": "Mercedes rules out closing German factories after deal with unions",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:27:52Z",
+   "last_seen": "2026-12-09T02:08:31Z",
    "weekly": [
     17,
-    4,
-    4,
+    6,
+    2,
     29
    ],
    "this_week": 29,
@@ -26707,11 +26706,11 @@
    "headline_en": "Premier League reveals Man City appeal timeline and publishes full decision of guilty verdict",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:27:20Z",
+   "last_seen": "2026-12-09T02:08:03Z",
    "weekly": [
-    2,
-    2,
-    4,
+    1,
+    3,
+    3,
     41
    ],
    "this_week": 41,
@@ -26814,7 +26813,7 @@
    "headline_en": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
    "headline_fi": "Rauhan ja rakkauden\" lentokone kävi Havannassa vaatimassa Kuuballe vapautta",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:45Z",
+   "last_seen": "2026-12-09T02:08:25Z",
    "weekly": [
     0,
     0,
@@ -26918,7 +26917,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-08T21:01:01Z",
+   "checked": "2026-12-09T03:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26929,14 +26928,14 @@
    "headline_en": null,
    "headline_fi": "56 min: Alpo Laitila loukkaa itseään",
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:28:16Z",
+   "last_seen": "2026-12-09T02:07:59Z",
    "weekly": [
     0,
     0,
     1,
-    37
+    39
    ],
-   "this_week": 37,
+   "this_week": 39,
    "velocity": 36,
    "markets": {
     "fi": 10
@@ -27023,16 +27022,16 @@
    "headline": "Ministeri Rydman syytti kansliapäällikköä kapinoinnista STEA-kiistassa",
    "headline_en": null,
    "headline_fi": "Ministeri Rydman syytti kansliapäällikköä kapinoinnista STEA-kiistassa",
-   "state": "emergence",
-   "last_seen": "2026-12-08T13:28:02Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-09T02:08:40Z",
    "weekly": [
     0,
     0,
-    0,
-    18
+    1,
+    17
    ],
-   "this_week": 18,
-   "velocity": 3.2,
+   "this_week": 17,
+   "velocity": 17,
    "markets": {
     "fi": 10
    },
@@ -27489,7 +27488,7 @@
    "headline_en": "Elon Musk's Tesla and SpaceX call off merger talks",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:23Z",
+   "last_seen": "2026-12-09T02:08:06Z",
    "weekly": [
     0,
     0,
@@ -27558,7 +27557,7 @@
    "headline_en": "Yonhap News Summary",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:24Z",
+   "last_seen": "2026-12-09T02:08:06Z",
    "weekly": [
     0,
     0,
@@ -27606,7 +27605,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-08T21:01:01Z",
+   "checked": "2026-12-09T03:15:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27617,7 +27616,7 @@
    "headline_en": "Le Pen meets Meloni in Rome as Europe's right-wing weighs next moves",
    "headline_fi": "Kireissä väleissä olleet Giorgia Meloni ja Marine Le Pen tapasivat",
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:27:52Z",
+   "last_seen": "2026-12-09T02:08:32Z",
    "weekly": [
     0,
     0,
@@ -27684,7 +27683,7 @@
    "headline_en": "Global arms industry revenues reach record high, with military AI companies growing fastest",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:45Z",
+   "last_seen": "2026-12-09T02:08:25Z",
    "weekly": [
     0,
     0,
@@ -27753,7 +27752,7 @@
    "headline_en": null,
    "headline_fi": "Mediat: Tuntematon mies tunkeutui Ruotsin tuoreen ulkoministerin Ebba Buschin kotiin",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:28:01Z",
+   "last_seen": "2026-12-09T02:08:39Z",
    "weekly": [
     0,
     0,
@@ -27791,7 +27790,7 @@
    "headline_en": "Ukraine-Russia war latest: CIA chief explains what it will take for Putin to consider peace",
    "headline_fi": "CIA:n johtaja: Putin voi harkita diplomatiaa, jos Ukraina kestää vielä yhden talven",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:50Z",
+   "last_seen": "2026-12-09T02:08:30Z",
    "weekly": [
     0,
     0,
@@ -27860,14 +27859,14 @@
    "headline_en": "Trump threatens Ukraine aid cuts if US government shuts down",
    "headline_fi": "Trumpilta kova uhkaus",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:25Z",
+   "last_seen": "2026-12-09T02:07:59Z",
    "weekly": [
     0,
     0,
     0,
-    20
+    21
    ],
-   "this_week": 20,
+   "this_week": 21,
    "velocity": 4,
    "markets": {
     "de": 2,
@@ -27930,7 +27929,7 @@
    "headline_en": "Britain's sweeping social media ban for under-16s to begin in May 2027",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:21Z",
+   "last_seen": "2026-12-09T02:08:04Z",
    "weekly": [
     0,
     0,
@@ -27999,7 +27998,7 @@
    "headline_en": "New York Times agrees to acquire film platform Letterboxd for $330m",
    "headline_fi": "The New York Times ostaa elokuvasivusto Letterboxdin",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:34Z",
+   "last_seen": "2026-12-09T02:08:15Z",
    "weekly": [
     0,
     0,
@@ -28068,7 +28067,7 @@
    "headline_en": "New Yorkers march to honour Chinese chef killed in subway attack",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:21Z",
+   "last_seen": "2026-12-09T02:08:04Z",
    "weekly": [
     0,
     0,
@@ -28122,7 +28121,7 @@
    "headline_en": "12 years on, the hunt for Malaysia Airlines flight MH370 is back under way",
    "headline_fi": "Yli kymmenen vuotta sitten kadonneen malesialaiskoneen etsinnät jatkuvat jälleen",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:35Z",
+   "last_seen": "2026-12-09T02:08:16Z",
    "weekly": [
     0,
     0,
@@ -28176,7 +28175,7 @@
    "headline_en": null,
    "headline_fi": "Puhelimet huutavat kohta Ruotsissa",
    "state": "emergence",
-   "last_seen": "2026-12-08T13:27:47Z",
+   "last_seen": "2026-12-09T02:08:27Z",
    "weekly": [
     0,
     0,
@@ -28220,6 +28219,68 @@
    "markets_abroad": 1,
    "subjects": [],
    "relevant": false
+  },
+  "5440": {
+   "id": "5440",
+   "first_seen": "2026-12-09T02:09:18Z",
+   "headline": "Umstrittener Verteidigungsminister: Trump widerspricht Berichten über geplanten Rauswurf von Hegseth",
+   "headline_en": "Trump denies planning to sack 'Bad Ass' defence chief Hegseth",
+   "headline_fi": "Joutuuko Hegseth \"teuraalle\"? Trump tyrmää raivokkaasti",
+   "state": "emergence",
+   "last_seen": "2026-12-09T02:09:18Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    24
+   ],
+   "this_week": 24,
+   "velocity": 4.8,
+   "markets": {
+    "de": 3,
+    "intl": 1,
+    "us": 1,
+    "uk": 1,
+    "se": 1,
+    "fi": 2
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Umstrittener Verteidigungsminister: Trump widerspricht Berichten über geplanten Rauswurf von Hegseth",
+     "u": "https://www.spiegel.de/ausland/pete-hegseth-donald-trump-will-verteidigungsminister-doch-im-amt-halten-a-17c5e90c-1106-450f-9074-bc41886c3ce3",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-03T13:49:00Z"
+    },
+    {
+     "t": "Trump denies planning to sack 'Bad Ass' defence chief Hegseth",
+     "u": "https://www.scmp.com/news/world/united-states-canada/article/3376777/trump-denies-planning-sack-bad-ass-defence-chief-hegseth",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-03T15:35:49Z"
+    },
+    {
+     "t": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth",
+     "u": "https://time.com/article/2026/12/03/trump-denies-pete-hegseth-defense-secretary-replacements-report/",
+     "d": "time.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-03T17:17:36Z"
+    }
+   ],
+   "abroad_first": "2026-12-03T12:21:52Z",
+   "markets_abroad": 5,
+   "subjects": [
+    "geopolitics",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-09T03:15:39Z",
+   "check_how": "url",
+   "check_error": null
   }
  }
 }
