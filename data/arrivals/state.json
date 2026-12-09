@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-09T12:15:43Z",
+  "last_run": "2026-12-09T15:15:44Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -21203,7 +21203,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T09:15:40Z",
+   "checked": "2026-12-09T15:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21280,18 +21280,18 @@
   "4744": {
    "id": "4744",
    "first_seen": "2026-11-29T07:03:47Z",
-   "headline": "Abstentions could boost far-right AfD into Saxony-Anhalt's government",
+   "headline": "Ministerpräsident Siegmund ernennt Minister",
    "headline_en": "Abstentions could boost far-right AfD into Saxony-Anhalt's government",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:08:01Z",
+   "last_seen": "2026-12-09T14:18:56Z",
    "weekly": [
-    8,
-    11,
+    10,
+    12,
     62,
-    112
+    317
    ],
-   "this_week": 112,
+   "this_week": 317,
    "velocity": 1.8064516129032258,
    "markets": {
     "de": 10
@@ -21881,7 +21881,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-09T09:15:40Z",
+   "checked": "2026-12-09T15:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22322,11 +22322,11 @@
    "headline_en": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
    "headline_fi": "Korkein oikeus päätti: Nidal Hasan teloitetaan lauantaina ampumalla",
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:08:49Z",
+   "last_seen": "2026-12-09T14:19:11Z",
    "weekly": [
     0,
     8,
-    44,
+    45,
     119
    ],
    "this_week": 119,
@@ -22819,55 +22819,57 @@
   "4906": {
    "id": "4906",
    "first_seen": "2026-12-02T09:03:36Z",
-   "headline": "Live updates: Schumer and Van Hollen are facing off in a vote to become Senate Democratic leader",
-   "headline_en": "Live updates: Schumer and Van Hollen are facing off in a vote to become Senate Democratic leader",
-   "headline_fi": "Schumer jatkaa Yhdysvaltain senaatin demokraattijohtajana",
+   "headline": "World in Brief: America's allegations against Megaspeed; Anthropic's cryptography safeguards",
+   "headline_en": "World in Brief: America's allegations against Megaspeed; Anthropic's cryptography safeguards",
+   "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-07T12:45:30Z",
+   "last_seen": "2026-12-09T14:19:06Z",
    "weekly": [
-    27,
+    28,
     9,
-    10,
-    47
+    39,
+    109
    ],
-   "this_week": 47,
-   "velocity": 7.166666666666667,
+   "this_week": 109,
+   "velocity": 2.7948717948717947,
    "markets": {
-    "us": 4,
-    "uk": 4,
-    "fi": 2
+    "uk": 3,
+    "us": 3,
+    "intl": 3,
+    "se": 1
    },
    "outlets": 7,
    "samples": [
     {
-     "t": "Live updates: Schumer and Van Hollen are facing off in a vote to become Senate Democratic leader",
-     "u": "https://apnews.com/live/congress-democrats-leadership-schumer-van-hollen-news-updates-12-01-2026",
-     "d": "apnews.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-01T08:45:00Z"
-    },
-    {
-     "t": "Chuck Schumer picked as US Senate Majority Leader",
-     "u": "https://www.bbc.com/news/articles/c6ly52eezxd7o",
-     "d": "bbc.com",
+     "t": "World in Brief: America's allegations against Megaspeed; Anthropic's cryptography safeguards",
+     "u": "https://www.economist.com/the-world-in-brief/2026/12/08/4bd21528-ab78-4bef-afee-f0ca88d3aac2",
+     "d": "economist.com",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-01T16:13:11Z"
+     "p": "2026-12-08T23:00:04Z"
     },
     {
-     "t": "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
-     "u": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+     "t": "Falling Behind",
+     "u": "https://www.nytimes.com/2026/12/08/briefing/falling-behind.html",
      "d": "nytimes.com",
      "c": "us",
      "l": "en",
-     "p": "2026-12-01T10:04:14Z"
+     "p": "2026-12-08T16:00:12Z"
+    },
+    {
+     "t": "Economists expect Federal Reserve to make back-to-back rate increases",
+     "u": "https://www.ft.com/content/084a131b-ddaf-4cc2-9105-fc43d66080fc",
+     "d": "ft.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-08T14:00:07Z"
     }
    ],
    "abroad_first": "2026-11-29T18:33:17Z",
-   "markets_abroad": 2,
+   "markets_abroad": 4,
    "subjects": [
-    "tech"
+    "tech",
+    "business"
    ],
    "relevant": true,
    "checked": "2026-12-02T10:30:59Z",
@@ -22886,18 +22888,18 @@
   "4832": {
    "id": "4832",
    "first_seen": "2026-12-01T08:19:15Z",
-   "headline": "Explainer: Why the race is on to protect encryption from AI and quantum computers",
+   "headline": "Crypto rout rattles investors as Hong Kong positions itself as digital asset hub",
    "headline_en": "Explainer: Why the race is on to protect encryption from AI and quantum computers",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:08:03Z",
+   "last_seen": "2026-12-09T14:18:53Z",
    "weekly": [
     0,
     0,
     50,
-    283
+    318
    ],
-   "this_week": 283,
+   "this_week": 318,
    "velocity": 6.3,
    "markets": {
     "de": 4,
@@ -23884,7 +23886,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-09T09:15:40Z",
+   "checked": "2026-12-09T15:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24477,7 +24479,7 @@
    "headline_en": "Ukraine: Pistorius warns Putin over 'provocative' strike near embassy",
    "headline_fi": "Venäjä iski kansallisoopperaan Kiovassa",
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:09:21Z",
+   "last_seen": "2026-12-09T14:20:49Z",
    "weekly": [
     0,
     0,
@@ -24545,7 +24547,7 @@
    "headline_en": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
    "headline_fi": "Norja vaihtaa yllättäen Nobelin rauhanpalkintokomitean puheenjohtajan",
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:09:03Z",
+   "last_seen": "2026-12-09T14:20:34Z",
    "weekly": [
     0,
     0,
@@ -24732,7 +24734,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-09T09:15:40Z",
+   "checked": "2026-12-09T15:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24915,7 +24917,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T09:15:40Z",
+   "checked": "2026-12-09T15:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24926,14 +24928,14 @@
    "headline_en": "Five dead at Russian nuclear arms research facility after ammunition explosion",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T02:09:11Z",
+   "last_seen": "2026-12-09T14:19:49Z",
    "weekly": [
     0,
     0,
     0,
-    66
+    67
    ],
-   "this_week": 66,
+   "this_week": 67,
    "velocity": 13.2,
    "markets": {
     "de": 6,
@@ -25022,7 +25024,7 @@
    "headline_en": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
    "headline_fi": "Trumpin entinen neuvonantaja John Bolton tuomittiin kuudeksi kuukaudeksi vankeuteen",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:32Z",
+   "last_seen": "2026-12-09T14:20:13Z",
    "weekly": [
     0,
     0,
@@ -25092,7 +25094,7 @@
    "headline_en": "Macron, Burnham and the unlikely phone call",
    "headline_fi": "Kreml julkaisi törkeän väärennöksen Euroopan vahingoksi todella oudossa paikassa - Jäätävä varoitus Venäjän aikeista",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:39Z",
+   "last_seen": "2026-12-09T14:20:16Z",
    "weekly": [
     0,
     0,
@@ -25160,7 +25162,7 @@
    "headline_en": "World in Brief: American jobs fall unexpectedly; markets drop too",
    "headline_fi": "Yhdysvaltojen työmarkkinoilla menossa suuri mullistus",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:47Z",
+   "last_seen": "2026-12-09T14:20:22Z",
    "weekly": [
     0,
     0,
@@ -25312,7 +25314,7 @@
    "headline_en": "Venezuela opposition's Edmundo Gonzalez to return from exile after 2 years",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T02:09:06Z",
+   "last_seen": "2026-12-09T14:20:36Z",
    "weekly": [
     0,
     0,
@@ -25424,7 +25426,7 @@
    "headline_en": "Does Tesla have to dispose of its Shanghai assembly amid SpaceX merger talks?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:08:30Z",
+   "last_seen": "2026-12-09T14:20:12Z",
    "weekly": [
     2,
     4,
@@ -25484,7 +25486,7 @@
    "headline_en": "EU accuses Meta of failing to protect users of its sites from scam ads",
    "headline_fi": "Huijaukset rehottavat somessa - EU uhkaa Metaa jopa yli 10 miljardin euron sakolla",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:09:19Z",
+   "last_seen": "2026-12-09T14:20:47Z",
    "weekly": [
     0,
     0,
@@ -25556,7 +25558,7 @@
    "headline_en": "Supersized El Niño to persist into 2027, prolonging extreme weather risk, WMO says",
    "headline_fi": "Jopa satoja tuhansia tappava ilmiö pitkittyy kuukausilla",
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:09:22Z",
+   "last_seen": "2026-12-09T14:20:50Z",
    "weekly": [
     0,
     1,
@@ -25606,35 +25608,27 @@
   "5255": {
    "id": "5255",
    "first_seen": "2026-12-06T12:10:57Z",
-   "headline": "'Act now' on AI weapons threat, warns UK spy chief",
+   "headline": "MI6-Chefin warnt vor \"potentiell katastrophalen Risiken\" von KI",
    "headline_en": "'Act now' on AI weapons threat, warns UK spy chief",
-   "headline_fi": "Britannian tiedustelujohtaja varoittaa \"katastrofaalisesta\" riskistä",
+   "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:05Z",
+   "last_seen": "2026-12-09T14:18:55Z",
    "weekly": [
     0,
     0,
     0,
-    40
+    41
    ],
-   "this_week": 40,
-   "velocity": 5.2,
+   "this_week": 41,
+   "velocity": 8.2,
    "markets": {
-    "de": 6,
+    "de": 7,
+    "uk": 1,
     "intl": 1,
-    "us": 1,
-    "fi": 2
+    "us": 1
    },
    "outlets": 10,
    "samples": [
-    {
-     "t": "'Act now' on AI weapons threat, warns UK spy chief",
-     "u": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-12-05T13:45:22Z"
-    },
     {
      "t": "MI6-Chefin warnt vor \"potentiell katastrophalen Risiken\" von KI",
      "u": "https://www.faz.net/aktuell/politik/ausland/mi6-chefin-warnt-vor-potentiell-katastrophalen-risiken-von-ki-201747858.html",
@@ -25650,10 +25644,18 @@
      "c": "de",
      "l": "de",
      "p": "2026-12-05T16:34:00Z"
+    },
+    {
+     "t": "\"Für 2027 sehe ich eine Welt des Unfriedens, die komplex, umkämpft...",
+     "u": "https://www.diepresse.com/41525301/fuer-2027-sehe-ich-eine-welt-des-unfriedens-die-komplex-umkaempft-und",
+     "d": "diepresse.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-05T16:21:06Z"
     }
    ],
    "abroad_first": "2026-12-05T13:06:38Z",
-   "markets_abroad": 3,
+   "markets_abroad": 4,
    "subjects": [
     "tech",
     "geopolitics"
@@ -25707,7 +25709,7 @@
    "headline_en": "Houthi attack damages Riyadh tower, storm floods Gaza tents and UAE withdraws from Sudan Quad group | The National",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:08:13Z",
+   "last_seen": "2026-12-09T14:19:29Z",
    "weekly": [
     14,
     3,
@@ -25715,13 +25717,13 @@
     22
    ],
    "this_week": 22,
-   "velocity": 7.333333333333333,
+   "velocity": 2.4444444444444446,
    "markets": {
     "de": 3,
     "intl": 6,
     "us": 1
    },
-   "outlets": 7,
+   "outlets": 9,
    "samples": [
     {
      "t": "Unwetter verschärft Not im zerstörten Gazastreifen",
@@ -25740,12 +25742,12 @@
      "p": "2026-12-03T05:07:04Z"
     },
     {
-     "t": "Winter storm exposes Gaza's fragile shelters, risks meningitis outbreak",
-     "u": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak",
-     "d": "aljazeera.com",
+     "t": "Flooding increases health risks in winter for Gazans living in tents",
+     "u": "https://www.scmp.com/news/world/middle-east/article/3376914/flooding-increases-health-risks-winter-gazans-living-tents",
+     "d": "scmp.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-02T10:10:35Z"
+     "p": "2026-12-04T12:40:23Z"
     }
    ],
    "abroad_first": "2026-12-02T10:10:35Z",
@@ -25770,18 +25772,18 @@
   "5147": {
    "id": "5147",
    "first_seen": "2026-12-05T11:23:50Z",
-   "headline": "Pakistan: Militants storm mining project and take foreign hostages",
+   "headline": "Bodies of foreigners killed in Pakistan mining camp attack flown to Karachi",
    "headline_en": "Pakistan: Militants storm mining project and take foreign hostages",
    "headline_fi": "CNN: Pakistanin kaivoshyökkäyksessä kuoli australialainen ja eteläafrikkalaisia",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:30Z",
+   "last_seen": "2026-12-09T14:19:45Z",
    "weekly": [
     0,
     0,
     0,
-    51
+    55
    ],
-   "this_week": 51,
+   "this_week": 55,
    "velocity": 10.2,
    "markets": {
     "de": 5,
@@ -25827,14 +25829,14 @@
    "headline_en": "US says American aircraft mistakenly targeted F-16 downed near Iran",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:17Z",
+   "last_seen": "2026-12-09T14:19:31Z",
    "weekly": [
     0,
     0,
     0,
-    57
+    59
    ],
-   "this_week": 57,
+   "this_week": 59,
    "velocity": 11.4,
    "markets": {
     "de": 2,
@@ -25890,18 +25892,18 @@
   "5148": {
    "id": "5148",
    "first_seen": "2026-12-05T11:23:51Z",
-   "headline": "Trump Names Michael Waltz as Next White House Press Secretary",
+   "headline": "Trump names UN ambassador Mike Waltz as next White House press secretary",
    "headline_en": "Trump Names Michael Waltz as Next White House Press Secretary",
    "headline_fi": "Trump nimittää maan YK-lähettilään Valkoisen talon lehdistösihteeriksi",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:07Z",
+   "last_seen": "2026-12-09T14:19:20Z",
    "weekly": [
     0,
     0,
     0,
-    32
+    36
    ],
-   "this_week": 32,
+   "this_week": 36,
    "velocity": 6.4,
    "markets": {
     "us": 2,
@@ -25950,7 +25952,7 @@
    "headline_en": "China tunnel fire kills 26, world's deadliest in years",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:58Z",
+   "last_seen": "2026-12-09T14:20:30Z",
    "weekly": [
     0,
     0,
@@ -26375,18 +26377,18 @@
   "4920": {
    "id": "4920",
    "first_seen": "2026-12-02T09:03:47Z",
-   "headline": "Wall Street to launch all-night share trading",
+   "headline": "Commentary: US stock markets move towards around-the-clock trading - is that a good thing?",
    "headline_en": "What 23-hour trading of US stocks means for European investors",
    "headline_fi": "Yhdysvaltain pörsseihin historiallinen muutos - Näin Nordnet, OP ja Danske reagoivat",
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:08:15Z",
+   "last_seen": "2026-12-09T14:19:33Z",
    "weekly": [
     0,
     0,
     6,
-    34
+    38
    ],
-   "this_week": 34,
+   "this_week": 38,
    "velocity": 6,
    "markets": {
     "intl": 4,
@@ -26449,14 +26451,14 @@
    "headline_en": "Why are Hezbollah supporters protesting in Lebanon and what is at stake? | The National",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-08T13:27:55Z",
+   "last_seen": "2026-12-09T14:19:37Z",
    "weekly": [
     0,
     0,
-    6,
-    21
+    11,
+    24
    ],
-   "this_week": 21,
+   "this_week": 24,
    "velocity": 3,
    "markets": {
     "intl": 9,
@@ -26495,7 +26497,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T09:15:40Z",
+   "checked": "2026-12-09T15:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26506,14 +26508,14 @@
    "headline_en": "Video and gallery: Finland marks 109 years of independence",
    "headline_fi": "Muistatko Linnan juhlien ikimuistoiset puvut? Jos saat tästä visasta 12/12, voit alkaa odotella omaa kutsuasi",
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:08:21Z",
+   "last_seen": "2026-12-09T14:19:58Z",
    "weekly": [
     1,
     7,
     9,
-    57
+    58
    ],
-   "this_week": 57,
+   "this_week": 58,
    "velocity": 3.8666666666666667,
    "markets": {
     "fi": 10
@@ -26530,18 +26532,18 @@
   "5297": {
    "id": "5297",
    "first_seen": "2026-12-07T12:45:20Z",
-   "headline": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+   "headline": "Israel tötet Hamas-Militärchef bei Luftangriff",
    "headline_en": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:25Z",
+   "last_seen": "2026-12-09T14:20:00Z",
    "weekly": [
     0,
     0,
     0,
-    25
+    26
    ],
-   "this_week": 25,
+   "this_week": 26,
    "velocity": 5,
    "markets": {
     "intl": 4,
@@ -26589,14 +26591,14 @@
    "headline_en": "Mercedes rules out closing German factories after deal with unions",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:08:31Z",
+   "last_seen": "2026-12-09T14:19:40Z",
    "weekly": [
     17,
     6,
     2,
-    29
+    34
    ],
-   "this_week": 29,
+   "this_week": 34,
    "velocity": 6,
    "markets": {
     "de": 5,
@@ -26642,14 +26644,14 @@
    "headline_en": "Premier League reveals Man City appeal timeline and publishes full decision of guilty verdict",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:08:03Z",
+   "last_seen": "2026-12-09T14:19:02Z",
    "weekly": [
     1,
     3,
     3,
-    41
+    49
    ],
-   "this_week": 41,
+   "this_week": 49,
    "velocity": 5.75,
    "markets": {
     "uk": 4,
@@ -26749,14 +26751,14 @@
    "headline_en": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
    "headline_fi": "Rauhan ja rakkauden\" lentokone kävi Havannassa vaatimassa Kuuballe vapautta",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:25Z",
+   "last_seen": "2026-12-09T14:19:36Z",
    "weekly": [
     0,
     0,
     0,
-    24
+    26
    ],
-   "this_week": 24,
+   "this_week": 26,
    "velocity": 4.8,
    "markets": {
     "uk": 2,
@@ -26853,7 +26855,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-09T09:15:40Z",
+   "checked": "2026-12-09T15:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26864,14 +26866,14 @@
    "headline_en": null,
    "headline_fi": "56 min: Alpo Laitila loukkaa itseään",
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:07:59Z",
+   "last_seen": "2026-12-09T14:19:11Z",
    "weekly": [
     0,
     0,
     1,
-    39
+    49
    ],
-   "this_week": 39,
+   "this_week": 49,
    "velocity": 36,
    "markets": {
     "fi": 10
@@ -26987,14 +26989,14 @@
    "headline_en": "Ukraine yet to receive G20 invitation as Putin opts to send Lavrov to Miami",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:09:05Z",
+   "last_seen": "2026-12-09T14:19:55Z",
    "weekly": [
     0,
     0,
     4,
-    16
+    17
    ],
-   "this_week": 16,
+   "this_week": 17,
    "velocity": 4,
    "markets": {
     "intl": 4,
@@ -27424,14 +27426,14 @@
    "headline_en": "Elon Musk's Tesla and SpaceX call off merger talks",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:06Z",
+   "last_seen": "2026-12-09T14:19:03Z",
    "weekly": [
     0,
     0,
     0,
-    59
+    87
    ],
-   "this_week": 59,
+   "this_week": 87,
    "velocity": 11.8,
    "markets": {
     "uk": 3,
@@ -27493,14 +27495,14 @@
    "headline_en": "Yonhap News Summary",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:06Z",
+   "last_seen": "2026-12-09T14:19:05Z",
    "weekly": [
     0,
     0,
     0,
-    32
+    36
    ],
-   "this_week": 32,
+   "this_week": 36,
    "velocity": 2.4,
    "markets": {
     "intl": 7,
@@ -27541,7 +27543,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-09T09:15:40Z",
+   "checked": "2026-12-09T15:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27552,14 +27554,14 @@
    "headline_en": "Le Pen meets Meloni in Rome as Europe's right-wing weighs next moves",
    "headline_fi": "Kireissä väleissä olleet Giorgia Meloni ja Marine Le Pen tapasivat",
    "state": "acceleration",
-   "last_seen": "2026-12-09T02:08:32Z",
+   "last_seen": "2026-12-09T14:19:34Z",
    "weekly": [
     0,
     0,
     2,
-    24
+    26
    ],
-   "this_week": 24,
+   "this_week": 26,
    "velocity": 5,
    "markets": {
     "intl": 8,
@@ -27619,7 +27621,7 @@
    "headline_en": "Global arms industry revenues reach record high, with military AI companies growing fastest",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:25Z",
+   "last_seen": "2026-12-09T14:20:08Z",
    "weekly": [
     0,
     0,
@@ -27688,14 +27690,14 @@
    "headline_en": null,
    "headline_fi": "Mediat: Tuntematon mies tunkeutui Ruotsin tuoreen ulkoministerin Ebba Buschin kotiin",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:39Z",
+   "last_seen": "2026-12-09T14:19:39Z",
    "weekly": [
     0,
     0,
     0,
-    20
+    22
    ],
-   "this_week": 20,
+   "this_week": 22,
    "velocity": 2.4,
    "markets": {
     "fi": 2,
@@ -27726,14 +27728,14 @@
    "headline_en": "Ukraine-Russia war latest: CIA chief explains what it will take for Putin to consider peace",
    "headline_fi": "CIA:n johtaja: Putin voi harkita diplomatiaa, jos Ukraina kestää vielä yhden talven",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:30Z",
+   "last_seen": "2026-12-09T14:19:01Z",
    "weekly": [
     0,
     0,
     0,
-    20
+    24
    ],
-   "this_week": 20,
+   "this_week": 24,
    "velocity": 3,
    "markets": {
     "uk": 3,
@@ -27791,18 +27793,18 @@
   "5351": {
    "id": "5351",
    "first_seen": "2026-12-08T13:27:25Z",
-   "headline": "Trump threatens Ukraine aid cuts if US government shuts down",
+   "headline": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown",
    "headline_en": "Trump threatens Ukraine aid cuts if US government shuts down",
    "headline_fi": "Trumpilta kova uhkaus",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:07:59Z",
+   "last_seen": "2026-12-09T14:19:03Z",
    "weekly": [
     0,
     0,
     0,
-    21
+    42
    ],
-   "this_week": 21,
+   "this_week": 42,
    "velocity": 4,
    "markets": {
     "de": 2,
@@ -27934,14 +27936,14 @@
    "headline_en": "New York Times agrees to acquire film platform Letterboxd for $330m",
    "headline_fi": "The New York Times ostaa elokuvasivusto Letterboxdin",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:15Z",
+   "last_seen": "2026-12-09T14:19:47Z",
    "weekly": [
     0,
     0,
     0,
-    17
+    21
    ],
-   "this_week": 17,
+   "this_week": 21,
    "velocity": 3.4,
    "markets": {
     "fi": 1,
@@ -28000,54 +28002,55 @@
    "id": "5247",
    "first_seen": "2026-12-06T12:10:52Z",
    "headline": "New York City chef dies after being beaten by teens in subway station",
-   "headline_en": "New Yorkers march to honour Chinese chef killed in subway attack",
+   "headline_en": "New York City chef dies after being beaten by teens in subway station",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:04Z",
+   "last_seen": "2026-12-09T14:19:07Z",
    "weekly": [
     0,
     0,
     0,
-    26
+    40
    ],
-   "this_week": 26,
-   "velocity": 1.6,
+   "this_week": 40,
+   "velocity": 8,
    "markets": {
-    "intl": 3,
-    "uk": 2,
+    "uk": 3,
     "de": 2,
-    "us": 1
+    "intl": 5
    },
-   "outlets": 6,
+   "outlets": 7,
    "samples": [
     {
-     "t": "New Yorkers march to honour Chinese chef killed in subway attack",
-     "u": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-06T01:04:55Z"
-    },
-    {
-     "t": "'His life was not cheap': New York City march honors chef slain in subway attack",
-     "u": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+     "t": "New York City chef dies after being beaten by teens in subway station",
+     "u": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
      "d": "theguardian.com",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-05T22:36:01Z"
+     "p": "2026-12-04T22:02:42Z"
     },
     {
-     "t": "\"Stoppt den Hass gegen Asiaten!\": Tödliche U-Bahn-Attacke entsetzt New Yorker",
-     "u": "https://www.spiegel.de/ausland/new-york-city-proteste-nach-toedlicher-u-bahn-attacke-auf-chinesen-jie-cai-liang-a-d2641ce8-1691-4300-bdca-f4d5d1fc8422",
-     "d": "spiegel.de",
+     "t": "Mordanklage gegen Jugendliche nach U-Bahn-Attacke in New York",
+     "u": "https://www.diepresse.com/41532652/mordanklage-gegen-jugendliche-nach-u-bahn-attacke-in-new-york",
+     "d": "diepresse.com",
      "c": "de",
      "l": "de",
-     "p": "2026-12-06T03:10:00Z"
+     "p": "2026-12-08T08:28:06Z"
+    },
+    {
+     "t": "China urges US to prevent 'discriminatory' attacks after immigrant chef killed",
+     "u": "https://www.channelnewsasia.com/world/china-us-discriminator-attacks-immigrant-chef-jacky-liang-killed-6612736",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-07T08:20:00Z"
     }
    ],
    "abroad_first": "2026-12-04T22:02:42Z",
-   "markets_abroad": 4,
-   "subjects": [],
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
    "relevant": false
   },
   "5296": {
@@ -28057,14 +28060,14 @@
    "headline_en": "12 years on, the hunt for Malaysia Airlines flight MH370 is back under way",
    "headline_fi": "Yli kymmenen vuotta sitten kadonneen malesialaiskoneen etsinnät jatkuvat jälleen",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:16Z",
+   "last_seen": "2026-12-09T14:19:19Z",
    "weekly": [
     0,
     0,
     0,
-    24
+    25
    ],
-   "this_week": 24,
+   "this_week": 25,
    "velocity": 1.6,
    "markets": {
     "intl": 2,
@@ -28111,7 +28114,7 @@
    "headline_en": null,
    "headline_fi": "Puhelimet huutavat kohta Ruotsissa",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:08:27Z",
+   "last_seen": "2026-12-09T14:20:10Z",
    "weekly": [
     0,
     0,
@@ -28163,7 +28166,7 @@
    "headline_en": "Trump denies planning to sack 'Bad Ass' defence chief Hegseth",
    "headline_fi": "Joutuuko Hegseth \"teuraalle\"? Trump tyrmää raivokkaasti",
    "state": "emergence",
-   "last_seen": "2026-12-09T02:09:18Z",
+   "last_seen": "2026-12-09T14:20:46Z",
    "weekly": [
     0,
     0,
@@ -28214,9 +28217,585 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T09:15:40Z",
+   "checked": "2026-12-09T15:15:44Z",
    "check_how": "url",
    "check_error": null
+  },
+  "5354": {
+   "id": "5354",
+   "first_seen": "2026-12-08T13:27:26Z",
+   "headline": "Zelenskyi Suomessa - yhä enemmän poliiseja saapuu paikalle",
+   "headline_en": "Zelenskiy to visit Finland for summit on Ukraine's civilian defence",
+   "headline_fi": "Zelenskyi saapuu Suomeen - osallistuu tiistaina Orpon Ukraina-kokoukseen",
+   "state": "emergence",
+   "last_seen": "2026-12-09T14:19:04Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    54
+   ],
+   "this_week": 54,
+   "velocity": 1,
+   "markets": {
+    "fi": 4,
+    "intl": 1
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "Zelenskiy to visit Finland for summit on Ukraine's civilian defence",
+     "u": "https://www.reuters.com/world/europe/zelenskiy-visit-finland-summit-ukraines-civilian-defence-2026-12-08/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-07T23:11:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-07T23:11:00Z",
+   "markets_abroad": 1,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true
+  },
+  "5360": {
+   "id": "5360",
+   "first_seen": "2026-12-08T13:27:28Z",
+   "headline": "Zelenskyin pitää olla varovainen uhmatessaan Ukrainan ystäviä",
+   "headline_en": "Ukraine war briefing: Zelenskyy claims 'Russia now at its weakest on battlefield in years'",
+   "headline_fi": "Stubb brittilehdelle: Ukrainan ei pitäisi iskeä kansainvälisillä vesillä",
+   "state": "acceleration",
+   "last_seen": "2026-12-09T14:19:04Z",
+   "weekly": [
+    0,
+    0,
+    1,
+    30
+   ],
+   "this_week": 30,
+   "velocity": 8,
+   "markets": {
+    "uk": 1,
+    "fi": 4,
+    "de": 2,
+    "intl": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Ukraine war briefing: Zelenskyy claims 'Russia now at its weakest on battlefield in years'",
+     "u": "https://www.theguardian.com/world/2026/dec/08/ukraine-war-briefing-zelenskyy-claims-russia-now-at-its-weakest-on-battlefield-in-years",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-08T01:02:18Z"
+    },
+    {
+     "t": "Ukraine: Selenskyj widerspricht Merz - \"Wenn sie unsere Schiffe angreifen, tun wir alles, damit ihre Schiffe in Flammen aufgehen\"",
+     "u": "https://www.welt.de/politik/ausland/article6b1672a04c3fcf93ffb140af/ukraine-selenskyj-widerspricht-merz-wenn-sie-unsere-schiffe-angreifen-tun-wir-alles-damit-ihre-schiffe-in-flammen-aufgehen.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-07T09:35:23Z"
+    },
+    {
+     "t": "Zelenskyy vows to make Russian ships 'burn' if they attack Ukrainian vessels",
+     "u": "https://www.politico.eu/article/vlodymyr-zelenskyy-vows-make-russia-ships-burn-neutral-waters/",
+     "d": "politico.eu",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-07T09:04:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-07T09:04:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-09T15:15:44Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-07T08:05:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/ulkomaat/art-2000012461763.html",
+    "t": "Stubb brittilehdelle: Ukrainan ei pitäisi iskeä kansainvälisillä vesillä",
+    "s": null
+   },
+   "fi_count": 4,
+   "arrived_at": "2026-12-09T15:15:44Z"
+  },
+  "5352": {
+   "id": "5352",
+   "first_seen": "2026-12-08T13:27:26Z",
+   "headline": "Ukraine-Liveticker: Heghseth bereitet offenbar Stopp der Ukrainehilfen vor",
+   "headline_en": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-09T14:19:03Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    30
+   ],
+   "this_week": 30,
+   "velocity": 1.2,
+   "markets": {
+    "uk": 1,
+    "intl": 1,
+    "se": 2,
+    "de": 1,
+    "fi": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+     "u": "https://www.bbc.com/news/articles/cmn503dlkgezo",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-08T03:18:48Z"
+    },
+    {
+     "t": "Hegseth weighs halting Ukraine aid, intelligence sharing amid US shutdown threat, WSJ reports",
+     "u": "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/",
+     "d": "kyivindependent.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-07T23:49:00Z"
+    },
+    {
+     "t": "Hegseths budgethot: Dra tillbaka Ukrainastöd",
+     "u": "https://www.di.se/nyheter/hegseths-budgethot-dra-tillbaka-ukrainastod/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-08T04:46:10Z"
+    }
+   ],
+   "abroad_first": "2026-12-07T23:37:06Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-09T15:15:44Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-07T20:51:11Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20261134",
+    "t": "Trump uhkaa vetää joukkoja Euroopasta, jos hallinnon sulku toteutuu",
+    "s": 0.898
+   },
+   "fi_count": 7,
+   "arrived_at": "2026-12-09T15:15:44Z"
+  },
+  "5303": {
+   "id": "5303",
+   "first_seen": "2026-12-07T12:45:23Z",
+   "headline": "Gambia's president clinches controversial third term",
+   "headline_en": "Gambia's president clinches controversial third term",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-09T14:19:48Z",
+   "weekly": [
+    0,
+    0,
+    2,
+    20
+   ],
+   "this_week": 20,
+   "velocity": 10,
+   "markets": {
+    "intl": 5,
+    "de": 2,
+    "uk": 3
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Gambia's president clinches controversial third term",
+     "u": "https://www.scmp.com/news/world/africa/article/3377054/gambias-president-clinches-controversial-third-term",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-07T02:01:27Z"
+    },
+    {
+     "t": "Video. The Gambia: Thousands celebrate Barrow's election victory in Banjul",
+     "u": "https://www.euronews.com/video/2026/12/07/the-gambia-thousands-celebrate-barrows-election-victory-in-banjul",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-07T08:59:33Z"
+    },
+    {
+     "t": "The Gambia's incumbent Barrow re-elected for third presidential term",
+     "u": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-06T21:19:03Z"
+    }
+   ],
+   "abroad_first": "2026-12-06T14:33:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-09T15:15:44Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "5152": {
+   "id": "5152",
+   "first_seen": "2026-12-05T11:23:52Z",
+   "headline": "ICE:n agentti ampunut miestä Texasissa",
+   "headline_en": "ICE officer shoots man at San Antonio shopping center, police say",
+   "headline_fi": "ICE:n agentti ampunut miestä Texasissa",
+   "state": "emergence",
+   "last_seen": "2026-12-09T14:19:28Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.2,
+   "markets": {
+    "fi": 1,
+    "us": 2,
+    "de": 3,
+    "intl": 2
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "ICE officer shoots man at San Antonio shopping center, police say",
+     "u": "https://www.cnn.com/2026/12/04/us/ice-san-antonio-shooting-texas",
+     "d": "cnn.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-04T22:06:03Z"
+    },
+    {
+     "t": "US immigration agent shoots, critically injures man in Texas",
+     "u": "https://www.dw.com/en/us-immigration-agent-shoots-critically-injures-man-in-texas/a-80147265",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-05T03:24:57Z"
+    },
+    {
+     "t": "ICE-Mitarbeiter verletzt Mann in Texas mit Schuss lebensgefährlich",
+     "u": "https://www.faz.net/aktuell/politik/ausland/ice-mitarbeiter-verletzt-mann-in-texas-mit-schuss-lebensgefaehrlich-accg-201746850.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-05T01:38:37Z"
+    }
+   ],
+   "abroad_first": "2026-12-04T22:06:03Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-09T15:15:44Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-05T00:47:44Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20260752",
+    "t": "ICE-agentti ampui miestä Texasissa - paikallispoliisin mukaan paennutta miestä ammuttiin selkään",
+    "s": 0.882
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-09T15:15:44Z"
+  },
+  "5486": {
+   "id": "5486",
+   "first_seen": "2026-12-09T14:19:18Z",
+   "headline": "The New York Times Wants Certain Grok Models Destroyed",
+   "headline_en": "The New York Times Wants Certain Grok Models Destroyed",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-09T14:19:18Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.4,
+   "markets": {
+    "us": 2,
+    "de": 3,
+    "uk": 4,
+    "intl": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "The New York Times Wants Certain Grok Models Destroyed",
+     "u": "https://www.forbes.com/sites/maryroeloffs/2026/12/08/the-new-york-times-wants-certain-grok-models-destroyed/",
+     "d": "forbes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-08T00:00:00Z"
+    },
+    {
+     "t": "\"New York Times\" verklagt Musks Firma wegen KI-Trainings",
+     "u": "https://www.derstandard.at/story/3000000353099/new-york-times-verklagt-musks-firma-wegen-ki-trainings",
+     "d": "derstandard.at",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-08T09:24:21Z"
+    },
+    {
+     "t": "The New York Times sues Elon Musk’s SpaceXSI for billions over claims Grok copied millions of articles",
+     "u": "https://www.independent.co.uk/tech/new-york-times-musk-spacexsi-grok-lawsuit-b3098629.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-08T09:49:32Z"
+    }
+   ],
+   "abroad_first": "2026-12-08T00:00:00Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "tech",
+    "business",
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-09T15:15:44Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "5462": {
+   "id": "5462",
+   "first_seen": "2026-12-09T14:19:00Z",
+   "headline": "Peter Kurth und Mike Mohring: Zwei Ex-CDU-Politiker sitzen jetzt im AfD-Kabinett",
+   "headline_en": null,
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-09T14:19:00Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    26
+   ],
+   "this_week": 26,
+   "velocity": 5.2,
+   "markets": {
+    "de": 10
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Peter Kurth und Mike Mohring: Zwei Ex-CDU-Politiker sitzen jetzt im AfD-Kabinett",
+     "u": "https://www.wiwo.de/politik/deutschland/peter-kurth-und-mike-mohring-zwei-ex-cdu-politiker-sitzen-jetzt-im-afd-kabinett/100276093.html",
+     "d": "wiwo.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-09T04:00:00Z"
+    },
+    {
+     "t": "Liveticker Bundespolitik: Merz bestreitet CDU-Stimmen für Siegmund",
+     "u": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-merz-bestreitet-cdu-stimmen-fuer-siegmund-faz-110093143.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-08T18:15:32Z"
+    },
+    {
+     "t": "Sachsen-Anhalt: Von möglichen Überläufern will Friedrich Merz nichts wissen",
+     "u": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-von-moeglichen-ueberlaeufern-will-friedrich-merz-nichts-wissen/100276098.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-08T20:15:33Z"
+    }
+   ],
+   "abroad_first": "2026-12-08T14:37:09Z",
+   "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
+  },
+  "5456": {
+   "id": "5456",
+   "first_seen": "2026-12-09T14:18:58Z",
+   "headline": "Houthi strike on Saudi Kingdom Tower injures 13",
+   "headline_en": "Houthi strike on Saudi Kingdom Tower injures 13",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-09T14:18:58Z",
+   "weekly": [
+    0,
+    17,
+    2,
+    25
+   ],
+   "this_week": 25,
+   "velocity": 12.5,
+   "markets": {
+    "intl": 3,
+    "uk": 3,
+    "de": 2,
+    "us": 2
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Houthi strike on Saudi Kingdom Tower injures 13",
+     "u": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-09T04:14:30Z"
+    },
+    {
+     "t": "Houthi strike on Riyadh skyscraper injures at least 13, Saudi officials say",
+     "u": "https://www.bbc.com/news/articles/cr782q4gv2glo",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-09T02:56:05Z"
+    },
+    {
+     "t": "Huthi greifen Wolkenkratzer in Riad an - 13 Verletzte",
+     "u": "https://www.spiegel.de/ausland/huthi-greifen-wolkenkratzer-in-riad-an-13-verletzte-a-be623e7e-8fb0-4650-b2d3-5c45e2e09f08",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-09T02:49:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-09T01:03:19Z",
+   "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
+  },
+  "5356": {
+   "id": "5356",
+   "first_seen": "2026-12-08T13:27:27Z",
+   "headline": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+   "headline_en": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-09T14:19:16Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    23
+   ],
+   "this_week": 23,
+   "velocity": 2.2,
+   "markets": {
+    "us": 3,
+    "intl": 2,
+    "uk": 3,
+    "se": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+     "u": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-07T00:17:12Z"
+    },
+    {
+     "t": "White House taps US$300 million from TikTok settlement for Trump's projects",
+     "u": "https://www.scmp.com/news/world/united-states-canada/article/3377199/white-house-taps-us300-million-tiktok-settlement-trumps-construction-projects",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-07T22:37:22Z"
+    },
+    {
+     "t": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+     "u": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-07T19:18:09Z"
+    }
+   ],
+   "abroad_first": "2026-12-07T00:00:00Z",
+   "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
+  },
+  "5178": {
+   "id": "5178",
+   "first_seen": "2026-12-05T11:24:10Z",
+   "headline": "Tears and cheers after marathon trial that brought Abby Choi's killers to justice",
+   "headline_en": "Tears and cheers after marathon trial that brought Abby Choi's killers to justice",
+   "headline_fi": "Abby Choin, 28, raaka murha järkytti maailmaa - nyt tuli tuomio",
+   "state": "acceleration",
+   "last_seen": "2026-12-09T14:19:26Z",
+   "weekly": [
+    1,
+    4,
+    3,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 4,
+   "markets": {
+    "intl": 6,
+    "us": 1,
+    "fi": 1,
+    "uk": 2
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Tears and cheers after marathon trial that brought Abby Choi's killers to justice",
+     "u": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376900/tears-and-cheers-after-marathon-trial-brought-abby-chois-killers-justice",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T10:25:18Z"
+    },
+    {
+     "t": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+     "u": "https://apnews.com/article/abby-choi-hong-kong-murder-verdict-efa433552c87548983963c2251ce3cd2",
+     "d": "apnews.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-04T04:13:07Z"
+    },
+    {
+     "t": "Ex-husband, 2 former in-laws found guilty of murdering Hong Kong sociliate Abby Choi",
+     "u": "https://www.channelnewsasia.com/east-asia/hong-kong-abby-choi-murder-ex-husband-former-in-laws-found-guilty-6604241",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T04:54:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-04T04:04:23Z",
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
   }
  }
 }
