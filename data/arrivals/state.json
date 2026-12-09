@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-09T06:15:40Z",
+  "last_run": "2026-12-09T09:15:40Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 35,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -1907,7 +1907,6 @@
   "3401": {
    "id": "3401",
    "first_seen": "2026-11-04T16:18:48Z",
-   "headline": "La Casa Blanca recuerda que Donald Trump \"todavía es presidente\"",
    "state": "acceleration",
    "last_seen": "2026-11-09T06:37:47Z",
    "weekly": [
@@ -1925,45 +1924,14 @@
     "uk": 3
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "La Casa Blanca recuerda que Donald Trump \"todavía es presidente\"",
-     "u": "https://www.dw.com/es/la-casa-blanca-recuerda-que-trump-es-todav%C3%ADa-presidente-pese-a-la-derrota-en-las-legislativas/live-79845739",
-     "d": "dw.com",
-     "c": "de",
-     "l": "es",
-     "p": "2026-11-03T17:57:18Z"
-    },
-    {
-     "t": "Midterms 2026: \"Ein Morgen der Zuversicht\" - Die Reaktionen der deutschen Politik auf die US-Wahlen",
-     "u": "https://www.welt.de/politik/deutschland/article6aeb42f709e0301c03e7f561/midterms-2026-ein-morgen-der-zuversicht-die-reaktionen-der-deutschen-politik-auf-die-us-wahlen.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-04T16:52:18Z"
-    },
-    {
-     "t": "Video. 'A feeling of redemption': Young voters in Maine hail Democratic victory",
-     "u": "https://www.euronews.com/video/2026/11/04/a-feeling-of-redemption-young-voters-in-maine-hail-democratic-victory",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-04T13:12:11Z"
-    }
-   ],
    "abroad_first": "2026-11-03T17:57:18Z",
-   "headline_en": "Video. 'A feeling of redemption': Young voters in Maine hail Democratic victory",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-11-03T09:00:24Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/7-10108034/64-3-312219",
-    "t": "Snabbanalys: Värsta tänkbara scenariot för Donald Trump",
-    "s": 0.849
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -6299,9 +6267,6 @@
   "3503": {
    "id": "3503",
    "first_seen": "2026-11-06T17:15:48Z",
-   "headline": "Marco Rubio niega que dejará sus cargos para postularse a la presidencia",
-   "headline_en": "White House denies Hegseth, Rubio will leave jobs amid Republican election fallout",
-   "headline_fi": "Bloomberg: Rubio harkitsee Trumpin hallinnosta lähtemistä - ulkoministeriltä vahva kiisto",
    "state": "emergence",
    "last_seen": "2026-11-09T06:38:21Z",
    "weekly": [
@@ -6320,32 +6285,6 @@
     "us": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "White House denies Hegseth, Rubio will leave jobs amid Republican election fallout",
-     "u": "https://www.bbc.com/news/articles/cqg7xxg4jdv5o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-06T01:32:55Z"
-    },
-    {
-     "t": "Branta börsras i Asien",
-     "u": "https://www.dn.se/direkt/2026-11-06/branta-borsras-i-asien/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-06T04:18:27Z"
-    },
-    {
-     "t": "ট্রাম্প প্রশাসনে দুই মন্ত্রীর চাকরি ছাড়ার গুঞ্জন, যা বলছে হোয়াইট হাউজ",
-     "u": "https://www.bbc.com/bengali/articles/c6x2vvrnd2w0o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ben",
-     "p": "2026-11-06T03:21:43Z"
-    }
-   ],
    "abroad_first": "2026-11-05T22:26:25Z",
    "markets_abroad": 4,
    "subjects": [
@@ -6358,10 +6297,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-05T21:37:28Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20255409",
-    "t": "Bloomberg: USA:n ulkoministeri Rubio harkitsee jättävänsä Trumpin hallituksen",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-09T16:01:03Z"
@@ -21267,7 +21203,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T03:15:39Z",
+   "checked": "2026-12-09T09:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21945,7 +21881,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-09T03:15:39Z",
+   "checked": "2026-12-09T09:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23948,7 +23884,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-09T03:15:39Z",
+   "checked": "2026-12-09T09:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24796,7 +24732,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-09T03:15:39Z",
+   "checked": "2026-12-09T09:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24979,7 +24915,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T03:15:39Z",
+   "checked": "2026-12-09T09:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26184,7 +26120,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-09T03:15:39Z",
+   "checked": "2026-12-09T09:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26559,7 +26495,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T03:15:39Z",
+   "checked": "2026-12-09T09:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26917,7 +26853,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-09T03:15:39Z",
+   "checked": "2026-12-09T09:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27048,10 +26984,10 @@
    "id": "5164",
    "first_seen": "2026-12-05T11:23:58Z",
    "headline": "Ukraine yet to receive G20 invitation as Putin opts to send Lavrov to Miami",
-   "headline_en": "Trump says he does not think Putin will attend G20 summit",
+   "headline_en": "Ukraine yet to receive G20 invitation as Putin opts to send Lavrov to Miami",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-08T01:14:53Z",
+   "last_seen": "2026-12-09T02:09:05Z",
    "weekly": [
     0,
     0,
@@ -27059,13 +26995,21 @@
     16
    ],
    "this_week": 16,
-   "velocity": 3.25,
+   "velocity": 4,
    "markets": {
-    "intl": 3,
-    "de": 3
+    "intl": 4,
+    "de": 2
    },
-   "outlets": 5,
+   "outlets": 6,
    "samples": [
+    {
+     "t": "Ukraine yet to receive G20 invitation as Putin opts to send Lavrov to Miami",
+     "u": "https://kyivindependent.com/ukraine-yet-to-receive-g20-invitation-as-putin-opts-to-send-lavrov-to-miami/",
+     "d": "kyivindependent.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-05T10:48:36Z"
+    },
     {
      "t": "Trump says he does not think Putin will attend G20 summit",
      "u": "https://www.reuters.com/world/trump-says-he-does-not-think-putin-will-attend-g20-summit-2026-12-04/",
@@ -27081,14 +27025,6 @@
      "c": "intl",
      "l": "en",
      "p": "2026-12-04T20:44:14Z"
-    },
-    {
-     "t": "Putin set to skip Trump-hosted G20 summit in Florida",
-     "u": "https://www.japantimes.co.jp/news/2026/12/05/world/politics/putin-skip-trump-g20-florida/",
-     "d": "japantimes.co.jp",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-04T23:15:00Z"
     }
    ],
    "abroad_first": "2026-12-04T15:08:17Z",
@@ -27254,7 +27190,7 @@
    "headline_en": "Nepal's Official Death Toll From Summer Floods Rises Past 5,000",
    "headline_fi": "Nepal julisti kuolleeksi yli 3 900 elokuun tuhoisissa tulvissa kadonnutta",
    "state": "emergence",
-   "last_seen": "2026-12-08T01:15:24Z",
+   "last_seen": "2026-12-09T02:09:25Z",
    "weekly": [
     0,
     0,
@@ -27309,7 +27245,7 @@
    "headline_en": "Mike Waltz: Who is Trump's new White House press secretary?",
    "headline_fi": "Signalissa mokaillut mies Valkoisen talon lehdistösihteeriksi",
    "state": "emergence",
-   "last_seen": "2026-12-08T01:15:00Z",
+   "last_seen": "2026-12-09T02:09:10Z",
    "weekly": [
     0,
     0,
@@ -27605,7 +27541,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-09T03:15:39Z",
+   "checked": "2026-12-09T09:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28278,7 +28214,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T03:15:39Z",
+   "checked": "2026-12-09T09:15:40Z",
    "check_how": "url",
    "check_error": null
   }
