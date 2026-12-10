@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-10T00:45:44Z",
+  "last_run": "2026-12-10T03:45:48Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 34,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -20924,7 +20924,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T21:40:36Z",
+   "checked": "2026-12-10T03:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21005,14 +21005,14 @@
    "headline_en": "Abstentions could boost far-right AfD into Saxony-Anhalt's government",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:18:56Z",
+   "last_seen": "2026-12-10T03:00:53Z",
    "weekly": [
+    15,
     10,
-    12,
-    62,
-    317
+    78,
+    298
    ],
-   "this_week": 317,
+   "this_week": 298,
    "velocity": 1.8064516129032258,
    "markets": {
     "de": 10
@@ -21602,7 +21602,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-09T21:40:36Z",
+   "checked": "2026-12-10T03:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -22043,14 +22043,14 @@
    "headline_en": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
    "headline_fi": "Korkein oikeus päätti: Nidal Hasan teloitetaan lauantaina ampumalla",
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:19:11Z",
+   "last_seen": "2026-12-10T03:01:07Z",
    "weekly": [
     0,
-    8,
-    45,
-    119
+    9,
+    65,
+    98
    ],
-   "this_week": 119,
+   "this_week": 98,
    "velocity": 3.4473684210526314,
    "markets": {
     "us": 2,
@@ -23607,7 +23607,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-09T21:40:36Z",
+   "checked": "2026-12-10T03:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24455,7 +24455,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-09T21:40:36Z",
+   "checked": "2026-12-10T03:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24638,7 +24638,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T21:40:36Z",
+   "checked": "2026-12-10T03:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24649,7 +24649,7 @@
    "headline_en": "Five dead at Russian nuclear arms research facility after ammunition explosion",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:49Z",
+   "last_seen": "2026-12-10T03:01:40Z",
    "weekly": [
     0,
     0,
@@ -24719,14 +24719,14 @@
    "headline_en": null,
    "headline_fi": "Poliisi kertoo, miten Karfin perhe otettiin kiinni Norjassa - yleisövihje johti jäljille",
    "state": "acceleration",
-   "last_seen": "2026-12-07T12:45:35Z",
+   "last_seen": "2026-12-10T03:00:56Z",
    "weekly": [
     0,
-    4,
-    1,
-    68
+    5,
+    10,
+    71
    ],
-   "this_week": 68,
+   "this_week": 71,
    "velocity": 68,
    "markets": {
     "fi": 10
@@ -24744,16 +24744,16 @@
    "headline": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
    "headline_en": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
    "headline_fi": "Trumpin entinen neuvonantaja John Bolton tuomittiin kuudeksi kuukaudeksi vankeuteen",
-   "state": "emergence",
-   "last_seen": "2026-12-09T14:20:13Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-10T03:02:01Z",
    "weekly": [
     0,
     0,
-    0,
-    40
+    1,
+    39
    ],
-   "this_week": 40,
-   "velocity": 8,
+   "this_week": 39,
+   "velocity": 39,
    "markets": {
     "de": 2,
     "uk": 4,
@@ -24812,34 +24812,26 @@
    "id": "5072",
    "first_seen": "2026-12-04T10:34:08Z",
    "headline": "France summons Russian envoy over Macron-Burnham call",
-   "headline_en": "Macron, Burnham and the unlikely phone call",
+   "headline_en": "France summons Russian envoy over Macron-Burnham call",
    "headline_fi": "Kreml julkaisi törkeän väärennöksen Euroopan vahingoksi todella oudossa paikassa - Jäätävä varoitus Venäjän aikeista",
-   "state": "emergence",
-   "last_seen": "2026-12-09T14:20:16Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-10T03:02:04Z",
    "weekly": [
     0,
     0,
-    0,
-    42
+    4,
+    38
    ],
-   "this_week": 42,
-   "velocity": 7.6,
+   "this_week": 38,
+   "velocity": 9.5,
    "markets": {
     "intl": 4,
     "de": 3,
-    "uk": 2,
-    "fi": 1
+    "uk": 1,
+    "fi": 2
    },
-   "outlets": 10,
+   "outlets": 9,
    "samples": [
-    {
-     "t": "Macron, Burnham and the unlikely phone call",
-     "u": "https://www.politico.eu/article/emmanuel-macron-andy-burnham-and-the-unlikely-phone-call/",
-     "d": "politico.eu",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-04T03:00:00Z"
-    },
     {
      "t": "France summons Russian envoy over Macron-Burnham call",
      "u": "https://www.euronews.com/2026/12/04/france-summons-russian-envoy-over-crude-forgery-of-macron-burnham-call",
@@ -24847,6 +24839,14 @@
      "c": "intl",
      "l": "en",
      "p": "2026-12-04T08:55:37Z"
+    },
+    {
+     "t": "Macron, Burnham and the unlikely phone call",
+     "u": "https://www.politico.eu/article/emmanuel-macron-andy-burnham-and-the-unlikely-phone-call/",
+     "d": "politico.eu",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-04T03:00:00Z"
     },
     {
      "t": "Ukraine-Liveticker: London und Paris sprechen nach mutmaßlichem Fake-Telefonat von \"neuem Tiefpunkt\"",
@@ -24883,7 +24883,7 @@
    "headline_en": "World in Brief: American jobs fall unexpectedly; markets drop too",
    "headline_fi": "Yhdysvaltojen työmarkkinoilla menossa suuri mullistus",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:20:22Z",
+   "last_seen": "2026-12-10T03:02:08Z",
    "weekly": [
     0,
     0,
@@ -25329,18 +25329,18 @@
   "5255": {
    "id": "5255",
    "first_seen": "2026-12-06T12:10:57Z",
-   "headline": "MI6-Chefin warnt vor \"potentiell katastrophalen Risiken\" von KI",
+   "headline": "Künstliche Intelligenz: Britische Geheimdienstchefin sieht \"katastrophale\" Risiken",
    "headline_en": "'Act now' on AI weapons threat, warns UK spy chief",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T14:18:55Z",
+   "last_seen": "2026-12-10T03:00:47Z",
    "weekly": [
     0,
     0,
     0,
-    41
+    42
    ],
-   "this_week": 41,
+   "this_week": 42,
    "velocity": 8.2,
    "markets": {
     "de": 7,
@@ -25497,7 +25497,7 @@
    "headline_en": "Pakistan: Militants storm mining project and take foreign hostages",
    "headline_fi": "CNN: Pakistanin kaivoshyökkäyksessä kuoli australialainen ja eteläafrikkalaisia",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:45Z",
+   "last_seen": "2026-12-10T03:01:37Z",
    "weekly": [
     0,
     0,
@@ -25550,7 +25550,7 @@
    "headline_en": "US says American aircraft mistakenly targeted F-16 downed near Iran",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:31Z",
+   "last_seen": "2026-12-10T03:01:25Z",
    "weekly": [
     0,
     0,
@@ -25617,7 +25617,7 @@
    "headline_en": "Trump Names Michael Waltz as Next White House Press Secretary",
    "headline_fi": "Trump nimittää maan YK-lähettilään Valkoisen talon lehdistösihteeriksi",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:20Z",
+   "last_seen": "2026-12-10T03:01:15Z",
    "weekly": [
     0,
     0,
@@ -25673,7 +25673,7 @@
    "headline_en": "China tunnel fire kills 26, world's deadliest in years",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T14:20:30Z",
+   "last_seen": "2026-12-10T03:02:15Z",
    "weekly": [
     0,
     0,
@@ -26030,56 +26030,57 @@
   "5315": {
    "id": "5315",
    "first_seen": "2026-12-07T12:45:30Z",
-   "headline": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
-   "headline_en": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
+   "headline": "World in Brief: America's allegations against Megaspeed; Anthropic's cryptography safeguards",
+   "headline_en": "World in Brief: America's allegations against Megaspeed; Anthropic's cryptography safeguards",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-08T01:14:33Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-10T03:01:02Z",
    "weekly": [
-    0,
-    0,
-    0,
-    29
+    28,
+    9,
+    41,
+    107
    ],
-   "this_week": 29,
-   "velocity": 5.8,
+   "this_week": 107,
+   "velocity": 2.6097560975609757,
    "markets": {
-    "us": 3,
     "uk": 3,
-    "intl": 1,
-    "de": 3
+    "us": 3,
+    "intl": 3,
+    "se": 1
    },
-   "outlets": 10,
+   "outlets": 7,
    "samples": [
     {
-     "t": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
-     "u": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
+     "t": "World in Brief: America's allegations against Megaspeed; Anthropic's cryptography safeguards",
+     "u": "https://www.economist.com/the-world-in-brief/2026/12/08/4bd21528-ab78-4bef-afee-f0ca88d3aac2",
+     "d": "economist.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-08T23:00:04Z"
+    },
+    {
+     "t": "Falling Behind",
+     "u": "https://www.nytimes.com/2026/12/08/briefing/falling-behind.html",
      "d": "nytimes.com",
      "c": "us",
      "l": "en",
-     "p": "2026-12-06T21:49:58Z"
+     "p": "2026-12-08T16:00:12Z"
     },
     {
-     "t": "Senate Democratic leader Chuck Schumer to retire in 2028",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/chuck-schumer-retirement-age-senator-b3097541.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-06T13:30:03Z"
-    },
-    {
-     "t": "US Senate Democratic leader Chuck Schumer to retire in 2028",
-     "u": "https://www.scmp.com/news/world/united-states-canada/article/3377039/us-senate-democratic-leader-chuck-schumer-retire-2028",
-     "d": "scmp.com",
+     "t": "Economists expect Federal Reserve to make back-to-back rate increases",
+     "u": "https://www.ft.com/content/084a131b-ddaf-4cc2-9105-fc43d66080fc",
+     "d": "ft.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-06T17:08:19Z"
+     "p": "2026-12-08T14:00:07Z"
     }
    ],
    "abroad_first": "2026-12-06T00:00:00Z",
    "markets_abroad": 4,
    "subjects": [
-    "geopolitics"
+    "tech",
+    "business"
    ],
    "relevant": true,
    "checked": "2026-12-07T13:30:59Z",
@@ -26099,10 +26100,10 @@
    "id": "4920",
    "first_seen": "2026-12-02T09:03:47Z",
    "headline": "Commentary: US stock markets move towards around-the-clock trading - is that a good thing?",
-   "headline_en": "What 23-hour trading of US stocks means for European investors",
-   "headline_fi": "Yhdysvaltain pörsseihin historiallinen muutos - Näin Nordnet, OP ja Danske reagoivat",
+   "headline_en": "Commentary: US stock markets move towards around-the-clock trading - is that a good thing?",
+   "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:19:33Z",
+   "last_seen": "2026-12-10T03:01:26Z",
    "weekly": [
     0,
     0,
@@ -26110,24 +26111,23 @@
     38
    ],
    "this_week": 38,
-   "velocity": 6,
+   "velocity": 6.333333333333333,
    "markets": {
     "intl": 4,
-    "uk": 1,
+    "uk": 2,
+    "us": 2,
     "se": 1,
-    "de": 1,
-    "us": 1,
-    "fi": 2
+    "de": 1
    },
    "outlets": 9,
    "samples": [
     {
-     "t": "What 23-hour trading of US stocks means for European investors",
-     "u": "https://www.euronews.com/2026/12/01/what-23-hour-trading-of-us-stocks-means-for-european-investors",
-     "d": "euronews.com",
+     "t": "Commentary: US stock markets move towards around-the-clock trading - is that a good thing?",
+     "u": "https://www.channelnewsasia.com/commentary/wall-street-nasdaq-us-stock-markets-23-hour-trading-6634796",
+     "d": "channelnewsasia.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-01T07:01:28Z"
+     "p": "2026-12-08T22:00:00Z"
     },
     {
      "t": "Wall Street to launch all-night share trading",
@@ -26138,12 +26138,12 @@
      "p": "2026-12-04T13:26:00Z"
     },
     {
-     "t": "Nattöppet på USA-börsen - så påverkas svenska småsparare",
-     "u": "https://www.dn.se/ekonomi/nattoppet-pa-usa-borsen-sa-paverkas-svenska-smasparare/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-12-05T12:28:11Z"
+     "t": "Round-the-clock trading looms, bringing headaches and opportunities",
+     "u": "https://www.japantimes.co.jp/business/2026/12/07/markets/round-the-clock-trading/",
+     "d": "japantimes.co.jp",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-07T01:35:00Z"
     }
    ],
    "abroad_first": "2026-12-01T07:01:28Z",
@@ -26218,7 +26218,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T21:40:36Z",
+   "checked": "2026-12-10T03:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26229,14 +26229,14 @@
    "headline_en": "Video and gallery: Finland marks 109 years of independence",
    "headline_fi": "Muistatko Linnan juhlien ikimuistoiset puvut? Jos saat tästä visasta 12/12, voit alkaa odotella omaa kutsuasi",
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:19:58Z",
+   "last_seen": "2026-12-10T03:01:47Z",
    "weekly": [
     1,
     7,
-    9,
-    58
+    11,
+    56
    ],
-   "this_week": 58,
+   "this_week": 56,
    "velocity": 3.8666666666666667,
    "markets": {
     "fi": 10
@@ -26257,7 +26257,7 @@
    "headline_en": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T14:20:00Z",
+   "last_seen": "2026-12-10T03:01:49Z",
    "weekly": [
     0,
     0,
@@ -26365,14 +26365,14 @@
    "headline_en": "Premier League reveals Man City appeal timeline and publishes full decision of guilty verdict",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:19:02Z",
+   "last_seen": "2026-12-10T03:00:45Z",
    "weekly": [
     1,
     3,
     3,
-    49
+    50
    ],
-   "this_week": 49,
+   "this_week": 50,
    "velocity": 5.75,
    "markets": {
     "uk": 4,
@@ -26472,7 +26472,7 @@
    "headline_en": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
    "headline_fi": "Rauhan ja rakkauden\" lentokone kävi Havannassa vaatimassa Kuuballe vapautta",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:36Z",
+   "last_seen": "2026-12-10T03:01:29Z",
    "weekly": [
     0,
     0,
@@ -26576,7 +26576,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-09T21:40:36Z",
+   "checked": "2026-12-10T03:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26587,14 +26587,14 @@
    "headline_en": null,
    "headline_fi": "56 min: Alpo Laitila loukkaa itseään",
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:19:11Z",
+   "last_seen": "2026-12-10T03:01:07Z",
    "weekly": [
     0,
     0,
-    1,
-    49
+    2,
+    48
    ],
-   "this_week": 49,
+   "this_week": 48,
    "velocity": 36,
    "markets": {
     "fi": 10
@@ -26710,7 +26710,7 @@
    "headline_en": "Ukraine yet to receive G20 invitation as Putin opts to send Lavrov to Miami",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:19:55Z",
+   "last_seen": "2026-12-10T03:01:45Z",
    "weekly": [
     0,
     0,
@@ -27147,7 +27147,7 @@
    "headline_en": "Elon Musk's Tesla and SpaceX call off merger talks",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:03Z",
+   "last_seen": "2026-12-10T03:00:58Z",
    "weekly": [
     0,
     0,
@@ -27216,7 +27216,7 @@
    "headline_en": "Yonhap News Summary",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:05Z",
+   "last_seen": "2026-12-10T03:01:01Z",
    "weekly": [
     0,
     0,
@@ -27264,7 +27264,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-09T21:40:36Z",
+   "checked": "2026-12-10T03:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27275,14 +27275,14 @@
    "headline_en": "Le Pen meets Meloni in Rome as Europe's right-wing weighs next moves",
    "headline_fi": "Kireissä väleissä olleet Giorgia Meloni ja Marine Le Pen tapasivat",
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:19:34Z",
+   "last_seen": "2026-12-10T03:01:27Z",
    "weekly": [
     0,
     0,
-    2,
-    26
+    4,
+    24
    ],
-   "this_week": 26,
+   "this_week": 24,
    "velocity": 5,
    "markets": {
     "intl": 8,
@@ -27342,7 +27342,7 @@
    "headline_en": "Global arms industry revenues reach record high, with military AI companies growing fastest",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T14:20:08Z",
+   "last_seen": "2026-12-10T03:01:57Z",
    "weekly": [
     0,
     0,
@@ -27411,7 +27411,7 @@
    "headline_en": null,
    "headline_fi": "Mediat: Tuntematon mies tunkeutui Ruotsin tuoreen ulkoministerin Ebba Buschin kotiin",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:39Z",
+   "last_seen": "2026-12-10T03:01:31Z",
    "weekly": [
     0,
     0,
@@ -27449,7 +27449,7 @@
    "headline_en": "Ukraine-Russia war latest: CIA chief explains what it will take for Putin to consider peace",
    "headline_fi": "CIA:n johtaja: Putin voi harkita diplomatiaa, jos Ukraina kestää vielä yhden talven",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:01Z",
+   "last_seen": "2026-12-10T03:00:57Z",
    "weekly": [
     0,
     0,
@@ -27518,7 +27518,7 @@
    "headline_en": "Trump threatens Ukraine aid cuts if US government shuts down",
    "headline_fi": "Trumpilta kova uhkaus",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:03Z",
+   "last_seen": "2026-12-10T03:00:59Z",
    "weekly": [
     0,
     0,
@@ -27587,22 +27587,22 @@
    "headline": "Britain's sweeping social media ban for under-16s to begin in May 2027",
    "headline_en": "Britain's sweeping social media ban for under-16s to begin in May 2027",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-09T02:08:04Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-10T03:00:46Z",
    "weekly": [
+    2,
     0,
-    0,
-    0,
-    20
+    1,
+    46
    ],
-   "this_week": 20,
-   "velocity": 4,
+   "this_week": 46,
+   "velocity": 46,
    "markets": {
-    "intl": 6,
-    "de": 2,
-    "uk": 2
+    "intl": 5,
+    "uk": 3,
+    "de": 2
    },
-   "outlets": 10,
+   "outlets": 8,
    "samples": [
     {
      "t": "Britain's sweeping social media ban for under-16s to begin in May 2027",
@@ -27613,28 +27613,28 @@
      "p": "2026-12-07T22:32:27Z"
     },
     {
-     "t": "UK social media ban for under-16s set for May 2027",
-     "u": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-08T04:15:59Z"
-    },
-    {
      "t": "UK to enforce under-16 social media ban from May 2027",
      "u": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027",
      "d": "aljazeera.com",
      "c": "intl",
      "l": "en",
      "p": "2026-12-08T03:26:32Z"
+    },
+    {
+     "t": "UK social media ban for under-16s set for May 2027",
+     "u": "https://www.euronews.com/2026/12/08/uk-social-media-ban-for-under-16s-set-for-may-2027",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-08T04:15:59Z"
     }
    ],
    "abroad_first": "2026-12-07T22:30:00Z",
    "markets_abroad": 3,
    "subjects": [
     "policy",
-    "business",
-    "tech"
+    "tech",
+    "business"
    ],
    "relevant": true,
    "checked": "2026-12-08T14:31:00Z",
@@ -27657,7 +27657,7 @@
    "headline_en": "New York Times agrees to acquire film platform Letterboxd for $330m",
    "headline_fi": "The New York Times ostaa elokuvasivusto Letterboxdin",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:47Z",
+   "last_seen": "2026-12-10T03:01:38Z",
    "weekly": [
     0,
     0,
@@ -27725,16 +27725,16 @@
    "headline": "New York City chef dies after being beaten by teens in subway station",
    "headline_en": "New York City chef dies after being beaten by teens in subway station",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-09T14:19:07Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-10T03:01:03Z",
    "weekly": [
     0,
     0,
-    0,
-    40
+    1,
+    39
    ],
-   "this_week": 40,
-   "velocity": 8,
+   "this_week": 39,
+   "velocity": 39,
    "markets": {
     "uk": 3,
     "de": 2,
@@ -27781,7 +27781,7 @@
    "headline_en": "12 years on, the hunt for Malaysia Airlines flight MH370 is back under way",
    "headline_fi": "Yli kymmenen vuotta sitten kadonneen malesialaiskoneen etsinnät jatkuvat jälleen",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:19Z",
+   "last_seen": "2026-12-10T03:01:14Z",
    "weekly": [
     0,
     0,
@@ -27835,7 +27835,7 @@
    "headline_en": null,
    "headline_fi": "Puhelimet huutavat kohta Ruotsissa",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:20:10Z",
+   "last_seen": "2026-12-10T03:01:58Z",
    "weekly": [
     0,
     0,
@@ -27938,7 +27938,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-09T21:40:36Z",
+   "checked": "2026-12-10T03:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27949,7 +27949,7 @@
    "headline_en": "Zelenskiy to visit Finland for summit on Ukraine's civilian defence",
    "headline_fi": "Zelenskyi saapuu Suomeen - osallistuu tiistaina Orpon Ukraina-kokoukseen",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:04Z",
+   "last_seen": "2026-12-10T03:00:59Z",
    "weekly": [
     0,
     0,
@@ -27987,7 +27987,7 @@
    "headline_en": "Ukraine war briefing: Zelenskyy claims 'Russia now at its weakest on battlefield in years'",
    "headline_fi": "Stubb brittilehdelle: Ukrainan ei pitäisi iskeä kansainvälisillä vesillä",
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:19:04Z",
+   "last_seen": "2026-12-10T03:00:59Z",
    "weekly": [
     0,
     0,
@@ -28055,7 +28055,7 @@
    "headline_en": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:03Z",
+   "last_seen": "2026-12-10T03:00:58Z",
    "weekly": [
     0,
     0,
@@ -28125,7 +28125,7 @@
    "headline_en": "Gambia's president clinches controversial third term",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:19:48Z",
+   "last_seen": "2026-12-10T03:01:39Z",
    "weekly": [
     0,
     0,
@@ -28172,7 +28172,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-09T21:40:36Z",
+   "checked": "2026-12-10T03:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28183,7 +28183,7 @@
    "headline_en": "ICE officer shoots man at San Antonio shopping center, police say",
    "headline_fi": "ICE:n agentti ampunut miestä Texasissa",
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:28Z",
+   "last_seen": "2026-12-10T03:01:23Z",
    "weekly": [
     0,
     0,
@@ -28251,7 +28251,7 @@
    "headline_en": "The New York Times Wants Certain Grok Models Destroyed",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:18Z",
+   "last_seen": "2026-12-10T03:01:13Z",
    "weekly": [
     0,
     0,
@@ -28301,7 +28301,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-09T21:40:36Z",
+   "checked": "2026-12-10T03:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28311,16 +28311,16 @@
    "headline": "Peter Kurth und Mike Mohring: Zwei Ex-CDU-Politiker sitzen jetzt im AfD-Kabinett",
    "headline_en": null,
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-09T14:19:00Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-10T03:00:56Z",
    "weekly": [
     0,
     0,
-    0,
-    26
+    1,
+    25
    ],
-   "this_week": 26,
-   "velocity": 5.2,
+   "this_week": 25,
+   "velocity": 25,
    "markets": {
     "de": 10
    },
@@ -28363,14 +28363,14 @@
    "headline_en": "Houthi strike on Saudi Kingdom Tower injures 13",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:18:58Z",
+   "last_seen": "2026-12-10T03:00:48Z",
    "weekly": [
-    0,
-    17,
-    2,
-    25
+    5,
+    13,
+    5,
+    23
    ],
-   "this_week": 25,
+   "this_week": 23,
    "velocity": 12.5,
    "markets": {
     "intl": 3,
@@ -28417,7 +28417,7 @@
    "headline_en": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-09T14:19:16Z",
+   "last_seen": "2026-12-10T03:01:12Z",
    "weekly": [
     0,
     0,
@@ -28471,7 +28471,7 @@
    "headline_en": "Tears and cheers after marathon trial that brought Abby Choi's killers to justice",
    "headline_fi": "Abby Choin, 28, raaka murha järkytti maailmaa - nyt tuli tuomio",
    "state": "acceleration",
-   "last_seen": "2026-12-09T14:19:26Z",
+   "last_seen": "2026-12-10T03:01:21Z",
    "weekly": [
     1,
     4,
