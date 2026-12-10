@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-10T07:01:03Z",
+  "last_run": "2026-12-10T10:01:04Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -6545,9 +6545,6 @@
   "3647": {
    "id": "3647",
    "first_seen": "2026-11-09T06:37:44Z",
-   "headline": "Man United’s unique comeback leaves no one knowing how to feel",
-   "headline_en": "Man United’s unique comeback leaves no one knowing how to feel",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-10T07:09:41Z",
    "weekly": [
@@ -6565,32 +6562,6 @@
     "us": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Man United’s unique comeback leaves no one knowing how to feel",
-     "u": "https://www.independent.co.uk/sport/football/man-united-aston-villa-premier-league-result-report-b3081320.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-08T19:06:59Z"
-    },
-    {
-     "t": "Manchester United fight back to draw 4-4 with Aston Villa as fans pile pressure",
-     "u": "https://www.aljazeera.com/sports/2026/11/8/man-united-earn-4-4-draw-against-aston-villa-but-remain-in-relegation-zone",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-08T19:15:36Z"
-    },
-    {
-     "t": "Fotboll: Manchester Uniteds upphämtning - klarade 4-4",
-     "u": "https://www.svt.se/sport/fotboll/manchester-uniteds-upphamtning-klarade-4-4",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-08T19:09:37Z"
-    }
-   ],
    "abroad_first": "2026-11-08T18:46:52Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -6765,9 +6736,6 @@
   "3642": {
    "id": "3642",
    "first_seen": "2026-11-09T06:37:40Z",
-   "headline": "対イラン再攻撃、協議進展なら「可能性極めて低い」＝トランプ氏",
-   "headline_en": "Iran threatens to 'rain down hell' if US escalates war",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-10T07:09:37Z",
    "weekly": [
@@ -6784,32 +6752,6 @@
     "uk": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "トランプ氏、カタール首相と9日会談へ　対イラン外交難航",
-     "u": "https://www.reuters.com/jp/world/security/TLZBSARN5JLW5EVX7TGJWZO7UE-2026-11-09/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-09T02:21:08Z"
-    },
-    {
-     "t": "Iran-Krieg: Trump: Neue Angriffe im Iran bei Gesprächen unwahrscheinlich",
-     "u": "https://www.wiwo.de/politik/ausland/iran-krieg-trump-neue-angriffe-im-iran-bei-gespraechen-unwahrscheinlich/100268258.html",
-     "d": "wiwo.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T18:58:06Z"
-    },
-    {
-     "t": "Iran threatens to 'rain down hell' if US escalates war",
-     "u": "https://www.aljazeera.com/news/2026/11/8/iran-threatens-to-rain-down-hell-if-us-escalates-war",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-08T20:13:39Z"
-    }
-   ],
    "abroad_first": "2026-11-05T07:36:25Z",
    "markets_abroad": 3,
    "subjects": [
@@ -20924,7 +20866,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T03:45:48Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21602,7 +21544,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-10T03:45:48Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23607,7 +23549,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-10T03:45:48Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24455,7 +24397,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-10T03:45:48Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24638,7 +24580,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T03:45:48Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25843,7 +25785,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-09T09:15:40Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26218,7 +26160,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T03:45:48Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26576,7 +26518,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-10T03:45:48Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27264,7 +27206,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-10T03:45:48Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27938,7 +27880,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T03:45:48Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28172,7 +28114,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-10T03:45:48Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28301,7 +28243,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-10T03:45:48Z",
+   "checked": "2026-12-10T10:01:04Z",
    "check_how": "url",
    "check_error": null
   },
