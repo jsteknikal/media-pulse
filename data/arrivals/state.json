@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-10T19:01:09Z",
+  "last_run": "2026-12-10T22:15:40Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -1032,7 +1032,6 @@
   "3408": {
    "id": "3408",
    "first_seen": "2026-11-04T16:18:52Z",
-   "headline": "Annie Andrews Defeats Darline Graham in South Carolina Senate Race",
    "state": "acceleration",
    "last_seen": "2026-11-10T19:23:11Z",
    "weekly": [
@@ -1051,45 +1050,14 @@
     "de": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Annie Andrews Defeats Darline Graham in South Carolina Senate Race",
-     "u": "https://www.nytimes.com/2026/11/03/us/andrews-graham-south-carolina-senate.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-04T03:17:45Z"
-    },
-    {
-     "t": "Trump served another crushing blow as Darline Graham loses seat he handpicked her for",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/darline-graham-south-carolina-lindsey-trump-b3078735.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T03:35:20Z"
-    },
-    {
-     "t": "Democrat Annie Andrews flips South Carolina's Senate seat",
-     "u": "https://www.aljazeera.com/news/2026/11/4/democrat-annie-andrews-flips-south-carolinas-senate-seat",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-04T03:39:58Z"
-    }
-   ],
    "abroad_first": "2026-11-03T14:35:26Z",
-   "headline_en": "Annie Andrews Defeats Darline Graham in South Carolina Senate Race",
-   "headline_fi": "Asiantuntijalta tyly arvio: Julkinen mielipide kääntyi Trumpia vastaan",
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
    "check_error": null,
    "fi_first": {
     "p": "2026-11-04T04:28:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012386954.html",
-    "t": "Asiantuntijalta tyly arvio: Julkinen mielipide kääntyi Trumpia vastaan",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-05T13:38:26Z",
@@ -1363,7 +1331,6 @@
   "3402": {
    "id": "3402",
    "first_seen": "2026-11-04T16:18:49Z",
-   "headline": "Senator Jon Ossoff wins reelection, holding Georgia for Democrats",
    "state": "acceleration",
    "last_seen": "2026-11-10T19:22:48Z",
    "weekly": [
@@ -1379,35 +1346,7 @@
     "uk": 3
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Senator Jon Ossoff wins reelection, holding Georgia for Democrats",
-     "u": "https://www.reuters.com/world/us/senator-jon-ossoff-wins-reelection-holding-georgia-democrats-2026-11-04/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-04T00:41:20Z"
-    },
-    {
-     "t": "Democrat Jon Ossoff projected to hold key Georgia Senate seat",
-     "u": "https://www.bbc.com/news/videos/ck7vp45ydgryo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T01:35:38Z"
-    },
-    {
-     "t": "Jon Ossoff wins Georgia Senate race over Republican Mike Collins",
-     "u": "https://www.theguardian.com/us-news/2026/nov/03/jon-ossoff-mike-collins-georgia-senate",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T00:57:23Z"
-    }
-   ],
    "abroad_first": "2026-11-04T00:41:20Z",
-   "headline_en": "Senator Jon Ossoff wins reelection, holding Georgia for Democrats",
-   "headline_fi": null,
    "markets_abroad": 2,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
@@ -1542,7 +1481,6 @@
   "3410": {
    "id": "3410",
    "first_seen": "2026-11-04T16:18:53Z",
-   "headline": "Morgenüberblick zu Midterms: Diese fünf Ergebnisse der US-Wahl sind schon klar",
    "state": "acceleration",
    "last_seen": "2026-11-10T19:23:35Z",
    "weekly": [
@@ -1560,35 +1498,7 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Morgenüberblick zu Midterms: Diese fünf Ergebnisse der US-Wahl sind schon klar",
-     "u": "https://www.zeit.de/politik/ausland/2026-11/us-zwischenwahlen-2026-demokraten-repraesentantenhaus-senat-north-carolina-roy-cooper",
-     "d": "zeit.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-04T03:51:40Z"
-    },
-    {
-     "t": "Roy Cooper Flips North Carolina Senate Seat to Democrats by Defeating Michael Whatley",
-     "u": "https://www.nytimes.com/2026/11/03/us/north-carolina-senate-whatley-cooper.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-04T01:28:08Z"
-    },
-    {
-     "t": "Midterm Election Results (Live Updates): Democrat Annie Andrews Beats Darline Graham In South Carolina Senate Race",
-     "u": "https://www.forbes.com/sites/saradorn/2026/11/03/midterm-election-results-live-updates-democrat-annie-andrews-beats-darline-graham-in-south-carolina-senate-race/",
-     "d": "forbes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-03T00:00:00Z"
-    }
-   ],
    "abroad_first": "2026-11-03T00:00:00Z",
-   "headline_en": "Roy Cooper Flips North Carolina Senate Seat to Democrats by Defeating Michael Whatley",
-   "headline_fi": null,
    "markets_abroad": 4,
    "checked": "2026-11-05T13:38:26Z",
    "check_how": "url",
@@ -2521,7 +2431,6 @@
   "3417": {
    "id": "3417",
    "first_seen": "2026-11-04T16:18:56Z",
-   "headline": "Adam Hamilton wins in Kansas to become state's first Democrat in Senate since 1932",
    "state": "acceleration",
    "last_seen": "2026-11-10T19:23:34Z",
    "weekly": [
@@ -2538,35 +2447,7 @@
     "de": 2
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Adam Hamilton wins in Kansas to become state's first Democrat in Senate since 1932",
-     "u": "https://www.theguardian.com/us-news/2026/nov/03/adam-hamilton-roger-marshall-kansas-senate",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T04:29:27Z"
-    },
-    {
-     "t": "Opinion | Adam Hamilton Wins: How Kansas Finally Elected a Democratic Senator",
-     "u": "https://www.nytimes.com/2026/11/03/opinion/adam-hamilton-kansas-senate.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-04T04:29:50Z"
-    },
-    {
-     "t": "US-Senat: Talarico mit historischem Erfolg in Texas, Demokraten holen Senat",
-     "u": "https://www.zeit.de/politik/ausland/2026-11/senatswahl-virginia-mark-warner-bert-mizusawa",
-     "d": "zeit.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-04T07:09:14Z"
-    }
-   ],
    "abroad_first": "2026-11-03T00:00:00Z",
-   "headline_en": "Adam Hamilton wins in Kansas to become state's first Democrat in Senate since 1932",
-   "headline_fi": null,
    "markets_abroad": 3,
    "subjects": [
     "business"
@@ -2579,7 +2460,6 @@
   "3411": {
    "id": "3411",
    "first_seen": "2026-11-04T16:18:53Z",
-   "headline": "Key moments so far in the US midterms",
    "state": "emergence",
    "last_seen": "2026-11-10T19:23:30Z",
    "weekly": [
@@ -2596,35 +2476,7 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Key moments so far in the US midterms",
-     "u": "https://www.bbc.com/news/articles/cmr4y92rgd9po",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T04:41:12Z"
-    },
-    {
-     "t": "Tarihi huɗu da aka kafa a zaɓen tsakiyar wadin Amurka - BBC News Hausa",
-     "u": "https://www.bbc.com/hausa/articles/cm5yn7gj27x4o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-05T03:56:29Z"
-    },
-    {
-     "t": "Keisha Lance Bottoms makes history as first Black woman elected Georgia governor",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/keisha-lance-bottoms-gerogia-governor-first-black-woman-b3078728.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T02:50:02Z"
-    }
-   ],
    "abroad_first": "2026-11-03T10:16:26Z",
-   "headline_en": "Key moments so far in the US midterms",
-   "headline_fi": null,
    "markets_abroad": 3,
    "subjects": [],
    "relevant": false
@@ -3520,9 +3372,6 @@
   "3459": {
    "id": "3459",
    "first_seen": "2026-11-05T16:46:23Z",
-   "headline": "Bayerische Politik nach Aiwangers Tod in Schockstarre",
-   "headline_en": "Germany news: Commerce chief hopes for more stable US trade",
-   "headline_fi": "Baijerin varapääministeri löydettiin kuolleena hotellihuoneesta",
    "state": "emergence",
    "last_seen": "2026-11-10T19:22:22Z",
    "weekly": [
@@ -3538,32 +3387,6 @@
     "fi": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Bayerische Politik nach Aiwangers Tod in Schockstarre",
-     "u": "https://www.welt.de/regionales/bayern/article6aeba2d6bae554fcd0d6ae5b/bayerische-politik-nach-aiwangers-tod-in-schockstarre.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-04T21:25:42Z"
-    },
-    {
-     "t": "Meinung: Die Lage am Morgen - Ein begnadeter Populist ist tot",
-     "u": "https://www.spiegel.de/politik/deutschland/news-hubert-aiwanger-ist-tot-zweifel-an-christian-ulmen-fuehrerscheinreform-a-c49d23f9-6f09-4829-92fa-2d69b38acfee",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-05T04:46:00Z"
-    },
-    {
-     "t": "Germany news: Commerce chief hopes for more stable US trade",
-     "u": "https://www.dw.com/en/germany-news-commerce-chief-hopes-for-more-stable-us-trade/live-79854127",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-04T12:58:23Z"
-    }
-   ],
    "abroad_first": "2026-11-04T12:58:23Z",
    "markets_abroad": 1,
    "subjects": [
@@ -3574,9 +3397,6 @@
   "3359": {
    "id": "3359",
    "first_seen": "2026-11-03T15:44:22Z",
-   "headline": "Family and teammates mourn Tenerife striker De Miguel at funeral",
-   "headline_en": "Family and teammates mourn Tenerife striker De Miguel at funeral",
-   "headline_fi": "Elämäni vaikeimpia päiviä\" - pelaajan kuolemaan johtanut tilanne sai karut jälkiseuraukset",
    "state": "acceleration",
    "last_seen": "2026-11-10T19:22:48Z",
    "weekly": [
@@ -3595,32 +3415,6 @@
     "de": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Family and teammates mourn Tenerife striker De Miguel at funeral",
-     "u": "https://www.reuters.com/sports/soccer/family-teammates-mourn-tenerife-striker-de-miguel-funeral-2026-11-05/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-05T15:44:30Z"
-    },
-    {
-     "t": "Jesus de Miguel: Tributes paid across Europe to Tenerife striker",
-     "u": "https://www.bbc.co.uk/sport/football/articles/c6djv011mzlyo",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-03T23:37:12Z"
-    },
-    {
-     "t": "Efter Jesus de Miguels död - sorgen påverkar spansk fotboll",
-     "u": "https://www.dn.se/sport/efter-jesus-de-miguels-dod-sorgen-paverkar-spansk-fotboll/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-05T16:03:48Z"
-    }
-   ],
    "abroad_first": "2026-11-02T16:43:00Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -3629,9 +3423,6 @@
   "3405": {
    "id": "3405",
    "first_seen": "2026-11-04T16:18:51Z",
-   "headline": "Historiallinen käänne: Texas käänsi Trumpille selkänsä",
-   "headline_en": "AI stocks plunge after election, driving down US markets",
-   "headline_fi": "Historiallinen käänne: Texas käänsi Trumpille selkänsä",
    "state": "acceleration",
    "last_seen": "2026-11-10T19:22:16Z",
    "weekly": [
@@ -3650,32 +3441,6 @@
     "us": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "AI stocks plunge after election, driving down US markets",
-     "u": "https://www.aljazeera.com/economy/2026/11/5/ai-stocks-plunge-after-election-driving-down-us-markets",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-05T17:56:17Z"
-    },
-    {
-     "t": "US-Senat: Talarico mit historischem Erfolg in Texas, Demokraten holen Senat",
-     "u": "https://www.zeit.de/politik/ausland/2026-11/senatswahl-virginia-mark-warner-bert-mizusawa",
-     "d": "zeit.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-04T07:09:14Z"
-    },
-    {
-     "t": "\"Terremoto electoral\" en Texas: quién es James Talarico, el primer demócrata que gana un lugar en el Senado desde 1988",
-     "u": "https://www.bbc.com/mundo/articles/cwg7xk8ljmdyo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "es",
-     "p": "2026-11-04T04:19:23Z"
-    }
-   ],
    "abroad_first": "2026-11-02T00:00:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -3689,10 +3454,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-03T18:46:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012386565.html",
-    "t": "Trumpin kohtalonhetket? IS raportoi välivaaleista läpi yön - studio perkaa tuloksia kello 7 alkaen",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-07T20:30:49Z"
@@ -3724,9 +3486,6 @@
   "3464": {
    "id": "3464",
    "first_seen": "2026-11-05T16:46:25Z",
-   "headline": "Fenerbahce vs Liverpool: UEFA Champions League stats & head-to-head",
-   "headline_en": "Fenerbahce vs Liverpool: UEFA Champions League stats & head-to-head",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-10T19:23:32Z",
    "weekly": [
@@ -3744,32 +3503,6 @@
     "se": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Fenerbahce vs Liverpool: UEFA Champions League stats & head-to-head",
-     "u": "https://www.bbc.com/sport/football/live/cmpdgp57zz94t",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-03T03:00:54Z"
-    },
-    {
-     "t": "Kuyt beats former club Liverpool to deliver 'miracle' for Fenerbahce",
-     "u": "https://www.reuters.com/sports/soccer/kuyt-beats-former-club-liverpool-deliver-miracle-fenerbahce-2026-11-05/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-05T03:24:08Z"
-    },
-    {
-     "t": "Liverpool latest: Andoni Iraola explains late collapse as Fenerbahce pull off Champions League comeback",
-     "u": "https://www.independent.co.uk/sport/football/liverpool-fenerbahce-champions-league-result-latest-news-b3079370.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T19:49:48Z"
-    }
-   ],
    "abroad_first": "2026-11-03T03:00:54Z",
    "markets_abroad": 4,
    "subjects": [
@@ -4076,9 +3809,6 @@
   "3448": {
    "id": "3448",
    "first_seen": "2026-11-05T16:46:15Z",
-   "headline": "Brittisk medborgare drabbad av ebola - evakueras",
-   "headline_en": "British healthcare worker with Ebola to be evacuated from DRC to UK, document shows",
-   "headline_fi": "Britannian kansalaisella todettu ebola",
    "state": "emergence",
    "last_seen": "2026-11-10T19:23:16Z",
    "weekly": [
@@ -4096,32 +3826,6 @@
     "fi": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Brittisk medborgare drabbad av ebola - evakueras",
-     "u": "https://www.dn.se/direkt/2026-11-04/brittisk-medborgare-drabbad-av-ebola-evakueras/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-04T16:16:03Z"
-    },
-    {
-     "t": "British healthcare worker with Ebola to be evacuated from DRC to UK, document shows",
-     "u": "https://www.theguardian.com/world/2026/nov/04/british-healthcare-worker-ebola-evacuated-drc-to-uk-document-shows",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T16:32:31Z"
-    },
-    {
-     "t": "British man being treated for Ebola in Congo is being evacuated to the UK",
-     "u": "https://www.independent.co.uk/news/ebola-british-congo-royal-free-hospital-europe-b3079754.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-05T12:27:48Z"
-    }
-   ],
    "abroad_first": "2026-11-04T16:14:05Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -4131,10 +3835,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-04T17:15:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/kotimaa/art-2000012389447.html",
-    "t": "Britannian kansalaisella todettu ebola",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-06T19:30:49Z"
@@ -4464,9 +4165,6 @@
   "3463": {
    "id": "3463",
    "first_seen": "2026-11-05T16:46:25Z",
-   "headline": "Fotboll: Comos historiska kross - vann med 9-1",
-   "headline_en": "Como equal Champions League record with stunning 9-1 win at Lens",
-   "headline_fi": "Mestarien liigassa historialliset murskajaiset",
    "state": "emergence",
    "last_seen": "2026-11-10T19:23:31Z",
    "weekly": [
@@ -4486,32 +4184,6 @@
     "us": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Fotboll: Comos historiska kross - vann med 9-1",
-     "u": "https://www.svt.se/sport/fotboll/comos-historiska-kross-vann-med-9-1",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-04T22:13:01Z"
-    },
-    {
-     "t": "5 november: Nattens nyheter",
-     "u": "https://www.svt.se/nyheter/inrikes/5-november-nattens-nyheter-n279fe",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-05T04:01:41Z"
-    },
-    {
-     "t": "Como equal Champions League record with stunning 9-1 win at Lens",
-     "u": "https://www.reuters.com/sports/soccer/como-equal-champions-league-record-with-stunning-9-1-win-lens-2026-11-04/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-04T23:01:42Z"
-    }
-   ],
    "abroad_first": "2026-11-04T22:13:01Z",
    "markets_abroad": 5,
    "subjects": [],
@@ -5646,9 +5318,6 @@
   "3483": {
    "id": "3483",
    "first_seen": "2026-11-05T16:46:46Z",
-   "headline": "Im Alter von 99 Jahren: Dirigent Herbert Blomstedt ist tot",
-   "headline_en": "Herbert Blomstedt, renowned conductor with a seven-decade career, dies aged 99",
-   "headline_fi": "Tähtikapellimestari Herbert Blomstedt on kuollut",
    "state": "emergence",
    "last_seen": "2026-11-10T19:23:23Z",
    "weekly": [
@@ -5667,32 +5336,6 @@
     "se": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Im Alter von 99 Jahren: Dirigent Herbert Blomstedt ist tot",
-     "u": "https://www.spiegel.de/panorama/dirigent-herbert-blomstedt-ist-tot-a-3d6f9ec9-717f-4d4a-b6dc-67ad84a83d1a",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-04T19:30:00Z"
-    },
-    {
-     "t": "Nachruf auf Herbert Blomstedt - Wunder und Weisheit",
-     "u": "https://www.nzz.ch/feuilleton/nachruf-herbert-blomstedt-wunder-und-weisheit-ld.1570669",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-04T18:16:33Z"
-    },
-    {
-     "t": "Herbert Blomstedt, renowned conductor with a seven-decade career, dies aged 99",
-     "u": "https://www.theguardian.com/music/2026/nov/04/herbert-blomstedt-renowned-conductor-with-a-seven-decade-career-dies-aged-99",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T16:54:44Z"
-    }
-   ],
    "abroad_first": "2026-11-04T16:54:44Z",
    "markets_abroad": 4,
    "subjects": [
@@ -5704,10 +5347,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-04T18:42:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/kulttuuri/art-2000012389545.html",
-    "t": "Tähtikapellimestari Herbert Blomstedt on kuollut",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-09T03:15:38Z"
@@ -20866,7 +20506,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21544,7 +21184,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23549,7 +23189,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24397,7 +24037,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24580,7 +24220,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26160,7 +25800,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26246,7 +25886,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26357,7 +25997,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26526,7 +26166,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27213,7 +26853,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27914,7 +27554,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28148,7 +27788,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-10T16:01:07Z",
+   "checked": "2026-12-10T22:15:40Z",
    "check_how": "url",
    "check_error": null
   },
