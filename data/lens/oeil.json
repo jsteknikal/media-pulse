@@ -1,8 +1,8 @@
 {
  "2026/0212(COD)": {
   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0212%28COD%29",
-  "checked": "2026-12-10T15:30:59Z",
-  "stage": "Awaiting committee decision",
+  "checked": "2026-12-10T21:45:43Z",
+  "stage": "Awaiting Parliament's position in 1st reading",
   "latest": [
    "2026-12-07",
    "Vote in committee, 1st reading"
@@ -25,7 +25,7 @@
     "Indicative plenary sitting date, 1st reading"
    ]
   ],
-  "signature": "Awaiting committee decision|['2026-12-07', 'Vote in committee, 1st reading']|['2026-12-14', 'Indicative plenary sitting date, 1st reading']",
+  "signature": "Awaiting Parliament's position in 1st reading|['2026-12-07', 'Vote in committee, 1st reading']|['2026-12-14', 'Indicative plenary sitting date, 1st reading']",
   "error": null,
   "first_seen": "2026-10-13T19:32:08Z",
   "upcoming": [
@@ -33,11 +33,11 @@
    "Indicative plenary sitting date, 1st reading"
   ],
   "title": "Access to page content (press \"Enter\")",
-  "changed": "2026-12-08T07:45:42Z"
+  "changed": "2026-12-10T21:45:43Z"
  },
  "2023/0085(COD)": {
   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023%2F0085%28COD%29",
-  "checked": "2026-12-10T15:30:59Z",
+  "checked": "2026-12-10T21:45:43Z",
   "stage": "Awaiting Council's 1st reading position",
   "latest": [
    "2024-12-16",
@@ -83,10 +83,10 @@
   "upcoming": null,
   "title": "Access to page content (press \"Enter\")"
  },
- "_last_run": "2026-12-10T15:30:59Z",
+ "_last_run": "2026-12-10T21:45:43Z",
  "2025/0394(COD)": {
   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0394%28COD%29",
-  "checked": "2026-12-10T15:30:59Z",
+  "checked": "2026-12-10T21:45:43Z",
   "title": "Access to page content (press \"Enter\")",
   "stage": "Awaiting Parliament's position in 1st reading",
   "latest": [
@@ -126,7 +126,7 @@
  },
  "2025/0380(COD)": {
   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025%2F0380%28COD%29",
-  "checked": "2026-12-10T15:30:59Z",
+  "checked": "2026-12-10T21:45:43Z",
   "title": "Access to page content (press \"Enter\")",
   "stage": "Procedure completed",
   "latest": [
