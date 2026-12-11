@@ -1,11 +1,11 @@
 {
- "time": "2026-12-11T03:15:39Z",
- "new_articles": 16,
+ "time": "2026-12-11T03:30:58Z",
+ "new_articles": 2,
  "sources": [
   {
    "id": "yle-uutiset",
    "state": "ok",
-   "fetched": 33,
+   "fetched": 34,
    "new": 0,
    "errors": [],
    "feeds_used": [
@@ -87,7 +87,7 @@
    "id": "kauppalehti",
    "state": "ok",
    "fetched": 10,
-   "new": 1,
+   "new": 0,
    "errors": [],
    "feeds_used": [
     "https://feeds.kauppalehti.fi/rss/main"
@@ -127,7 +127,7 @@
    "id": "ts",
    "state": "ok",
    "fetched": 50,
-   "new": 11,
+   "new": 0,
    "errors": [],
    "feeds_used": [
     "https://www.ts.fi/rss.xml"
@@ -137,7 +137,7 @@
    "id": "kaleva",
    "state": "ok",
    "fetched": 25,
-   "new": 2,
+   "new": 0,
    "errors": [],
    "feeds_used": [
     "https://www.kaleva.fi/feedit/rss/managed-listing/rss-uusimmat/"
