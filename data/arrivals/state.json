@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-11T16:45:51Z",
+  "last_run": "2026-12-11T20:01:10Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 31,
+  "similar_left": 41,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -3513,9 +3513,6 @@
   "3453": {
    "id": "3453",
    "first_seen": "2026-11-05T16:46:18Z",
-   "headline": "Joshua Wong, Hong Kong Democracy Activist, Is Sentenced to 10 Years in Prison",
-   "headline_en": "Joshua Wong, Hong Kong Democracy Activist, Is Sentenced to 10 Years in Prison",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-11T19:59:01Z",
    "weekly": [
@@ -3533,32 +3530,6 @@
     "intl": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Joshua Wong, Hong Kong Democracy Activist, Is Sentenced to 10 Years in Prison",
-     "u": "https://www.nytimes.com/2026/11/04/world/asia/joshua-wong-hong-kong-sentenced.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-05T03:19:46Z"
-    },
-    {
-     "t": "Joshua Wong: Hongkonger Aktivist zu zehn Jahren Haft verurteilt",
-     "u": "https://www.spiegel.de/ausland/joshua-wong-hongkonger-aktivist-zu-zehn-jahren-haft-verurteilt-a-94be2a6b-6f41-465f-b110-1f01ed11eda1",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-05T04:18:00Z"
-    },
-    {
-     "t": "Joshua Wong, face of Hong Kong's pro-democracy protests, jailed for 10 years",
-     "u": "https://www.bbc.com/news/articles/cwp9g3rlp8jlo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-05T03:08:39Z"
-    }
-   ],
    "abroad_first": "2026-11-05T03:06:57Z",
    "markets_abroad": 4,
    "subjects": [
@@ -3571,10 +3542,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-05T03:28:46Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20255171",
-    "t": "Hongkongin keskeiselle demokratia-aktivistille kymmenen vuoden tuomio",
-    "s": 0.887
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-08T21:01:01Z"
@@ -3688,9 +3656,6 @@
   "3447": {
    "id": "3447",
    "first_seen": "2026-11-05T16:46:15Z",
-   "headline": "ゴルフ＝ＬＩＶが清算手続きへ、3億ドルの投資案頓挫で再建断念",
-   "headline_en": "LIV Golf facing liquidation after financial backer drops plan for new league",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-11T19:59:00Z",
    "weekly": [
@@ -3707,32 +3672,6 @@
     "de": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "ゴルフ＝ＬＩＶが清算手続きへ、3億ドルの投資案頓挫で再建断念",
-     "u": "https://www.reuters.com/jp/life/sports/M5JFW3LJSZIPXEOQLXK4DOVBVI-2026-11-06/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-06T01:40:21Z"
-    },
-    {
-     "t": "LIV Golf facing liquidation after financial backer drops plan for new league",
-     "u": "https://www.scmp.com/sport/golf/article/3373327/liv-golf-facing-liquidation-after-financial-backer-drops-plan-new-league-reports",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-05T01:14:26Z"
-    },
-    {
-     "t": "Bryson DeChambeau reflects on LIV Golf tenure without revealing future plans",
-     "u": "https://www.nytimes.com/athletic/7764151/2026/11/08/bryson-dechambeau-liv-golf-pga-tour-future/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-08T18:05:41Z"
-    }
-   ],
    "abroad_first": "2026-11-03T16:33:50Z",
    "markets_abroad": 3,
    "subjects": [
@@ -4006,9 +3945,6 @@
   "3500": {
    "id": "3500",
    "first_seen": "2026-11-06T17:15:47Z",
-   "headline": "Branta börsras i Asien",
-   "headline_en": "LA's newer, bluer wave: Nithya Raman leads way as city's progressives make their mark",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-11T19:58:50Z",
    "weekly": [
@@ -4025,32 +3961,6 @@
     "us": 2
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "LA's newer, bluer wave: Nithya Raman leads way as city's progressives make their mark",
-     "u": "https://www.theguardian.com/us-news/2026/nov/07/los-angeles-mayor-nithya-raman-progressives-dsa",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-07T15:00:14Z"
-    },
-    {
-     "t": "ロサンゼルス市長選、「民主社会主義」新人が現職破る　ＮＹに続き",
-     "u": "https://www.reuters.com/jp/world/us/6ZBZBPWY6ZMQFHIVFLTOIZADFI-2026-11-06/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-06T01:33:11Z"
-    },
-    {
-     "t": "Democratic Socialist Mayors Will Now Run LA, New York, and D.C. After Nithya Raman’s Win",
-     "u": "https://time.com/article/2026/11/05/democratic-socialist-mayors-la-dc-new-york-city-nithya-raman-election/",
-     "d": "time.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-05T20:08:16Z"
-    }
-   ],
    "abroad_first": "2026-11-05T19:41:41Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -4083,9 +3993,6 @@
   "3532": {
    "id": "3532",
    "first_seen": "2026-11-07T05:42:48Z",
-   "headline": "Three executed across the US on same day – for the second time this year",
-   "headline_en": "Three executed across the US on same day – for the second time this year",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-11T19:59:17Z",
    "weekly": [
@@ -4103,32 +4010,6 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Three executed across the US on same day – for the second time this year",
-     "u": "https://www.independent.co.uk/news/world/americas/execution-alabama-indiana-florida-pike-newsom-b3080286.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-06T11:38:42Z"
-    },
-    {
-     "t": "米カリフォルニア州知事、州内の死刑囚548人全員を減刑へ　仮釈放なしの終身刑に",
-     "u": "https://www.bbc.com/japanese/articles/cwjdmmex141vo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ja",
-     "p": "2026-11-06T03:52:41Z"
-    },
-    {
-     "t": "Gavin Newsom wandelt 548 Todesurteile in Kalifornien um",
-     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/gavin-newsom-wandelt-548-todesurteile-in-kalifornien-um-201658872.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-06T14:25:33Z"
-    }
-   ],
    "abroad_first": "2026-11-05T19:21:32Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -4192,9 +4073,6 @@
   "3533": {
    "id": "3533",
    "first_seen": "2026-11-07T05:42:58Z",
-   "headline": "Cristiano Ronaldo: Aller Pathos kann nicht verbergen, was zu seinem Ende führte",
-   "headline_en": "Portugal pledge to honour Ronaldo as Jesus names first squad after captain's retirement",
-   "headline_fi": "Ronaldon maajoukkueuran päätös lopettaa merkittävän aikakauden - riidat varjostivat maajoukkueuran loppua",
    "state": "emergence",
    "last_seen": "2026-11-11T19:58:27Z",
    "weekly": [
@@ -4213,32 +4091,6 @@
     "fi": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Cristiano Ronaldo: Aller Pathos kann nicht verbergen, was zu seinem Ende führte",
-     "u": "https://www.welt.de/sport/fussball/article6aec8a7347b5fce02f879135/cristiano-ronaldo-aller-pathos-kann-nicht-verbergen-was-zu-seinem-ende-fuehrte.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-05T15:51:32Z"
-    },
-    {
-     "t": "Cristiano Ronaldo sagt Portugal Adieu - und rettet sich die letzte Pointe",
-     "u": "https://www.nzz.ch/sport/fussball/cristiano-ronaldo-tritt-aus-portugals-nationalteam-zurueck-ld.10055199",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-05T15:57:23Z"
-    },
-    {
-     "t": "Portugal pledge to honour Ronaldo as Jesus names first squad after captain's retirement",
-     "u": "https://www.reuters.com/sports/soccer/portugal-pledge-honour-ronaldo-jesus-names-first-squad-after-captains-retirement-2026-11-06/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-06T13:01:48Z"
-    }
-   ],
    "abroad_first": "2026-11-05T11:22:02Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -5477,9 +5329,6 @@
   "3524": {
    "id": "3524",
    "first_seen": "2026-11-06T17:16:12Z",
-   "headline": "Antti Pennanen jakoi yhden MM-kisalipun - muut saivat odottaa",
-   "headline_en": null,
-   "headline_fi": "Antti Pennanen jakoi yhden MM-kisalipun - muut saivat odottaa",
    "state": "emergence",
    "last_seen": "2026-11-11T19:58:42Z",
    "weekly": [
@@ -5494,7 +5343,6 @@
     "fi": 10
    },
    "outlets": 4,
-   "samples": [],
    "abroad_first": "2026-11-06T17:16:12Z",
    "markets_abroad": 0,
    "subjects": [],
@@ -24718,7 +24566,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-11T13:45:44Z",
+   "checked": "2026-12-11T20:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24778,7 +24626,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-11T13:45:44Z",
+   "checked": "2026-12-11T20:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27880,7 +27728,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-11T13:45:44Z",
+   "checked": "2026-12-11T20:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28642,7 +28490,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-11T13:45:44Z",
+   "checked": "2026-12-11T20:01:10Z",
    "check_how": "url",
    "check_error": null
   },
