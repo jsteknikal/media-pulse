@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-11T01:15:40Z",
+  "last_run": "2026-12-11T04:15:43Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 34,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -20506,7 +20506,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T22:15:40Z",
+   "checked": "2026-12-11T04:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -21184,7 +21184,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-10T22:15:40Z",
+   "checked": "2026-12-11T04:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -23189,7 +23189,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-10T22:15:40Z",
+   "checked": "2026-12-11T04:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24037,7 +24037,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-10T22:15:40Z",
+   "checked": "2026-12-11T04:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24220,7 +24220,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T22:15:40Z",
+   "checked": "2026-12-11T04:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24915,7 +24915,7 @@
    "headline_en": "'Act now' on AI weapons threat, warns UK spy chief",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-10T15:11:50Z",
+   "last_seen": "2026-12-11T03:59:05Z",
    "weekly": [
     0,
     0,
@@ -25076,32 +25076,33 @@
    "id": "5147",
    "first_seen": "2026-12-05T11:23:50Z",
    "headline": "Bodies of foreigners killed in Pakistan mining camp attack flown to Karachi",
-   "headline_en": "Pakistan: Militants storm mining project and take foreign hostages",
-   "headline_fi": "CNN: Pakistanin kaivoshyökkäyksessä kuoli australialainen ja eteläafrikkalaisia",
-   "state": "emergence",
-   "last_seen": "2026-12-10T15:12:24Z",
+   "headline_en": "Bodies of foreigners killed in Pakistan mining camp attack flown to Karachi",
+   "headline_fi": "Ääriryhmä iski työmaalle, jossa Metso on mukana - 8 kuoli",
+   "state": "acceleration",
+   "last_seen": "2026-12-11T03:59:35Z",
    "weekly": [
     0,
     0,
-    0,
-    58
+    1,
+    57
    ],
-   "this_week": 58,
-   "velocity": 10.2,
+   "this_week": 57,
+   "velocity": 57,
    "markets": {
-    "de": 5,
-    "intl": 4,
-    "fi": 1
+    "intl": 3,
+    "de": 4,
+    "fi": 2,
+    "us": 1
    },
    "outlets": 8,
    "samples": [
     {
-     "t": "Pakistan: Militants storm mining project and take foreign hostages",
-     "u": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501",
-     "d": "dw.com",
-     "c": "de",
+     "t": "Bodies of foreigners killed in Pakistan mining camp attack flown to Karachi",
+     "u": "https://www.scmp.com/news/asia/south-asia/article/3377184/bodies-foreigners-killed-pakistan-mining-camp-attack-flown-karachi",
+     "d": "scmp.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-12-05T04:04:55Z"
+     "p": "2026-12-07T14:14:57Z"
     },
     {
      "t": "Pakistan: Separatists seize hostages at Canadian-run mine",
@@ -25112,16 +25113,16 @@
      "p": "2026-12-05T04:04:55Z"
     },
     {
-     "t": "Bodies of foreigners killed in Pakistan mining camp attack flown to Karachi",
-     "u": "https://www.scmp.com/news/asia/south-asia/article/3377184/bodies-foreigners-killed-pakistan-mining-camp-attack-flown-karachi",
-     "d": "scmp.com",
-     "c": "intl",
+     "t": "Pakistan: Militants storm mining project and take foreign hostages",
+     "u": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501",
+     "d": "dw.com",
+     "c": "de",
      "l": "en",
-     "p": "2026-12-07T14:14:57Z"
+     "p": "2026-12-05T04:04:55Z"
     }
    ],
    "abroad_first": "2026-12-04T21:26:45Z",
-   "markets_abroad": 2,
+   "markets_abroad": 3,
    "subjects": [],
    "relevant": false
   },
@@ -25131,22 +25132,22 @@
    "headline": "US says American aircraft mistakenly targeted F-16 downed near Iran",
    "headline_en": "US says American aircraft mistakenly targeted F-16 downed near Iran",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-10T15:12:57Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-11T04:00:04Z",
    "weekly": [
     0,
     0,
-    0,
-    59
+    1,
+    58
    ],
-   "this_week": 59,
-   "velocity": 11.4,
+   "this_week": 58,
+   "velocity": 58,
    "markets": {
     "de": 2,
     "uk": 4,
     "intl": 4
    },
-   "outlets": 5,
+   "outlets": 6,
    "samples": [
     {
      "t": "US says American aircraft mistakenly targeted F-16 downed near Iran",
@@ -25157,20 +25158,20 @@
      "p": "2026-12-06T23:26:40Z"
     },
     {
-     "t": "US fighter jet downed near Hormuz was friendly fire incident",
-     "u": "https://www.bbc.com/news/articles/cje39dnq1lplo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-07T00:45:21Z"
-    },
-    {
      "t": "Pentagon to drop the term 'friendly fire' after 'incorrect targeting' of US fighter jet near strait of Hormuz - US politics live",
      "u": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
      "d": "theguardian.com",
      "c": "uk",
      "l": "en",
      "p": "2026-12-07T11:19:08Z"
+    },
+    {
+     "t": "US fighter jet downed near Hormuz was friendly fire incident",
+     "u": "https://www.bbc.com/news/articles/cje39dnq1lplo",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-07T00:45:21Z"
     }
    ],
    "abroad_first": "2026-12-04T23:05:55Z",
@@ -25199,7 +25200,7 @@
    "headline_en": "Trump Names Michael Waltz as Next White House Press Secretary",
    "headline_fi": "Trump nimittää maan YK-lähettilään Valkoisen talon lehdistösihteeriksi",
    "state": "emergence",
-   "last_seen": "2026-12-10T15:12:11Z",
+   "last_seen": "2026-12-11T03:59:24Z",
    "weekly": [
     0,
     0,
@@ -25255,7 +25256,7 @@
    "headline_en": "China tunnel fire kills 26, world's deadliest in years",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-10T15:13:31Z",
+   "last_seen": "2026-12-11T04:00:29Z",
    "weekly": [
     0,
     0,
@@ -25616,14 +25617,14 @@
    "headline_en": "World in Brief: America's allegations against Megaspeed; Anthropic's cryptography safeguards",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:11:50Z",
+   "last_seen": "2026-12-11T03:59:05Z",
    "weekly": [
-    28,
-    9,
-    41,
-    131
+    13,
+    8,
+    43,
+    129
    ],
-   "this_week": 131,
+   "this_week": 129,
    "velocity": 2.6097560975609757,
    "markets": {
     "uk": 3,
@@ -25685,14 +25686,14 @@
    "headline_en": "Commentary: US stock markets move towards around-the-clock trading - is that a good thing?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:11:33Z",
+   "last_seen": "2026-12-11T03:58:50Z",
    "weekly": [
     0,
     0,
-    6,
-    39
+    13,
+    32
    ],
-   "this_week": 39,
+   "this_week": 32,
    "velocity": 6.333333333333333,
    "markets": {
     "intl": 4,
@@ -25750,33 +25751,24 @@
   "5041": {
    "id": "5041",
    "first_seen": "2026-12-03T09:52:07Z",
-   "headline": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
-   "headline_en": "Why are Hezbollah supporters protesting in Lebanon and what is at stake? | The National",
+   "headline": "'Existential' protests continue in Beirut over Hezbollah explosives case",
+   "headline_en": "'Existential' protests continue in Beirut over Hezbollah explosives case",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:11:41Z",
+   "last_seen": "2026-12-11T03:58:57Z",
    "weekly": [
     0,
     0,
-    14,
-    35
+    17,
+    32
    ],
-   "this_week": 35,
-   "velocity": 3,
+   "this_week": 32,
+   "velocity": 1.8823529411764706,
    "markets": {
-    "intl": 9,
-    "de": 1
+    "intl": 10
    },
-   "outlets": 6,
+   "outlets": 4,
    "samples": [
-    {
-     "t": "Why are Hezbollah supporters protesting in Lebanon and what is at stake? | The National",
-     "u": "https://www.thenationalnews.com/news/mena/2026/12/03/why-are-hezbollah-supporters-protesting-in-lebanon-and-what-is-at-stake/",
-     "d": "thenationalnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-03T14:20:02Z"
-    },
     {
      "t": "'Existential' protests continue in Beirut over Hezbollah explosives case",
      "u": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case",
@@ -25786,16 +25778,24 @@
      "p": "2026-12-06T13:08:52Z"
     },
     {
-     "t": "What's next for Lebanon; could Hezbollah clash with the government?",
-     "u": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government",
+     "t": "Beirut road closures widen as Hezbollah supporters keep up pressure",
+     "u": "https://www.reuters.com/world/middle-east/beirut-road-closures-widen-hezbollah-supporters-keep-up-pressure-2026-12-09/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-09T10:43:35Z"
+    },
+    {
+     "t": "Hezbollah supporters block roads in Beirut after calls for Lebanon shutdown",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown",
      "d": "aljazeera.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-05T10:42:21Z"
+     "p": "2026-12-09T06:20:25Z"
     }
    ],
    "abroad_first": "2026-12-01T16:35:34Z",
-   "markets_abroad": 2,
+   "markets_abroad": 1,
    "subjects": [
     "policy"
    ],
@@ -25807,18 +25807,18 @@
   "5215": {
    "id": "5215",
    "first_seen": "2026-12-05T11:24:40Z",
-   "headline": "Muistatko Linnan juhlien ikimuistoiset puvut? Jos saat tästä visasta 12/12, voit alkaa odotella omaa kutsuasi",
+   "headline": "Alisa Vainion asu sai katsojat haukkomaan henkeään - tässä ovat Linnan juhlien kohokohdat",
    "headline_en": "Video and gallery: Finland marks 109 years of independence",
    "headline_fi": "Muistatko Linnan juhlien ikimuistoiset puvut? Jos saat tästä visasta 12/12, voit alkaa odotella omaa kutsuasi",
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:13:08Z",
+   "last_seen": "2026-12-11T04:00:13Z",
    "weekly": [
-    1,
+    0,
     7,
-    11,
-    56
+    15,
+    52
    ],
-   "this_week": 56,
+   "this_week": 52,
    "velocity": 3.8666666666666667,
    "markets": {
     "fi": 10
@@ -25827,10 +25827,8 @@
    "samples": [],
    "abroad_first": "2026-12-05T11:24:40Z",
    "markets_abroad": 0,
-   "subjects": [
-    "policy"
-   ],
-   "relevant": true
+   "subjects": [],
+   "relevant": false
   },
   "5297": {
    "id": "5297",
@@ -25839,7 +25837,7 @@
    "headline_en": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-10T15:13:10Z",
+   "last_seen": "2026-12-11T04:00:14Z",
    "weekly": [
     0,
     0,
@@ -25886,7 +25884,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-10T22:15:40Z",
+   "checked": "2026-12-11T04:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25950,10 +25948,10 @@
    "headline_en": "Full details of Burnham’s Man City meetings to be released this week",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:11:33Z",
+   "last_seen": "2026-12-11T03:58:50Z",
    "weekly": [
-    2,
     3,
+    2,
     2,
     53
    ],
@@ -25997,7 +25995,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T22:15:40Z",
+   "checked": "2026-12-11T04:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26166,7 +26164,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-10T22:15:40Z",
+   "checked": "2026-12-11T04:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26177,19 +26175,19 @@
    "headline_en": null,
    "headline_fi": "56 min: Alpo Laitila loukkaa itseään",
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:12:44Z",
+   "last_seen": "2026-12-11T03:59:54Z",
    "weekly": [
     0,
     0,
-    2,
-    49
+    3,
+    48
    ],
-   "this_week": 49,
-   "velocity": 36,
+   "this_week": 48,
+   "velocity": 16,
    "markets": {
     "fi": 10
    },
-   "outlets": 2,
+   "outlets": 3,
    "samples": [],
    "abroad_first": "2026-12-08T01:14:32Z",
    "markets_abroad": 0,
@@ -26737,7 +26735,7 @@
    "headline_en": "Elon Musk's Tesla and SpaceX call off merger talks",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-10T15:12:06Z",
+   "last_seen": "2026-12-11T03:59:20Z",
    "weekly": [
     0,
     0,
@@ -26806,7 +26804,7 @@
    "headline_en": "LG Energy Solution resumes production at 7 factories after cyberattack",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-10T15:12:08Z",
+   "last_seen": "2026-12-11T03:59:22Z",
    "weekly": [
     0,
     0,
@@ -26853,7 +26851,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-10T22:15:40Z",
+   "checked": "2026-12-11T04:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26861,25 +26859,33 @@
    "id": "5329",
    "first_seen": "2026-12-07T12:45:45Z",
    "headline": "The Guardian view on Le Pen's meeting with Meloni: another wake-up call for Brussels",
-   "headline_en": "Le Pen meets Meloni in Rome as Europe's right-wing weighs next moves",
-   "headline_fi": "Kireissä väleissä olleet Giorgia Meloni ja Marine Le Pen tapasivat",
+   "headline_en": "The Guardian view on Le Pen's meeting with Meloni: another wake-up call for Brussels",
+   "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:12:58Z",
+   "last_seen": "2026-12-11T04:00:04Z",
    "weekly": [
     0,
     0,
-    4,
-    24
+    6,
+    22
    ],
-   "this_week": 24,
-   "velocity": 5,
+   "this_week": 22,
+   "velocity": 3.6666666666666665,
    "markets": {
-    "intl": 8,
-    "fi": 1,
-    "uk": 1
+    "uk": 1,
+    "intl": 7,
+    "de": 2
    },
    "outlets": 8,
    "samples": [
+    {
+     "t": "The Guardian view on Le Pen's meeting with Meloni: another wake-up call for Brussels",
+     "u": "https://www.theguardian.com/commentisfree/2026/dec/07/the-guardian-view-on-le-pens-meeting-with-meloni-another-wake-up-call-for-brussels",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-07T18:30:16Z"
+    },
     {
      "t": "Le Pen meets Meloni in Rome as Europe's right-wing weighs next moves",
      "u": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves",
@@ -26895,20 +26901,13 @@
      "c": "intl",
      "l": "en",
      "p": "2026-12-06T13:56:54Z"
-    },
-    {
-     "t": "Meloni and Le Pen seek to mend ties as Europe's right eyes electoral gains",
-     "u": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/meloni-le-pen-ties-europe-electoral-gains/",
-     "d": "japantimes.co.jp",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-06T08:54:00Z"
     }
    ],
    "abroad_first": "2026-12-03T11:25:00Z",
-   "markets_abroad": 2,
+   "markets_abroad": 3,
    "subjects": [
-    "policy"
+    "policy",
+    "geopolitics"
    ],
    "relevant": true,
    "checked": "2026-12-08T14:31:00Z",
@@ -26931,7 +26930,7 @@
    "headline_en": "Global arms industry revenues reach record high, with military AI companies growing fastest",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-10T15:13:17Z",
+   "last_seen": "2026-12-11T04:00:19Z",
    "weekly": [
     0,
     0,
@@ -27000,7 +26999,7 @@
    "headline_en": null,
    "headline_fi": "Ruotsin ulkoministerin kotiin tunkeuduttiin - Busch: Olen kunnossa",
    "state": "emergence",
-   "last_seen": "2026-12-10T15:12:30Z",
+   "last_seen": "2026-12-11T03:59:41Z",
    "weekly": [
     0,
     0,
@@ -27067,7 +27066,7 @@
    "headline_en": "Putin vows to take two Ukrainian regions Russia has struggled to conquer since 2022",
    "headline_fi": "CIA:n johtaja paljasti Venäjän matkansa syyn - Peskov kuittasi heti takaisin",
    "state": "emergence",
-   "last_seen": "2026-12-10T15:12:04Z",
+   "last_seen": "2026-12-11T03:59:19Z",
    "weekly": [
     0,
     0,
@@ -27135,7 +27134,7 @@
    "headline_en": "Trump threatens Ukraine aid cuts if US government shuts down",
    "headline_fi": "Trumpilta kova uhkaus",
    "state": "emergence",
-   "last_seen": "2026-12-10T15:12:06Z",
+   "last_seen": "2026-12-11T03:59:20Z",
    "weekly": [
     0,
     0,
@@ -27205,7 +27204,7 @@
    "headline_en": "Britain's sweeping social media ban for under-16s to begin in May 2027",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:11:46Z",
+   "last_seen": "2026-12-11T03:59:02Z",
    "weekly": [
     2,
     0,
@@ -27274,7 +27273,7 @@
    "headline_en": "New York Times agrees to acquire film platform Letterboxd for $330m",
    "headline_fi": "The New York Times ostaa elokuvasivusto Letterboxdin",
    "state": "emergence",
-   "last_seen": "2026-12-10T15:13:03Z",
+   "last_seen": "2026-12-11T04:00:09Z",
    "weekly": [
     0,
     0,
@@ -27343,14 +27342,14 @@
    "headline_en": "New York City chef dies after being beaten by teens in subway station",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:11:34Z",
+   "last_seen": "2026-12-11T03:58:51Z",
    "weekly": [
     0,
     0,
-    1,
-    50
+    2,
+    49
    ],
-   "this_week": 50,
+   "this_week": 49,
    "velocity": 39,
    "markets": {
     "uk": 3,
@@ -27398,7 +27397,7 @@
    "headline_en": "MH370: Search for missing Malaysia Airlines jet resumes, families say",
    "headline_fi": "12 vuotta sitten mystisesti kadonnutta konetta etsitään jälleen",
    "state": "emergence",
-   "last_seen": "2026-12-10T15:12:17Z",
+   "last_seen": "2026-12-11T03:59:30Z",
    "weekly": [
     0,
     0,
@@ -27554,7 +27553,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-10T22:15:40Z",
+   "checked": "2026-12-11T04:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27565,7 +27564,7 @@
    "headline_en": "Zelenskiy to visit Finland for summit on Ukraine's civilian defence",
    "headline_fi": "Zelenskyi saapuu Suomeen - osallistuu tiistaina Orpon Ukraina-kokoukseen",
    "state": "emergence",
-   "last_seen": "2026-12-10T15:12:06Z",
+   "last_seen": "2026-12-11T03:59:21Z",
    "weekly": [
     0,
     0,
@@ -27603,14 +27602,14 @@
    "headline_en": "Ukraine war briefing: Zelenskyy claims 'Russia now at its weakest on battlefield in years'",
    "headline_fi": "Stubb brittilehdelle: Ukrainan ei pitäisi iskeä kansainvälisillä vesillä",
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:12:07Z",
+   "last_seen": "2026-12-11T03:58:45Z",
    "weekly": [
     0,
     0,
     1,
-    36
+    37
    ],
-   "this_week": 36,
+   "this_week": 37,
    "velocity": 8,
    "markets": {
     "uk": 1,
@@ -27671,7 +27670,7 @@
    "headline_en": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-10T15:12:05Z",
+   "last_seen": "2026-12-11T03:59:20Z",
    "weekly": [
     0,
     0,
@@ -27741,14 +27740,14 @@
    "headline_en": "Gambia's president clinches controversial third term",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:12:36Z",
+   "last_seen": "2026-12-11T03:59:47Z",
    "weekly": [
     0,
-    0,
     2,
-    21
+    2,
+    19
    ],
-   "this_week": 21,
+   "this_week": 19,
    "velocity": 10,
    "markets": {
     "intl": 5,
@@ -27788,7 +27787,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-10T22:15:40Z",
+   "checked": "2026-12-11T04:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27928,14 +27927,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:11:34Z",
+   "last_seen": "2026-12-11T03:58:50Z",
    "weekly": [
     16,
-    10,
-    80,
-    412
+    15,
+    90,
+    396
    ],
-   "this_week": 412,
+   "this_week": 396,
    "velocity": 25,
    "markets": {
     "de": 10
@@ -27979,10 +27978,10 @@
    "headline_en": "Houthi strike on Saudi Kingdom Tower injures 13",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:11:37Z",
+   "last_seen": "2026-12-11T03:58:53Z",
    "weekly": [
-    5,
-    13,
+    6,
+    12,
     5,
     40
    ],
@@ -28033,7 +28032,7 @@
    "headline_en": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-10T15:12:28Z",
+   "last_seen": "2026-12-11T03:59:39Z",
    "weekly": [
     0,
     0,
@@ -28141,7 +28140,7 @@
    "headline_en": "Trump Reportedly Emailed Fed Governors Demanding Rate Cuts Ahead Of Key Policy Decision",
    "headline_fi": "Mediat: Trumpin kohuavustaja lähetti sähköpostia keskuspankin johtokunnalle - vaati korkotason laskemista",
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:11:38Z",
+   "last_seen": "2026-12-11T03:58:55Z",
    "weekly": [
     1,
     0,
@@ -28212,7 +28211,7 @@
    "headline_en": "World in Brief: The Fed raises rates; Eisenkot puts together a majority in Israel",
    "headline_fi": "Fed nosti ohjauskorkoa - Trumpin toiveet kaikuivat kuuroille korville",
    "state": "emergence",
-   "last_seen": "2026-12-10T15:11:40Z",
+   "last_seen": "2026-12-11T03:58:56Z",
    "weekly": [
     0,
     0,
@@ -28282,7 +28281,7 @@
    "headline_en": "FBI director Kash Patel secretly flew to Moscow: report",
    "headline_fi": "Blanche: Tästä syystä FBI-pomo vieraili Moskovassa",
    "state": "emergence",
-   "last_seen": "2026-12-10T15:11:36Z",
+   "last_seen": "2026-12-11T03:58:53Z",
    "weekly": [
     0,
     0,
@@ -28350,14 +28349,14 @@
    "headline_en": "Top headlines in major S. Korean newspapers",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:11:35Z",
+   "last_seen": "2026-12-11T03:58:51Z",
    "weekly": [
     0,
     9,
-    6,
-    22
+    8,
+    20
    ],
-   "this_week": 22,
+   "this_week": 20,
    "velocity": 3.6666666666666665,
    "markets": {
     "intl": 10
@@ -28400,24 +28399,35 @@
    "id": "5460",
    "first_seen": "2026-12-09T14:18:59Z",
    "headline": "Hacked in 31 minutes: why cyber-attacks are Australia's new 'norm' - and what to do now to protect yourself",
-   "headline_en": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
-   "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-10T15:11:45Z",
+   "headline_en": "Hacked in 31 minutes: why cyber-attacks are Australia's new 'norm' - and what to do now to protect yourself",
+   "headline_fi": "Australiassa kyberiskut rampauttivat ison verkkokaupan - hallitus piti kriisikokouksen",
+   "state": "acceleration",
+   "last_seen": "2026-12-11T03:59:01Z",
    "weekly": [
     0,
     0,
-    0,
-    21
+    2,
+    19
    ],
-   "this_week": 21,
-   "velocity": 2,
+   "this_week": 19,
+   "velocity": 9.5,
    "markets": {
-    "uk": 5,
-    "intl": 5
+    "uk": 3,
+    "intl": 4,
+    "us": 1,
+    "se": 1,
+    "fi": 1
    },
-   "outlets": 7,
+   "outlets": 9,
    "samples": [
+    {
+     "t": "Hacked in 31 minutes: why cyber-attacks are Australia's new 'norm' - and what to do now to protect yourself",
+     "u": "https://www.theguardian.com/australia-news/2026/dec/09/australia-cyber-attacks-how-protect-personal-data-woolworths-auspost",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-09T04:25:47Z"
+    },
     {
      "t": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
      "u": "https://www.bbc.com/news/articles/ckn90q9y3geyo",
@@ -28427,26 +28437,20 @@
      "p": "2026-12-08T06:08:34Z"
     },
     {
-     "t": "Australia’s ‘largest’ hack breaches Woolworths’ database of 14 million shoppers",
-     "u": "https://www.independent.co.uk/news/world/australasia/australia-supermarket-woolworths-database-hack-b3096656.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-04T09:33:28Z"
-    },
-    {
-     "t": "Woolworths says 14 million Australian customers' data exposed in cyber breach",
-     "u": "https://www.channelnewsasia.com/business/woolworths-says-14-million-australian-customers-data-exposed-in-cyber-breach-6604176",
+     "t": "Australian bank confirms cyberattack, as supermarkets also fight hack",
+     "u": "https://www.channelnewsasia.com/world/australia-bank-cyberattack-supermarkets-woolworths-6656521",
      "d": "channelnewsasia.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-04T04:10:10Z"
+     "p": "2026-12-09T13:28:00Z"
     }
    ],
    "abroad_first": "2026-12-04T04:10:10Z",
-   "markets_abroad": 2,
+   "markets_abroad": 4,
    "subjects": [
-    "tech"
+    "tech",
+    "business",
+    "policy"
    ],
    "relevant": true,
    "checked": "2026-12-10T16:01:07Z",
@@ -28469,7 +28473,7 @@
    "headline_en": "Princess Diana's iconic 'revenge dress' sells for US$7.2 million at auction",
    "headline_fi": "Dianan ikoninen kostomekko myytiin yli 5 miljoonalla",
    "state": "emergence",
-   "last_seen": "2026-12-10T15:11:39Z",
+   "last_seen": "2026-12-11T03:58:55Z",
    "weekly": [
     0,
     0,
@@ -28523,14 +28527,14 @@
    "headline_en": null,
    "headline_fi": "Mediat: Poliisi tutkii mahdollista ympäristörikosta Luulajassa - terästehtaan naapurustossa asuvilla outoja oireita",
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:12:23Z",
+   "last_seen": "2026-12-11T03:59:35Z",
    "weekly": [
     0,
     0,
-    4,
-    32
+    5,
+    31
    ],
-   "this_week": 32,
+   "this_week": 31,
    "velocity": 2.25,
    "markets": {
     "fi": 1,
@@ -28575,7 +28579,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-10T15:11:35Z",
+   "last_seen": "2026-12-11T03:58:52Z",
    "weekly": [
     0,
     0,
