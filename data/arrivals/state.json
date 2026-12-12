@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-12T17:45:45Z",
+  "last_run": "2026-12-12T21:00:58Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 30,
+  "similar_left": 43,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -3650,9 +3650,6 @@
   "3501": {
    "id": "3501",
    "first_seen": "2026-11-06T17:15:48Z",
-   "headline": "La crisis del Ueno Bank en Paraguay precipitó una crisis política en el país",
-   "headline_en": "Ousted Paraguayan president placed under house arrest after bank collapse",
-   "headline_fi": "Paraguay ajautui pankkikriisiin - presidentti erosi",
    "state": "acceleration",
    "last_seen": "2026-11-12T20:32:46Z",
    "weekly": [
@@ -3670,32 +3667,6 @@
     "fi": 2
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "La crisis del Ueno Bank en Paraguay precipitó una crisis política en el país",
-     "u": "https://www.bbc.com/mundo/watch/cmje5q2gd2pdo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "es",
-     "p": "2026-11-07T12:33:51Z"
-    },
-    {
-     "t": "El presidente de Paraguay Santiago Peña pierde el poder tras la quiebra del banco ueno",
-     "u": "https://www.nytimes.com/es/2026/11/06/espanol/america-latina/presidente-paraguay-destituido-ueno-bank.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "es",
-     "p": "2026-11-06T23:24:51Z"
-    },
-    {
-     "t": "Crónica en redes de una caída",
-     "u": "https://elpais.com/opinion/2026-11-09/cronica-en-redes-de-una-caida.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-11-09T04:30:01Z"
-    }
-   ],
    "abroad_first": "2026-11-05T00:00:00Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -3705,10 +3676,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-06T03:03:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012392665.html",
-    "t": "Paraguayn presidentti erosi keskellä pankkikriisiä",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-06T19:30:49Z"
@@ -4035,9 +4003,6 @@
   "3529": {
    "id": "3529",
    "first_seen": "2026-11-07T05:42:43Z",
-   "headline": "Live Updates: Trump Names Stephen Miller His Chief of Staff, Replacing Susie Wiles",
-   "headline_en": "Live Updates: Trump Names Stephen Miller His Chief of Staff, Replacing Susie Wiles",
-   "headline_fi": "Trumpin luottomies Miller nousee kansliapäälliköksi",
    "state": "emergence",
    "last_seen": "2026-11-12T20:32:49Z",
    "weekly": [
@@ -4056,32 +4021,6 @@
     "fi": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Live Updates: Trump Names Stephen Miller His Chief of Staff, Replacing Susie Wiles",
-     "u": "https://www.nytimes.com/live/2026/11/06/us/trump-miller-wiles-chief-of-staff",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-06T18:57:33Z"
-    },
-    {
-     "t": "Stephen Miller será el nuevo jefe de gabinete de Trump",
-     "u": "https://www.nytimes.com/es/2026/11/06/espanol/estados-unidos/trump-miller-wiles.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "es",
-     "p": "2026-11-06T22:08:20Z"
-    },
-    {
-     "t": "Con la elección de Stephen Miller, Trump se prepara para una batalla.",
-     "u": "https://www.bbc.com/mundo/articles/cxzd669938y0o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "es",
-     "p": "2026-11-07T16:09:19Z"
-    }
-   ],
    "abroad_first": "2026-11-06T18:57:33Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -4091,10 +4030,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-06T19:49:41Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20255620",
-    "t": "Trumpin luottomies Miller nousee kansliapäälliköksi",
-    "s": 0.896
+    "d": "yle.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-07T20:30:49Z"
@@ -4102,9 +4038,6 @@
   "3495": {
    "id": "3495",
    "first_seen": "2026-11-06T17:15:44Z",
-   "headline": "Trump teases 'big agreement' after meeting Putin envoy but not Ukrainian officials",
-   "headline_en": "Trump teases 'big agreement' after meeting Putin envoy but not Ukrainian officials",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-12T20:33:32Z",
    "weekly": [
@@ -4122,32 +4055,6 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Trump teases 'big agreement' after meeting Putin envoy but not Ukrainian officials",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-big-beautiful-agreement-putin-russia-ukraine-b3080217.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-06T04:14:58Z"
-    },
-    {
-     "t": "Ukrainian President Zelenskyy presses Western allies for clear postwar security guarantees",
-     "u": "https://apnews.com/article/ukraine-russia-war-trump-kushner-peace-713268db3dac59bff6ad6c831c72cdb6",
-     "d": "apnews.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-06T10:58:30Z"
-    },
-    {
-     "t": "Ukrainekrieg: Trump kündigt \"großes Abkommen\" für ganz Europa an",
-     "u": "https://www.zeit.de/politik/ausland/2026-11/donald-trump-kirill-dmitrijew-abkommen-ukraine-russland",
-     "d": "zeit.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-06T00:57:23Z"
-    }
-   ],
    "abroad_first": "2026-11-05T23:26:39Z",
    "markets_abroad": 4,
    "subjects": [
@@ -4159,10 +4066,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-04T17:18:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012389120.html",
-    "t": "Melania Trump kutsuu Ukrainan ja Venäjän edustajat Valkoiseen taloon",
-    "s": 0.89
+    "d": "hs.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-09T19:01:04Z"
@@ -4170,9 +4074,6 @@
   "3550": {
    "id": "3550",
    "first_seen": "2026-11-07T17:51:01Z",
-   "headline": "U.S. adds 165,000 jobs in October, exceeding forecasts",
-   "headline_en": "U.S. adds 165,000 jobs in October, exceeding forecasts",
-   "headline_fi": "PÖRSSIT: Wall Street toipuu romahduksesta - Sirujätit kovassa nousussa",
    "state": "emergence",
    "last_seen": "2026-11-12T20:33:27Z",
    "weekly": [
@@ -4190,32 +4091,6 @@
     "us": 2
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "U.S. adds 165,000 jobs in October, exceeding forecasts",
-     "u": "https://www.hellenicshippingnews.com/u-s-adds-165000-jobs-in-october-exceeding-forecasts/",
-     "d": "hellenicshippingnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-06T22:02:49Z"
-    },
-    {
-     "t": "ＮＹ外為市場＝ドル急伸、雇用統計で12月利上げ観測強まる",
-     "u": "https://www.reuters.com/jp/opinion/QVH26Q623VPA5LEOOKLGKYXVRM-2026-11-06/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-06T20:31:47Z"
-    },
-    {
-     "t": "VIEW Strong October jobs report sends yields higher",
-     "u": "https://www.reuters.com/business/view-strong-october-jobs-report-sends-yields-higher-2026-11-06/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-06T13:48:58Z"
-    }
-   ],
    "abroad_first": "2026-11-06T13:36:34Z",
    "markets_abroad": 3,
    "subjects": [
@@ -4228,10 +4103,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-06T14:40:54Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/d6622c97-a3a9-475c-94f5-cf35440ad8cb",
-    "t": "PÖRSSIT: Wall Street toipuu romahduksesta - Sirujätit kovassa nousussa",
-    "s": null
+    "d": "kauppalehti.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-07T20:30:49Z"
@@ -4239,9 +4111,6 @@
   "3548": {
    "id": "3548",
    "first_seen": "2026-11-07T17:51:00Z",
-   "headline": "Elon Musk: Tesla ajaa alas Cybertruckin valmistuksen",
-   "headline_en": "Tesla’s Cybertruck heads for an exit after years of hype and division",
-   "headline_fi": "Elon Musk: Tesla ajaa alas Cybertruckin valmistuksen",
    "state": "emergence",
    "last_seen": "2026-11-12T20:33:01Z",
    "weekly": [
@@ -4260,32 +4129,6 @@
     "intl": 2
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Tesla gibt den Cybertruck auf",
-     "u": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tesla-gibt-den-cybertruck-auf-201659054.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-06T14:57:46Z"
-    },
-    {
-     "t": "Tesla’s Cybertruck heads for an exit after years of hype and division",
-     "u": "https://www.independent.co.uk/news/elon-musk-tesla-cybertruck-new-york-texas-b3080812.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-06T20:40:59Z"
-    },
-    {
-     "t": "Tesla Is Ending Production of Its Cybertruck and Refocusing on the Cybercab",
-     "u": "https://www.nytimes.com/2026/11/06/business/tesla-cybertruck-production.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-06T17:13:45Z"
-    }
-   ],
    "abroad_first": "2026-11-06T12:28:12Z",
    "markets_abroad": 4,
    "subjects": [
@@ -4297,10 +4140,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-06T18:36:43Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/804dd25c-8196-4a53-b768-fd5dde76ee55",
-    "t": "Elon Musk: Tesla ajaa alas Cybertruckin valmistuksen",
-    "s": null
+    "d": "kauppalehti.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-07T20:30:49Z"
@@ -4374,9 +4214,6 @@
   "3536": {
    "id": "3536",
    "first_seen": "2026-11-07T17:50:50Z",
-   "headline": "Russell Brand döms till över tio år års fängelse",
-   "headline_en": "Could Russell Brand go to prison if convicted – and how long would he be jailed for?",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-12T20:32:48Z",
    "weekly": [
@@ -4394,32 +4231,6 @@
     "de": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Could Russell Brand go to prison if convicted – and how long would he be jailed for?",
-     "u": "https://www.independent.co.uk/news/uk/crime/russell-brand-prison-sentence-trial-b3079020.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-04T12:40:56Z"
-    },
-    {
-     "t": "Russell Brand barrister reports himself to bar watchdog after confronting Sunday Times journalist",
-     "u": "https://www.theguardian.com/culture/2026/nov/06/russell-brand-barrister-ian-winter-reports-himself-bar-watchdog-confronting-sunday-times-journalist",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-06T14:23:44Z"
-    },
-    {
-     "t": "Russell Brand trial verdict live: Comedian guilty of rape and sexual assault",
-     "u": "https://www.independent.co.uk/news/uk/home-news/russell-brand-trial-verdict-jury-live-updates-b3078135.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-05T14:28:48Z"
-    }
-   ],
    "abroad_first": "2026-11-02T17:04:01Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -4428,9 +4239,6 @@
   "3540": {
    "id": "3540",
    "first_seen": "2026-11-07T17:50:53Z",
-   "headline": "Kristersson: SD:s besked är välkommet",
-   "headline_en": null,
-   "headline_fi": "Ruotsin punavihreät saattoivat pelata itsensä ulos vaalivoitosta huolimatta",
    "state": "acceleration",
    "last_seen": "2026-11-12T20:32:58Z",
    "weekly": [
@@ -4446,32 +4254,6 @@
     "fi": 1
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Insändare. Noterat av DN:s läsare den 6 november",
-     "u": "https://www.dn.se/insandare/noterat-av-dns-lasare-den-6-november-3/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-06T17:23:29Z"
-    },
-    {
-     "t": "Dags för S att sätta dagordningen",
-     "u": "https://www.di.se/debatt/dags-for-s-att-satta-dagordningen/",
-     "d": "di.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-08T18:58:23Z"
-    },
-    {
-     "t": "Jimmie Åkesson: SD beredda att tolerera Ulf Kristersson -går i full opposition",
-     "u": "https://www.dn.se/direkt/2026-11-06/jimmie-akesson-sd-beredda-att-tolerera-ulf-kristersson-gar-i-full-opposition/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-06T11:29:36Z"
-    }
-   ],
    "abroad_first": "2026-11-06T11:29:36Z",
    "markets_abroad": 1,
    "subjects": [],
@@ -4719,9 +4501,6 @@
   "3508": {
    "id": "3508",
    "first_seen": "2026-11-06T17:15:51Z",
-   "headline": "Trump signs proclamation to try to prevent changes to gold-covered Oval Office",
-   "headline_en": "Trump signs proclamation to try to prevent changes to gold-covered Oval Office",
-   "headline_fi": "Trump haluaa suojella ovaalihuoneen \"tyhmiltä ihmisiltä",
    "state": "acceleration",
    "last_seen": "2026-11-12T20:33:56Z",
    "weekly": [
@@ -4740,32 +4519,6 @@
     "de": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Trump signs proclamation to try to prevent changes to gold-covered Oval Office",
-     "u": "https://www.theguardian.com/us-news/2026/nov/05/trump-oval-office-design-proclamation",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-06T00:29:06Z"
-    },
-    {
-     "t": "Trump takes action to make sure the Oval Office stays oval",
-     "u": "https://www.reuters.com/world/us/trump-takes-action-make-sure-oval-office-stays-oval-2026-11-06/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-06T00:17:07Z"
-    },
-    {
-     "t": "Trump Moves to Make Oval Office a National Monument",
-     "u": "https://www.nytimes.com/2026/11/05/us/politics/trump-oval-office-national-monument.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-06T00:14:20Z"
-    }
-   ],
    "abroad_first": "2026-11-05T16:18:00Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -4966,9 +4719,6 @@
   "3546": {
    "id": "3546",
    "first_seen": "2026-11-07T17:50:59Z",
-   "headline": "Protesters break into Microsoft data centre construction site in Amsterdam",
-   "headline_en": "Protesters break into Microsoft data centre construction site in Amsterdam",
-   "headline_fi": "Aktivistit tunkeutuivat Microsoftin datakeskustyömaalle",
    "state": "emergence",
    "last_seen": "2026-11-12T20:32:53Z",
    "weekly": [
@@ -4987,32 +4737,6 @@
     "us": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Protesters break into Microsoft data centre construction site in Amsterdam",
-     "u": "https://thenextweb.com/news/microsoft-data-centre-amsterdam-protest",
-     "d": "thenextweb.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-06T10:58:48Z"
-    },
-    {
-     "t": "Protesters slam AI and enter Microsoft data center site in Amsterdam",
-     "u": "https://www.reuters.com/video/watch/idRW642306112026RP1/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-06T16:58:10Z"
-    },
-    {
-     "t": "Data center protesters break into Microsoft site in Amsterdam",
-     "u": "https://www.dw.com/en/data-center-protesters-break-into-microsoft-site-in-amsterdam/a-79879050",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-06T16:38:53Z"
-    }
-   ],
    "abroad_first": "2026-11-06T00:00:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -5024,10 +4748,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-06T18:26:05Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20255612",
-    "t": "Datakeskuksen työmaalle tunkeutuneita pidätettiin Hollannissa",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-09T03:15:38Z"
@@ -5143,9 +4864,6 @@
   "3551": {
    "id": "3551",
    "first_seen": "2026-11-07T17:51:01Z",
-   "headline": "\"Sie wurden zu einem sexuellen Aggressor\": Russell Brand zu mehr...",
-   "headline_en": "Russell Brand suspected to have attacked at least 10 other women",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-12T20:33:29Z",
    "weekly": [
@@ -5163,32 +4881,6 @@
     "se": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "\"Sie wurden zu einem sexuellen Aggressor\": Russell Brand zu mehr...",
-     "u": "https://www.diepresse.com/41437080/russell-brand-zu-mehr-als-10-jahren-haft-verurteilt",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-09T15:30:41Z"
-    },
-    {
-     "t": "Russell Brand suspected to have attacked at least 10 other women",
-     "u": "https://www.theguardian.com/culture/2026/nov/06/russell-brand-trial-other-women",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-06T19:23:24Z"
-    },
-    {
-     "t": "Police Chief Says He 'Wouldn't Be Surprised' by Further Russell Brand Accusations",
-     "u": "https://www.nytimes.com/2026/11/06/arts/russell-brand-rape-sexual-assault-police-commissioner.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-06T16:00:28Z"
-    }
-   ],
    "abroad_first": "2026-11-05T17:17:13Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -5482,9 +5174,6 @@
   "3498": {
    "id": "3498",
    "first_seen": "2026-11-06T17:15:46Z",
-   "headline": "Ukraine live: Trump claims 'big, beautiful' deal in works as UK bars Putin from G20",
-   "headline_en": "Ukraine live: Trump claims 'big, beautiful' deal in works as UK bars Putin from G20",
-   "headline_fi": "Trump: Sopimus Ukrainan sodan päättämisestä voi koskea koko Eurooppaa - pelot heräävät",
    "state": "acceleration",
    "last_seen": "2026-11-12T20:33:13Z",
    "weekly": [
@@ -5503,32 +5192,6 @@
     "intl": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Ukraine live: Trump claims 'big, beautiful' deal in works as UK bars Putin from G20",
-     "u": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-g20-melania-b3080221.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-06T04:49:46Z"
-    },
-    {
-     "t": "Michael Winiarski: Putin kan vara nöjd med Trumps plan för säkerhet i Europa",
-     "u": "https://www.dn.se/varlden/michael-winiarski-putin-kan-vara-nojd-med-trumps-plan-for-sakerhet-i-europa/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-10T16:23:57Z"
-    },
-    {
-     "t": "Trump: \"Kommer bli ett avtal med Ryssland",
-     "u": "https://www.di.se/nyheter/trump-kommer-bli-ett-avtal-med-ryssland/",
-     "d": "di.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-06T04:08:38Z"
-    }
-   ],
    "abroad_first": "2026-11-05T23:32:29Z",
    "markets_abroad": 4,
    "subjects": [
@@ -5540,10 +5203,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-05T22:34:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012392647.html",
-    "t": "Trump: Sopimus Ukrainan sodan päättämiseksi \"saattaa koskea koko Eurooppaa",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-09T16:01:03Z"
@@ -6101,9 +5761,6 @@
   "3613": {
    "id": "3613",
    "first_seen": "2026-11-08T06:14:53Z",
-   "headline": "Iran's security chief meets Putin, delivers message from Khamenei",
-   "headline_en": "Iran sent nuclear proposal to the US via Qatar, senior Iranian official tells Reuters",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-12T20:32:43Z",
    "weekly": [
@@ -6120,32 +5777,6 @@
     "us": 2
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Iran sent nuclear proposal to the US via Qatar, senior Iranian official tells Reuters",
-     "u": "https://www.reuters.com/world/middle-east/iran-sent-nuclear-proposal-us-via-qatar-senior-iranian-official-tells-reuters-2026-11-05/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-05T19:48:25Z"
-    },
-    {
-     "t": "Iran's security chief meets Putin, delivers message from Khamenei",
-     "u": "https://www.aljazeera.com/news/2026/11/6/irans-security-chief-meets-putin-delivers-message-from-khamenei",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-06T02:48:19Z"
-    },
-    {
-     "t": "دیپلماسی زیر سایه جنگ؛ آیا تهران و واشنگتن به توافق می‌رسند؟",
-     "u": "https://www.dw.com/fa-ir/%D8%AF%DB%8C%D9%BE%D9%84%D9%85%D8%A7%D8%B3%DB%8C-%D8%B2%DB%8C%D8%B1-%D8%B3%D8%A7%DB%8C%D9%87-%D8%AC%D9%86%DA%AF-%D8%A2%DB%8C%D8%A7-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%88-%D9%88%D8%A7%D8%B4%D9%86%DA%AF%D8%AA%D9%86-%D8%A8%D9%87-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%85%DB%8C%D8%B1%D8%B3%D9%86%D8%AF/a-79884492",
-     "d": "dw.com",
-     "c": "de",
-     "l": "fa",
-     "p": "2026-11-07T12:19:48Z"
-    }
-   ],
    "abroad_first": "2026-11-04T04:39:31Z",
    "markets_abroad": 3,
    "subjects": [
@@ -6633,9 +6264,6 @@
   "3530": {
    "id": "3530",
    "first_seen": "2026-11-07T05:42:43Z",
-   "headline": "Florida: Aufnahmen von Kindesmissbrauch entdeckt - FBI nimmt Meghan Markles Vater im Pflegeheim fest",
-   "headline_en": "Meghan's father Thomas Markle appears in court over child sex abuse material",
-   "headline_fi": "Poliisi pyysi Meghanin veljeltä anteeksi - lapsipornotutkinnassa kiusallinen käänne",
    "state": "acceleration",
    "last_seen": "2026-11-12T20:32:57Z",
    "weekly": [
@@ -6653,32 +6281,6 @@
     "se": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Florida: Aufnahmen von Kindesmissbrauch entdeckt - FBI nimmt Meghan Markles Vater im Pflegeheim fest",
-     "u": "https://www.welt.de/vermischtes/kriminalitaet/article6aedf755320931eb80f5c961/florida-aufnahmen-von-kindesmissbrauch-entdeckt-fbi-nimmt-meghan-markles-vater-im-pflegeheim-fest.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-06T16:28:19Z"
-    },
-    {
-     "t": "Vater von Herzogin Meghan in den USA festgenommen",
-     "u": "https://www.diepresse.com/41427439/vater-von-herzogin-meghan-in-den-usa-festgenommen",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-06T16:37:36Z"
-    },
-    {
-     "t": "Polizei auf den Philippinen entschuldigt sich bei Halbbruder von Herzogin Meghan",
-     "u": "https://www.spiegel.de/panorama/leute/thomas-markle-jr-philippinen-polizei-entschuldigt-sich-bei-halbbruder-von-herzogin-meghan-a-c77a6e5f-fba5-4ac1-8055-9d885c909ec0",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T12:48:00Z"
-    }
-   ],
    "abroad_first": "2026-11-06T16:02:00Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -6791,9 +6393,6 @@
   "3670": {
    "id": "3670",
    "first_seen": "2026-11-09T18:50:45Z",
-   "headline": "ANC erleidet historische Niederlage bei Kommunalwahl in Südafrika",
-   "headline_en": "South Africa's ANC facing worst-ever performance in local elections",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-12T20:33:19Z",
    "weekly": [
@@ -6811,32 +6410,6 @@
     "uk": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "ANC erleidet historische Niederlage bei Kommunalwahl in Südafrika",
-     "u": "https://www.faz.net/aktuell/politik/ausland/anc-erleidet-historische-niederlage-bei-kommunalwahl-in-suedafrika-accg-201662453.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T12:19:11Z"
-    },
-    {
-     "t": "South Africa's ANC facing worst-ever performance in local elections",
-     "u": "https://www.dw.com/en/south-africas-anc-facing-worst-ever-performance-in-local-elections/a-79887482",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-07T18:07:00Z"
-    },
-    {
-     "t": "Ex-Mandela-Partei ANC erleidet Wahlschlappe in Südafrika",
-     "u": "https://www.dw.com/de/ex-mandela-partei-anc-erleidet-wahlschlappe-in-s%C3%BCdafrika/a-79884765",
-     "d": "dw.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-07T12:29:59Z"
-    }
-   ],
    "abroad_first": "2026-11-07T12:29:59Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -6984,9 +6557,6 @@
   "3807": {
    "id": "3807",
    "first_seen": "2026-11-12T08:12:38Z",
-   "headline": "Anthropic's IPO Valuation Raises A Question: Is AI Worth Its Cost?",
-   "headline_en": "Anthropic's IPO Valuation Raises A Question: Is AI Worth Its Cost?",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-12T20:33:15Z",
    "weekly": [
@@ -7004,32 +6574,6 @@
     "uk": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Anthropic's IPO Valuation Raises A Question: Is AI Worth Its Cost?",
-     "u": "https://www.forbes.com/sites/geruiwang/2026/11/06/anthropics-ipo-valuation-raises-a-question-is-ai-worth-its-cost/",
-     "d": "forbes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-06T00:00:00Z"
-    },
-    {
-     "t": "Anthropic reportedly plans to move forward with IPO plans",
-     "u": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/",
-     "d": "techcrunch.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-10T01:27:12Z"
-    },
-    {
-     "t": "Market Talk: Nvidia must address succession plan on earnings call",
-     "u": "https://www.reuters.com/video/watch/idRW698809112026RP1/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-09T22:05:23Z"
-    }
-   ],
    "abroad_first": "2026-11-06T00:00:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -7403,9 +6947,6 @@
   "3707": {
    "id": "3707",
    "first_seen": "2026-11-10T07:09:59Z",
-   "headline": "BBC haastatteli Teemu Pukin viimeisestä ottelusta Erkka V. Lehtolaa: \"Hän on edelleen iso sankari",
-   "headline_en": null,
-   "headline_fi": "BBC haastatteli Teemu Pukin viimeisestä ottelusta Erkka V. Lehtolaa: \"Hän on edelleen iso sankari",
    "state": "acceleration",
    "last_seen": "2026-11-12T20:33:41Z",
    "weekly": [
@@ -7420,7 +6961,6 @@
     "fi": 10
    },
    "outlets": 3,
-   "samples": [],
    "abroad_first": "2026-11-10T07:09:59Z",
    "markets_abroad": 0,
    "subjects": [],
@@ -24562,7 +24102,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-12T14:45:45Z",
+   "checked": "2026-12-12T21:00:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28440,7 +27980,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-12T14:45:45Z",
+   "checked": "2026-12-12T21:00:58Z",
    "check_how": "url",
    "check_error": null
   },
