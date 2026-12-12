@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-12T08:45:39Z",
+  "last_run": "2026-12-12T11:45:40Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 32,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24004,7 +24004,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-12T05:30:51Z",
+   "checked": "2026-12-12T11:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25208,7 +25208,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-11T13:45:44Z",
+   "checked": "2026-12-12T11:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25666,7 +25666,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-12T05:30:51Z",
+   "checked": "2026-12-12T11:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25777,7 +25777,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-12T05:30:51Z",
+   "checked": "2026-12-12T11:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25946,7 +25946,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-12T05:30:51Z",
+   "checked": "2026-12-12T11:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26636,7 +26636,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-12T05:30:51Z",
+   "checked": "2026-12-12T11:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27339,7 +27339,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-12T05:30:51Z",
+   "checked": "2026-12-12T11:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28569,18 +28569,18 @@
   "5538": {
    "id": "5538",
    "first_seen": "2026-12-09T14:19:57Z",
-   "headline": "Eläintarhasta paennut tiikeri kylvää kauhua Intiassa - kommandot ja droonit jahtaavat ihmissyöjäksi epäiltyä petoa",
+   "headline": "Hunt for an Escaped Tiger Transfixes India",
    "headline_en": "Tiger's zoo escape in India prompts search using drones, commandos ... and goats",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-11T03:59:34Z",
+   "last_seen": "2026-12-11T16:08:43Z",
    "weekly": [
     0,
     0,
     0,
-    16
+    17
    ],
-   "this_week": 16,
+   "this_week": 17,
    "velocity": 1.8,
    "markets": {
     "uk": 1,
@@ -28830,59 +28830,58 @@
    "id": "5253",
    "first_seen": "2026-12-06T12:10:56Z",
    "headline": "Gadi Eisenkot blir ny premiärminister i Israel",
-   "headline_en": "Mangione Asks for 25-Year Sentence and Says He Is 'Not a Hero'",
-   "headline_fi": "Luigi Mangione toivoo 25 vuoden vankeusrangaistusta",
-   "state": "emergence",
-   "last_seen": "2026-12-11T16:08:18Z",
+   "headline_en": "Inside the courtroom during Luigi Mangione's latest hearing",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-12T04:50:13Z",
    "weekly": [
     0,
     0,
-    0,
-    24
+    7,
+    17
    ],
-   "this_week": 24,
-   "velocity": 1.6,
+   "this_week": 17,
+   "velocity": 2.4285714285714284,
    "markets": {
-    "us": 1,
-    "intl": 3,
-    "fi": 1,
     "uk": 2,
-    "de": 1
+    "se": 2,
+    "intl": 1,
+    "us": 2
    },
-   "outlets": 8,
+   "outlets": 6,
    "samples": [
     {
-     "t": "Mangione Asks for 25-Year Sentence and Says He Is 'Not a Hero'",
-     "u": "https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html",
-     "d": "nytimes.com",
-     "c": "us",
+     "t": "Inside the courtroom during Luigi Mangione's latest hearing",
+     "u": "https://www.bbc.com/news/videos/c3wy0l1verw7o",
+     "d": "bbc.com",
+     "c": "uk",
      "l": "en",
-     "p": "2026-12-05T20:23:10Z"
+     "p": "2026-12-10T17:34:10Z"
     },
     {
-     "t": "Luigi Mangione says he's 'not a hero' as he requests 25 year jail sentence",
-     "u": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-05T19:35:28Z"
+     "t": "Luigi Mangione kan dömas två gånger",
+     "u": "https://www.dn.se/direkt/2026-12-10/luigi-mangione-kan-domas-tva-ganger/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-10T16:27:14Z"
     },
     {
-     "t": "Luigi Mangione suggests 25-year sentence for health insurance CEO killing",
-     "u": "https://www.reuters.com/legal/government/luigi-mangione-suggests-25-year-sentence-health-insurance-ceo-killing-2026-12-05/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-05T05:33:00Z"
+     "t": "Domare: Mangione kan ställas inför rätta för mord",
+     "u": "https://www.svt.se/nyheter/utrikes/domare-mangione-kan-stallas-infor-ratta-for-mord",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-10T15:52:47Z"
     }
    ],
    "abroad_first": "2026-12-05T05:33:00Z",
    "markets_abroad": 4,
    "subjects": [
-    "business",
+    "policy",
     "geopolitics"
    ],
-   "relevant": true,
+   "relevant": false,
    "checked": "2026-12-11T16:45:51Z",
    "check_how": "url",
    "check_error": null,
@@ -29085,7 +29084,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-12T05:30:51Z",
+   "checked": "2026-12-12T11:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29145,7 +29144,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-12T05:30:51Z",
+   "checked": "2026-12-12T11:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29257,7 +29256,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-12T05:30:51Z",
+   "checked": "2026-12-12T11:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29385,6 +29384,234 @@
    "markets_abroad": 4,
    "subjects": [],
    "relevant": false
+  },
+  "5550": {
+   "id": "5550",
+   "first_seen": "2026-12-10T15:11:32Z",
+   "headline": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
+   "headline_en": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
+   "headline_fi": "Rubio: Zelenskyi on kiittämätön",
+   "state": "emergence",
+   "last_seen": "2026-12-12T04:50:18Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 2.4,
+   "markets": {
+    "de": 2,
+    "uk": 3,
+    "intl": 3,
+    "fi": 1,
+    "se": 1
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
+     "u": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyys-remarks-ungrateful-to-us/a-80186003",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-10T03:30:23Z"
+    },
+    {
+     "t": "Ukraine war briefing: Rubio says Zelenskyy being 'ungrateful' to Trump and US",
+     "u": "https://www.theguardian.com/world/2026/dec/10/ukraine-war-briefing-rubio-zelenskyy-ungrateful-trump",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-10T01:17:53Z"
+    },
+    {
+     "t": "Rubio says Zelenskyy 'ungrateful' for questioning US stance on Ukraine",
+     "u": "https://www.channelnewsasia.com/world/rubio-zelenskyy-trump-russia-ukraine-g20-6660056",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-09T21:30:02Z"
+    }
+   ],
+   "abroad_first": "2026-12-09T18:24:29Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-12T11:45:40Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-09T18:44:00Z",
+    "d": "hs.fi",
+    "u": "https://www.hs.fi/maailma/art-2000012469313.html",
+    "t": "Rubio: Zelenskyi on kiittämätön",
+    "s": null
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-12T11:45:40Z"
+  },
+  "5671": {
+   "id": "5671",
+   "first_seen": "2026-12-11T16:08:07Z",
+   "headline": "Who is Time Person of The Year Dario Amodei?",
+   "headline_en": "Who is Time Person of The Year Dario Amodei?",
+   "headline_fi": "Dario Amodei on Time-lehden vuoden henkilö",
+   "state": "emergence",
+   "last_seen": "2026-12-12T04:50:04Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.4,
+   "markets": {
+    "uk": 2,
+    "de": 2,
+    "se": 1,
+    "intl": 2,
+    "fi": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Who is Time Person of The Year Dario Amodei?",
+     "u": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-11T04:44:15Z"
+    },
+    {
+     "t": "Time magazine names Anthropic CEO Dario Amodei 'Person of the Year'",
+     "u": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-10T17:32:13Z"
+    },
+    {
+     "t": "\"Time\" kürt Anthropic-Chef Dario Amodei zur Person des Jahres",
+     "u": "https://www.diepresse.com/41540607/time-kuert-anthropic-chef-dario-amodei-zur-person-des-jahres",
+     "d": "diepresse.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-10T16:46:02Z"
+    }
+   ],
+   "abroad_first": "2026-12-10T13:23:40Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "tech",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-12T11:45:40Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-10T13:40:08Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20261769",
+    "t": "Dario Amodei on Time-lehden vuoden henkilö",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-12T11:45:40Z"
+  },
+  "5661": {
+   "id": "5661",
+   "first_seen": "2026-12-11T16:08:01Z",
+   "headline": "Closed-door Nvidia CEO hearing exposes 'counterintelligence catastrophe,' lawmaker says",
+   "headline_en": "Closed-door Nvidia CEO hearing exposes 'counterintelligence catastrophe,' lawmaker says",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-12T04:49:59Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.4,
+   "markets": {
+    "intl": 4,
+    "de": 3,
+    "us": 3
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Closed-door Nvidia CEO hearing exposes 'counterintelligence catastrophe,' lawmaker says",
+     "u": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-hearing-counterintelligence-catastrophe-6708986",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-10T22:52:17Z"
+    },
+    {
+     "t": "US lawmakers blast Nvidia as it outlines new chip controls",
+     "u": "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-11T04:43:40Z"
+    },
+    {
+     "t": "Read CEO Jensen Huang's statement to Congress, which outlines a major shift in Nvidia's business model",
+     "u": "https://www.businessinsider.com/jensen-huang-tells-congress-how-nvidia-will-track-ai-chips-2026-12",
+     "d": "businessinsider.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-10T00:00:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-10T00:00:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "tech",
+    "business",
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-12T11:45:40Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "5544": {
+   "id": "5544",
+   "first_seen": "2026-12-10T15:11:30Z",
+   "headline": "SDP:n Pia Viitanen: Yli 100 000 suomalaisen kansalaisaloitteen hautaaminen on demokratian halveksuntaa – turkistarhauksesta on vihdoin luovuttava",
+   "headline_en": null,
+   "headline_fi": "SDP:n Pia Viitanen: Yli 100 000 suomalaisen kansalaisaloitteen hautaaminen on demokratian halveksuntaa – turkistarhauksesta on vihdoin luovuttava",
+   "state": "emergence",
+   "last_seen": "2026-12-12T04:49:55Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 5,
+   "samples": [],
+   "abroad_first": "2026-12-10T15:11:30Z",
+   "markets_abroad": 0,
+   "subjects": [
+    "policy",
+    "business"
+   ],
+   "relevant": true
   }
  }
 }
