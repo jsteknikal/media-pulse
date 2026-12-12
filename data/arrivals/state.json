@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-12T05:30:51Z",
+  "last_run": "2026-12-12T08:45:39Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 35,
+  "similar_left": 41,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -3269,9 +3269,6 @@
   "3445": {
    "id": "3445",
    "first_seen": "2026-11-05T16:46:14Z",
-   "headline": "Pete Hegseth nennt Amtsenthebungsantrag \"eine Farce\"",
-   "headline_en": "After midterm rout, Vance tries to build his own 2028 brand",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-12T08:11:59Z",
    "weekly": [
@@ -3290,32 +3287,6 @@
     "de": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "ホルムズ海峡でタンカー3隻被害、米中間選挙後も海運リスク続く",
-     "u": "https://www.reuters.com/jp/world/us/LF3GVOLUJVMBBPUL5G4ESXWHKM-2026-11-05/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-05T15:59:37Z"
-    },
-    {
-     "t": "குடியரசுக் கட்சியின் தோல்விக்கு இரான் போர்தான் காரணமா? டிரம்ப், ஜே.டி.வான்ஸ் கூறியது என்ன?",
-     "u": "https://www.bbc.com/tamil/articles/cw23dxz932j9o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "tam",
-     "p": "2026-11-05T03:50:25Z"
-    },
-    {
-     "t": "J. D. Vance: \"La razón por la que perdimos fue la guerra\" con Irán",
-     "u": "https://elpais.com/us/2026-11-04/j-d-vance-la-razon-por-la-que-perdimos-fue-la-guerra-con-iran.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-11-04T21:01:48Z"
-    }
-   ],
    "abroad_first": "2026-11-04T17:00:22Z",
    "markets_abroad": 5,
    "subjects": [
@@ -3328,10 +3299,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-04T17:09:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012389412.html",
-    "t": "J. D. Vance nimesi syyn republikaanien vaalitappioon: \"Kaikki tietävät",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-05T18:30:52Z"
@@ -3808,9 +3776,6 @@
   "3427": {
    "id": "3427",
    "first_seen": "2026-11-04T16:19:03Z",
-   "headline": "यूरोप में यात्री विमानों को बम से उड़ाने की धमकियां कौन दे रहा है?",
-   "headline_en": "Hoax or bomb threats? What we know about flight disruptions across Europe",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-12T08:13:02Z",
    "weekly": [
@@ -3829,32 +3794,6 @@
     "us": 2
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "यूरोप में यात्री विमानों को बम से उड़ाने की धमकियां कौन दे रहा है?",
-     "u": "https://www.dw.com/hi/what-to-know-about-the-hoax-bomb-threats-that-targeted-flights-in-europe/a-79884670",
-     "d": "dw.com",
-     "c": "de",
-     "l": "hi",
-     "p": "2026-11-07T12:02:19Z"
-    },
-    {
-     "t": "Hoax or bomb threats? What we know about flight disruptions across Europe",
-     "u": "https://www.aljazeera.com/news/2026/11/6/hoax-or-bomb-threats-what-we-know-about-flight-disruptions-across-europe",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-06T11:18:02Z"
-    },
-    {
-     "t": "New bomb threats target European broadcasters, air traffic",
-     "u": "https://www.aljazeera.com/news/2026/11/6/new-bomb-threats-target-european-broadcasters-air-traffic",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-06T15:24:54Z"
-    }
-   ],
    "abroad_first": "2026-11-03T14:59:02Z",
    "markets_abroad": 5,
    "subjects": [
@@ -3866,10 +3805,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-05T16:00:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012392005.html",
-    "t": "Raju pommiuhkausten sarja Euroopassa - tämä tiedetään nyt",
-    "s": 0.851
+    "d": "is.fi"
    },
    "fi_count": 5,
    "arrived_at": "2026-11-07T20:30:49Z"
@@ -24566,7 +24502,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-12T02:30:50Z",
+   "checked": "2026-12-12T08:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24626,7 +24562,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-12T02:30:50Z",
+   "checked": "2026-12-12T08:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27728,7 +27664,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-12T02:30:50Z",
+   "checked": "2026-12-12T08:45:39Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28490,7 +28426,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-12T02:30:50Z",
+   "checked": "2026-12-12T08:45:39Z",
    "check_how": "url",
    "check_error": null
   },
