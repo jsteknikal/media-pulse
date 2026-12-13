@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-12T21:00:58Z",
+  "last_run": "2026-12-13T00:01:06Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 35,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -23544,7 +23544,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-12T17:45:45Z",
+   "checked": "2026-12-13T00:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25206,7 +25206,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-12T17:45:45Z",
+   "checked": "2026-12-13T00:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25486,7 +25486,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-12T17:45:45Z",
+   "checked": "2026-12-13T00:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26176,7 +26176,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-12T17:45:45Z",
+   "checked": "2026-12-13T00:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26879,7 +26879,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-12T17:45:45Z",
+   "checked": "2026-12-13T00:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28639,7 +28639,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-12T17:45:45Z",
+   "checked": "2026-12-13T00:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28699,7 +28699,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-12T17:45:45Z",
+   "checked": "2026-12-13T00:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28812,7 +28812,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-12T17:45:45Z",
+   "checked": "2026-12-13T00:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29496,7 +29496,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-12T17:45:45Z",
+   "checked": "2026-12-13T00:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29582,7 +29582,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-12T17:45:45Z",
+   "checked": "2026-12-13T00:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29852,6 +29852,61 @@
    "subjects": [
     "geopolitics"
    ],
+   "relevant": false
+  },
+  "5658": {
+   "id": "5658",
+   "first_seen": "2026-12-11T16:08:00Z",
+   "headline": "Don McLean, singer of 'American Pie', dies aged 81",
+   "headline_en": "'American Pie' singer-songwriter Don McLean dies at 81",
+   "headline_fi": "Yhdysvaltalaismuusikko Don McLean on kuollut",
+   "state": "emergence",
+   "last_seen": "2026-12-12T17:00:03Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 3,
+   "markets": {
+    "de": 3,
+    "uk": 2,
+    "us": 1,
+    "intl": 1,
+    "fi": 3
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "'American Pie' singer-songwriter Don McLean dies at 81",
+     "u": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-11T00:44:22Z"
+    },
+    {
+     "t": "Don McLean: The Kinks and Simpsons writer pay tribute to late singer-songwriter",
+     "u": "https://www.independent.co.uk/arts-entertainment/music/news/don-mclean-death-tributes-kinks-b3100776.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-10T22:56:30Z"
+    },
+    {
+     "t": "Don McLean, Singer-Songwriter Famed for 'American Pie,' Has Died",
+     "u": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-10T21:22:51Z"
+    }
+   ],
+   "abroad_first": "2026-12-10T21:22:51Z",
+   "markets_abroad": 4,
+   "subjects": [],
    "relevant": false
   }
  }
