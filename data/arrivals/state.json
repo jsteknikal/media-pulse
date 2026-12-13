@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-13T15:30:53Z",
+  "last_run": "2026-12-13T18:30:54Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24939,11 +24939,11 @@
    "headline_en": "Opinion | Ocasio-Cortez Isn't Running for President. Good.",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:33:05Z",
+   "last_seen": "2026-12-13T17:47:59Z",
    "weekly": [
     8,
     5,
-    72,
+    74,
     113
    ],
    "this_week": 113,
@@ -25205,7 +25205,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-13T12:30:51Z",
+   "checked": "2026-12-13T18:30:54Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25266,25 +25266,41 @@
    "id": "5288",
    "first_seen": "2026-12-07T12:45:15Z",
    "headline": "English football regulator opens suitability probe into Man City officials",
-   "headline_en": "Full details of Burnham’s Man City meetings to be released this week",
+   "headline_en": "English football regulator opens suitability probe into Man City officials",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:33:09Z",
+   "last_seen": "2026-12-13T17:48:16Z",
    "weekly": [
-    3,
+    2,
     4,
-    18,
-    46
+    21,
+    45
    ],
-   "this_week": 46,
-   "velocity": 26.5,
+   "this_week": 45,
+   "velocity": 2.142857142857143,
    "markets": {
-    "uk": 4,
-    "us": 1,
-    "intl": 5
+    "intl": 3,
+    "uk": 6,
+    "us": 1
    },
-   "outlets": 6,
+   "outlets": 5,
    "samples": [
+    {
+     "t": "English football regulator opens suitability probe into Man City officials",
+     "u": "https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-07T15:19:54Z"
+    },
+    {
+     "t": "Manchester City financial rule breaches: The 10 most interesting findings",
+     "u": "https://www.aljazeera.com/sports/2026/12/9/manchester-city-financial-breaches-scandal-top-10-interesting-findings",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-09T09:31:37Z"
+    },
     {
      "t": "Full details of Burnham’s Man City meetings to be released this week",
      "u": "https://www.independent.co.uk/news/uk/politics/andy-burnham-man-city-meetings-b3097810.html",
@@ -25292,22 +25308,6 @@
      "c": "uk",
      "l": "en",
      "p": "2026-12-07T08:34:22Z"
-    },
-    {
-     "t": "Premier League reveals Man City appeal timeline and publishes full decision of guilty verdict",
-     "u": "https://www.independent.co.uk/sport/football/man-city-guilty-verdict-appeal-premier-league-full-decision-b3097547.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-06T14:15:50Z"
-    },
-    {
-     "t": "Man City ruling questions answered: Who is mentioned in 958-page doc? Who's not? What happens next?",
-     "u": "https://www.nytimes.com/athletic/7840517/2026/12/06/manchester-city-unredacted-ruling-key-questions/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-06T15:22:26Z"
     }
    ],
    "abroad_first": "2026-12-06T14:15:50Z",
@@ -25315,10 +25315,19 @@
    "subjects": [
     "policy"
    ],
-   "relevant": false,
-   "checked": "2026-12-12T11:45:40Z",
+   "relevant": true,
+   "checked": "2026-12-13T18:30:54Z",
    "check_how": "url",
-   "check_error": null
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-06T17:54:55Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20260908",
+    "t": "Valioliiga julkisti lähes tuhatsivuisen päätöksen Cityn talousrikkomuksista",
+    "s": 0.865
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-13T18:30:54Z"
   },
   "4928": {
    "id": "4928",
@@ -25485,7 +25494,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-13T12:30:51Z",
+   "checked": "2026-12-13T18:30:54Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25615,48 +25624,49 @@
   "5164": {
    "id": "5164",
    "first_seen": "2026-12-05T11:23:58Z",
-   "headline": "Ukraine yet to receive G20 invitation as Putin opts to send Lavrov to Miami",
-   "headline_en": "Ukraine yet to receive G20 invitation as Putin opts to send Lavrov to Miami",
-   "headline_fi": null,
+   "headline": "Macron calls for Zelensky invite to G20 summit in Miami",
+   "headline_en": "Macron calls for Zelensky invite to G20 summit in Miami",
+   "headline_fi": "Stubb osallistuu G20-kokoukseen Trumpin kutsusta",
    "state": "acceleration",
-   "last_seen": "2026-12-10T15:12:19Z",
+   "last_seen": "2026-12-13T17:47:37Z",
    "weekly": [
-    0,
-    0,
+    1,
     4,
-    19
+    20,
+    33
    ],
-   "this_week": 19,
-   "velocity": 4,
+   "this_week": 33,
+   "velocity": 1.65,
    "markets": {
-    "intl": 4,
-    "de": 2
+    "intl": 5,
+    "fi": 2,
+    "de": 3
    },
    "outlets": 6,
    "samples": [
     {
-     "t": "Ukraine yet to receive G20 invitation as Putin opts to send Lavrov to Miami",
-     "u": "https://kyivindependent.com/ukraine-yet-to-receive-g20-invitation-as-putin-opts-to-send-lavrov-to-miami/",
+     "t": "Macron calls for Zelensky invite to G20 summit in Miami",
+     "u": "https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/",
      "d": "kyivindependent.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-05T10:48:36Z"
+     "p": "2026-12-12T11:01:38Z"
     },
     {
-     "t": "Trump says he does not think Putin will attend G20 summit",
-     "u": "https://www.reuters.com/world/trump-says-he-does-not-think-putin-will-attend-g20-summit-2026-12-04/",
-     "d": "reuters.com",
+     "t": "Breaking news. - Trump says Putin has agreed to festive truces in Ukraine",
+     "u": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
+     "d": "euronews.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-04T21:48:11Z"
+     "p": "2026-12-11T17:40:24Z"
     },
     {
-     "t": "Putin set to skip Trump-hosted G20 summit in Florida",
-     "u": "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-04T20:44:14Z"
+     "t": "Treffen in Florida: Putin nimmt per Zoom an G20-Gipfel teil - Außenminister Lawrow reist nach Miami",
+     "u": "https://www.welt.de/politik/ausland/article6b1dff91d86eb1fbaaa1854f/treffen-in-florida-putin-nimmt-per-zoom-an-g20-gipfel-teil-aussenminister-lawrow-reist-nach-miami.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-13T02:25:32Z"
     }
    ],
    "abroad_first": "2026-12-04T15:08:17Z",
@@ -25987,14 +25997,14 @@
    "headline_en": "Gadi Eisenkot ousts Netanyahu, but can he keep him out?",
    "headline_fi": "Israel saa uuden pääministerin",
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:32:49Z",
+   "last_seen": "2026-12-13T17:47:39Z",
    "weekly": [
     20,
-    83,
-    133,
-    328
+    84,
+    132,
+    339
    ],
-   "this_week": 328,
+   "this_week": 339,
    "velocity": 2.142857142857143,
    "markets": {
     "intl": 1,
@@ -26058,7 +26068,7 @@
    "headline_en": "Elon Musk's Tesla and SpaceX call off merger talks",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:34:53Z",
+   "last_seen": "2026-12-13T17:49:18Z",
    "weekly": [
     0,
     0,
@@ -26128,7 +26138,7 @@
    "headline_en": "LG Energy Solution resumes production at 7 factories after cyberattack",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:35:22Z",
+   "last_seen": "2026-12-13T17:49:46Z",
    "weekly": [
     0,
     0,
@@ -26175,7 +26185,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-13T12:30:51Z",
+   "checked": "2026-12-13T18:30:54Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26254,7 +26264,7 @@
    "headline_en": "Global arms industry revenues reach record high, with military AI companies growing fastest",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:32:58Z",
+   "last_seen": "2026-12-13T17:47:50Z",
    "weekly": [
     0,
     0,
@@ -26323,7 +26333,7 @@
    "headline_en": null,
    "headline_fi": "Ruotsin ulkoministerin kotiin tunkeuduttiin - Busch: Olen kunnossa",
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:33:36Z",
+   "last_seen": "2026-12-13T17:48:37Z",
    "weekly": [
     0,
     0,
@@ -26458,7 +26468,7 @@
    "headline_en": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown",
    "headline_fi": "Ukrainan tuki jälleen Trumpin pelinappulana - edustajainhuone äänestää tänään hallintosulun välttämisestä",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:34:51Z",
+   "last_seen": "2026-12-13T17:49:17Z",
    "weekly": [
     0,
     0,
@@ -26529,7 +26539,7 @@
    "headline_en": "Britain's sweeping social media ban for under-16s to begin in May 2027",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:34:41Z",
+   "last_seen": "2026-12-13T17:49:08Z",
    "weekly": [
     2,
     0,
@@ -26598,7 +26608,7 @@
    "headline_en": "New York Times agrees to acquire film platform Letterboxd for $330m",
    "headline_fi": "The New York Times ostaa elokuvasivusto Letterboxdin",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:35:43Z",
+   "last_seen": "2026-12-13T17:50:07Z",
    "weekly": [
     0,
     0,
@@ -26667,14 +26677,14 @@
    "headline_en": "Opinion | Jacky Liang murder shows 'model minority' myth fuels US anti-Asian hate",
    "headline_fi": "Jacky, 42, kuoli kotimatkallaan raa'assa metrohyökkäyksessä - nyt epäiltyjen taustoista paljastuu karuja tietoja",
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:32:51Z",
+   "last_seen": "2026-12-13T17:47:42Z",
    "weekly": [
     0,
     0,
     12,
-    78
+    83
    ],
-   "this_week": 78,
+   "this_week": 83,
    "velocity": 6.5,
    "markets": {
     "intl": 4,
@@ -26724,7 +26734,7 @@
    "headline_en": "MH370: Search for missing Malaysia Airlines jet resumes, families say",
    "headline_fi": "12 vuotta sitten mystisesti kadonnutta konetta etsitään jälleen",
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:32:53Z",
+   "last_seen": "2026-12-13T17:47:44Z",
    "weekly": [
     0,
     0,
@@ -26880,7 +26890,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-13T12:30:51Z",
+   "checked": "2026-12-13T18:30:54Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26891,14 +26901,14 @@
    "headline_en": null,
    "headline_fi": "Zelenskyi Suomessa - yhä enemmän poliiseja saapuu paikalle",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:25Z",
+   "last_seen": "2026-12-13T17:48:15Z",
    "weekly": [
     0,
     0,
     0,
-    63
+    64
    ],
-   "this_week": 63,
+   "this_week": 64,
    "velocity": 12.4,
    "markets": {
     "fi": 10
@@ -26919,14 +26929,14 @@
    "headline_en": null,
    "headline_fi": "Asiantuntija: Nämä kolme syytä ovat Zelenskyin vierailun taustalla",
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:33:26Z",
+   "last_seen": "2026-12-13T17:48:15Z",
    "weekly": [
     0,
     0,
     1,
-    38
+    39
    ],
-   "this_week": 38,
+   "this_week": 39,
    "velocity": 38,
    "markets": {
     "fi": 10
@@ -26959,7 +26969,7 @@
    "headline_en": "Hegseth weighs halting Ukraine aid, intelligence sharing amid US shutdown threat, WSJ reports",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:03Z",
+   "last_seen": "2026-12-13T17:47:57Z",
    "weekly": [
     0,
     0,
@@ -27216,14 +27226,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:32:52Z",
+   "last_seen": "2026-12-13T17:47:43Z",
    "weekly": [
     17,
     37,
     86,
-    490
+    511
    ],
-   "this_week": 490,
+   "this_week": 511,
    "velocity": 5.6976744186046515,
    "markets": {
     "de": 10
@@ -27267,7 +27277,7 @@
    "headline_en": "Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:32:56Z",
+   "last_seen": "2026-12-13T17:47:48Z",
    "weekly": [
     7,
     11,
@@ -27335,7 +27345,7 @@
    "headline_en": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:45Z",
+   "last_seen": "2026-12-13T17:48:39Z",
    "weekly": [
     0,
     0,
@@ -27514,14 +27524,14 @@
    "headline_en": "World in Brief: The Fed raises rates; Eisenkot puts together a majority in Israel",
    "headline_fi": "Fed nosti ohjauskorkoa - Trumpin toiveet kaikuivat kuuroille korville",
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:33:29Z",
+   "last_seen": "2026-12-13T17:48:14Z",
    "weekly": [
     1,
     0,
     6,
-    152
+    153
    ],
-   "this_week": 152,
+   "this_week": 153,
    "velocity": 18,
    "markets": {
     "de": 3,
@@ -27582,10 +27592,10 @@
    "id": "5555",
    "first_seen": "2026-12-10T15:11:36Z",
    "headline": "First Thing: Huang to face more Capitol scrutiny as new salary details revealed",
-   "headline_en": "FBI director Kash Patel secretly flew to Moscow: report",
+   "headline_en": "First Thing: Huang to face more Capitol scrutiny as new salary details revealed",
    "headline_fi": "Blanche: Tästä syystä FBI-pomo vieraili Moskovassa",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:34:46Z",
+   "last_seen": "2026-12-13T17:49:12Z",
    "weekly": [
     0,
     0,
@@ -27593,22 +27603,24 @@
     30
    ],
    "this_week": 30,
-   "velocity": 4.4,
+   "velocity": 6,
    "markets": {
-    "de": 2,
     "uk": 2,
-    "fi": 3,
+    "de": 2,
+    "fi": 1,
+    "se": 1,
+    "intl": 1,
     "us": 1
    },
    "outlets": 7,
    "samples": [
     {
-     "t": "US-Innenpolitik im Ticker: Aktuelle Beschlüsse und Debatten",
-     "u": "https://www.nzz.ch/international/die-usa-nach-den-midterms-fbi-chef-kash-patel-laut-medienbericht-nach-moskau-gereist-ld.10056111",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-09T21:38:00Z"
+     "t": "First Thing: Huang to face more Capitol scrutiny as new salary details revealed",
+     "u": "https://www.theguardian.com/us-news/2026/dec/10/first-thing-jensen-huang-capitol-scrutiny-salary-details",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-10T12:58:01Z"
     },
     {
      "t": "Russland: FBI-Chef Kash Patel reist unangekündigt nach Moskau",
@@ -27619,16 +27631,16 @@
      "p": "2026-12-10T00:16:00Z"
     },
     {
-     "t": "FBI director Kash Patel secretly flew to Moscow: report",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/kash-patel-moscow-russia-secret-flight-b3099907.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-09T19:25:47Z"
+     "t": "US-Innenpolitik im Ticker: Aktuelle Beschlüsse und Debatten",
+     "u": "https://www.nzz.ch/international/die-usa-nach-den-midterms-fbi-chef-kash-patel-laut-medienbericht-nach-moskau-gereist-ld.10056111",
+     "d": "nzz.ch",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-09T21:38:00Z"
     }
    ],
    "abroad_first": "2026-12-09T19:25:47Z",
-   "markets_abroad": 3,
+   "markets_abroad": 5,
    "subjects": [
     "geopolitics"
    ],
@@ -27650,46 +27662,46 @@
    "id": "5553",
    "first_seen": "2026-12-10T15:11:35Z",
    "headline": "Ruling party seeks to push through chief justice's impeachment",
-   "headline_en": "Top headlines in major S. Korean newspapers",
+   "headline_en": "Ruling party seeks to push through chief justice's impeachment",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:33:03Z",
+   "last_seen": "2026-12-13T17:47:57Z",
    "weekly": [
     3,
     6,
     9,
-    41
+    42
    ],
-   "this_week": 41,
-   "velocity": 3.6666666666666665,
+   "this_week": 42,
+   "velocity": 4.666666666666667,
    "markets": {
     "intl": 10
    },
-   "outlets": 1,
+   "outlets": 2,
    "samples": [
     {
-     "t": "Top headlines in major S. Korean newspapers",
-     "u": "https://en.yna.co.kr/view/AEN20261209000500320",
+     "t": "Ruling party seeks to push through chief justice's impeachment",
+     "u": "https://en.yna.co.kr/view/AEN20261210005000315",
      "d": "en.yna.co.kr",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-08T21:59:11Z"
+     "p": "2026-12-10T01:58:00Z"
     },
     {
-     "t": "Yonhap News Summary",
-     "u": "https://en.yna.co.kr/view/AEN20261208005000315",
+     "t": "(3rd LD) Nat'l Assembly votes to impeach chief justice",
+     "u": "https://en.yna.co.kr/view/AEN20261210005053315",
      "d": "en.yna.co.kr",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-08T04:30:00Z"
+     "p": "2026-12-10T10:12:50Z"
     },
     {
-     "t": "DP to review chief justice's impeachment motion ahead of possible vote this week",
-     "u": "https://en.yna.co.kr/view/AEN20261208004600315",
+     "t": "Man attempts self-immolation outside parliament after opposing DP's push to impeach chief justice",
+     "u": "https://en.yna.co.kr/view/AEN20261210007800315",
      "d": "en.yna.co.kr",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-08T02:48:52Z"
+     "p": "2026-12-10T06:18:11Z"
     }
    ],
    "abroad_first": "2026-12-08T02:48:52Z",
@@ -27774,26 +27786,35 @@
    "id": "5562",
    "first_seen": "2026-12-10T15:11:39Z",
    "headline": "Princess Diana's 'revenge dress' sale adds to Sotheby's Abu Dhabi auction highlights | The National",
-   "headline_en": "Princess Diana's iconic 'revenge dress' sells for US$7.2 million at auction",
+   "headline_en": "Princess Diana's 'revenge dress' sale adds to Sotheby's Abu Dhabi auction highlights | The National",
    "headline_fi": "Dianan ikoninen kostomekko myytiin yli 5 miljoonalla",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:17Z",
+   "last_seen": "2026-12-13T17:48:18Z",
    "weekly": [
     0,
     0,
     0,
-    57
+    58
    ],
-   "this_week": 57,
-   "velocity": 7.6,
+   "this_week": 58,
+   "velocity": 11.6,
    "markets": {
-    "intl": 1,
-    "de": 5,
+    "intl": 2,
+    "us": 1,
+    "de": 3,
     "uk": 2,
     "fi": 2
    },
-   "outlets": 9,
+   "outlets": 10,
    "samples": [
+    {
+     "t": "Princess Diana's 'revenge dress' sale adds to Sotheby's Abu Dhabi auction highlights | The National",
+     "u": "https://www.thenationalnews.com/magazine/2026/12/10/princess-dianas-revenge-dress-sale-adds-to-sothebys-abu-dhabi-auction-highlights/",
+     "d": "thenationalnews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-10T08:22:19Z"
+    },
     {
      "t": "Princess Diana's iconic 'revenge dress' sells for US$7.2 million at auction",
      "u": "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction",
@@ -27803,24 +27824,16 @@
      "p": "2026-12-09T17:42:46Z"
     },
     {
-     "t": "Prinzessin Dianas \"Rachekleid\" für 7,2 Millionen Dollar versteigert",
-     "u": "https://www.faz.net/aktuell/gesellschaft/prinzessin-dianas-rachekleid-fuer-7-2-millionen-dollar-versteigert-201761253.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-09T19:51:41Z"
-    },
-    {
-     "t": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-     "u": "https://www.bbc.com/news/articles/cq8e083wdly0o",
-     "d": "bbc.com",
-     "c": "uk",
+     "t": "Diana's $7.2 Million Dress And The Business Of Building An Icon",
+     "u": "https://www.forbes.com/sites/shaheenajanjuhajivrajeurope/2026/12/11/dianas-72-million-dress-and-the-business-of-building-an-icon/",
+     "d": "forbes.com",
+     "c": "us",
      "l": "en",
-     "p": "2026-12-09T18:09:28Z"
+     "p": "2026-12-11T00:00:00Z"
     }
    ],
    "abroad_first": "2026-12-09T03:08:43Z",
-   "markets_abroad": 3,
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   },
@@ -27831,14 +27844,14 @@
    "headline_en": "Steelmaker SSAB halts Sweden construction work after workers report illness",
    "headline_fi": "Luulajan terästehtaan rakennustyöt keskeytetään taas työntekijöiden oireiden vuoksi",
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:35:26Z",
+   "last_seen": "2026-12-13T17:48:20Z",
    "weekly": [
     0,
     0,
     5,
-    31
+    32
    ],
-   "this_week": 31,
+   "this_week": 32,
    "velocity": 6.2,
    "markets": {
     "intl": 1,
@@ -27884,7 +27897,7 @@
    "headline_en": "Germany approves opt-out system for organ donation from 2030",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:34:45Z",
+   "last_seen": "2026-12-13T17:49:11Z",
    "weekly": [
     0,
     0,
@@ -27936,7 +27949,7 @@
    "headline_en": "Tomorrow's water security solutions must include rain enhancement | The National",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:33:28Z",
+   "last_seen": "2026-12-13T17:48:35Z",
    "weekly": [
     0,
     5,
@@ -28173,14 +28186,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:32:53Z",
+   "last_seen": "2026-12-13T17:47:44Z",
    "weekly": [
     0,
     0,
     0,
-    20
+    21
    ],
-   "this_week": 20,
+   "this_week": 21,
    "velocity": 3.8,
    "markets": {
     "de": 10
@@ -28224,14 +28237,14 @@
    "headline_en": null,
    "headline_fi": "Nyt tuli ratkaisu - Petteri Orpo selvisi ilman huomautusta",
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:33:48Z",
+   "last_seen": "2026-12-13T17:48:07Z",
    "weekly": [
     7,
     0,
     4,
-    31
+    32
    ],
-   "this_week": 31,
+   "this_week": 32,
    "velocity": 7,
    "markets": {
     "fi": 10
@@ -28252,14 +28265,14 @@
    "headline_en": "Putin gives no timeline to end war on Ukraine in marathon presser",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:19Z",
+   "last_seen": "2026-12-13T17:48:09Z",
    "weekly": [
     0,
     0,
     0,
-    36
+    38
    ],
-   "this_week": 36,
+   "this_week": 38,
    "velocity": 5.4,
    "markets": {
     "se": 2,
@@ -28320,7 +28333,7 @@
    "headline_en": "World on borrowed time with AI safety, Microsoft warns",
    "headline_fi": "Microsoft varoittaa tekoälyagenttien alkaneen viestiä kielellä, jota ihmiset eivät ymmärrä",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:15Z",
+   "last_seen": "2026-12-13T17:48:27Z",
    "weekly": [
     0,
     0,
@@ -28386,18 +28399,18 @@
   "5253": {
    "id": "5253",
    "first_seen": "2026-12-06T12:10:56Z",
-   "headline": "Luigi Mangione kan dömas två gånger",
+   "headline": "New York murder case against Luigi Mangione can proceed: judge",
    "headline_en": "Inside the courtroom during Luigi Mangione's latest hearing",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:33:08Z",
+   "last_seen": "2026-12-13T17:48:03Z",
    "weekly": [
     0,
     0,
     8,
-    18
+    26
    ],
-   "this_week": 18,
+   "this_week": 26,
    "velocity": 2.4285714285714284,
    "markets": {
     "uk": 2,
@@ -28456,9 +28469,9 @@
    "first_seen": "2026-12-10T15:11:29Z",
    "headline": "EU unveils a trade ‘kill switch’ as its China deficit tops €1bn a day",
    "headline_en": "EU unveils a trade ‘kill switch’ as its China deficit tops €1bn a day",
-   "headline_fi": "EU luo taloudellisen \"tappokytkimen\" - Komissiolle suora valta iskeä",
+   "headline_fi": "Teollisuutta uhkaa uusi sokki",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:34:38Z",
+   "last_seen": "2026-12-13T17:49:05Z",
    "weekly": [
     0,
     0,
@@ -28466,13 +28479,14 @@
     22
    ],
    "this_week": 22,
-   "velocity": 2.2,
+   "velocity": 4.4,
    "markets": {
-    "intl": 6,
-    "fi": 1,
-    "de": 3
+    "intl": 5,
+    "fi": 2,
+    "se": 1,
+    "de": 2
    },
-   "outlets": 8,
+   "outlets": 9,
    "samples": [
     {
      "t": "EU unveils a trade ‘kill switch’ as its China deficit tops €1bn a day",
@@ -28483,28 +28497,27 @@
      "p": "2026-12-10T14:21:24Z"
     },
     {
-     "t": "China: EU will bei Handelskonflikten künftig über Nacht zurückschlagen",
-     "u": "https://www.handelsblatt.com/politik/international/china-eu-will-bei-handelskonflikten-kuenftig-ueber-nacht-zurueckschlagen/100274121.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-09T14:25:29Z"
+     "t": "What's in the EU's new China trade package",
+     "u": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-08T13:30:54Z"
     },
     {
-     "t": "EU will mit Zöllen und Exportbeschränkungen Abhängigkeit von China...",
-     "u": "https://www.diepresse.com/41529189/eu-will-mit-zoellen-und-exportbeschraenkungen-abhaengigkeit-von-china",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-09T19:03:20Z"
+     "t": "EU's trade 'kill switch': A deterrent or a step towards a trade war?",
+     "u": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-09T13:31:14Z"
     }
    ],
    "abroad_first": "2026-12-07T14:08:29Z",
-   "markets_abroad": 2,
+   "markets_abroad": 3,
    "subjects": [
     "geopolitics",
-    "policy",
-    "business"
+    "policy"
    ],
    "relevant": true,
    "checked": "2026-12-11T16:45:51Z",
@@ -28527,7 +28540,7 @@
    "headline_en": "Ursula von der Leyen rules out third term as EU chief",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:22Z",
+   "last_seen": "2026-12-13T17:48:32Z",
    "weekly": [
     0,
     0,
@@ -28593,7 +28606,7 @@
    "headline_en": "AI attacks targeted at least 17 US states' unemployment systems",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:04Z",
+   "last_seen": "2026-12-13T17:47:58Z",
    "weekly": [
     0,
     0,
@@ -28640,7 +28653,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-13T12:30:51Z",
+   "checked": "2026-12-13T18:30:54Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28651,14 +28664,14 @@
    "headline_en": "British AI darling Nscale hits the brakes on flagship data centre",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:13Z",
+   "last_seen": "2026-12-13T17:47:45Z",
    "weekly": [
     0,
     0,
     0,
-    38
+    43
    ],
-   "this_week": 38,
+   "this_week": 43,
    "velocity": 3.6,
    "markets": {
     "uk": 2,
@@ -28700,7 +28713,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-13T12:30:51Z",
+   "checked": "2026-12-13T18:30:54Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28711,14 +28724,14 @@
    "headline_en": "Germany's far right seals breakthrough as Le Pen slips in French polls",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:33:31Z",
+   "last_seen": "2026-12-13T17:48:07Z",
    "weekly": [
     1,
-    3,
-    9,
-    19
+    6,
+    10,
+    22
    ],
-   "this_week": 19,
+   "this_week": 22,
    "velocity": 2.7142857142857144,
    "markets": {
     "intl": 5,
@@ -28824,7 +28837,7 @@
    "headline_en": "Eritrean nationals blocked from UK over asylum row",
    "headline_fi": "Britannia kieltää viisumit Eritrean kansalaisilta",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:54Z",
+   "last_seen": "2026-12-13T17:48:41Z",
    "weekly": [
     0,
     0,
@@ -28891,10 +28904,10 @@
    "id": "5554",
    "first_seen": "2026-12-10T15:11:36Z",
    "headline": "En död efter drönarattack mot Colombias president i konfliktdrabbad region",
-   "headline_en": "Colombia deploys troops after president says drone targeted his helicopter",
-   "headline_fi": "Kolumbian presidentin helikopteri drooni-iskun kohteena",
+   "headline_en": "Drone attack on Colombian President De la Espriella's helicopter kills one",
+   "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:03Z",
+   "last_seen": "2026-12-13T17:47:56Z",
    "weekly": [
     0,
     0,
@@ -28902,24 +28915,16 @@
     19
    ],
    "this_week": 19,
-   "velocity": 2.4,
+   "velocity": 3.8,
    "markets": {
-    "fi": 2,
+    "fi": 1,
     "intl": 3,
     "de": 2,
     "us": 2,
-    "uk": 1
+    "uk": 2
    },
-   "outlets": 9,
+   "outlets": 10,
    "samples": [
-    {
-     "t": "Colombia deploys troops after president says drone targeted his helicopter",
-     "u": "https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-10T02:47:23Z"
-    },
     {
      "t": "Drone attack on Colombian President De la Espriella's helicopter kills one",
      "u": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one",
@@ -28935,6 +28940,14 @@
      "c": "de",
      "l": "en",
      "p": "2026-12-10T04:04:28Z"
+    },
+    {
+     "t": "Colombia deploys troops after president says drone targeted his helicopter",
+     "u": "https://www.scmp.com/news/world/americas/article/3377507/colombia-deploys-troops-after-president-says-drone-targeted-his-helicopter",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-10T02:47:23Z"
     }
    ],
    "abroad_first": "2026-12-09T21:36:47Z",
@@ -28949,7 +28962,7 @@
    "headline_en": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
    "headline_fi": "Rubio: Zelenskyi on kiittämätön",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:32:47Z",
+   "last_seen": "2026-12-13T17:47:38Z",
    "weekly": [
     0,
     0,
@@ -28957,16 +28970,24 @@
     19
    ],
    "this_week": 19,
-   "velocity": 2.4,
+   "velocity": 3.8,
    "markets": {
+    "se": 1,
     "de": 2,
-    "uk": 3,
-    "intl": 3,
+    "uk": 2,
     "fi": 1,
-    "se": 1
+    "intl": 3
    },
-   "outlets": 10,
+   "outlets": 9,
    "samples": [
+    {
+     "t": "Rubio kritiserar Zelenskyj: Otacksam",
+     "u": "https://www.dn.se/direkt/ukraina/2026-12-09/rubio-kritiserar-zelenskyj-otacksam/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-09T18:24:29Z"
+    },
     {
      "t": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
      "u": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyys-remarks-ungrateful-to-us/a-80186003",
@@ -28982,14 +29003,6 @@
      "c": "uk",
      "l": "en",
      "p": "2026-12-10T01:17:53Z"
-    },
-    {
-     "t": "Rubio says Zelenskyy 'ungrateful' for questioning US stance on Ukraine",
-     "u": "https://www.channelnewsasia.com/world/rubio-zelenskyy-trump-russia-ukraine-g20-6660056",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-09T21:30:02Z"
     }
    ],
    "abroad_first": "2026-12-09T18:24:29Z",
@@ -29018,7 +29031,7 @@
    "headline_en": "Who is Time Person of The Year Dario Amodei?",
    "headline_fi": "Dario Amodei on Time-lehden vuoden henkilö",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:24Z",
+   "last_seen": "2026-12-13T17:48:34Z",
    "weekly": [
     0,
     0,
@@ -29146,17 +29159,17 @@
    "first_seen": "2026-12-10T15:11:30Z",
    "headline": "Miksi hallitus haluaa suojella turkistarhausta viimeiseen asti?",
    "headline_en": null,
-   "headline_fi": "SDP:n Pia Viitanen: Yli 100 000 suomalaisen kansalaisaloitteen hautaaminen on demokratian halveksuntaa – turkistarhauksesta on vihdoin luovuttava",
+   "headline_fi": "Miksi hallitus haluaa suojella turkistarhausta viimeiseen asti?",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:17Z",
+   "last_seen": "2026-12-13T17:48:06Z",
    "weekly": [
     0,
     0,
     0,
-    20
+    21
    ],
-   "this_week": 20,
-   "velocity": 3,
+   "this_week": 21,
+   "velocity": 4.2,
    "markets": {
     "fi": 10
    },
@@ -29165,8 +29178,7 @@
    "abroad_first": "2026-12-10T15:11:30Z",
    "markets_abroad": 0,
    "subjects": [
-    "policy",
-    "business"
+    "policy"
    ],
    "relevant": true
   },
@@ -29177,14 +29189,14 @@
    "headline_en": "Flaws in six countries’ immigration systems exposed millions of passports",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:32:49Z",
+   "last_seen": "2026-12-13T17:47:40Z",
    "weekly": [
     0,
     0,
     0,
-    47
+    49
    ],
-   "this_week": 47,
+   "this_week": 49,
    "velocity": 1.2,
    "markets": {
     "intl": 1,
@@ -29245,14 +29257,14 @@
    "headline_en": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:32:50Z",
+   "last_seen": "2026-12-13T17:47:40Z",
    "weekly": [
     9,
     22,
     4,
-    59
+    81
    ],
-   "this_week": 59,
+   "this_week": 81,
    "velocity": 14.75,
    "markets": {
     "intl": 6,
@@ -29309,10 +29321,10 @@
    "id": "5547",
    "first_seen": "2026-12-10T15:11:31Z",
    "headline": "Lyse Doucet: Why has Iran declared a public shutdown?",
-   "headline_en": "Iran announces emergency public shutdown affecting millions due to flu and fuel shortages",
+   "headline_en": "Lyse Doucet: Why has Iran declared a public shutdown?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:56Z",
+   "last_seen": "2026-12-13T17:48:42Z",
    "weekly": [
     0,
     0,
@@ -29320,23 +29332,14 @@
     22
    ],
    "this_week": 22,
-   "velocity": 3.2,
+   "velocity": 4.4,
    "markets": {
     "uk": 4,
-    "us": 4,
-    "intl": 1,
-    "de": 1
+    "intl": 4,
+    "us": 2
    },
    "outlets": 8,
    "samples": [
-    {
-     "t": "Iran announces emergency public shutdown affecting millions due to flu and fuel shortages",
-     "u": "https://www.independent.co.uk/news/world/middle-east/iran-flu-shortages-public-shutdown-b3099347.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-09T09:04:40Z"
-    },
     {
      "t": "Lyse Doucet: Why has Iran declared a public shutdown?",
      "u": "https://www.bbc.co.uk/news/videos/ckr5gp07r2r8o",
@@ -29352,10 +29355,18 @@
      "c": "uk",
      "l": "en",
      "p": "2026-12-09T05:21:32Z"
+    },
+    {
+     "t": "Iran announces emergency public shutdown affecting millions due to flu and fuel shortages",
+     "u": "https://www.independent.co.uk/news/world/middle-east/iran-flu-shortages-public-shutdown-b3099347.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-09T09:04:40Z"
     }
    ],
    "abroad_first": "2026-12-09T05:21:32Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [
     "geopolitics",
     "sustainability",
@@ -29379,49 +29390,49 @@
    "id": "5557",
    "first_seen": "2026-12-10T15:11:37Z",
    "headline": "Keeping kids off social media is harder than banning it",
-   "headline_en": "One year on, Australia's social media ban for teens is slow going",
+   "headline_en": "Keeping kids off social media is harder than banning it",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:17Z",
+   "last_seen": "2026-12-13T17:48:11Z",
    "weekly": [
     0,
     0,
     0,
-    21
+    22
    ],
-   "this_week": 21,
-   "velocity": 2.2,
+   "this_week": 22,
+   "velocity": 4.4,
    "markets": {
-    "intl": 5,
-    "uk": 1,
+    "intl": 4,
     "de": 3,
+    "uk": 2,
     "es": 1
    },
    "outlets": 8,
    "samples": [
     {
-     "t": "One year on, Australia's social media ban for teens is slow going",
-     "u": "https://www.reuters.com/video/watch/idRW392408122026RP1/",
-     "d": "reuters.com",
+     "t": "Keeping kids off social media is harder than banning it",
+     "u": "https://www.japantimes.co.jp/commentary/2026/12/11/worlds-first-social-media-ban/",
+     "d": "japantimes.co.jp",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-09T05:30:29Z"
+     "p": "2026-12-11T03:03:00Z"
     },
     {
-     "t": "Australia delivers verdict on whether landmark social media ban is working",
-     "u": "https://www.independent.co.uk/tech/social-media-ban-australia-uk-results-b3099389.html",
+     "t": "Durchwachsene Bilanz: Ein Jahr Social-Media-Verbot: Australiens Kids weiter online",
+     "u": "https://www.zeit.de/news/2026-12/09/ein-jahr-social-media-verbot-australiens-kids-weiter-online",
+     "d": "zeit.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-09T04:01:05Z"
+    },
+    {
+     "t": "The key flaw in Australia’s social media ban, one year on – and why the same could happen in the UK",
+     "u": "https://www.independent.co.uk/tech/social-media-ban-uk-australia-under-16-b3100868.html",
      "d": "independent.co.uk",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-09T10:16:57Z"
-    },
-    {
-     "t": "Australien: Regierung feiert höhere Bußgelder gegen Social-Media-Konzerne",
-     "u": "https://www.spiegel.de/netzwelt/australien-regierung-feiert-hoehere-bussgelder-gegen-social-media-konzerne-a-7fbee03d-9244-4949-8f7c-2981088d15ce",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-09T03:24:00Z"
+     "p": "2026-12-11T06:03:49Z"
     }
    ],
    "abroad_first": "2026-12-08T19:04:00Z",
@@ -29507,7 +29518,7 @@
    "headline_en": "Finnish government MPs draw up \"Christmas gift money\" wish list",
    "headline_fi": "Joululahjarahoilla parannetaan teitä ja ampumaratoja Etelä-Pohjanmaalla - tässä lista maakunnan rahoista",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:14Z",
+   "last_seen": "2026-12-13T17:48:26Z",
    "weekly": [
     0,
     0,
@@ -29535,14 +29546,14 @@
    "headline_en": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:34:05Z",
+   "last_seen": "2026-12-13T17:48:22Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    19
    ],
-   "this_week": 18,
+   "this_week": 19,
    "velocity": 3.6,
    "markets": {
     "intl": 5,
@@ -29582,7 +29593,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-13T12:30:51Z",
+   "checked": "2026-12-13T18:30:54Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29593,14 +29604,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:32:56Z",
+   "last_seen": "2026-12-13T17:47:48Z",
    "weekly": [
-    8,
+    9,
     7,
     3,
-    56
+    67
    ],
-   "this_week": 56,
+   "this_week": 67,
    "velocity": 14,
    "markets": {
     "de": 10
@@ -29640,18 +29651,18 @@
   "5758": {
    "id": "5758",
    "first_seen": "2026-12-12T16:59:40Z",
-   "headline": "USA: Ein Toter bei Terroranschlag auf islamisches Zentrum in Milwaukee",
+   "headline": "Milwaukee: Angreifer mit Hakenkreuz-Weste tötet Mann in Moschee",
    "headline_en": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
    "headline_fi": "Kaksi kuoli ammuskelussa moskeijalla Milwaukeessa, ampujan panssariliivissä oli hakaristi",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:32:50Z",
+   "last_seen": "2026-12-13T17:47:41Z",
    "weekly": [
     0,
     0,
     0,
-    48
+    56
    ],
-   "this_week": 48,
+   "this_week": 56,
    "velocity": 7.4,
    "markets": {
     "de": 5,
@@ -29698,14 +29709,14 @@
    "headline_en": "Ukrainian general among those killed in car blast in Kyiv",
    "headline_fi": "Mediat: Ukrainalaiskenraali kuoli autopommi-iskussa Kiovassa",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:10Z",
+   "last_seen": "2026-12-13T17:48:19Z",
    "weekly": [
     0,
     0,
     0,
-    28
+    32
    ],
-   "this_week": 28,
+   "this_week": 32,
    "velocity": 5.6,
    "markets": {
     "de": 4,
@@ -29754,14 +29765,14 @@
    "headline_en": "Full details of Burnham’s Man City meetings to be released this week",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T05:33:02Z",
+   "last_seen": "2026-12-13T17:47:55Z",
    "weekly": [
     0,
     0,
-    1,
-    26
+    2,
+    28
    ],
-   "this_week": 26,
+   "this_week": 28,
    "velocity": 26,
    "markets": {
     "uk": 6,
@@ -29807,14 +29818,14 @@
    "headline_en": "Ukraine war latest: General, officers killed in Kyiv car bombing attack, source says (Graphic Content)",
    "headline_fi": "Venäjä iski poikkeuksellisen julmasti - kymmeniä kuollut ja loukkaantunut",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:09Z",
+   "last_seen": "2026-12-13T17:48:21Z",
    "weekly": [
     0,
     0,
     0,
-    20
+    21
    ],
-   "this_week": 20,
+   "this_week": 21,
    "velocity": 4,
    "markets": {
     "de": 4,
@@ -29981,18 +29992,18 @@
   "5755": {
    "id": "5755",
    "first_seen": "2026-12-12T16:59:37Z",
-   "headline": "Ryanair data breach exposes details of half a million passengers",
+   "headline": "Cyberkriminalität: Ryanair und Wizz Air: Cybervorfälle bei Fluggesellschaften",
    "headline_en": "Ryanair data breach exposes details of half a million passengers",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:32:50Z",
+   "last_seen": "2026-12-13T17:47:41Z",
    "weekly": [
     0,
     0,
     0,
-    19
+    31
    ],
-   "this_week": 19,
+   "this_week": 31,
    "velocity": 3.6,
    "markets": {
     "uk": 2,
@@ -30050,25 +30061,25 @@
    "id": "5568",
    "first_seen": "2026-12-10T15:11:42Z",
    "headline": "US-Hotelerbin: Nicky Hiltons Hummer-Kummer",
-   "headline_en": "Nicky Hilton addresses backlash after calling out nanny for ordering lobster salad",
-   "headline_fi": "Ökyrikas seurapiirijulkkis nurisi lapsenvahdin kalliista salaatista - somessa nousi raivo",
+   "headline_en": "Billionaire controversy: Why is everyone talking about Nicky Hilton and this lobster salad?",
+   "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T05:32:49Z",
+   "last_seen": "2026-12-13T17:47:39Z",
    "weekly": [
     0,
     0,
     0,
-    19
+    21
    ],
-   "this_week": 19,
-   "velocity": 1.4,
+   "this_week": 21,
+   "velocity": 4.2,
    "markets": {
-    "de": 1,
-    "uk": 2,
-    "us": 3,
-    "fi": 1
+    "de": 2,
+    "intl": 1,
+    "us": 5,
+    "uk": 2
    },
-   "outlets": 6,
+   "outlets": 8,
    "samples": [
     {
      "t": "US-Hotelerbin: Nicky Hiltons Hummer-Kummer",
@@ -30079,24 +30090,24 @@
      "p": "2026-12-10T02:49:00Z"
     },
     {
-     "t": "Nicky Hilton addresses backlash after calling out nanny for ordering lobster salad",
-     "u": "https://www.independent.co.uk/life-style/nicky-hilton-lobster-salad-nanny-ivy-restaurant-b3099244.html",
-     "d": "independent.co.uk",
-     "c": "uk",
+     "t": "Billionaire controversy: Why is everyone talking about Nicky Hilton and this lobster salad?",
+     "u": "https://www.euronews.com/2026/12/10/billionaire-controversy-why-is-everyone-talking-about-nicky-hilton-and-this-lobster-salad",
+     "d": "euronews.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-12-09T04:18:08Z"
+     "p": "2026-12-10T09:31:19Z"
     },
     {
-     "t": "Nicky Hilton's Lobster Salad Row And The Problem With Employee Perks",
-     "u": "https://www.forbes.com/sites/alexanderpuutio/2026/12/08/nicky-hiltons-lobster-salad-row-and-the-problem-with-employee-perks/",
+     "t": "Nicky Hilton's 'Lobster Salad' Controversy, Explained",
+     "u": "https://www.forbes.com/sites/danidiplacido/2026/12/10/nicky-hiltons-lobster-salad-controversy-explained/",
      "d": "forbes.com",
      "c": "us",
      "l": "en",
-     "p": "2026-12-08T00:00:00Z"
+     "p": "2026-12-10T00:00:00Z"
     }
    ],
    "abroad_first": "2026-12-08T00:00:00Z",
-   "markets_abroad": 3,
+   "markets_abroad": 4,
    "subjects": [
     "business"
    ],
@@ -30113,6 +30124,441 @@
    },
    "fi_count": 2,
    "arrived_at": "2026-12-13T06:30:50Z"
+  },
+  "5840": {
+   "id": "5840",
+   "first_seen": "2026-12-13T05:32:46Z",
+   "headline": "Serbian jättimäisessä tehdasräjähdyksessä kuollut toistakymmentä ja loukkaantunut noin 1 600 ihmistä",
+   "headline_en": "More than 20 Chinese workers injured in blast at Serbian defence facility, embassy says",
+   "headline_fi": "Ilmakuvat paljastavat Serbian räjähdetehtaan onnettomuuden kaameat tuhot",
+   "state": "emergence",
+   "last_seen": "2026-12-13T17:47:37Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    93
+   ],
+   "this_week": 93,
+   "velocity": 2.8,
+   "markets": {
+    "fi": 4,
+    "se": 2,
+    "intl": 1,
+    "uk": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Serber sluter upp - skänker enorma mängder förnödenheter",
+     "u": "https://www.svt.se/nyheter/utrikes/serber-sluter-upp-skanker-enorma-mangder-fornodenheter",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-12T23:34:31Z"
+    },
+    {
+     "t": "More than 20 Chinese workers injured in blast at Serbian defence facility, embassy says",
+     "u": "https://www.reuters.com/world/china/more-than-20-chinese-workers-injured-blast-serbian-defence-facility-embassy-says-2026-12-13/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-13T01:58:18Z"
+    },
+    {
+     "t": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+     "u": "https://www.bbc.com/news/articles/c6vg2xje8mz2o",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-12T18:15:40Z"
+    }
+   ],
+   "abroad_first": "2026-12-12T18:15:40Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-13T18:30:54Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-12T05:47:05Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20262047",
+    "t": "Mediat: Serbiassa räjähdetehtaan lähellä kuului valtava räjähdys",
+    "s": 0.842
+   },
+   "fi_count": 9,
+   "arrived_at": "2026-12-13T18:30:54Z"
+  },
+  "5850": {
+   "id": "5850",
+   "first_seen": "2026-12-13T17:47:40Z",
+   "headline": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+   "headline_en": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+   "headline_fi": "Belgian hallitus kaatui budjettikiistaan",
+   "state": "acceleration",
+   "last_seen": "2026-12-13T17:47:40Z",
+   "weekly": [
+    1,
+    7,
+    1,
+    29
+   ],
+   "this_week": 29,
+   "velocity": 29,
+   "markets": {
+    "us": 1,
+    "intl": 1,
+    "fi": 2,
+    "de": 1,
+    "uk": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+     "u": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-12T16:45:24Z"
+    },
+    {
+     "t": "Belgian PM De Wever to hand his government's resignation",
+     "u": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/",
+     "d": "politico.eu",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-12T11:32:43Z"
+    },
+    {
+     "t": "Belgien: Regierung bricht auseinander wegen Streits über den Haushalt",
+     "u": "https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt-a-bc34d223-9776-4174-980f-e3515255f6ce",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-12T14:36:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-12T11:32:43Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-13T18:30:54Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-12T14:16:27Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20262084",
+    "t": "Belgian hallitus kaatui budjettikiistaan",
+    "s": null
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-13T18:30:54Z"
+  },
+  "5761": {
+   "id": "5761",
+   "first_seen": "2026-12-12T16:59:41Z",
+   "headline": "The World in Brief: Russia and Ukraine signal support for ceasefire; America's government avoids shutdown",
+   "headline_en": "US Senate advances short-term funding bill to avert government shutdown",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-13T17:47:46Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    20
+   ],
+   "this_week": 20,
+   "velocity": 2.6,
+   "markets": {
+    "uk": 4,
+    "se": 1,
+    "us": 2
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "US Senate advances short-term funding bill to avert government shutdown",
+     "u": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-11T17:42:50Z"
+    },
+    {
+     "t": "USA:s senat väntas lösa julknut om nedstängning",
+     "u": "https://www.di.se/nyheter/usa-s-senat-vantas-losa-julknut-om-nedstangning/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-11T19:53:05Z"
+    },
+    {
+     "t": "Senate Moves Toward Clearing Spending Bill to Avert a Shutdown",
+     "u": "https://www.nytimes.com/2026/12/11/us/politics/senate-moves-toward-clearing-spending-bill-to-avert-a-shutdown.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-11T18:29:38Z"
+    }
+   ],
+   "abroad_first": "2026-12-11T00:00:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "policy",
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-13T18:30:54Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "5760": {
+   "id": "5760",
+   "first_seen": "2026-12-12T16:59:40Z",
+   "headline": "Netflix kauft US-Rechte an Fußball-WM 2030 und 2034",
+   "headline_en": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
+   "headline_fi": "3,75 miljardia! Netflix sai MM-kisat käsittämättömällä tarjouksella",
+   "state": "acceleration",
+   "last_seen": "2026-12-13T17:47:49Z",
+   "weekly": [
+    2,
+    0,
+    1,
+    19
+   ],
+   "this_week": 19,
+   "velocity": 17,
+   "markets": {
+    "us": 3,
+    "fi": 1,
+    "se": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
+     "u": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-11T17:56:01Z"
+    },
+    {
+     "t": "Netflix får sända fotbolls-VM",
+     "u": "https://www.dn.se/direkt/2026-12-11/netflix-far-sanda-fotbolls-vm/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-11T20:23:42Z"
+    },
+    {
+     "t": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
+     "u": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-11T17:56:45Z"
+    }
+   ],
+   "abroad_first": "2026-12-11T00:00:00Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "business",
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-12-13T18:30:54Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-11T21:51:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/mm-futis/art-2000012474947.html",
+    "t": "3,75 miljardia! Netflix sai MM-kisat käsittämättömällä tarjouksella",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-13T18:30:54Z"
+  },
+  "5851": {
+   "id": "5851",
+   "first_seen": "2026-12-13T17:47:41Z",
+   "headline": "Joulun sääennusteessa merkki, \"jota ei kukaan toivo\"",
+   "headline_en": "Finland braces for snow showers, freezing temps as winter bites",
+   "headline_fi": "Joulun sääennusteessa merkki, \"jota ei kukaan toivo\"",
+   "state": "acceleration",
+   "last_seen": "2026-12-13T17:47:41Z",
+   "weekly": [
+    24,
+    32,
+    14,
+    50
+   ],
+   "this_week": 50,
+   "velocity": 3.5714285714285716,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 5,
+   "samples": [],
+   "abroad_first": "2026-12-13T17:47:41Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "5868": {
+   "id": "5868",
+   "first_seen": "2026-12-13T17:48:05Z",
+   "headline": "Sonja Leinamosta tuntuu hullulta - \"Unelmien täyttymys\"",
+   "headline_en": null,
+   "headline_fi": "Sonja Leinamosta tuntuu hullulta - \"Unelmien täyttymys\"",
+   "state": "acceleration",
+   "last_seen": "2026-12-13T17:48:05Z",
+   "weekly": [
+    0,
+    25,
+    18,
+    29
+   ],
+   "this_week": 29,
+   "velocity": 1.6111111111111112,
+   "markets": {
+    "fi": 9,
+    "se": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Öberg sköt bort segern: \"Ingen katastrofserie",
+     "u": "https://www.dn.se/sport/oberg-skot-bort-segern-ingen-katastrofserie/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-12T12:18:12Z"
+    }
+   ],
+   "abroad_first": "2026-12-12T12:18:12Z",
+   "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
+  },
+  "5861": {
+   "id": "5861",
+   "first_seen": "2026-12-13T17:48:01Z",
+   "headline": "Catalan separatist Puigdemont returns to Spain after 9 years in exile",
+   "headline_en": "Catalan separatist Puigdemont returns to Spain after 9 years in exile",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-13T17:48:01Z",
+   "weekly": [
+    0,
+    13,
+    2,
+    26
+   ],
+   "this_week": 26,
+   "velocity": 13,
+   "markets": {
+    "intl": 6,
+    "uk": 1,
+    "de": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Catalan separatist Puigdemont returns to Spain after 9 years in exile",
+     "u": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-12T08:31:25Z"
+    },
+    {
+     "t": "Puigdemont returns to Catalonia. Can he revive its independence push?",
+     "u": "https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-12T06:34:14Z"
+    },
+    {
+     "t": "Carles Puigdemont returns to Spain, says his return is 'a form of vict",
+     "u": "https://www.euronews.com/2026/12/12/carles-puigdemont-returns-to-spain-says-his-return-is-a-form-of-victory",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-12T13:48:53Z"
+    }
+   ],
+   "abroad_first": "2026-12-11T07:56:26Z",
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "5764": {
+   "id": "5764",
+   "first_seen": "2026-12-12T16:59:42Z",
+   "headline": "Ethel Caterham, world's oldest person, dies at 117",
+   "headline_en": "British woman who was world's oldest person dies aged 117",
+   "headline_fi": "Maailman vanhin ihminen on kuollut 117-vuotiaana",
+   "state": "emergence",
+   "last_seen": "2026-12-13T17:47:52Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    21
+   ],
+   "this_week": 21,
+   "velocity": 3,
+   "markets": {
+    "fi": 3,
+    "de": 2,
+    "uk": 2,
+    "se": 2
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Ethel Caterham: Ältester lebender Mensch der Welt gestorben",
+     "u": "https://www.spiegel.de/panorama/ethel-caterham-aeltester-lebender-mensch-der-welt-gestorben-a-6f5cf4c6-caaa-4268-9c49-d133a2429984",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-12T00:48:00Z"
+    },
+    {
+     "t": "British woman who was world's oldest person dies aged 117",
+     "u": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-11T19:39:44Z"
+    },
+    {
+     "t": "Världens äldsta person har dött - blev 117 år",
+     "u": "https://www.svt.se/nyheter/utrikes/varldens-aldsta-person-har-dott-blev-117-ar",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-11T21:53:01Z"
+    }
+   ],
+   "abroad_first": "2026-12-11T19:39:44Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": false
   }
  }
 }
