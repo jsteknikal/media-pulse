@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-13T09:30:51Z",
+  "last_run": "2026-12-13T12:30:51Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 35,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -25205,7 +25205,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-13T06:30:50Z",
+   "checked": "2026-12-13T12:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25485,7 +25485,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-13T06:30:50Z",
+   "checked": "2026-12-13T12:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26175,7 +26175,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-13T06:30:50Z",
+   "checked": "2026-12-13T12:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26880,7 +26880,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-13T06:30:50Z",
+   "checked": "2026-12-13T12:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28386,15 +28386,15 @@
   "5253": {
    "id": "5253",
    "first_seen": "2026-12-06T12:10:56Z",
-   "headline": "Gadi Eisenkot blir ny premiärminister i Israel",
+   "headline": "Luigi Mangione kan dömas två gånger",
    "headline_en": "Inside the courtroom during Luigi Mangione's latest hearing",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-12T17:00:56Z",
+   "last_seen": "2026-12-13T05:33:08Z",
    "weekly": [
     0,
     0,
-    7,
+    8,
     18
    ],
    "this_week": 18,
@@ -28435,8 +28435,7 @@
    "abroad_first": "2026-12-05T05:33:00Z",
    "markets_abroad": 4,
    "subjects": [
-    "policy",
-    "geopolitics"
+    "policy"
    ],
    "relevant": false,
    "checked": "2026-12-11T16:45:51Z",
@@ -28641,7 +28640,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-13T06:30:50Z",
+   "checked": "2026-12-13T12:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28701,7 +28700,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-13T06:30:50Z",
+   "checked": "2026-12-13T12:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28814,7 +28813,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-13T06:30:50Z",
+   "checked": "2026-12-13T12:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29497,7 +29496,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-13T06:30:50Z",
+   "checked": "2026-12-13T12:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29536,7 +29535,7 @@
    "headline_en": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-12T17:00:24Z",
+   "last_seen": "2026-12-13T05:34:05Z",
    "weekly": [
     0,
     0,
@@ -29583,7 +29582,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-13T00:01:06Z",
+   "checked": "2026-12-13T12:30:51Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29864,7 +29863,7 @@
    "headline_en": "'American Pie' singer-songwriter Don McLean dies at 81",
    "headline_fi": "Yhdysvaltalaismuusikko Don McLean on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-12T17:00:03Z",
+   "last_seen": "2026-12-13T05:33:19Z",
    "weekly": [
     0,
     0,
@@ -30034,9 +30033,18 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-13T06:30:50Z",
+   "checked": "2026-12-13T12:30:51Z",
    "check_how": "url",
-   "check_error": null
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-12T10:20:36Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/7-10110372",
+    "t": "Data om hundratusentals flygresenärer läckte",
+    "s": 0.852
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-13T12:30:51Z"
   },
   "5568": {
    "id": "5568",
