@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-13T18:30:54Z",
+  "last_run": "2026-12-13T21:30:55Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 33,
+  "similar_left": 43,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -4148,9 +4148,6 @@
   "3544": {
    "id": "3544",
    "first_seen": "2026-11-07T17:50:58Z",
-   "headline": "Bundespräsidentenwahl: Ungekürte Kandidatin Ilse Aigner - Kritik an Kanzler Merz",
-   "headline_en": "Germany news: Son of Iran's last shah takes center stage in Frankfurt",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-13T21:03:00Z",
    "weekly": [
@@ -4166,32 +4163,6 @@
     "intl": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Bundespräsidentenwahl: Ungekürte Kandidatin Ilse Aigner - Kritik an Kanzler Merz",
-     "u": "https://www.wiwo.de/politik/deutschland/bundespraesidentenwahl-ungekuerte-kandidatin-ilse-aigner-kritik-an-kanzler-merz/100268049.html",
-     "d": "wiwo.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-07T15:14:08Z"
-    },
-    {
-     "t": "Aigner vor der Nominierung: Was die Entscheidung in der P-Frage bedeutet",
-     "u": "https://www.handelsblatt.com/politik/deutschland/aigner-vor-der-nominierung-was-die-entscheidung-in-der-p-frage-bedeutet/100268162.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T04:00:13Z"
-    },
-    {
-     "t": "Merz folgt Söders Vorschlag: Ilse Aigner soll Bundespräsidentin werden - Linke schimpft über \"parteipolitischen Wanderpokal\"",
-     "u": "https://www.welt.de/politik/deutschland/article6af0cd0280d3a1c6aa66d965/merz-folgt-soeders-vorschlag-ilse-aigner-soll-bundespraesidentin-werden-linke-schimpft-ueber-parteipolitischen-wanderpokal.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T19:29:35Z"
-    }
-   ],
    "abroad_first": "2026-11-05T16:40:00Z",
    "markets_abroad": 2,
    "subjects": [
@@ -4203,10 +4174,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-08T22:39:57Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20255760",
-    "t": "Saksan liittokansleri Friedrich Merz esittää Ilse Aigneria seuraavaksi liittopresidentiksi",
-    "s": 0.889
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-13T23:15:37Z"
@@ -4527,9 +4495,6 @@
   "3631": {
    "id": "3631",
    "first_seen": "2026-11-08T18:25:34Z",
-   "headline": "Heute in Rhein-Main: Friedliche Demonstranten",
-   "headline_en": null,
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-13T21:03:57Z",
    "weekly": [
@@ -4544,32 +4509,6 @@
     "de": 10
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Heute in Rhein-Main: Friedliche Demonstranten",
-     "u": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/heute-in-rhein-main-friedliche-demonstranten-accg-201663726.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T16:09:04Z"
-    },
-    {
-     "t": "Gegen die Mullahs: Tausende demonstrieren in Frankfurt für Regimewechsel in Iran",
-     "u": "https://www.faz.net/aktuell/rhein-main/frankfurt/gegen-die-mullahs-tausende-demonstrieren-in-frankfurt-fuer-regimewechsel-in-iran-accg-201661504.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-07T17:07:54Z"
-    },
-    {
-     "t": "Iran-Großdemo in Frankfurt hat begonnen: Aktuelle Nachrichten aus Frankfurt & Hessen",
-     "u": "https://www.faz.net/aktuell/rhein-main/iran-grossdemo-in-frankfurt-hat-begonnen-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-07T11:06:30Z"
-    }
-   ],
    "abroad_first": "2026-11-04T15:41:15Z",
    "markets_abroad": 1,
    "subjects": [
@@ -4580,9 +4519,6 @@
   "3601": {
    "id": "3601",
    "first_seen": "2026-11-08T06:14:42Z",
-   "headline": "Ukraine war briefing: Russia ramping up attacks to 'pressure' Kyiv at trilateral talks, Zelenskyy says",
-   "headline_en": "Ukraine war briefing: Russia ramping up attacks to 'pressure' Kyiv at trilateral talks, Zelenskyy says",
-   "headline_fi": "Italian ulkoministeri sanoo joutuneensa Venäjä-mielisten hakkereiden kohteeksi",
    "state": "emergence",
    "last_seen": "2026-11-13T21:03:09Z",
    "weekly": [
@@ -4601,32 +4537,6 @@
     "se": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Ukraine war briefing: Russia ramping up attacks to 'pressure' Kyiv at trilateral talks, Zelenskyy says",
-     "u": "https://www.theguardian.com/world/2026/nov/08/ukraine-war-briefing-russia-ramping-up-attacks-to-pressure-kyiv-at-trilateral-talks-zelenskyy-says",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-08T04:10:42Z"
-    },
-    {
-     "t": "Antonio Tajani: Italiens Außenminister prangert Hackerangriffe an",
-     "u": "https://www.spiegel.de/ausland/italien-aussenminister-antonio-tajani-prangert-hacker-angriffe-an-a-cb655674-9ea2-4f6f-abf3-9d8fd660cd71",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-07T23:57:00Z"
-    },
-    {
-     "t": "Antonio Tajani: Außenminister von Italien ist Opfer von Hacker-Angriffen",
-     "u": "https://www.faz.net/aktuell/politik/ausland/antonio-tajani-aussenminister-von-italien-ist-opfer-von-hacker-angriffen-201661958.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-07T19:38:53Z"
-    }
-   ],
    "abroad_first": "2026-11-07T11:15:18Z",
    "markets_abroad": 4,
    "subjects": [
@@ -4640,10 +4550,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-07T15:01:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012396084.html",
-    "t": "Italian ulkoministeri sanoo joutuneensa Venäjä-mielisten hakkereiden kohteeksi",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-11T11:30:54Z"
@@ -4651,9 +4558,6 @@
   "3599": {
    "id": "3599",
    "first_seen": "2026-11-08T06:14:40Z",
-   "headline": "Fransk polismans hem brändes ned",
-   "headline_en": "Trump targets Slotkin in call for DOJ probe of alleged Democratic threats to Republicans",
-   "headline_fi": "Trump töräytti: \"Vankilaan pitäisi panna nämä KIRISTÄJÄT",
    "state": "emergence",
    "last_seen": "2026-11-13T21:03:53Z",
    "weekly": [
@@ -4671,32 +4575,6 @@
     "fi": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Trump targets Slotkin in call for DOJ probe of alleged Democratic threats to Republicans",
-     "u": "https://www.cnbc.com/2026/11/07/trump-doj-democrats-alleged-threats-slotkin.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-07T20:28:17Z"
-    },
-    {
-     "t": "トランプ氏、民主党「脅迫」の調査指示　証拠示さず",
-     "u": "https://www.reuters.com/jp/world/security/H5PBIN2YSBOVBPXLBCIO7QYOQY-2026-11-07/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-07T20:46:20Z"
-    },
-    {
-     "t": "Liveticker USA unter Trump: Trump beauftragt Justizministerium mit Untersuchung gegen Demokraten",
-     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-beauftragt-justizministerium-mit-untersuchung-gegen-demokraten-faz-19444916.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T02:45:27Z"
-    }
-   ],
    "abroad_first": "2026-11-07T18:46:34Z",
    "markets_abroad": 3,
    "subjects": [
@@ -4708,10 +4586,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-08T08:08:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012396487.html",
-    "t": "Trump töräytti: \"Vankilaan pitäisi panna nämä KIRISTÄJÄT",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-11T11:30:54Z"
@@ -5436,9 +5311,6 @@
   "3604": {
    "id": "3604",
    "first_seen": "2026-11-08T06:14:45Z",
-   "headline": "انتقادات ومقاطعة لمنح نجل شاه إيران السابق جائزة الحرية الألمانية",
-   "headline_en": "Maraykanka oo sheegay inuu $20 Malyan siin doono ciddii keenta xog ku saabsan Nukliyeerka Iiraan - BBC News Somali",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-13T21:03:46Z",
    "weekly": [
@@ -5455,32 +5327,6 @@
     "intl": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "انتقادات ومقاطعة لمنح نجل شاه إيران السابق جائزة الحرية الألمانية",
-     "u": "https://www.dw.com/ar/%D9%88%D8%B3%D8%B7-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%AF%D8%A7%D8%AA-%D9%88%D9%85%D9%82%D8%A7%D8%B7%D8%B9%D8%A9-%D9%86%D8%AC%D9%84-%D8%B4%D8%A7%D9%87-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D9%8A%D8%AA%D8%B3%D9%84%D9%85-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9-%D9%85%D9%86-%D9%85%D8%A4%D8%B3%D8%B3%D8%A9-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9/live-79860485",
-     "d": "dw.com",
-     "c": "de",
-     "l": "ar",
-     "p": "2026-11-05T07:36:25Z"
-    },
-    {
-     "t": "Maraykanka oo sheegay inuu $20 Malyan siin doono ciddii keenta xog ku saabsan Nukliyeerka Iiraan - BBC News Somali",
-     "u": "https://www.bbc.com/somali/articles/cmx2q81v93q4o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-09T03:18:03Z"
-    },
-    {
-     "t": "АҚШ: \"Эроннинг ядровий дастури ҳақида маълумот учун 20 миллион доллар мукофот\" - BBC News O'zbek",
-     "u": "https://www.bbc.com/uzbek/articles/ckly0wj15453o/cyr",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ru",
-     "p": "2026-11-08T12:43:01Z"
-    }
-   ],
    "abroad_first": "2026-11-05T07:36:25Z",
    "markets_abroad": 3,
    "subjects": [
@@ -5521,9 +5367,6 @@
   "3643": {
    "id": "3643",
    "first_seen": "2026-11-09T06:37:40Z",
-   "headline": "Ben Shelton - Carlos Alcaraz en directo, la final del Masters 1000 de París en vivo",
-   "headline_en": "Alcaraz beats Shelton to win Paris Masters, avenges US Open loss",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-13T21:03:45Z",
    "weekly": [
@@ -5540,32 +5383,6 @@
     "uk": 2
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Ben Shelton - Carlos Alcaraz en directo, la final del Masters 1000 de París en vivo",
-     "u": "https://elpais.com/deportes/tenis/2026-11-08/ben-shelton-carlos-alcaraz-en-directo-la-final-del-masters-1000-de-paris-en-vivo.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-11-08T13:52:44Z"
-    },
-    {
-     "t": "テニス＝アルカラスがシェルトン下し優勝、マスターズ・パリ大会",
-     "u": "https://www.reuters.com/jp/life/sports/MWQRG7FPTZJVRH7NKQVEZUQ5LI-2026-11-09/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-09T01:13:59Z"
-    },
-    {
-     "t": "Alcaraz beats Shelton to win Paris Masters, avenges US Open loss",
-     "u": "https://www.aljazeera.com/sports/2026/11/8/carlos-alcaraz-beats-ben-shelton-to-win-paris-masters-tennis-title",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-08T18:22:58Z"
-    }
-   ],
    "abroad_first": "2026-11-07T19:54:27Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -6838,9 +6655,6 @@
   "3607": {
    "id": "3607",
    "first_seen": "2026-11-08T06:14:46Z",
-   "headline": "Neunter Spieltag: Bayern muss am Ende zittern, BVB bleibt oben dran",
-   "headline_en": "European football: Bayern beat Mainz but Neuer's record-breaking day turns sour",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-13T21:03:41Z",
    "weekly": [
@@ -6857,32 +6671,6 @@
     "intl": 1
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Neunter Spieltag: Bayern muss am Ende zittern, BVB bleibt oben dran",
-     "u": "https://www.welt.de/sport/fussball/bundesliga/article6aef2374798c07f951a8f276/neunter-spieltag-bayern-muss-am-ende-zittern-bvb-bleibt-oben-dran.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-07T14:04:40Z"
-    },
-    {
-     "t": "Neuer-Schock und Kompany-Hoffnung: Bayern rückt zusammen",
-     "u": "https://www.welt.de/regionales/bayern/article6af041ba1125adfe9365c388/neuer-schock-und-kompany-hoffnung-bayern-rueckt-zusammen.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T09:32:42Z"
-    },
-    {
-     "t": "FC Bayern: \"Wahrscheinlich etwas Ernsthaftes\" - In seinem Rekordspiel muss Neuer vom Platz",
-     "u": "https://www.welt.de/sport/fussball/bundesliga/article6aef56187c71507610467c9f/fc-bayern-wahrscheinlich-etwas-ernsthaftes-in-seinem-rekordspiel-muss-neuer-vom-platz.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-07T18:00:00Z"
-    }
-   ],
    "abroad_first": "2026-11-07T14:04:40Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -9891,9 +9679,6 @@
   "3623": {
    "id": "3623",
    "first_seen": "2026-11-08T18:25:21Z",
-   "headline": "De Zerbi declines to blame VAR as Tottenham lose to Leeds",
-   "headline_en": "De Zerbi declines to blame VAR as Tottenham lose to Leeds",
-   "headline_fi": "Kyseenalainen tuomio kuohuttaa Valioliigassa, Pasi Rautiaiselta kritiikkiä Viaplaylla",
    "state": "emergence",
    "last_seen": "2026-11-13T21:03:55Z",
    "weekly": [
@@ -9911,32 +9696,6 @@
     "uk": 4
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "De Zerbi declines to blame VAR as Tottenham lose to Leeds",
-     "u": "https://www.reuters.com/sports/soccer/de-zerbi-declines-blame-var-tottenham-lose-leeds-2026-11-07/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-07T15:40:21Z"
-    },
-    {
-     "t": "Okafor secures Leeds win at home to Tottenham",
-     "u": "https://www.reuters.com/sports/soccer/okafor-secures-leeds-win-home-tottenham-2026-11-07/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-07T14:38:16Z"
-    },
-    {
-     "t": "Okafor ends Tottenham's winning run. How lucky was Leeds' Bogle? What went wrong for De Zerbi?",
-     "u": "https://www.nytimes.com/athletic/7755650/2026/11/07/leeds-1-tottenham-0-okafor-bogle-tel-de-zerbi/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-07T14:31:27Z"
-    }
-   ],
    "abroad_first": "2026-11-07T13:39:48Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -24102,7 +23861,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-13T15:30:53Z",
+   "checked": "2026-12-13T21:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27995,7 +27754,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-13T15:30:53Z",
+   "checked": "2026-12-13T21:30:55Z",
    "check_how": "url",
    "check_error": null
   },
