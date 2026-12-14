@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-14T03:45:43Z",
+  "last_run": "2026-12-14T06:45:43Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 42,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24964,7 +24964,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-14T00:31:01Z",
+   "checked": "2026-12-14T06:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25253,7 +25253,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-14T00:31:01Z",
+   "checked": "2026-12-14T06:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25387,14 +25387,14 @@
    "headline_en": "Macron calls for Zelensky invite to G20 summit in Miami",
    "headline_fi": "Stubb osallistuu G20-kokoukseen Trumpin kutsusta",
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:47:37Z",
+   "last_seen": "2026-12-14T06:18:34Z",
    "weekly": [
     1,
-    4,
-    20,
-    33
+    5,
+    23,
+    54
    ],
-   "this_week": 33,
+   "this_week": 54,
    "velocity": 1.65,
    "markets": {
     "intl": 5,
@@ -25756,14 +25756,14 @@
    "headline_en": "Gadi Eisenkot ousts Netanyahu, but can he keep him out?",
    "headline_fi": "Israel saa uuden pääministerin",
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:47:39Z",
+   "last_seen": "2026-12-14T06:18:32Z",
    "weekly": [
-    20,
-    84,
-    132,
-    339
+    22,
+    89,
+    181,
+    297
    ],
-   "this_week": 339,
+   "this_week": 297,
    "velocity": 2.142857142857143,
    "markets": {
     "intl": 1,
@@ -25944,7 +25944,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-14T00:31:01Z",
+   "checked": "2026-12-14T06:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26224,36 +26224,28 @@
    "id": "5351",
    "first_seen": "2026-12-08T13:27:25Z",
    "headline": "Ukrainan tuki jälleen Trumpin pelinappulana - edustajainhuone äänestää tänään hallintosulun välttämisestä",
-   "headline_en": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown",
+   "headline_en": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
    "headline_fi": "Ukrainan tuki jälleen Trumpin pelinappulana - edustajainhuone äänestää tänään hallintosulun välttämisestä",
-   "state": "emergence",
-   "last_seen": "2026-12-13T17:49:17Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-14T06:20:02Z",
    "weekly": [
     0,
     0,
-    0,
-    51
+    14,
+    37
    ],
-   "this_week": 51,
-   "velocity": 10.2,
+   "this_week": 37,
+   "velocity": 2.642857142857143,
    "markets": {
-    "fi": 4,
-    "es": 1,
+    "fi": 1,
     "us": 1,
-    "uk": 2,
-    "de": 1,
-    "se": 1
+    "uk": 3,
+    "de": 3,
+    "se": 1,
+    "intl": 1
    },
-   "outlets": 9,
+   "outlets": 10,
    "samples": [
-    {
-     "t": "Trump threatens to pull troops from around the world and halt aid to Ukraine if Democrats force government shutdown",
-     "u": "https://english.elpais.com/usa/2026-12-07/trump-threatens-to-pull-troops-from-around-the-world-and-halt-aid-to-ukraine-if-democrats-force-government-shutdown.html",
-     "d": "english.elpais.com",
-     "c": "es",
-     "l": "en",
-     "p": "2026-12-07T21:12:32Z"
-    },
     {
      "t": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
      "u": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
@@ -26269,6 +26261,14 @@
      "c": "uk",
      "l": "en",
      "p": "2026-12-08T09:51:10Z"
+    },
+    {
+     "t": "Trump threatens Ukraine aid cuts if US government shuts down",
+     "u": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-08T04:53:15Z"
     }
    ],
    "abroad_first": "2026-12-07T19:06:04Z",
@@ -26294,18 +26294,18 @@
   "5344": {
    "id": "5344",
    "first_seen": "2026-12-08T13:27:21Z",
-   "headline": "Britain's sweeping social media ban for under-16s to begin in May 2027",
+   "headline": "UK to enforce under-16 social media ban from May 2027",
    "headline_en": "Britain's sweeping social media ban for under-16s to begin in May 2027",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:49:08Z",
+   "last_seen": "2026-12-14T06:19:54Z",
    "weekly": [
-    2,
-    0,
     1,
-    59
+    0,
+    10,
+    50
    ],
-   "this_week": 59,
+   "this_week": 50,
    "velocity": 59,
    "markets": {
     "intl": 5,
@@ -26432,18 +26432,18 @@
   "5247": {
    "id": "5247",
    "first_seen": "2026-12-06T12:10:52Z",
-   "headline": "Opinion | Jacky Liang murder shows 'model minority' myth fuels US anti-Asian hate",
+   "headline": "Comedian behind viral joke about Asian chefs posts moving tribute to Jacky Liang",
    "headline_en": "Opinion | Jacky Liang murder shows 'model minority' myth fuels US anti-Asian hate",
    "headline_fi": "Jacky, 42, kuoli kotimatkallaan raa'assa metrohyökkäyksessä - nyt epäiltyjen taustoista paljastuu karuja tietoja",
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:47:42Z",
+   "last_seen": "2026-12-14T06:18:41Z",
    "weekly": [
     0,
     0,
-    12,
-    83
+    28,
+    71
    ],
-   "this_week": 83,
+   "this_week": 71,
    "velocity": 6.5,
    "markets": {
     "intl": 4,
@@ -26649,7 +26649,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-14T00:31:01Z",
+   "checked": "2026-12-14T06:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26659,20 +26659,20 @@
    "headline": "Zelenskyi Suomessa - yhä enemmän poliiseja saapuu paikalle",
    "headline_en": null,
    "headline_fi": "Zelenskyi Suomessa - yhä enemmän poliiseja saapuu paikalle",
-   "state": "emergence",
-   "last_seen": "2026-12-13T17:48:15Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-14T06:19:14Z",
    "weekly": [
     0,
     0,
-    0,
-    64
+    3,
+    61
    ],
-   "this_week": 64,
-   "velocity": 12.4,
+   "this_week": 61,
+   "velocity": 20.333333333333332,
    "markets": {
     "fi": 10
    },
-   "outlets": 4,
+   "outlets": 3,
    "samples": [],
    "abroad_first": "2026-12-07T23:11:00Z",
    "markets_abroad": 0,
@@ -26688,14 +26688,14 @@
    "headline_en": null,
    "headline_fi": "Asiantuntija: Nämä kolme syytä ovat Zelenskyin vierailun taustalla",
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:48:15Z",
+   "last_seen": "2026-12-14T06:19:14Z",
    "weekly": [
     0,
-    0,
     1,
-    39
+    8,
+    31
    ],
-   "this_week": 39,
+   "this_week": 31,
    "velocity": 38,
    "markets": {
     "fi": 10
@@ -26726,22 +26726,23 @@
    "first_seen": "2026-12-08T13:27:26Z",
    "headline": "Ukraine-Liveticker: Heghseth bereitet offenbar Stopp der Ukrainehilfen vor",
    "headline_en": "Hegseth weighs halting Ukraine aid, intelligence sharing amid US shutdown threat, WSJ reports",
-   "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-13T17:47:57Z",
+   "headline_fi": "Hegseth sen keksi: Lakkautetaan tuki Ukrainalle, Trump syyttää demokraatteja",
+   "state": "acceleration",
+   "last_seen": "2026-12-14T06:19:02Z",
    "weekly": [
     0,
     0,
-    0,
-    35
+    1,
+    34
    ],
-   "this_week": 35,
-   "velocity": 6.6,
+   "this_week": 34,
+   "velocity": 34,
    "markets": {
     "de": 1,
-    "intl": 3,
     "se": 3,
-    "uk": 3
+    "intl": 3,
+    "uk": 2,
+    "fi": 1
    },
    "outlets": 7,
    "samples": [
@@ -26754,28 +26755,27 @@
      "p": "2026-12-08T06:38:50Z"
     },
     {
-     "t": "Hegseth weighs halting Ukraine aid, intelligence sharing amid US shutdown threat, WSJ reports",
-     "u": "https://kyivindependent.com/hegseth-weighs-halting-ukraine-aid-intelligence-sharing-amid-us-shutdown-threat-wsj-reports/",
-     "d": "kyivindependent.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-07T23:49:00Z"
+     "t": "Budgethotet: Dra tillbaka Ukrainastöd",
+     "u": "https://www.di.se/nyheter/budgethotet-dra-tillbaka-ukrainastod/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-08T04:46:10Z"
     },
     {
-     "t": "NATO's Rutte retains 'every trust' in Trump after troop threat over budget deal",
-     "u": "https://www.reuters.com/business/aerospace-defense/natos-rutte-retains-every-trust-trump-after-troop-threat-over-budget-deal-2026-12-08/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-08T18:21:31Z"
+     "t": "Hegseth förbereder stoppat Ukrainastöd",
+     "u": "https://www.di.se/nyheter/hegseth-forbereder-stoppat-ukrainastod/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-08T04:46:10Z"
     }
    ],
    "abroad_first": "2026-12-07T23:37:06Z",
    "markets_abroad": 4,
    "subjects": [
     "geopolitics",
-    "sustainability",
-    "policy"
+    "sustainability"
    ],
    "relevant": true,
    "checked": "2026-12-09T15:15:44Z",
@@ -26985,14 +26985,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:47:43Z",
+   "last_seen": "2026-12-14T06:18:46Z",
    "weekly": [
-    17,
-    37,
-    86,
-    511
+    13,
+    51,
+    114,
+    469
    ],
-   "this_week": 511,
+   "this_week": 469,
    "velocity": 5.6976744186046515,
    "markets": {
     "de": 10
@@ -27036,14 +27036,14 @@
    "headline_en": "Houthis Strike Skyscraper in Riyadh Injuring at Least 13, Say Saudi Officials",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:47:48Z",
+   "last_seen": "2026-12-14T06:18:55Z",
    "weekly": [
     7,
-    11,
     12,
-    48
+    17,
+    42
    ],
-   "this_week": 48,
+   "this_week": 42,
    "velocity": 8.2,
    "markets": {
     "us": 2,
@@ -27283,14 +27283,14 @@
    "headline_en": "World in Brief: The Fed raises rates; Eisenkot puts together a majority in Israel",
    "headline_fi": "Fed nosti ohjauskorkoa - Trumpin toiveet kaikuivat kuuroille korville",
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:48:14Z",
+   "last_seen": "2026-12-14T06:18:40Z",
    "weekly": [
-    1,
     0,
-    6,
-    153
+    0,
+    9,
+    151
    ],
-   "this_week": 153,
+   "this_week": 151,
    "velocity": 18,
    "markets": {
     "de": 3,
@@ -27354,7 +27354,7 @@
    "headline_en": "First Thing: Huang to face more Capitol scrutiny as new salary details revealed",
    "headline_fi": "Blanche: Tästä syystä FBI-pomo vieraili Moskovassa",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:49:12Z",
+   "last_seen": "2026-12-14T06:19:58Z",
    "weekly": [
     0,
     0,
@@ -27420,15 +27420,15 @@
   "5553": {
    "id": "5553",
    "first_seen": "2026-12-10T15:11:35Z",
-   "headline": "Ruling party seeks to push through chief justice's impeachment",
+   "headline": "DP chief pledges to communicate with public amid backlash over chief justice's impeachment",
    "headline_en": "Ruling party seeks to push through chief justice's impeachment",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:47:57Z",
+   "last_seen": "2026-12-14T06:18:38Z",
    "weekly": [
-    3,
-    6,
-    9,
+    5,
+    8,
+    7,
     42
    ],
    "this_week": 42,
@@ -27548,14 +27548,14 @@
    "headline_en": "Princess Diana's 'revenge dress' sale adds to Sotheby's Abu Dhabi auction highlights | The National",
    "headline_fi": "Dianan ikoninen kostomekko myytiin yli 5 miljoonalla",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:18Z",
+   "last_seen": "2026-12-14T06:18:52Z",
    "weekly": [
     0,
     0,
     0,
-    58
+    59
    ],
-   "this_week": 58,
+   "this_week": 59,
    "velocity": 11.6,
    "markets": {
     "intl": 2,
@@ -27603,14 +27603,14 @@
    "headline_en": "Steelmaker SSAB halts Sweden construction work after workers report illness",
    "headline_fi": "Luulajan terästehtaan rakennustyöt keskeytetään taas työntekijöiden oireiden vuoksi",
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:48:20Z",
+   "last_seen": "2026-12-14T06:19:17Z",
    "weekly": [
     0,
     0,
-    5,
-    32
+    13,
+    24
    ],
-   "this_week": 32,
+   "this_week": 24,
    "velocity": 6.2,
    "markets": {
     "intl": 1,
@@ -27656,7 +27656,7 @@
    "headline_en": "Germany approves opt-out system for organ donation from 2030",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:49:11Z",
+   "last_seen": "2026-12-14T06:19:57Z",
    "weekly": [
     0,
     0,
@@ -27898,45 +27898,70 @@
    "id": "5538",
    "first_seen": "2026-12-09T14:19:57Z",
    "headline": "Hunt for an Escaped Tiger Transfixes India",
-   "headline_en": "Tiger's zoo escape in India prompts search using drones, commandos ... and goats",
-   "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-11T16:08:43Z",
+   "headline_en": "Hunt for an Escaped Tiger Transfixes India",
+   "headline_fi": "Eläintarhasta paennut tiikeri kylvää kauhua Intiassa - kommandot ja droonit jahtaavat ihmissyöjäksi epäiltyä petoa",
+   "state": "acceleration",
+   "last_seen": "2026-12-14T06:18:42Z",
    "weekly": [
     0,
     0,
-    0,
-    17
+    8,
+    21
    ],
-   "this_week": 17,
-   "velocity": 1.8,
+   "this_week": 21,
+   "velocity": 2.142857142857143,
    "markets": {
-    "uk": 1,
-    "intl": 1
+    "us": 1,
+    "fi": 1,
+    "de": 2,
+    "intl": 3,
+    "uk": 3
    },
-   "outlets": 2,
+   "outlets": 8,
    "samples": [
     {
-     "t": "Tiger's zoo escape in India prompts search using drones, commandos ... and goats",
-     "u": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
-     "d": "theguardian.com",
-     "c": "uk",
+     "t": "Hunt for an Escaped Tiger Transfixes India",
+     "u": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
+     "d": "nytimes.com",
+     "c": "us",
      "l": "en",
-     "p": "2026-12-06T03:26:31Z"
+     "p": "2026-12-10T16:59:26Z"
     },
     {
-     "t": "Escaped tiger T37 prompts stay indoors orders in southern India",
-     "u": "https://www.euronews.com/2026/12/08/escaped-tiger-t37-prompts-school-closures-and-stay-indoors-orders-in-south-india",
-     "d": "euronews.com",
+     "t": "India searches for escaped tiger with drones, elephants and commandos",
+     "u": "https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-11T07:54:28Z"
+    },
+    {
+     "t": "Escaped tiger sparks days-long hunt, school closures in India | South China Morning Post",
+     "u": "https://www.scmp.com/video/world/3377390/escaped-tiger-sparks-days-long-hunt-school-closures-india",
+     "d": "scmp.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-08T07:43:49Z"
+     "p": "2026-12-09T06:11:38Z"
     }
    ],
    "abroad_first": "2026-12-06T03:26:31Z",
-   "markets_abroad": 2,
-   "subjects": [],
-   "relevant": false
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-14T06:45:43Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-09T13:24:17Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20261508",
+    "t": "Eläintarhasta paennut tiikeri kylvää kauhua Intiassa - kommandot ja droonit jahtaavat ihmissyöjäksi epäiltyä petoa",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-14T06:45:43Z"
   },
   "5457": {
    "id": "5457",
@@ -27945,7 +27970,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:47:44Z",
+   "last_seen": "2026-12-14T06:18:47Z",
    "weekly": [
     0,
     0,
@@ -27996,9 +28021,9 @@
    "headline_en": null,
    "headline_fi": "Nyt tuli ratkaisu - Petteri Orpo selvisi ilman huomautusta",
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:48:07Z",
+   "last_seen": "2026-12-14T06:19:08Z",
    "weekly": [
-    7,
+    1,
     0,
     4,
     32
@@ -28024,7 +28049,7 @@
    "headline_en": "Putin gives no timeline to end war on Ukraine in marathon presser",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:09Z",
+   "last_seen": "2026-12-14T06:19:08Z",
    "weekly": [
     0,
     0,
@@ -28092,14 +28117,14 @@
    "headline_en": "World on borrowed time with AI safety, Microsoft warns",
    "headline_fi": "Microsoft varoittaa tekoälyagenttien alkaneen viestiä kielellä, jota ihmiset eivät ymmärrä",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:27Z",
+   "last_seen": "2026-12-14T06:18:36Z",
    "weekly": [
     0,
     0,
     0,
-    27
+    29
    ],
-   "this_week": 27,
+   "this_week": 29,
    "velocity": 5.4,
    "markets": {
     "uk": 3,
@@ -28162,7 +28187,7 @@
    "headline_en": "Inside the courtroom during Luigi Mangione's latest hearing",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:48:03Z",
+   "last_seen": "2026-12-14T06:19:04Z",
    "weekly": [
     0,
     0,
@@ -28229,21 +28254,21 @@
    "headline": "EU unveils a trade ‘kill switch’ as its China deficit tops €1bn a day",
    "headline_en": "EU unveils a trade ‘kill switch’ as its China deficit tops €1bn a day",
    "headline_fi": "Teollisuutta uhkaa uusi sokki",
-   "state": "emergence",
-   "last_seen": "2026-12-13T17:49:05Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-14T06:18:52Z",
    "weekly": [
     0,
     0,
-    0,
+    1,
     22
    ],
    "this_week": 22,
-   "velocity": 4.4,
+   "velocity": 22,
    "markets": {
-    "intl": 5,
+    "intl": 6,
     "fi": 2,
     "se": 1,
-    "de": 2
+    "de": 1
    },
    "outlets": 9,
    "samples": [
@@ -28299,7 +28324,7 @@
    "headline_en": "Ursula von der Leyen rules out third term as EU chief",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:32Z",
+   "last_seen": "2026-12-14T06:19:27Z",
    "weekly": [
     0,
     0,
@@ -28365,7 +28390,7 @@
    "headline_en": "AI attacks targeted at least 17 US states' unemployment systems",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:47:58Z",
+   "last_seen": "2026-12-14T06:19:02Z",
    "weekly": [
     0,
     0,
@@ -28412,7 +28437,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-14T00:31:01Z",
+   "checked": "2026-12-14T06:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28423,7 +28448,7 @@
    "headline_en": "British AI darling Nscale hits the brakes on flagship data centre",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:47:45Z",
+   "last_seen": "2026-12-14T06:18:47Z",
    "weekly": [
     0,
     0,
@@ -28472,7 +28497,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-14T00:31:01Z",
+   "checked": "2026-12-14T06:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28483,14 +28508,14 @@
    "headline_en": "Germany's far right seals breakthrough as Le Pen slips in French polls",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:48:07Z",
+   "last_seen": "2026-12-14T06:18:48Z",
    "weekly": [
     1,
     6,
-    10,
-    22
+    13,
+    23
    ],
-   "this_week": 22,
+   "this_week": 23,
    "velocity": 2.7142857142857144,
    "markets": {
     "intl": 5,
@@ -28596,7 +28621,7 @@
    "headline_en": "Eritrean nationals blocked from UK over asylum row",
    "headline_fi": "Britannia kieltää viisumit Eritrean kansalaisilta",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:41Z",
+   "last_seen": "2026-12-14T06:19:34Z",
    "weekly": [
     0,
     0,
@@ -28790,7 +28815,7 @@
    "headline_en": "Who is Time Person of The Year Dario Amodei?",
    "headline_fi": "Dario Amodei on Time-lehden vuoden henkilö",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:34Z",
+   "last_seen": "2026-12-14T06:19:28Z",
    "weekly": [
     0,
     0,
@@ -28920,7 +28945,7 @@
    "headline_en": null,
    "headline_fi": "Miksi hallitus haluaa suojella turkistarhausta viimeiseen asti?",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:06Z",
+   "last_seen": "2026-12-14T06:19:07Z",
    "weekly": [
     0,
     0,
@@ -28948,7 +28973,7 @@
    "headline_en": "Flaws in six countries’ immigration systems exposed millions of passports",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:47:40Z",
+   "last_seen": "2026-12-14T06:18:45Z",
    "weekly": [
     0,
     0,
@@ -29016,14 +29041,14 @@
    "headline_en": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:47:40Z",
+   "last_seen": "2026-12-14T06:18:31Z",
    "weekly": [
     9,
-    22,
-    4,
-    81
+    23,
+    6,
+    86
    ],
-   "this_week": 81,
+   "this_week": 86,
    "velocity": 14.75,
    "markets": {
     "intl": 6,
@@ -29083,14 +29108,14 @@
    "headline_en": "Lyse Doucet: Why has Iran declared a public shutdown?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:42Z",
+   "last_seen": "2026-12-14T06:18:51Z",
    "weekly": [
     0,
     0,
     0,
-    22
+    23
    ],
-   "this_week": 22,
+   "this_week": 23,
    "velocity": 4.4,
    "markets": {
     "uk": 4,
@@ -29152,7 +29177,7 @@
    "headline_en": "Keeping kids off social media is harder than banning it",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:11Z",
+   "last_seen": "2026-12-14T06:19:10Z",
    "weekly": [
     0,
     0,
@@ -29277,7 +29302,7 @@
    "headline_en": "Finnish government MPs draw up \"Christmas gift money\" wish list",
    "headline_fi": "Joululahjarahoilla parannetaan teitä ja ampumaratoja Etelä-Pohjanmaalla - tässä lista maakunnan rahoista",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:26Z",
+   "last_seen": "2026-12-14T06:19:23Z",
    "weekly": [
     0,
     0,
@@ -29363,14 +29388,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:47:48Z",
+   "last_seen": "2026-12-14T06:18:35Z",
    "weekly": [
-    9,
-    7,
-    3,
-    67
+    4,
+    6,
+    1,
+    71
    ],
-   "this_week": 67,
+   "this_week": 71,
    "velocity": 14,
    "markets": {
     "de": 10
@@ -29414,14 +29439,14 @@
    "headline_en": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
    "headline_fi": "Kaksi kuoli ammuskelussa moskeijalla Milwaukeessa, ampujan panssariliivissä oli hakaristi",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:47:41Z",
+   "last_seen": "2026-12-14T06:18:40Z",
    "weekly": [
     0,
     0,
     0,
-    56
+    57
    ],
-   "this_week": 56,
+   "this_week": 57,
    "velocity": 7.4,
    "markets": {
     "de": 5,
@@ -29468,7 +29493,7 @@
    "headline_en": "Ukrainian general among those killed in car blast in Kyiv",
    "headline_fi": "Mediat: Ukrainalaiskenraali kuoli autopommi-iskussa Kiovassa",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:19Z",
+   "last_seen": "2026-12-14T06:19:17Z",
    "weekly": [
     0,
     0,
@@ -29524,7 +29549,7 @@
    "headline_en": "Full details of Burnham’s Man City meetings to be released this week",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:47:55Z",
+   "last_seen": "2026-12-14T06:19:00Z",
    "weekly": [
     0,
     0,
@@ -29577,7 +29602,7 @@
    "headline_en": "Ukraine war latest: General, officers killed in Kyiv car bombing attack, source says (Graphic Content)",
    "headline_fi": "Venäjä iski poikkeuksellisen julmasti - kymmeniä kuollut ja loukkaantunut",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:48:21Z",
+   "last_seen": "2026-12-14T06:19:18Z",
    "weekly": [
     0,
     0,
@@ -29755,7 +29780,7 @@
    "headline_en": "Ryanair data breach exposes details of half a million passengers",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:47:41Z",
+   "last_seen": "2026-12-14T06:18:45Z",
    "weekly": [
     0,
     0,
@@ -29819,18 +29844,18 @@
   "5568": {
    "id": "5568",
    "first_seen": "2026-12-10T15:11:42Z",
-   "headline": "US-Hotelerbin: Nicky Hiltons Hummer-Kummer",
+   "headline": "Ein Rachekleid für die Nanny von Nicky Hilton? Der \"Lobster Dress\"...",
    "headline_en": "Billionaire controversy: Why is everyone talking about Nicky Hilton and this lobster salad?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:47:39Z",
+   "last_seen": "2026-12-14T06:18:44Z",
    "weekly": [
     0,
     0,
     0,
-    21
+    22
    ],
-   "this_week": 21,
+   "this_week": 22,
    "velocity": 4.2,
    "markets": {
     "de": 2,
@@ -29891,14 +29916,14 @@
    "headline_en": "More than 20 Chinese workers injured in blast at Serbian defence facility, embassy says",
    "headline_fi": "Ilmakuvat paljastavat Serbian räjähdetehtaan onnettomuuden kaameat tuhot",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:47:37Z",
+   "last_seen": "2026-12-14T06:18:39Z",
    "weekly": [
     0,
     0,
     0,
-    93
+    111
    ],
-   "this_week": 93,
+   "this_week": 111,
    "velocity": 2.8,
    "markets": {
     "fi": 4,
@@ -29959,11 +29984,11 @@
    "headline_en": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
    "headline_fi": "Belgian hallitus kaatui budjettikiistaan",
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:47:40Z",
+   "last_seen": "2026-12-14T06:18:45Z",
    "weekly": [
-    1,
     7,
-    1,
+    0,
+    2,
     29
    ],
    "this_week": 29,
@@ -30028,7 +30053,7 @@
    "headline_en": "US Senate advances short-term funding bill to avert government shutdown",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:47:46Z",
+   "last_seen": "2026-12-14T06:18:54Z",
    "weekly": [
     0,
     0,
@@ -30076,7 +30101,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-14T00:31:01Z",
+   "checked": "2026-12-14T06:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30087,14 +30112,14 @@
    "headline_en": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
    "headline_fi": "3,75 miljardia! Netflix sai MM-kisat käsittämättömällä tarjouksella",
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:47:49Z",
+   "last_seen": "2026-12-14T06:18:50Z",
    "weekly": [
     2,
     0,
     1,
-    19
+    20
    ],
-   "this_week": 19,
+   "this_week": 20,
    "velocity": 17,
    "markets": {
     "us": 3,
@@ -30181,11 +30206,11 @@
    "headline_en": null,
    "headline_fi": "Sonja Leinamosta tuntuu hullulta - \"Unelmien täyttymys\"",
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:48:05Z",
+   "last_seen": "2026-12-14T06:19:06Z",
    "weekly": [
     0,
-    25,
-    18,
+    28,
+    15,
     29
    ],
    "this_week": 29,
@@ -30217,11 +30242,11 @@
    "headline_en": "Catalan separatist Puigdemont returns to Spain after 9 years in exile",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:48:01Z",
+   "last_seen": "2026-12-14T06:19:04Z",
    "weekly": [
-    0,
+    1,
     13,
-    2,
+    1,
     26
    ],
    "this_week": 26,
@@ -30270,7 +30295,7 @@
    "headline_en": "British woman who was world's oldest person dies aged 117",
    "headline_fi": "Maailman vanhin ihminen on kuollut 117-vuotiaana",
    "state": "emergence",
-   "last_seen": "2026-12-13T17:47:52Z",
+   "last_seen": "2026-12-14T06:18:58Z",
    "weekly": [
     0,
     0,
@@ -30317,6 +30342,365 @@
    "subjects": [
     "geopolitics"
    ],
+   "relevant": false
+  },
+  "5708": {
+   "id": "5708",
+   "first_seen": "2026-12-11T16:08:39Z",
+   "headline": "Trump to host Xi for dinner at end of G20 summit",
+   "headline_en": "Trump to host Xi for dinner at end of G20 summit",
+   "headline_fi": "Trump kutsui Xin syömään",
+   "state": "acceleration",
+   "last_seen": "2026-12-14T06:18:37Z",
+   "weekly": [
+    0,
+    3,
+    4,
+    37
+   ],
+   "this_week": 37,
+   "velocity": 9.25,
+   "markets": {
+    "intl": 3,
+    "fi": 1,
+    "de": 1,
+    "se": 2,
+    "uk": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Trump to host Xi for dinner at end of G20 summit",
+     "u": "https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-12T10:04:00Z"
+    },
+    {
+     "t": "World leaders prepare for G20 summit in Miami",
+     "u": "https://www.dw.com/en/world-leaders-prepare-for-g20-summit-in-miami/live-80214236",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-14T01:51:43Z"
+    },
+    {
+     "t": "Vita huset meddelar: Middag med Xi",
+     "u": "https://www.dn.se/direkt/2026-12-12/vita-huset-meddelar-middag-med-xi/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-12T17:33:42Z"
+    }
+   ],
+   "abroad_first": "2026-12-10T15:44:45Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-14T06:45:43Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-12T18:12:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/ulkomaat/art-2000012475643.html",
+    "t": "Trump kutsui Xin syömään",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-14T06:45:43Z"
+  },
+  "5701": {
+   "id": "5701",
+   "first_seen": "2026-12-11T16:08:34Z",
+   "headline": "Narendra Modi praises 'new momentum' in India-Canada ties during stadium speech to thousands",
+   "headline_en": "Narendra Modi praises 'new momentum' in India-Canada ties during stadium speech to thousands",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-14T06:18:46Z",
+   "weekly": [
+    8,
+    0,
+    1,
+    25
+   ],
+   "this_week": 25,
+   "velocity": 25,
+   "markets": {
+    "uk": 3,
+    "intl": 4,
+    "us": 1,
+    "de": 2
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Narendra Modi praises 'new momentum' in India-Canada ties during stadium speech to thousands",
+     "u": "https://www.theguardian.com/world/2026/dec/12/narendra-modi-praises-new-momentum-in-india-canada-ties-during-stadium-speech-to-thousands",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-12T07:53:30Z"
+    },
+    {
+     "t": "Modi's Canada visit marks new chapter in ties as countries seek trade deal",
+     "u": "https://www.channelnewsasia.com/asia/india-modi-canada-visit-mark-carney-trade-deal-6710086",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-11T09:13:42Z"
+    },
+    {
+     "t": "Modi visits Canada, critics accuse Carney of 'appeasement'",
+     "u": "https://www.channelnewsasia.com/world/modi-visits-canada-critics-accuse-carney-appeasement-6709656",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-11T08:08:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-09T23:55:30Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "business",
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-14T06:45:43Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "5458": {
+   "id": "5458",
+   "first_seen": "2026-12-09T14:18:59Z",
+   "headline": "What to Know About Trump's Third-Country Deportations",
+   "headline_en": "What to Know About Trump's Third-Country Deportations",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-14T06:19:46Z",
+   "weekly": [
+    1,
+    0,
+    1,
+    23
+   ],
+   "this_week": 23,
+   "velocity": 23,
+   "markets": {
+    "us": 3,
+    "uk": 4,
+    "es": 1,
+    "intl": 2
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "What to Know About Trump's Third-Country Deportations",
+     "u": "https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-09T10:01:15Z"
+    },
+    {
+     "t": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+     "u": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-09T03:33:02Z"
+    },
+    {
+     "t": "Trump freed Venezuela just to send Venezuelans to the ends of the world",
+     "u": "https://english.elpais.com/opinion/2026-12-11/trump-freed-venezuela-just-to-send-venezuelans-to-the-ends-of-the-world.html",
+     "d": "english.elpais.com",
+     "c": "es",
+     "l": "en",
+     "p": "2026-12-11T10:41:42Z"
+    }
+   ],
+   "abroad_first": "2026-12-08T05:00:38Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-14T06:45:43Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "5478": {
+   "id": "5478",
+   "first_seen": "2026-12-09T14:19:12Z",
+   "headline": "Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions",
+   "headline_en": "Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-14T06:19:34Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    21
+   ],
+   "this_week": 21,
+   "velocity": 4.2,
+   "markets": {
+    "us": 5,
+    "intl": 2,
+    "uk": 2,
+    "de": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions",
+     "u": "https://gcaptain.com/bessent-claims-victory-over-iranian-oil-exports-as-treasury-expands-sanctions/",
+     "d": "gcaptain.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-08T18:19:53Z"
+    },
+    {
+     "t": "Iran strikes Qatari tanker as the Gulf projects new security reality",
+     "u": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-08T20:43:45Z"
+    },
+    {
+     "t": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+     "u": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-11T18:52:51Z"
+    }
+   ],
+   "abroad_first": "2026-12-08T07:53:49Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics",
+    "business",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-14T06:45:43Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "5863": {
+   "id": "5863",
+   "first_seen": "2026-12-13T17:48:03Z",
+   "headline": "Feuerwehrleute verhindern Übergreifen der Flammen auf weitere Gebäude",
+   "headline_en": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+   "headline_fi": "Silminnäkijät kertovat kauhunhetkistä Serbiassa - Dusan lensi kuin räsynukke",
+   "state": "emergence",
+   "last_seen": "2026-12-14T06:18:39Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    28
+   ],
+   "this_week": 28,
+   "velocity": 2.8,
+   "markets": {
+    "de": 4,
+    "fi": 1,
+    "us": 2,
+    "se": 2,
+    "intl": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "1300 Verletzte in Serbien: Explosionen in Sprengstofffabrik - Verteidigungsminister schließt Sabotage nicht aus",
+     "u": "https://www.welt.de/politik/ausland/article6b1cedc7c7eb3296e00eb6f0/1300-verletzte-in-serbien-explosionen-in-sprengstofffabrik-verteidigungsminister-schliesst-sabotage-nicht-aus.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-12T07:00:32Z"
+    },
+    {
+     "t": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+     "u": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-12T14:39:33Z"
+    },
+    {
+     "t": "Tote und Verletzte bei Explosionen in Munitionsfabrik in Serbien",
+     "u": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586",
+     "d": "dw.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-12T10:47:10Z"
+    }
+   ],
+   "abroad_first": "2026-12-12T07:00:32Z",
+   "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
+  },
+  "5900": {
+   "id": "5900",
+   "first_seen": "2026-12-14T06:19:13Z",
+   "headline": "Mourners pay tribute to Punch the lonely monkey in Japan",
+   "headline_en": "Mourners pay tribute to Punch the lonely monkey in Japan",
+   "headline_fi": "Someilmiöksi noussut apinavauva Punch on kuollut",
+   "state": "emergence",
+   "last_seen": "2026-12-14T06:19:13Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    24
+   ],
+   "this_week": 24,
+   "velocity": 4.8,
+   "markets": {
+    "intl": 3,
+    "fi": 2,
+    "de": 3,
+    "us": 1,
+    "uk": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Mourners pay tribute to Punch the lonely monkey in Japan",
+     "u": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-12T11:03:56Z"
+    },
+    {
+     "t": "Japan: Fans of Punch gather at zoo to mourn his death",
+     "u": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-12T15:49:17Z"
+    },
+    {
+     "t": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
+     "u": "https://www.reuters.com/world/japan-fans-mourn-death-punch-lonely-monkey-with-flowers-2026-12-12/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-12T08:18:47Z"
+    }
+   ],
+   "abroad_first": "2026-12-11T09:17:46Z",
+   "markets_abroad": 4,
+   "subjects": [],
    "relevant": false
   }
  }
