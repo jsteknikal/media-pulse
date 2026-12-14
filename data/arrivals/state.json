@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-14T09:45:54Z",
+  "last_run": "2026-12-14T13:01:08Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 44,
+  "similar_left": 35,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24964,7 +24964,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-14T06:45:43Z",
+   "checked": "2026-12-14T13:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25253,7 +25253,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-14T06:45:43Z",
+   "checked": "2026-12-14T13:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25944,7 +25944,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-14T06:45:43Z",
+   "checked": "2026-12-14T13:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26649,7 +26649,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-14T06:45:43Z",
+   "checked": "2026-12-14T13:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28437,7 +28437,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-14T06:45:43Z",
+   "checked": "2026-12-14T13:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28497,7 +28497,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-14T06:45:43Z",
+   "checked": "2026-12-14T13:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28691,7 +28691,7 @@
    "headline_en": "Drone attack on Colombian President De la Espriella's helicopter kills one",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-13T17:47:56Z",
+   "last_seen": "2026-12-14T06:19:01Z",
    "weekly": [
     0,
     0,
@@ -30101,7 +30101,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-14T06:45:43Z",
+   "checked": "2026-12-14T13:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30469,7 +30469,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-14T06:45:43Z",
+   "checked": "2026-12-14T13:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30528,7 +30528,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-14T06:45:43Z",
+   "checked": "2026-12-14T13:01:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30589,7 +30589,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-14T06:45:43Z",
+   "checked": "2026-12-14T13:01:08Z",
    "check_how": "url",
    "check_error": null
   },
