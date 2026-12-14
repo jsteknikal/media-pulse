@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-14T19:31:02Z",
+  "last_run": "2026-12-14T22:45:45Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 33,
+  "similar_left": 44,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -4255,9 +4255,6 @@
   "3597": {
    "id": "3597",
    "first_seen": "2026-11-08T06:14:39Z",
-   "headline": "Vittnet i Krakow: \"Var som en avrättning",
-   "headline_en": "Krakow shooting latest: Gunman in military gear shot by police after killing five using ‘army-style’ rifle",
-   "headline_fi": "Kirurgit riensivät ampumapaikalle, sadat luovuttivat verta haavoittuneelle poliisille - Krakovan sankareille kiitosta",
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:41Z",
    "weekly": [
@@ -4277,32 +4274,6 @@
     "us": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Vittnet i Krakow: \"Var som en avrättning",
-     "u": "https://www.svt.se/nyheter/utrikes/vittnet-i-krakow-var-som-en-avrattning",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-09T17:58:37Z"
-    },
-    {
-     "t": "Krakow shooting latest: Gunman in military gear shot by police after killing five using ‘army-style’ rifle",
-     "u": "https://www.independent.co.uk/news/world/europe/krakow-shooting-poland-live-updates-main-square-b3081004.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-07T15:31:20Z"
-    },
-    {
-     "t": "Lincolnshire man recalls how he escaped Krakow shooting",
-     "u": "https://www.bbc.co.uk/news/articles/c65yn18xewx9o",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-08T16:47:36Z"
-    }
-   ],
    "abroad_first": "2026-11-07T15:31:20Z",
    "markets_abroad": 5,
    "subjects": [
@@ -4314,10 +4285,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-07T17:17:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012396393.html",
-    "t": "Poliisi: Epäilty ampuja on Puolan kansalainen",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-08T08:45:36Z"
@@ -4325,9 +4293,6 @@
   "3598": {
    "id": "3598",
    "first_seen": "2026-11-08T06:14:39Z",
-   "headline": "29-åring satte nytt världsrekord över Atlanten",
-   "headline_en": "Trump asks UFC chief Dana White to be White House press secretary",
-   "headline_fi": "Melkoinen hurja joukko tulossa Valkoisen talon tiedotusosastolle, jos hyväksyvät Trumpin tarjouksen",
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:30Z",
    "weekly": [
@@ -4344,32 +4309,6 @@
     "fi": 4
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Trump tritt mit Kampfsportboss White vor die Presse im Weißen Haus",
-     "u": "https://www.spiegel.de/ausland/donald-trump-tritt-mit-kampfsportboss-dana-white-vor-die-presse-im-weissen-haus-a-3d45812a-34ee-4b72-82ee-f26dbf9e1401",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-10T04:32:00Z"
-    },
-    {
-     "t": "Trump asks UFC chief Dana White to be White House press secretary",
-     "u": "https://www.aljazeera.com/news/2026/11/8/trump-asks-ufc-chief-dana-white-to-be-white-house-press-secretary",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-08T03:12:44Z"
-    },
-    {
-     "t": "Donald Trump bietet UFC-Chef Dana White Job an - der will für Gespräch nach Washington reisen",
-     "u": "https://www.spiegel.de/ausland/donald-trump-bietet-ufc-chef-dana-white-job-als-sprecher-an-der-will-fuer-gespraech-anreisen-a-3fcc68a9-735c-4f0e-ace7-82130710182a",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T03:32:00Z"
-    }
-   ],
    "abroad_first": "2026-11-07T18:51:42Z",
    "markets_abroad": 2,
    "subjects": [],
@@ -4854,9 +4793,6 @@
   "3608": {
    "id": "3608",
    "first_seen": "2026-11-08T06:14:46Z",
-   "headline": "Brazilian Grand Prix briefing: Lando Norris wins rainy thriller, Mercedes seals team title",
-   "headline_en": "Brazilian Grand Prix briefing: Lando Norris wins rainy thriller, Mercedes seals team title",
-   "headline_fi": "George Russell pyörähteli pelottavalla tavalla F1-varikolla - katso kuvat hurjasta vaaratilanteesta",
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:58Z",
    "weekly": [
@@ -4875,32 +4811,6 @@
     "uk": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Brazilian Grand Prix briefing: Lando Norris wins rainy thriller, Mercedes seals team title",
-     "u": "https://www.nytimes.com/athletic/7764340/2026/11/08/brazilian-grand-prix-briefing-lando-norris-win-mercedes-constructors/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-08T18:45:28Z"
-    },
-    {
-     "t": "Ｆ１＝ブラジルＧＰ予選、ノリスが3年連続のＰＰ獲得",
-     "u": "https://www.reuters.com/jp/life/sports/XWD3FLAUSZN2VCVEXDBLZD7S34-2026-11-08/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-08T01:33:42Z"
-    },
-    {
-     "t": "Lando Norris gewinnt Qualifikation zum Grand Prix in São Paulo",
-     "u": "https://www.faz.net/aktuell/sport/formel-1/lando-norris-gewinnt-qualifikation-zum-grand-prix-in-sao-paulo-accg-201662501.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T08:50:42Z"
-    }
-   ],
    "abroad_first": "2026-11-07T20:33:58Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -4909,9 +4819,6 @@
   "3573": {
    "id": "3573",
    "first_seen": "2026-11-07T17:51:21Z",
-   "headline": "10 min: Susanna Tapani huippupaikassa",
-   "headline_en": null,
-   "headline_fi": "10 min: Susanna Tapani huippupaikassa",
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:18Z",
    "weekly": [
@@ -4926,7 +4833,6 @@
     "fi": 10
    },
    "outlets": 1,
-   "samples": [],
    "abroad_first": "2026-11-07T17:51:21Z",
    "markets_abroad": 0,
    "subjects": [],
@@ -4935,9 +4841,6 @@
   "3615": {
    "id": "3615",
    "first_seen": "2026-11-08T06:14:56Z",
-   "headline": "Norris siegt bei der Formel 1 in São Paulo - Mercedes jubelt über Team-WM",
-   "headline_en": "Dominant Lando Norris powers to victory in São Paulo F1 Grand Prix",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:58Z",
    "weekly": [
@@ -4955,32 +4858,6 @@
     "us": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Norris siegt bei der Formel 1 in São Paulo - Mercedes jubelt über Team-WM",
-     "u": "https://www.nzz.ch/sport/norris-gewinnt-rennen-in-sao-paulo-mercedes-jubelt-ueber-die-team-wm-ld.10058149",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T19:30:17Z"
-    },
-    {
-     "t": "Großer Preis von Brasilien: Norris siegt in São Paulo, Mercedes jubelt über Team-WM",
-     "u": "https://www.spiegel.de/sport/formel1/grosser-preis-von-brasilien-norris-siegt-in-sao-paulo-mercedes-jubelt-ueber-team-wm-a-8515aa9f-3837-4ac7-b019-b121968f9cb7",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T20:00:00Z"
-    },
-    {
-     "t": "Norris gewinnt den Grand Prix von Brasilien für McLaren",
-     "u": "https://www.derstandard.at/story/3000000348114/norris-gewinnt-den-grand-prix-von-brasilien-fuer-mclaren",
-     "d": "derstandard.at",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T19:27:14Z"
-    }
-   ],
    "abroad_first": "2026-11-05T09:00:03Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -5183,9 +5060,6 @@
   "3605": {
    "id": "3605",
    "first_seen": "2026-11-08T06:14:45Z",
-   "headline": "Trump says Iran is sealed off. But can new US task force stop weapons flow?",
-   "headline_en": "Trump says Iran is sealed off. But can new US task force stop weapons flow?",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:33Z",
    "weekly": [
@@ -5202,32 +5076,6 @@
     "uk": 4
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Trump says Iran is sealed off. But can new US task force stop weapons flow?",
-     "u": "https://www.aljazeera.com/news-analysis/2026/11/9/trump-says-iran-is-sealed-off-but-can-new-us-task-force-stop-weapons-flow",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-09T15:31:37Z"
-    },
-    {
-     "t": "US launches task force to disrupt Iran's land-based supply routes",
-     "u": "https://www.aljazeera.com/news/2026/11/8/us-launches-task-force-to-disrupt-irans-land-based-supply-routes",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-08T02:34:04Z"
-    },
-    {
-     "t": "US task force to cut off Iran's transport of advanced weapons: What we know",
-     "u": "https://www.aljazeera.com/news/2026/11/8/us-task-force-to-cut-off-irans-transport-of-advanced-weapons-what-we-know",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-08T14:06:19Z"
-    }
-   ],
    "abroad_first": "2026-11-07T13:36:42Z",
    "markets_abroad": 3,
    "subjects": [
@@ -5241,9 +5089,6 @@
   "3656": {
    "id": "3656",
    "first_seen": "2026-11-09T06:37:56Z",
-   "headline": "BBC World Service - The Documentary Podcast, Living through the Gaza floods",
-   "headline_en": "BBC World Service - The Documentary Podcast, Living through the Gaza floods",
-   "headline_fi": "Sadevesi tulvi kymmeniin tuhansiin telttoihin Gazassa",
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:03Z",
    "weekly": [
@@ -5263,32 +5108,6 @@
     "es": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "BBC World Service - The Documentary Podcast, Living through the Gaza floods",
-     "u": "https://www.bbc.co.uk/programmes/p0pmwzsh",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-14T00:00:00Z"
-    },
-    {
-     "t": "Gaza: Rains add misery to humanitarian catastrophe",
-     "u": "https://www.dw.com/en/gaza-rains-add-misery-to-humanitarian-catastrophe/a-79889580",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-08T10:58:48Z"
-    },
-    {
-     "t": "Më shumë se një milion palestinezë në Gazë në gjendje të rëndë",
-     "u": "https://www.dw.com/sq/m%C3%AB-shum%C3%AB-se-nj%C3%AB-milion-palestinez%C3%AB-n%C3%AB-gaz%C3%AB-n%C3%AB-gjendje-t%C3%AB-r%C3%ABnd%C3%AB/a-79906589",
-     "d": "dw.com",
-     "c": "de",
-     "l": "sqi",
-     "p": "2026-11-11T18:40:58Z"
-    }
-   ],
    "abroad_first": "2026-11-07T11:10:02Z",
    "markets_abroad": 5,
    "subjects": [
@@ -5300,10 +5119,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-08T13:01:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012396926.html",
-    "t": "Sadevesi tulvi kymmeniin tuhansiin telttoihin Gazassa",
-    "s": 0.906
+    "d": "hs.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-09T19:01:04Z"
@@ -5341,9 +5157,6 @@
   "3682": {
    "id": "3682",
    "first_seen": "2026-11-09T18:50:58Z",
-   "headline": "Jalkapallokannattajat aiheuttivat hässäkän Helsingissä - poliisi turvautui voimakeinoihin",
-   "headline_en": null,
-   "headline_fi": "Ylen asiantuntija nimeää ratkaisevan eron HJK:n ja FC Interin välillä: \"Pöyhkeä pyörremyrsky\" on nyt mestarisuosikki",
    "state": "acceleration",
    "last_seen": "2026-11-14T21:32:00Z",
    "weekly": [
@@ -5358,7 +5171,6 @@
     "fi": 10
    },
    "outlets": 4,
-   "samples": [],
    "abroad_first": "2026-11-09T18:50:58Z",
    "markets_abroad": 0,
    "subjects": [],
@@ -5391,9 +5203,6 @@
   "3657": {
    "id": "3657",
    "first_seen": "2026-11-09T06:37:57Z",
-   "headline": "Egypt train crash leaves several dead, many injured",
-   "headline_en": "Egypt train crash leaves several dead, many injured",
-   "headline_fi": "Junaturma Egyptissä - neljä kuollut, kymmeniä loukkaantunut",
    "state": "emergence",
    "last_seen": "2026-11-14T21:32:04Z",
    "weekly": [
@@ -5412,32 +5221,6 @@
     "fi": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Egypt train crash leaves several dead, many injured",
-     "u": "https://www.dw.com/en/egypt-train-crash-leaves-several-dead-many-injured/a-79892916",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-08T16:49:22Z"
-    },
-    {
-     "t": "Collision of two trains in Egypt kills at least four",
-     "u": "https://www.theguardian.com/world/2026/nov/08/egypt-two-trains-deadly-collision",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-08T16:38:57Z"
-    },
-    {
-     "t": "Al menos cuatro muertos y 88 heridos por la colisión de dos trenes en la provincia egipcia de Giza",
-     "u": "https://elpais.com/internacional/2026-11-08/varios-muertos-y-heridos-por-la-colision-de-dos-trenes-en-la-provincia-egipcia-de-giza.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-11-08T15:30:45Z"
-    }
-   ],
    "abroad_first": "2026-11-08T10:11:00Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -5524,9 +5307,6 @@
   "3702": {
    "id": "3702",
    "first_seen": "2026-11-10T07:09:36Z",
-   "headline": "8 november: Här är dagens nyheter",
-   "headline_en": null,
-   "headline_fi": "Ruotsin vasemmistopuolue pettyi demarien ilmoitukseen ja syyttää keskustaa - \"Kiristystä",
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:21Z",
    "weekly": [
@@ -5542,32 +5322,6 @@
     "fi": 3
    },
    "outlets": 3,
-   "samples": [
-    {
-     "t": "8 november: Här är dagens nyheter",
-     "u": "https://www.dn.se/sverige/8-november-har-ar-dagens-nyheter/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-08T20:07:09Z"
-    },
-    {
-     "t": "V-toppen: C och S vet att vi inte kan säga ja",
-     "u": "https://www.dn.se/direkt/2026-11-08/v-toppen-c-och-s-vet-att-vi-inte-kan-saga-ja/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-08T17:56:15Z"
-    },
-    {
-     "t": "Insändare. Nästan omöjligt förena nyliberalism och kommunism",
-     "u": "https://www.dn.se/insandare/nastan-omojligt-forena-nyliberalism-och-kommunism/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-12T19:02:41Z"
-    }
-   ],
    "abroad_first": "2026-11-08T17:04:15Z",
    "markets_abroad": 1,
    "subjects": [
@@ -5706,9 +5460,6 @@
   "3606": {
    "id": "3606",
    "first_seen": "2026-11-08T06:14:45Z",
-   "headline": "US forces 'disabled' commercial vessel in Gulf of Oman",
-   "headline_en": "US forces 'disabled' commercial vessel in Gulf of Oman",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:35Z",
    "weekly": [
@@ -5726,32 +5477,6 @@
     "de": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "US forces 'disabled' commercial vessel in Gulf of Oman",
-     "u": "https://www.euronews.com/2026/11/08/us-forces-strike-commercial-vessel-in-gulf-of-oman-after-crew-ignored-repeated-warnings",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-08T11:41:13Z"
-    },
-    {
-     "t": "अमेरिकी सेना ने ईरानी बंदरगाह से निकलने वाले कार्गो जहाज़ को बनाया निशाना",
-     "u": "https://www.bbc.com/hindi/live/c64g1nk0px2vt",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "hi",
-     "p": "2026-11-08T00:00:00Z"
-    },
-    {
-     "t": "Saudi Aramco office in Riyadh damaged in latest Houthi strikes",
-     "u": "https://www.ft.com/content/eeadc13e-b915-4591-ab85-54db81030996",
-     "d": "ft.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-08T12:16:02Z"
-    }
-   ],
    "abroad_first": "2026-11-07T16:22:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -5820,9 +5545,6 @@
   "3646": {
    "id": "3646",
    "first_seen": "2026-11-09T06:37:44Z",
-   "headline": "Brandenburg/Berlin: Leiche der vermissten Lisa gefunden - Verdächtiger festgenommen",
-   "headline_en": "Germany news: Merz to nominate Aigner for president",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:44Z",
    "weekly": [
@@ -5837,32 +5559,6 @@
     "de": 10
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Brandenburg/Berlin: Leiche der vermissten Lisa gefunden - Verdächtiger festgenommen",
-     "u": "https://www.spiegel.de/panorama/justiz/brandenburg-berlin-leiche-der-vermissten-lisa-gefunden-verdaechtiger-festgenommen-a-53fa9df4-9f57-4574-a824-eb48e6099e79",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T17:04:00Z"
-    },
-    {
-     "t": "Brandenburg: Leiche der vermissten Lisa gefunden - Verdächtiger festgenommen",
-     "u": "https://www.spiegel.de/panorama/justiz/brandenburg-leiche-der-vermissten-lisa-gefunden-verdaechtiger-festgenommen-a-53fa9df4-9f57-4574-a824-eb48e6099e79",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T17:04:00Z"
-    },
-    {
-     "t": "Śmierć 13-letniej Lisy. Policja szuka samochodu na polskich tablicach",
-     "u": "https://www.dw.com/pl/%C5%9Bmier%C4%87-13-latki-z-berlina-niemiecka-policja-szuka-samochodu-na-polskich-tablicach/a-79923853",
-     "d": "dw.com",
-     "c": "de",
-     "l": "pl",
-     "p": "2026-11-11T18:40:32Z"
-    }
-   ],
    "abroad_first": "2026-11-06T14:58:11Z",
    "markets_abroad": 1,
    "subjects": [],
@@ -6474,9 +6170,6 @@
   "3637": {
    "id": "3637",
    "first_seen": "2026-11-09T06:37:36Z",
-   "headline": "Tietomurto saattoi paljastaa Venäjän massiiviset tappiot Ukrainassa",
-   "headline_en": "Ukraine war live: Trump sees 'strong inclination' to end war ahead of Abu Dhabi talks",
-   "headline_fi": "Tietomurto saattoi paljastaa Venäjän massiiviset tappiot Ukrainassa",
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:09Z",
    "weekly": [
@@ -6495,32 +6188,6 @@
     "se": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Ukraine war live: Trump sees 'strong inclination' to end war ahead of Abu Dhabi talks",
-     "u": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-peace-talks-drone-strike-b3082131.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-10T04:18:17Z"
-    },
-    {
-     "t": "Ukraine war live: Trump says Kyiv will '​end up with a different shape' after deal",
-     "u": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-uk-peace-talks-b3081417.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-09T04:48:06Z"
-    },
-    {
-     "t": "Хакеры: На войне против Украины погибли почти 400 тысяч россиян",
-     "u": "https://www.dw.com/ru/hakery-na-vojne-protiv-ukrainy-pogibli-pocti-400-tysac-rossian/a-79890412",
-     "d": "dw.com",
-     "c": "de",
-     "l": "ru",
-     "p": "2026-11-08T14:26:08Z"
-    }
-   ],
    "abroad_first": "2026-11-08T13:06:05Z",
    "markets_abroad": 4,
    "subjects": [
@@ -6533,10 +6200,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-09T04:05:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012397669.html",
-    "t": "Tietomurto saattoi paljastaa Venäjän massiiviset tappiot Ukrainassa",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-12T09:30:55Z"
@@ -7164,9 +6828,6 @@
   "3729": {
    "id": "3729",
    "first_seen": "2026-11-10T19:22:38Z",
-   "headline": "Fussball: Felix Nmecha bringt mit seinem Torjubel die Dortmunder Fans in Rage",
-   "headline_en": "German FA to hold talks with Felix Nmecha over links to Christian evangelical group",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-14T21:31:09Z",
    "weekly": [
@@ -7182,32 +6843,6 @@
     "us": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Fussball: Felix Nmecha bringt mit seinem Torjubel die Dortmunder Fans in Rage",
-     "u": "https://www.nzz.ch/sport/fussball/felix-nmecha-bringt-mit-seinem-torjubel-die-dortmunder-fans-in-rage-nun-reagieren-der-verein-und-der-dfb-ld.10062033",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-12T16:03:40Z"
-    },
-    {
-     "t": "German FA to hold talks with Felix Nmecha over links to Christian evangelical group",
-     "u": "https://www.nytimes.com/athletic/7767974/2026/11/09/felix-nmecha-celebration-crown-germany-dortmund/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-09T17:05:11Z"
-    },
-    {
-     "t": "Nach Jubelgeste: BVB-Fanabteilung kritisiert Nmecha für Nähe zu evangelikalen Netzwerken",
-     "u": "https://www.spiegel.de/sport/fussball/felix-nmecha-bvb-fans-kritisieren-jubelgeste-und-naehe-zu-evangelikalen-netzwerken-a-04f5a7c5-7c33-44f6-95eb-d6c97cb93abe",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-08T12:23:00Z"
-    }
-   ],
    "abroad_first": "2026-11-08T12:23:00Z",
    "markets_abroad": 2,
    "subjects": [
@@ -7437,9 +7072,6 @@
   "3858": {
    "id": "3858",
    "first_seen": "2026-11-14T09:14:30Z",
-   "headline": "Chiclayo, Pope Leo's Other Home, Comes Out In Force to Welcome Father Robert",
-   "headline_en": "Chiclayo, Pope Leo's Other Home, Comes Out In Force to Welcome Father Robert",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:03Z",
    "weekly": [
@@ -7458,32 +7090,6 @@
     "intl": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Chiclayo, Pope Leo's Other Home, Comes Out In Force to Welcome Father Robert",
-     "u": "https://www.nytimes.com/2026/11/13/world/europe/pope-leo-xiv-peru-chiclayo.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-13T22:21:04Z"
-    },
-    {
-     "t": "Pope Leo urges Argentina's Milei to put people before the economy",
-     "u": "https://www.dw.com/en/pope-leo-urges-argentinas-milei-to-put-people-before-the-economy/a-79894779",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-09T01:35:52Z"
-    },
-    {
-     "t": "Pope Leo gives health update as he begins Latin America tour after cancer surgery",
-     "u": "https://www.independent.co.uk/tv/news/pope-leo-good-health-cancer-south-america-tour-b3081072.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-07T20:11:32Z"
-    }
-   ],
    "abroad_first": "2026-11-07T20:11:32Z",
    "markets_abroad": 5,
    "subjects": [
@@ -7495,10 +7101,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-16T19:45:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012417063.html",
-    "t": "Paavi sai rukousnauhasta kasvoilleen",
-    "s": 0.846
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-17T10:30:57Z"
@@ -8091,9 +7694,6 @@
   "3680": {
    "id": "3680",
    "first_seen": "2026-11-09T18:50:56Z",
-   "headline": "Alman Federal Meclisi önünde Filistin bayrağı krizi",
-   "headline_en": "Germany news: Merz to nominate Aigner for president",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-14T21:31:45Z",
    "weekly": [
@@ -8108,32 +7708,6 @@
     "de": 10
    },
    "outlets": 3,
-   "samples": [
-    {
-     "t": "Alman Federal Meclisi önünde Filistin bayrağı krizi",
-     "u": "https://www.dw.com/tr/berlinde-federal-meclis-binas%C4%B1-%C3%B6n%C3%BCnde-bayrak-krizi-alman-bayra%C4%9F%C4%B1n%C4%B1-indirip-filistin-bayra%C4%9F%C4%B1-ast%C4%B1/a-79891861",
-     "d": "dw.com",
-     "c": "de",
-     "l": "tr",
-     "p": "2026-11-08T15:25:02Z"
-    },
-    {
-     "t": "В Берлине активисты заменили флаг ФРГ у Рейхстага на палестинский",
-     "u": "https://www.dw.com/ru/v-berline-aktivisty-zamenili-flag-frg-u-rejhstaga-na-palestinskij/a-79893043",
-     "d": "dw.com",
-     "c": "de",
-     "l": "ru",
-     "p": "2026-11-08T19:28:55Z"
-    },
-    {
-     "t": "Чоловік замінив прапор ФРН перед Рейхстагом на палестинський",
-     "u": "https://www.dw.com/uk/u-berlini-colovik-zaminiv-prapor-nimeccini-na-palestinskij-na-sogli-pered-rejhstagom/a-79893672",
-     "d": "dw.com",
-     "c": "de",
-     "l": "uk",
-     "p": "2026-11-08T19:14:15Z"
-    }
-   ],
    "abroad_first": "2026-11-07T09:08:30Z",
    "markets_abroad": 1,
    "subjects": [],
@@ -8196,9 +7770,6 @@
   "3741": {
    "id": "3741",
    "first_seen": "2026-11-11T07:42:19Z",
-   "headline": "Formula 1 set for Qatar and Abu Dhabi races after Imola snub",
-   "headline_en": "Formula 1 set for Qatar and Abu Dhabi races after Imola snub",
-   "headline_fi": "F1-sarjassa iso päätös - turvallisuusuhat eivät päätä huimaa",
    "state": "acceleration",
    "last_seen": "2026-11-14T21:31:18Z",
    "weekly": [
@@ -8217,32 +7788,6 @@
     "intl": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Formula 1 set for Qatar and Abu Dhabi races after Imola snub",
-     "u": "https://www.cityam.com/formula-1-set-for-qatar-and-abu-dhabi-races-after-imola-snub/",
-     "d": "cityam.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-10T15:08:27Z"
-    },
-    {
-     "t": "F1 presses ahead with plan to hold season finale in Middle East despite safety concerns",
-     "u": "https://www.theguardian.com/sport/2026/nov/10/f1-season-finale-middle-east-conflict-formula-one-abu-dhabi-imola-qatar",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-10T17:18:35Z"
-    },
-    {
-     "t": "What to watch as the season ends. Plus: Lance Stroll's dismal DNF streak",
-     "u": "https://www.nytimes.com/athletic/7779470/2026/11/13/f1-season-ending-storylines-prime-tire/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-13T20:36:44Z"
-    }
-   ],
    "abroad_first": "2026-11-08T19:01:25Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -23861,7 +23406,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-14T16:15:53Z",
+   "checked": "2026-12-14T22:45:45Z",
    "check_how": "url",
    "check_error": null
   },
