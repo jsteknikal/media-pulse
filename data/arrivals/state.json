@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-15T11:30:55Z",
+  "last_run": "2026-12-15T14:31:00Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24509,7 +24509,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-15T08:15:51Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25498,7 +25498,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-15T08:15:51Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26203,7 +26203,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-15T08:15:51Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26488,7 +26488,7 @@
    "headline_en": "The New York Times Wants Certain Grok Models Destroyed",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-12T04:51:36Z",
+   "last_seen": "2026-12-14T18:37:12Z",
    "weekly": [
     0,
     0,
@@ -26538,7 +26538,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-12T14:45:45Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27814,14 +27814,14 @@
    "headline_en": "EU unveils a trade ‘kill switch’ as its China deficit tops €1bn a day",
    "headline_fi": "Teollisuutta uhkaa uusi sokki",
    "state": "acceleration",
-   "last_seen": "2026-12-14T18:35:28Z",
+   "last_seen": "2026-12-15T07:10:07Z",
    "weekly": [
     0,
     0,
-    1,
-    22
+    5,
+    18
    ],
-   "this_week": 22,
+   "this_week": 18,
    "velocity": 22,
    "markets": {
     "intl": 6,
@@ -27996,7 +27996,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-15T08:15:51Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28056,7 +28056,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-15T08:15:51Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28801,51 +28801,50 @@
    "id": "5243",
    "first_seen": "2026-12-06T12:10:50Z",
    "headline": "Burnham insists all funding options for BBC remain on the table",
-   "headline_en": "Burnham mulls new tax for BBC funding",
+   "headline_en": "Burnham insists all funding options for BBC remain on the table",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-12T17:00:23Z",
+   "last_seen": "2026-12-15T07:10:04Z",
    "weekly": [
     0,
-    0,
-    7,
-    19
+    2,
+    10,
+    17
    ],
-   "this_week": 19,
-   "velocity": 3.3333333333333335,
+   "this_week": 17,
+   "velocity": 1.8888888888888888,
    "markets": {
-    "uk": 9,
-    "us": 1
+    "uk": 10
    },
-   "outlets": 5,
+   "outlets": 4,
    "samples": [
     {
-     "t": "Burnham mulls new tax for BBC funding",
-     "u": "https://www.cityam.com/burnham-mulls-new-tax-for-bbc-funding/",
-     "d": "cityam.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-09T14:43:35Z"
-    },
-    {
-     "t": "Opposition mounts over Andy Burnham's BBC licence fee plan",
-     "u": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
+     "t": "Burnham insists all funding options for BBC remain on the table",
+     "u": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table",
      "d": "theguardian.com",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-04T18:16:11Z"
+     "p": "2026-12-11T13:08:15Z"
     },
     {
-     "t": "BBC licence fee cut alongside 'Netflix tax' would leave it worse off, insiders say",
-     "u": "https://www.theguardian.com/media/2026/dec/08/bbc-licence-fee-cut-netflix-tax-worse-off-insiders-burnham-uk",
-     "d": "theguardian.com",
+     "t": "Sunday with Laura Kuenssberg: Housing Secretary Angela Rayner to be questioned by Laura Kuenssberg - watch live",
+     "u": "https://www.bbc.co.uk/news/live/c620lqpxv1xwt",
+     "d": "bbc.co.uk",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-08T17:52:08Z"
+     "p": "2026-12-13T08:51:23Z"
+    },
+    {
+     "t": "Burnham says BBC funding leaks were unfortunate but could help shape plans",
+     "u": "https://www.bbc.com/news/articles/ckqx51e1prvgo",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-10T15:20:47Z"
     }
    ],
    "abroad_first": "2026-12-04T03:39:36Z",
-   "markets_abroad": 2,
+   "markets_abroad": 1,
    "subjects": [
     "policy"
    ],
@@ -29660,7 +29659,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-15T08:15:51Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30028,7 +30027,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-15T08:15:51Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30087,7 +30086,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-15T08:15:51Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30148,7 +30147,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-15T08:15:51Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30335,21 +30334,21 @@
    "headline": "VW lockt mit hohen Abfindungen",
    "headline_en": "Volkswagen offers 'sprint' bonus of around $54,000 to speed up voluntary job cuts",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-14T18:36:27Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-15T07:10:54Z",
    "weekly": [
     0,
     0,
-    0,
-    19
+    2,
+    17
    ],
-   "this_week": 19,
-   "velocity": 3.4,
+   "this_week": 17,
+   "velocity": 8.5,
    "markets": {
     "de": 9,
     "us": 1
    },
-   "outlets": 7,
+   "outlets": 8,
    "samples": [
     {
      "t": "VW lockt mit hohen Abfindungen",
@@ -30383,7 +30382,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-15T01:45:49Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30444,7 +30443,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-15T08:15:51Z",
+   "checked": "2026-12-15T14:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30637,6 +30636,117 @@
    },
    "fi_count": 1,
    "arrived_at": "2026-12-15T08:15:51Z"
+  },
+  "5884": {
+   "id": "5884",
+   "first_seen": "2026-12-14T06:18:31Z",
+   "headline": "At least 39 killed in China's Gansu province after powerful earthquake",
+   "headline_en": "At least 39 people killed after strong 5.8-earthquake hits northwestern China",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-15T07:09:26Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 2.4,
+   "markets": {
+    "de": 1,
+    "uk": 4,
+    "intl": 2,
+    "se": 2
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Hunderte Helfer im Einsatz: Zahlreiche Tote nach Erdbeben im Nordwesten Chinas",
+     "u": "https://www.spiegel.de/panorama/china-tote-und-verletzte-nach-erdbeben-in-gansu-a-68ccad77-2de9-49e4-8135-2d58c14c6c14",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-14T04:10:00Z"
+    },
+    {
+     "t": "At least 39 people killed after strong 5.8-earthquake hits northwestern China",
+     "u": "https://www.independent.co.uk/asia/china/china-earthquake-death-toll-gansu-huining-county-b3101998.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-14T03:37:07Z"
+    },
+    {
+     "t": "At least 39 killed in China's Gansu province after powerful earthquake",
+     "u": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-14T04:03:18Z"
+    }
+   ],
+   "abroad_first": "2026-12-14T01:18:10Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": false
+  },
+  "5567": {
+   "id": "5567",
+   "first_seen": "2026-12-10T15:11:42Z",
+   "headline": "Kommentti: Saksassa alkaa suuri yhteiskunnallinen koe",
+   "headline_en": "Germany's far-right AfD nears real power for first time",
+   "headline_fi": "Kommentti: Saksassa alkaa suuri yhteiskunnallinen koe",
+   "state": "acceleration",
+   "last_seen": "2026-12-14T18:35:57Z",
+   "weekly": [
+    0,
+    0,
+    1,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 16,
+   "markets": {
+    "de": 4,
+    "uk": 2,
+    "fi": 1,
+    "intl": 2,
+    "se": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Sachsen-Anhalt: \"Wird der Rotstift angesetzt\" - Weidel kündigt drastische Kürzungspolitik in Sachsen-Anhalt an ++ Liveticker",
+     "u": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/sachsen-anhalt-wird-der-rotstift-angesetzt-weidel-kuendigt-drastische-kuerzungspolitik-in-sachsen-anhalt-an-liveticker.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-09T09:10:00Z"
+    },
+    {
+     "t": "Germany's far-right AfD nears real power for first time",
+     "u": "https://www.bbc.com/news/articles/cj5y177legd0o",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-08T00:18:36Z"
+    },
+    {
+     "t": "Germany's political mainstream prepares for life with the AfD",
+     "u": "https://www.reuters.com/world/europe/germanys-political-mainstream-prepares-life-with-afd-2026-12-09/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-09T17:32:38Z"
+    }
+   ],
+   "abroad_first": "2026-12-08T00:18:36Z",
+   "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
   }
  }
 }
