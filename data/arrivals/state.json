@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-14T22:45:45Z",
+  "last_run": "2026-12-15T01:45:49Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 44,
+  "similar_left": 34,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24509,7 +24509,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-14T19:31:02Z",
+   "checked": "2026-12-15T01:45:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25498,7 +25498,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-14T19:31:02Z",
+   "checked": "2026-12-15T01:45:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26203,7 +26203,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-14T19:31:02Z",
+   "checked": "2026-12-15T01:45:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27327,21 +27327,21 @@
    "headline_en": "Samsung Electronics to buy Modexus Solutions for $14.5 billion",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-12T04:51:06Z",
+   "last_seen": "2026-12-14T18:36:57Z",
    "weekly": [
     0,
     0,
     0,
-    17
+    18
    ],
-   "this_week": 17,
-   "velocity": 2.2,
+   "this_week": 18,
+   "velocity": 3.4,
    "markets": {
     "intl": 7,
-    "us": 1,
-    "de": 2
+    "de": 1,
+    "us": 2
    },
-   "outlets": 5,
+   "outlets": 7,
    "samples": [
     {
      "t": "Samsung Electronics to buy Modexus Solutions for $14.5 billion",
@@ -27352,20 +27352,20 @@
      "p": "2026-12-08T23:03:08Z"
     },
     {
-     "t": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
-     "u": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-08T23:24:15Z"
-    },
-    {
      "t": "Samsung buys US cooling firm Modexus for $14.5bn, its biggest deal ever",
      "u": "https://thenextweb.com/news/samsung-modexus-14-5bn-data-centre-cooling-deal",
      "d": "thenextweb.com",
      "c": "intl",
      "l": "en",
      "p": "2026-12-09T13:00:25Z"
+    },
+    {
+     "t": "Künstliche Intelligenz: Samsung baut KI-Kühlgeschäft mit Rekordübernahme aus",
+     "u": "https://www.handelsblatt.com/unternehmen/kuenstliche-intelligenz-samsung-baut-ki-kuehlgeschaeft-mit-rekorduebernahme-aus/100276177.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-09T01:44:41Z"
     }
    ],
    "abroad_first": "2026-12-08T23:03:08Z",
@@ -27999,7 +27999,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-14T19:31:02Z",
+   "checked": "2026-12-15T01:45:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28059,7 +28059,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-14T19:31:02Z",
+   "checked": "2026-12-15T01:45:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28252,7 +28252,7 @@
    "headline_en": "Drone attack on Colombian President De la Espriella's helicopter kills one",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-14T06:19:01Z",
+   "last_seen": "2026-12-14T18:35:48Z",
    "weekly": [
     0,
     0,
@@ -28376,7 +28376,7 @@
    "headline_en": "Who is Time Person of The Year Dario Amodei?",
    "headline_fi": "Dario Amodei on Time-lehden vuoden henkilö",
    "state": "emergence",
-   "last_seen": "2026-12-14T06:19:28Z",
+   "last_seen": "2026-12-14T18:36:09Z",
    "weekly": [
     0,
     0,
@@ -28384,7 +28384,7 @@
     19
    ],
    "this_week": 19,
-   "velocity": 3.4,
+   "velocity": 3.8,
    "markets": {
     "uk": 2,
     "de": 2,
@@ -28864,7 +28864,7 @@
    "headline_en": "Finnish government MPs draw up \"Christmas gift money\" wish list",
    "headline_fi": "Joululahjarahoilla parannetaan teitä ja ampumaratoja Etelä-Pohjanmaalla - tässä lista maakunnan rahoista",
    "state": "emergence",
-   "last_seen": "2026-12-14T06:19:23Z",
+   "last_seen": "2026-12-14T18:36:05Z",
    "weekly": [
     0,
     0,
@@ -29217,27 +29217,35 @@
    "id": "5658",
    "first_seen": "2026-12-11T16:08:00Z",
    "headline": "Don McLean, singer of 'American Pie', dies aged 81",
-   "headline_en": "'American Pie' singer-songwriter Don McLean dies at 81",
-   "headline_fi": "Yhdysvaltalaismuusikko Don McLean on kuollut",
+   "headline_en": "Don McLean, singer of 'American Pie', dies aged 81",
+   "headline_fi": "American Pie -hitin esittäjä Don McLean on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-13T05:33:19Z",
+   "last_seen": "2026-12-14T18:36:07Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    19
    ],
-   "this_week": 18,
-   "velocity": 3,
+   "this_week": 19,
+   "velocity": 3.8,
    "markets": {
+    "intl": 2,
     "de": 3,
-    "uk": 2,
-    "us": 1,
-    "intl": 1,
-    "fi": 3
+    "fi": 3,
+    "uk": 1,
+    "us": 1
    },
    "outlets": 10,
    "samples": [
+    {
+     "t": "Don McLean, singer of 'American Pie', dies aged 81",
+     "u": "https://www.euronews.com/2026/12/11/don-mclean-singer-of-american-pie-dies-aged-81",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-11T08:32:22Z"
+    },
     {
      "t": "'American Pie' singer-songwriter Don McLean dies at 81",
      "u": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650",
@@ -29253,14 +29261,6 @@
      "c": "uk",
      "l": "en",
      "p": "2026-12-10T22:56:30Z"
-    },
-    {
-     "t": "Don McLean, Singer-Songwriter Famed for 'American Pie,' Has Died",
-     "u": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-10T21:22:51Z"
     }
    ],
    "abroad_first": "2026-12-10T21:22:51Z",
@@ -29663,7 +29663,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-14T19:31:02Z",
+   "checked": "2026-12-15T01:45:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30031,7 +30031,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-14T19:31:02Z",
+   "checked": "2026-12-15T01:45:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30090,7 +30090,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-14T19:31:02Z",
+   "checked": "2026-12-15T01:45:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30151,7 +30151,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-14T19:31:02Z",
+   "checked": "2026-12-15T01:45:49Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30386,7 +30386,68 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-14T19:31:02Z",
+   "checked": "2026-12-15T01:45:49Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "5789": {
+   "id": "5789",
+   "first_seen": "2026-12-12T17:00:07Z",
+   "headline": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, 'not an accelerant'",
+   "headline_en": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-14T18:35:02Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    19
+   ],
+   "this_week": 19,
+   "velocity": 1,
+   "markets": {
+    "intl": 2,
+    "uk": 1,
+    "us": 1,
+    "de": 1
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+     "u": "https://www.channelnewsasia.com/business/australia-pm-meet-ai-ceos-cyberattack-surge-threatens-economy-6708931",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-10T21:45:04Z"
+    },
+    {
+     "t": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+     "u": "https://www.channelnewsasia.com/world/australia-pm-meet-ai-ceos-cyberattacks-threatens-economy-6708931",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-10T21:45:00Z"
+    },
+    {
+     "t": "PM reassures Australians as cyber-attack targets government and retail giant stays offline",
+     "u": "https://www.bbc.com/news/articles/cmx27xwnvyq1o",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-11T03:11:04Z"
+    }
+   ],
+   "abroad_first": "2026-12-10T21:45:00Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "tech",
+    "business",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-15T01:45:49Z",
    "check_how": "url",
    "check_error": null
   }
