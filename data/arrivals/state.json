@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-16T12:30:58Z",
+  "last_run": "2026-12-16T15:37:27Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24204,7 +24204,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25193,7 +25193,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27693,7 +27693,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27753,7 +27753,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29355,7 +29355,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29724,7 +29724,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29783,7 +29783,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29844,7 +29844,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30079,7 +30079,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-16T03:15:41Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30140,7 +30140,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30197,9 +30197,18 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
-   "check_error": null
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-15T10:42:03Z",
+    "d": "mtvuutiset.fi",
+    "u": "https://www.mtvuutiset.fi/artikkeli/putin-sai-tylyt-terveiset-vaitteilleen-keksii-jatkuvasti-uusia-tekosyita/9435612",
+    "t": "Putin sai tylyt terveiset väitteilleen: \"Keksii jatkuvasti uusia tekosyitä\"",
+    "s": 0.88
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-16T15:37:27Z"
   },
   "5613": {
    "id": "5613",
@@ -30576,7 +30585,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30731,7 +30740,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T09:15:46Z",
+   "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30965,6 +30974,64 @@
     "geopolitics"
    ],
    "relevant": false
+  },
+  "5771": {
+   "id": "5771",
+   "first_seen": "2026-12-12T16:59:45Z",
+   "headline": "Principal's 401(k) accounts are back online after outage. What to check when you log in",
+   "headline_en": "Workers are locked out of retirement accounts after 'suspicious activity' at Principal Financial Group",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-16T06:31:14Z",
+   "weekly": [
+    0,
+    0,
+    2,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 7,
+   "markets": {
+    "us": 5,
+    "intl": 2
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "Workers are locked out of retirement accounts after 'suspicious activity' at Principal Financial Group",
+     "u": "https://www.businessinsider.com/principal-financial-locked-out-cyber-suspicious-activity-2026-12",
+     "d": "businessinsider.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-11T00:00:00Z"
+    },
+    {
+     "t": "Principal Financial outage disrupts retirement plan access at several companies",
+     "u": "https://www.reuters.com/business/principal-financial-outage-disrupts-retirement-plan-access-several-companies-2026-12-10/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-10T23:17:59Z"
+    },
+    {
+     "t": "Principal outage: What to know as some customers can't access funds",
+     "u": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-09T22:06:30Z"
+    }
+   ],
+   "abroad_first": "2026-12-09T22:06:30Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "business",
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-12-16T15:37:27Z",
+   "check_how": "url",
+   "check_error": null
   }
  }
 }
