@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-16T18:45:42Z",
+  "last_run": "2026-12-16T21:45:43Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 32,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24204,7 +24204,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-16T21:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25006,14 +25006,14 @@
    "headline_en": "Israel: Eisenkot ousts Netanyahu in Knesset vote",
    "headline_fi": "Israel saa uuden pääministerin",
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:31:12Z",
+   "last_seen": "2026-12-16T20:07:52Z",
    "weekly": [
     28,
-    113,
-    207,
-    350
+    114,
+    206,
+    376
    ],
-   "this_week": 350,
+   "this_week": 376,
    "velocity": 1.9395604395604396,
    "markets": {
     "de": 2,
@@ -25193,7 +25193,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-16T21:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26680,46 +26680,46 @@
    "id": "5553",
    "first_seen": "2026-12-10T15:11:35Z",
    "headline": "DP chief pledges to communicate with public amid backlash over chief justice's impeachment",
-   "headline_en": "Ruling party seeks to push through chief justice's impeachment",
+   "headline_en": "DP chief pledges to communicate with public amid backlash over chief justice's impeachment",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-15T07:09:46Z",
+   "last_seen": "2026-12-16T20:07:46Z",
    "weekly": [
-    5,
-    8,
-    21,
-    39
+    9,
+    7,
+    25,
+    42
    ],
-   "this_week": 39,
-   "velocity": 4.666666666666667,
+   "this_week": 42,
+   "velocity": 1.68,
    "markets": {
     "intl": 10
    },
-   "outlets": 2,
+   "outlets": 1,
    "samples": [
     {
-     "t": "Ruling party seeks to push through chief justice's impeachment",
-     "u": "https://en.yna.co.kr/view/AEN20261210005000315",
+     "t": "DP chief pledges to communicate with public amid backlash over chief justice's impeachment",
+     "u": "https://en.yna.co.kr/view/AEN20261214003900315",
      "d": "en.yna.co.kr",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-10T01:58:00Z"
+     "p": "2026-12-14T01:55:11Z"
     },
     {
-     "t": "(3rd LD) Nat'l Assembly votes to impeach chief justice",
-     "u": "https://en.yna.co.kr/view/AEN20261210005053315",
+     "t": "(2nd LD) Constitutional Court to hold 1st full-bench deliberations this week over chief justice's impeachment trial",
+     "u": "https://en.yna.co.kr/view/AEN20261216003852315",
      "d": "en.yna.co.kr",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-10T10:12:50Z"
+     "p": "2026-12-16T02:26:23Z"
     },
     {
-     "t": "Man attempts self-immolation outside parliament after opposing DP's push to impeach chief justice",
-     "u": "https://en.yna.co.kr/view/AEN20261210007800315",
+     "t": "(LEAD) DP chief pledges to communicate with public amid backlash over chief justice's impeachment",
+     "u": "https://en.yna.co.kr/view/AEN20261214003951315",
      "d": "en.yna.co.kr",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-10T06:18:11Z"
+     "p": "2026-12-14T02:17:50Z"
     }
    ],
    "abroad_first": "2026-12-08T02:48:52Z",
@@ -27280,14 +27280,14 @@
    "headline_en": null,
    "headline_fi": "Tytti Tuppurainen laukoi suorat sanat - kokoomuksessa loukkaannuttiin: \"Läpeensä mautonta",
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:32:15Z",
+   "last_seen": "2026-12-16T20:07:53Z",
    "weekly": [
     1,
     4,
     1,
-    31
+    32
    ],
-   "this_week": 31,
+   "this_week": 32,
    "velocity": 8,
    "markets": {
     "fi": 10
@@ -27308,14 +27308,14 @@
    "headline_en": "Putin gives no timeline to end war on Ukraine in marathon presser",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:45Z",
+   "last_seen": "2026-12-16T20:08:25Z",
    "weekly": [
     0,
     0,
     0,
-    43
+    44
    ],
-   "this_week": 43,
+   "this_week": 44,
    "velocity": 8.4,
    "markets": {
     "se": 2,
@@ -27446,7 +27446,7 @@
    "headline_en": "New York murder case against Luigi Mangione can proceed: judge",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:32:13Z",
+   "last_seen": "2026-12-16T20:09:20Z",
    "weekly": [
     0,
     0,
@@ -27580,7 +27580,7 @@
    "headline_en": "Ursula von der Leyen rules out third term as EU chief",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:32:22Z",
+   "last_seen": "2026-12-16T20:09:27Z",
    "weekly": [
     0,
     0,
@@ -27646,7 +27646,7 @@
    "headline_en": "AI attacks targeted at least 17 US states' unemployment systems",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:37Z",
+   "last_seen": "2026-12-16T20:08:50Z",
    "weekly": [
     0,
     0,
@@ -27693,7 +27693,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-16T21:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27704,14 +27704,14 @@
    "headline_en": "The AI Boom Is Running Into A Neocloud Financing Problem",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:31:13Z",
+   "last_seen": "2026-12-16T20:08:14Z",
    "weekly": [
     0,
     0,
     1,
-    52
+    53
    ],
-   "this_week": 52,
+   "this_week": 53,
    "velocity": 52,
    "markets": {
     "de": 2,
@@ -27753,25 +27753,25 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-16T21:45:43Z",
    "check_how": "url",
    "check_error": null
   },
   "5235": {
    "id": "5235",
    "first_seen": "2026-12-05T11:24:53Z",
-   "headline": "Germany's far right seals breakthrough as Le Pen slips in French polls",
+   "headline": "Frankreich: Kann der Außenseiter David Lisnard Marine Le Pen schlagen?",
    "headline_en": "Germany's far right seals breakthrough as Le Pen slips in French polls",
    "headline_fi": "Tunnistatko tämän miehen? David Lisnard on Ranskan presidentinvaalien yllätyshaastaja",
    "state": "acceleration",
-   "last_seen": "2026-12-14T18:35:21Z",
+   "last_seen": "2026-12-16T20:08:05Z",
    "weekly": [
-    1,
-    6,
-    13,
-    34
+    0,
+    10,
+    19,
+    31
    ],
-   "this_week": 34,
+   "this_week": 31,
    "velocity": 2.6153846153846154,
    "markets": {
     "intl": 4,
@@ -27878,7 +27878,7 @@
    "headline_en": "Eritrea condemns UK's visa ban over migrant returns",
    "headline_fi": "Britanniaan mereltä yrittävistä valtaosa on eritrealaisia, viisumikielto on pitkän kiistan päätepiste",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:55Z",
+   "last_seen": "2026-12-16T20:09:04Z",
    "weekly": [
     0,
     0,
@@ -28070,14 +28070,14 @@
    "headline_en": "Who is Time Person of The Year Dario Amodei?",
    "headline_fi": "Dario Amodei on Time-lehden vuoden henkilö",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:32:23Z",
+   "last_seen": "2026-12-16T20:08:25Z",
    "weekly": [
     0,
     0,
     0,
-    19
+    20
    ],
-   "this_week": 19,
+   "this_week": 20,
    "velocity": 3.8,
    "markets": {
     "uk": 2,
@@ -28228,7 +28228,7 @@
    "headline_en": "Immigration systems breach exposes high-profile travel documents",
    "headline_fi": "BBC: Harryn, Meghanin ja Tony Blairin passit näyttävät paljastuneen tietomurrossa",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:04Z",
+   "last_seen": "2026-12-16T20:07:59Z",
    "weekly": [
     0,
     0,
@@ -28557,14 +28557,14 @@
    "headline_en": "Finnish government MPs draw up \"Christmas gift money\" wish list",
    "headline_fi": "Joululahjarahoilla parannetaan teitä ja ampumaratoja Etelä-Pohjanmaalla - tässä lista maakunnan rahoista",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:48Z",
+   "last_seen": "2026-12-16T20:08:27Z",
    "weekly": [
     0,
     0,
     0,
-    21
+    22
    ],
-   "this_week": 21,
+   "this_week": 22,
    "velocity": 4.2,
    "markets": {
     "fi": 10
@@ -28643,14 +28643,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:30:58Z",
+   "last_seen": "2026-12-16T20:07:49Z",
    "weekly": [
     3,
     7,
     9,
-    80
+    83
    ],
-   "this_week": 80,
+   "this_week": 83,
    "velocity": 8.88888888888889,
    "markets": {
     "de": 10
@@ -28694,14 +28694,14 @@
    "headline_en": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:00Z",
+   "last_seen": "2026-12-16T20:07:50Z",
    "weekly": [
     0,
     0,
     0,
-    64
+    65
    ],
-   "this_week": 64,
+   "this_week": 65,
    "velocity": 12.8,
    "markets": {
     "de": 4,
@@ -28747,7 +28747,7 @@
    "headline_en": "Ukrainian general among those killed in car blast in Kyiv",
    "headline_fi": "Mediat: Ukrainalaiskenraali kuoli autopommi-iskussa Kiovassa",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:55Z",
+   "last_seen": "2026-12-16T20:09:03Z",
    "weekly": [
     0,
     0,
@@ -28803,7 +28803,7 @@
    "headline_en": "Andy Burnham insists Man City records will show he acted 'in the right way'",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:32:04Z",
+   "last_seen": "2026-12-16T20:09:12Z",
    "weekly": [
     0,
     0,
@@ -28856,7 +28856,7 @@
    "headline_en": "Ukraine war latest: General, officers killed in Kyiv car bombing attack, source says (Graphic Content)",
    "headline_fi": "Venäjä iski poikkeuksellisen julmasti - kymmeniä kuollut ja loukkaantunut",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:32:17Z",
+   "last_seen": "2026-12-16T20:09:23Z",
    "weekly": [
     0,
     0,
@@ -28912,7 +28912,7 @@
    "headline_en": "Don McLean, singer of 'American Pie', dies aged 81",
    "headline_fi": "American Pie -hitin esittäjä Don McLean on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:32:20Z",
+   "last_seen": "2026-12-16T20:09:26Z",
    "weekly": [
     0,
     0,
@@ -29034,7 +29034,7 @@
    "headline_en": "Ryanair data breach exposes details of half a million passengers",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:48Z",
+   "last_seen": "2026-12-16T20:08:58Z",
    "weekly": [
     0,
     0,
@@ -29102,14 +29102,14 @@
    "headline_en": "Billionaire controversy: Why is everyone talking about Nicky Hilton and this lobster salad?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:31:23Z",
+   "last_seen": "2026-12-16T20:08:31Z",
    "weekly": [
     0,
     0,
     6,
-    18
+    19
    ],
-   "this_week": 18,
+   "this_week": 19,
    "velocity": 3,
    "markets": {
     "de": 4,
@@ -29169,14 +29169,14 @@
    "headline_en": "Serbia begins national mourning after deadly factory blast",
    "headline_fi": "Serbian jättimäisessä tehdasräjähdyksessä kuollut toistakymmentä ja loukkaantunut noin 1 600 ihmistä",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:30:56Z",
+   "last_seen": "2026-12-16T20:07:46Z",
    "weekly": [
     0,
     0,
     0,
-    215
+    230
    ],
-   "this_week": 215,
+   "this_week": 230,
    "velocity": 43,
    "markets": {
     "fi": 2,
@@ -29235,9 +29235,9 @@
    "first_seen": "2026-12-13T17:47:40Z",
    "headline": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
    "headline_en": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
-   "headline_fi": "Belgian hallitus kaatui budjettikiistaan",
+   "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:31:47Z",
+   "last_seen": "2026-12-16T20:08:57Z",
    "weekly": [
     7,
     0,
@@ -29245,13 +29245,13 @@
     32
    ],
    "this_week": 32,
-   "velocity": 29,
+   "velocity": 16,
    "markets": {
     "us": 1,
     "intl": 1,
-    "fi": 2,
-    "de": 1,
-    "uk": 1
+    "fi": 1,
+    "uk": 2,
+    "de": 1
    },
    "outlets": 5,
    "samples": [
@@ -29272,12 +29272,12 @@
      "p": "2026-12-12T11:32:43Z"
     },
     {
-     "t": "Belgien: Regierung bricht auseinander wegen Streits über den Haushalt",
-     "u": "https://www.spiegel.de/ausland/belgien-regierung-bricht-auseinander-wegen-streits-ueber-den-haushalt-a-bc34d223-9776-4174-980f-e3515255f6ce",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-12T14:36:00Z"
+     "t": "Belgium's prime minister resigns after failing to break budget deadlock",
+     "u": "https://www.independent.co.uk/news/brussels-belgium-b3101613.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-12T14:09:57Z"
     }
    ],
    "abroad_first": "2026-12-12T11:32:43Z",
@@ -29306,7 +29306,7 @@
    "headline_en": "The World in Brief: Russia and Ukraine signal support for ceasefire; America's government avoids shutdown",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:32:05Z",
+   "last_seen": "2026-12-16T20:09:13Z",
    "weekly": [
     0,
     0,
@@ -29355,7 +29355,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-16T21:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29366,14 +29366,14 @@
    "headline_en": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
    "headline_fi": "3,75 miljardia! Netflix sai MM-kisat käsittämättömällä tarjouksella",
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:31:08Z",
+   "last_seen": "2026-12-16T20:08:07Z",
    "weekly": [
-    2,
+    0,
     0,
     1,
-    24
+    25
    ],
-   "this_week": 24,
+   "this_week": 25,
    "velocity": 24,
    "markets": {
     "de": 1,
@@ -29431,23 +29431,23 @@
   "5851": {
    "id": "5851",
    "first_seen": "2026-12-13T17:47:41Z",
-   "headline": "Lumisateita maan etelä- ja länsiosaan – ajokeli muuttuu huonoksi",
-   "headline_en": "Finland braces for snow showers, freezing temps as winter bites",
+   "headline": "Joulun sääennusteessa merkki, \"jota ei kukaan toivo\"",
+   "headline_en": null,
    "headline_fi": "Joulun sääennusteessa merkki, \"jota ei kukaan toivo\"",
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:30:59Z",
+   "last_seen": "2026-12-16T20:07:45Z",
    "weekly": [
     29,
-    27,
-    20,
-    54
+    29,
+    22,
+    62
    ],
-   "this_week": 54,
-   "velocity": 3.5714285714285716,
+   "this_week": 62,
+   "velocity": 2.8181818181818183,
    "markets": {
     "fi": 10
    },
-   "outlets": 5,
+   "outlets": 4,
    "samples": [],
    "abroad_first": "2026-12-13T17:47:41Z",
    "markets_abroad": 0,
@@ -29461,7 +29461,7 @@
    "headline_en": null,
    "headline_fi": "Sonja Leinamosta tuntuu hullulta - \"Unelmien täyttymys\"",
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:31:50Z",
+   "last_seen": "2026-12-16T20:08:59Z",
    "weekly": [
     1,
     27,
@@ -29469,24 +29469,14 @@
     35
    ],
    "this_week": 35,
-   "velocity": 1.6111111111111112,
+   "velocity": 2.1875,
    "markets": {
-    "fi": 9,
-    "se": 1
+    "fi": 10
    },
-   "outlets": 5,
-   "samples": [
-    {
-     "t": "Öberg sköt bort segern: \"Ingen katastrofserie",
-     "u": "https://www.dn.se/sport/oberg-skot-bort-segern-ingen-katastrofserie/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-12-12T12:18:12Z"
-    }
-   ],
+   "outlets": 4,
+   "samples": [],
    "abroad_first": "2026-12-12T12:18:12Z",
-   "markets_abroad": 1,
+   "markets_abroad": 0,
    "subjects": [],
    "relevant": false
   },
@@ -29550,7 +29540,7 @@
    "headline_en": "Ethel Caterham, world's oldest person, dies at 117",
    "headline_fi": "Maailman vanhin ihminen on kuollut 117-vuotiaana",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:32:06Z",
+   "last_seen": "2026-12-16T20:09:14Z",
    "weekly": [
     0,
     0,
@@ -29675,14 +29665,14 @@
    "headline_en": "Narendra Modi praises 'new momentum' in India-Canada ties during stadium speech to thousands",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:31:59Z",
+   "last_seen": "2026-12-16T20:07:56Z",
    "weekly": [
     2,
-    0,
+    1,
     3,
-    26
+    35
    ],
-   "this_week": 26,
+   "this_week": 35,
    "velocity": 25,
    "markets": {
     "uk": 3,
@@ -29724,7 +29714,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-16T21:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29783,7 +29773,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-16T21:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29844,7 +29834,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-16T21:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29910,7 +29900,7 @@
    "headline_en": "Mourners pay tribute to Punch the lonely monkey in Japan",
    "headline_fi": "Someilmiöksi noussut apinavauva Punch on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:51Z",
+   "last_seen": "2026-12-16T20:09:00Z",
    "weekly": [
     0,
     0,
@@ -30090,14 +30080,14 @@
    "headline_en": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, 'not an accelerant'",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:29Z",
+   "last_seen": "2026-12-16T20:07:54Z",
    "weekly": [
     0,
     0,
     0,
-    23
+    25
    ],
-   "this_week": 23,
+   "this_week": 25,
    "velocity": 4.6,
    "markets": {
     "uk": 1,
@@ -30140,7 +30130,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-16T21:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30350,18 +30340,18 @@
   "5884": {
    "id": "5884",
    "first_seen": "2026-12-14T06:18:31Z",
-   "headline": "At least 39 killed in China's Gansu province after powerful earthquake",
+   "headline": "People displaced by deadly quake in China face freezing temperatures",
    "headline_en": "At least 39 people killed after strong 5.8-earthquake hits northwestern China",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:06Z",
+   "last_seen": "2026-12-16T20:08:03Z",
    "weekly": [
     0,
     0,
     0,
-    42
+    51
    ],
-   "this_week": 42,
+   "this_week": 51,
    "velocity": 2.4,
    "markets": {
     "de": 1,
@@ -30536,14 +30526,14 @@
    "headline_en": "BP strikes $3.6bn deal to sell North Sea business to Serica",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:19Z",
+   "last_seen": "2026-12-16T20:08:24Z",
    "weekly": [
     0,
     0,
     0,
-    24
+    26
    ],
-   "this_week": 24,
+   "this_week": 26,
    "velocity": 2,
    "markets": {
     "intl": 2,
@@ -30585,7 +30575,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-16T21:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30596,14 +30586,14 @@
    "headline_en": "Cash in Europe Gets a Makeover: It's Gone to the Birds.",
    "headline_fi": "Tässä ovat uudet eurosetelit",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:07Z",
+   "last_seen": "2026-12-16T20:08:04Z",
    "weekly": [
     0,
     0,
     0,
-    20
+    26
    ],
-   "this_week": 20,
+   "this_week": 26,
    "velocity": 4,
    "markets": {
     "us": 1,
@@ -30664,14 +30654,14 @@
    "headline_en": null,
    "headline_fi": "Venäjän ulkoministeri Lavrovin pukeutuminen herätti taas huomiota",
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:31:00Z",
+   "last_seen": "2026-12-16T20:07:50Z",
    "weekly": [
     0,
     0,
-    4,
-    20
+    5,
+    42
    ],
-   "this_week": 20,
+   "this_week": 42,
    "velocity": 5,
    "markets": {
     "fi": 8
@@ -30693,14 +30683,14 @@
    "headline_en": "'Era of globalism is over,' Vance to tell CEOs ahead of G20",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:01Z",
+   "last_seen": "2026-12-16T20:07:51Z",
    "weekly": [
     0,
     0,
     0,
-    19
+    20
    ],
-   "this_week": 19,
+   "this_week": 20,
    "velocity": 3.8,
    "markets": {
     "de": 6,
@@ -30740,7 +30730,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-16T21:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30751,14 +30741,14 @@
    "headline_en": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:10Z",
+   "last_seen": "2026-12-16T20:08:09Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    21
    ],
-   "this_week": 18,
+   "this_week": 21,
    "velocity": 3.6,
    "markets": {
     "uk": 1,
@@ -30819,14 +30809,14 @@
    "headline_en": "India mobilises air force, rescue teams after mine blast traps 40 workers",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T06:30:58Z",
+   "last_seen": "2026-12-16T20:07:48Z",
    "weekly": [
     0,
     0,
     0,
-    20
+    31
    ],
-   "this_week": 20,
+   "this_week": 31,
    "velocity": 1,
    "markets": {
     "intl": 3,
@@ -30872,7 +30862,7 @@
    "headline_en": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87",
    "headline_fi": "Lee Majors on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-16T06:31:44Z",
+   "last_seen": "2026-12-16T20:08:55Z",
    "weekly": [
     0,
     0,
@@ -31032,6 +31022,403 @@
    "checked": "2026-12-16T15:37:27Z",
    "check_how": "url",
    "check_error": null
+  },
+  "5960": {
+   "id": "5960",
+   "first_seen": "2026-12-15T07:09:27Z",
+   "headline": "The big unknowns in Vietnam's US trade deal: rates and rules",
+   "headline_en": "The big unknowns in Vietnam's US trade deal: rates and rules",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-16T20:07:49Z",
+   "weekly": [
+    0,
+    0,
+    1,
+    52
+   ],
+   "this_week": 52,
+   "velocity": 52,
+   "markets": {
+    "intl": 6,
+    "us": 1,
+    "se": 1,
+    "uk": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "The big unknowns in Vietnam's US trade deal: rates and rules",
+     "u": "https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-15T06:49:01Z"
+    },
+    {
+     "t": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+     "u": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-14T03:12:53Z"
+    },
+    {
+     "t": "Sista dagen av G-20-mötet inleds",
+     "u": "https://www.svt.se/nyheter/utrikes/sista-dagen-av-g-20-motet-inleds",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-15T09:13:41Z"
+    }
+   ],
+   "abroad_first": "2026-12-13T01:57:29Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-16T21:45:43Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-14T21:58:37Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20262379",
+    "t": "USA solmi kauppasopimukset Intian ja Vietnamin kanssa",
+    "s": 0.877
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-16T21:45:43Z"
+  },
+  "6064": {
+   "id": "6064",
+   "first_seen": "2026-12-16T20:07:55Z",
+   "headline": "Nyt tuli päätös: Teslalla voi ajaa \"ilman käsiä\" koko EU:ssa",
+   "headline_en": "Tesla's assisted driving system wins EU-wide approval",
+   "headline_fi": "Nyt tuli päätös: Teslalla voi ajaa \"ilman käsiä\" koko EU:ssa",
+   "state": "acceleration",
+   "last_seen": "2026-12-16T20:07:55Z",
+   "weekly": [
+    5,
+    2,
+    3,
+    26
+   ],
+   "this_week": 26,
+   "velocity": 8.666666666666666,
+   "markets": {
+    "fi": 3,
+    "de": 3,
+    "intl": 3,
+    "us": 1
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Tesla: EU macht Weg frei für neues Fahrassistenzsystem",
+     "u": "https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-eu-macht-weg-frei-fuer-neues-fahrassistenzsystem-a-d3c22694-818b-4df6-8fb3-8ab690c1f6cf",
+     "d": "manager-magazin.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T12:30:00Z"
+    },
+    {
+     "t": "TAD: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
+     "u": "https://www.handelsblatt.com/unternehmen/industrie/tad-eu-gibt-gruenes-licht-fuer-teslas-neues-fahrassistenzsystem/100277942.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T10:56:59Z"
+    },
+    {
+     "t": "Vorstufe für selbstfahrende Autos: EU will Teslas teilautonomes...",
+     "u": "https://www.diepresse.com/41552366/jahre-nach-den-usa-eu-will-teslas-teilautonomes-fahrassistenzsystem",
+     "d": "diepresse.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T11:58:30Z"
+    }
+   ],
+   "abroad_first": "2026-12-15T10:38:12Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "tech",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-16T21:45:43Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-15T11:01:37Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20262491",
+    "t": "Teslan avustava ajojärjestelmä tulee käyttöön koko EU:ssa",
+    "s": null
+   },
+   "fi_count": 4,
+   "arrived_at": "2026-12-16T21:45:43Z"
+  },
+  "5978": {
+   "id": "5978",
+   "first_seen": "2026-12-16T06:30:56Z",
+   "headline": "(LEAD) Lee, Trump to hold summit in Miami on Friday",
+   "headline_en": "Lee set to depart for U.S. to attend G20 summit in Miami",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-16T20:07:46Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    21
+   ],
+   "this_week": 21,
+   "velocity": 3.2,
+   "markets": {
+    "intl": 10
+   },
+   "outlets": 1,
+   "samples": [
+    {
+     "t": "Lee set to depart for U.S. to attend G20 summit in Miami",
+     "u": "https://en.yna.co.kr/view/AEN20261213000500315",
+     "d": "en.yna.co.kr",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-13T01:33:55Z"
+    },
+    {
+     "t": "(LEAD) Lee to attend G20 summit in Miami next week, followed by official visit to Peru",
+     "u": "https://en.yna.co.kr/view/AEN20261210008351315",
+     "d": "en.yna.co.kr",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-10T07:34:47Z"
+    },
+    {
+     "t": "(LEAD) Lee leaves for Miami to attend G20 summit",
+     "u": "https://en.yna.co.kr/view/AEN20261213000551315",
+     "d": "en.yna.co.kr",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-13T07:57:24Z"
+    }
+   ],
+   "abroad_first": "2026-12-10T06:29:33Z",
+   "markets_abroad": 1,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true
+  },
+  "5979": {
+   "id": "5979",
+   "first_seen": "2026-12-16T06:30:57Z",
+   "headline": "5 Takeaways on the Charges in Alex Pretti's Death",
+   "headline_en": "5 Takeaways on the Charges in Alex Pretti's Death",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-16T20:07:47Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    35
+   ],
+   "this_week": 35,
+   "velocity": 2.8,
+   "markets": {
+    "us": 7,
+    "fi": 1
+   },
+   "outlets": 3,
+   "samples": [
+    {
+     "t": "5 Takeaways on the Charges in Alex Pretti's Death",
+     "u": "https://www.nytimes.com/2026/12/15/us/pretti-shooting-minnesota-jesus-ochoa-charges.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-16T03:30:53Z"
+    },
+    {
+     "t": "Federal agent charged in the shooting death of Minnesota protester Alex Pretti",
+     "u": "https://www.cnn.com/2026/12/15/us/alex-pretti-killing-charges-minneapolis",
+     "d": "cnn.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-15T19:41:31Z"
+    },
+    {
+     "t": "Video: Minnesota Announces Charges Against Federal Agent in Alex Pretti Shooting",
+     "u": "https://www.nytimes.com/video/us/politics/100000011347878/alex-pretti-minnesota-ice-charges.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-16T02:06:21Z"
+    }
+   ],
+   "abroad_first": "2026-12-15T19:41:31Z",
+   "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
+  },
+  "5957": {
+   "id": "5957",
+   "first_seen": "2026-12-15T07:09:24Z",
+   "headline": "\"Rigaer 94\": Erster Protest formiert sich - Teilräumung von besetztem Haus in Berlin erwartet",
+   "headline_en": null,
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-16T20:08:06Z",
+   "weekly": [
+    0,
+    0,
+    1,
+    32
+   ],
+   "this_week": 32,
+   "velocity": 10,
+   "markets": {
+    "de": 10
+   },
+   "outlets": 3,
+   "samples": [
+    {
+     "t": "Berlin: \"Absolut inakzeptabel\" - Angriffe auf SPD-Büros vor Räumung von besetztem Haus",
+     "u": "https://www.welt.de/politik/deutschland/article6b1ffc400a225cf940a814ac/berlin-absolut-inakzeptabel-angriffe-auf-spd-bueros-vor-raeumung-von-besetztem-haus.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-14T15:08:13Z"
+    },
+    {
+     "t": "Räumungseinsatz in \"Rigaer 94\": Schon mehrere Festnahmen - Demonstranten protestieren",
+     "u": "https://www.tagesspiegel.de/berlin/linkes-szeneobjekt-raumungseinsatz-in-rigaer-94-demonstranten-protestieren-16408778.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T04:36:14Z"
+    },
+    {
+     "t": "\"Rigaer 94\": Erster Protest formiert sich - Teilräumung von besetztem Haus in Berlin erwartet",
+     "u": "https://www.welt.de/politik/deutschland/article6b20bf96f68742fe093ef7b0/rigaer-94-erster-protest-formiert-sich-teilraeumung-von-besetztem-haus-in-berlin-erwartet.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T04:26:41Z"
+    }
+   ],
+   "abroad_first": "2026-12-11T15:31:13Z",
+   "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
+  },
+  "5897": {
+   "id": "5897",
+   "first_seen": "2026-12-14T06:18:50Z",
+   "headline": "In Richtung Hamburg unterwegs: Ein Toter und mehrere Verletzte bei Unfall mit Flixbus auf der A24",
+   "headline_en": "One dead after Flixbus coach crashes on way to Hamburg",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-16T20:08:26Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    21
+   ],
+   "this_week": 21,
+   "velocity": 1.4,
+   "markets": {
+    "de": 6,
+    "intl": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Mecklenburg-Vorpommern: Reisebus auf A24 wegen Glätte umgekippt - ein Toter und mehrere Verletzte",
+     "u": "https://www.welt.de/vermischtes/article6b1e4d248324fcf23b7428b2/mecklenburg-vorpommern-reisebus-auf-a24-wegen-glaette-umgekippt-ein-toter-und-mehrere-verletzte.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-13T07:59:09Z"
+    },
+    {
+     "t": "Glätte-Chaos: Reisebus kippt auf A24 um - mehrere Verletzte",
+     "u": "https://www.nzz.ch/panorama/mehrere-verletzte-bei-unfall-mit-flixbus-auf-der-a24-in-deutschland-ld.10091094",
+     "d": "nzz.ch",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-13T08:56:27Z"
+    },
+    {
+     "t": "Flixbus verunglückt auf der A24, Landkreis ruft \"Massenanfall von Verletzten\" aus",
+     "u": "https://www.spiegel.de/panorama/hagenow-hamburg-flixbus-verunglueckt-auf-der-a24-massenanfall-von-verletzten-a-45b6bd2b-a07d-4eee-90d3-86a211f954fd",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-13T08:50:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-13T07:59:09Z",
+   "markets_abroad": 2,
+   "subjects": [],
+   "relevant": false
+  },
+  "5719": {
+   "id": "5719",
+   "first_seen": "2026-12-11T16:08:46Z",
+   "headline": "AfD in Sachsen-Anhalt: ++ Siegmund jetzt bei Merz am Tisch - neuer Finanzminister erlässt Haushaltssperre ++ Liveticker",
+   "headline_en": null,
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-16T20:08:20Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 2.4,
+   "markets": {
+    "de": 10
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "AfD in Sachsen-Anhalt: ++ Siegmund jetzt bei Merz am Tisch - neuer Finanzminister erlässt Haushaltssperre ++ Liveticker",
+     "u": "https://www.welt.de/politik/deutschland/article6b164a5633e2a8e9010e02d4/afd-in-sachsen-anhalt-siegmund-jetzt-bei-merz-am-tisch-neuer-finanzminister-erlaesst-haushaltssperre-liveticker.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-10T14:37:00Z"
+    },
+    {
+     "t": "AfD regiert Sachsen-Anhalt: Neuer Finanzminister Peter Kurth verhängt Haushaltssperre - und nennt Ausnahmen",
+     "u": "https://www.faz.net/aktuell/wirtschaft/afd-regiert-sachsen-anhalt-neuer-finanzminister-peter-kurth-verhaengt-haushaltssperre-und-nennt-ausnahmen-201766244.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-11T17:58:42Z"
+    },
+    {
+     "t": "AfD in Sachsen-Anhalt: Einstellungsstopp für Polizisten - Finanzminister verteidigt Haushaltssperre",
+     "u": "https://www.welt.de/politik/deutschland/article6b1ba334ab5ac9bfce4cd801/afd-in-sachsen-anhalt-einstellungsstopp-fuer-polizisten-finanzminister-verteidigt-haushaltssperre.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-11T08:31:18Z"
+    }
+   ],
+   "abroad_first": "2026-12-09T16:45:00Z",
+   "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
   }
  }
 }
