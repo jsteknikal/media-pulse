@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-16T09:15:46Z",
+  "last_run": "2026-12-16T12:30:58Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 30,
+  "similar_left": 45,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -6722,9 +6722,6 @@
   "3784": {
    "id": "3784",
    "first_seen": "2026-11-12T08:12:03Z",
-   "headline": "Famed ship SS United States to be sunk off coast of Florida",
-   "headline_en": "Famed ship SS United States to be sunk off coast of Florida",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-16T10:01:23Z",
    "weekly": [
@@ -6740,32 +6737,6 @@
     "us": 7
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Famed ship SS United States to be sunk off coast of Florida",
-     "u": "https://www.bbc.com/news/articles/c3x298n87rn2o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-11T18:42:27Z"
-    },
-    {
-     "t": "SS United States Sinking Moved Up to Wednesday Due to Weather Concerns",
-     "u": "https://gcaptain.com/ss-united-states-sinking-moved-up-to-wednesday-due-to-weather-concerns/",
-     "d": "gcaptain.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-10T16:08:17Z"
-    },
-    {
-     "t": "This 1,000 ft ocean liner once carried world leaders. Now it's being sunk deliberately",
-     "u": "https://www.independent.co.uk/news/world/americas/ss-united-states-sinking-ship-reef-florida-b3081522.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-09T09:45:12Z"
-    }
-   ],
    "abroad_first": "2026-11-09T09:45:12Z",
    "markets_abroad": 2,
    "subjects": [],
