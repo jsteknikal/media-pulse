@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-15T21:01:06Z",
+  "last_run": "2026-12-16T00:01:18Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 33,
+  "similar_left": 45,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -4703,9 +4703,6 @@
   "3636": {
    "id": "3636",
    "first_seen": "2026-11-09T06:37:35Z",
-   "headline": "COP31: ما المتوقع من المؤتمر الذي تستضيفه أنطاليا؟ - BBC News عربي",
-   "headline_en": "Video. Turkey: Delegates arrive in Antalya as COP31 climate talks begin",
-   "headline_fi": "Keskuskauppakamari: Päästövähennykset eivät enää yksin riitä – ilmastonmuutokseen on myös sopeuduttava",
    "state": "acceleration",
    "last_seen": "2026-11-15T21:53:51Z",
    "weekly": [
@@ -4723,32 +4720,6 @@
     "intl": 4
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "COP31: ما المتوقع من المؤتمر الذي تستضيفه أنطاليا؟ - BBC News عربي",
-     "u": "https://www.bbc.com/arabic/articles/crwydygxj948o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ar",
-     "p": "2026-11-09T17:57:35Z"
-    },
-    {
-     "t": "Lektion gelernt? Die EU will nicht mehr zahlen und fährt ohne...",
-     "u": "https://www.diepresse.com/41414359/lektion-gelernt-die-eu-faehrt-ohne-geld-zur-klimakonferenz",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-09T04:57:53Z"
-    },
-    {
-     "t": "Video. Turkey: Delegates arrive in Antalya as COP31 climate talks begin",
-     "u": "https://www.euronews.com/video/2026/11/09/turkey-delegates-arrive-in-antalya-as-cop31-climate-talks-begin",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-09T21:23:15Z"
-    }
-   ],
    "abroad_first": "2026-11-03T17:17:42Z",
    "markets_abroad": 3,
    "subjects": [
@@ -4760,10 +4731,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-09T03:30:35Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20253881",
-    "t": "YK:n ilmastokokouksessa alkaa Turkissa - nyt väännetään sähköistymisestä, joka voisi vähentää maailman päästöjä isosti",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-09T09:45:39Z"
@@ -5392,9 +5360,6 @@
   "3718": {
    "id": "3718",
    "first_seen": "2026-11-10T19:22:20Z",
-   "headline": "Букеровскую премию 2026 года получил фантаст М. Джон Харрисон за роман \"Конец всего\" о мире после катастрофы",
-   "headline_en": "A bleak Booker winner for our chaotic times - will readers come along for the ride?",
-   "headline_fi": "Kaikkien aikojen vanhimman Booker-voittajan teos heijastelee tekoälyyn liittyviä huolia",
    "state": "emergence",
    "last_seen": "2026-11-15T21:54:05Z",
    "weekly": [
@@ -5412,32 +5377,6 @@
     "se": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Букеровскую премию 2026 года получил фантаст М. Джон Харрисон за роман \"Конец всего\" о мире после катастрофы",
-     "u": "https://www.bbc.com/russian/articles/c893z3x9ggyxo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ru",
-     "p": "2026-11-09T23:52:38Z"
-    },
-    {
-     "t": "M. John Harrison gewinnt renommierten Booker-Literaturpreis mit \"The End of Everything\"",
-     "u": "https://www.spiegel.de/kultur/literatur/booker-prize-2026-m-john-harrison-gewinnt-mit-the-end-of-everything-a-567ec0d9-94d9-41dd-b0f9-0d59bf068b6b",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-10T02:37:00Z"
-    },
-    {
-     "t": "London: M. John Harrison erhält als ältester Autor den Booker Prize",
-     "u": "https://www.welt.de/kultur/article6af24bded0fb1ac9ce0ed320/london-m-john-harrison-erhaelt-als-aeltester-autor-den-booker-prize.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-09T23:09:00Z"
-    }
-   ],
    "abroad_first": "2026-11-09T22:00:20Z",
    "markets_abroad": 3,
    "subjects": [
@@ -5449,10 +5388,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-10T01:57:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/kulttuuri/art-2000012400261.html",
-    "t": "Kaikkien aikojen vanhimman Booker-voittajan teos heijastelee tekoälyyn liittyviä huolia",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-10T20:01:06Z"
@@ -5490,9 +5426,6 @@
   "3704": {
    "id": "3704",
    "first_seen": "2026-11-10T07:09:44Z",
-   "headline": "Trump reverses stance, alleges fraud in recent US midterm elections",
-   "headline_en": "Trump reverses stance, alleges fraud in recent US midterm elections",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-15T21:54:16Z",
    "weekly": [
@@ -5511,32 +5444,6 @@
     "us": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Trump reverses stance, alleges fraud in recent US midterm elections",
-     "u": "https://www.aljazeera.com/news/2026/11/9/trump-reverses-stance-alleges-fraud-in-recent-us-midterm-elections",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-09T19:07:42Z"
-    },
-    {
-     "t": "Midterms: Donald Trump zweifelt Ergebnis der Kongresswahlen an",
-     "u": "https://www.spiegel.de/ausland/midterms-donald-trump-zweifelt-ergebnis-der-kongresswahlen-an-a-a0d13855-57bc-4dde-8603-8665263fee25",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-09T19:57:00Z"
-    },
-    {
-     "t": "Trump ifrågasätter resultatet i mellanårsvalet",
-     "u": "https://www.svt.se/nyheter/utrikes/trump-ifragasatter-resultatet-i-mellanarsvalet",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-09T15:45:56Z"
-    }
-   ],
    "abroad_first": "2026-11-09T15:19:06Z",
    "markets_abroad": 5,
    "subjects": [],
@@ -5567,9 +5474,6 @@
   "3641": {
    "id": "3641",
    "first_seen": "2026-11-09T06:37:38Z",
-   "headline": "Trump kritisiert eigene Abschiebepolitik: \"Wir haben auch Leute abgeholt, die gute Jobs hatten\"",
-   "headline_en": "Trump Says Immigration Crackdown May Have 'Hurt' Republicans in Midterms",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-15T21:54:15Z",
    "weekly": [
@@ -5587,32 +5491,6 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Trump kritisiert eigene Abschiebepolitik: \"Wir haben auch Leute abgeholt, die gute Jobs hatten\"",
-     "u": "https://www.welt.de/politik/ausland/article6af1a4b3a389bc337cfcb109/trump-kritisiert-eigene-abschiebepolitik-wir-haben-auch-leute-abgeholt-die-gute-jobs-hatten.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-11T16:01:11Z"
-    },
-    {
-     "t": "Trump Says Immigration Crackdown May Have 'Hurt' Republicans in Midterms",
-     "u": "https://www.nytimes.com/2026/11/08/us/politics/trump-immigration-crackdown-republicans-midterms.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-09T03:16:26Z"
-    },
-    {
-     "t": "Trump dice que su política de deportación \"quizá fue demasiado dura\" para votantes en las elecciones",
-     "u": "https://apnews.com/article/trump-inmigracion-elecciones-votantes-deportaciones-republicanos-ae380d51eac7bce90d8e110134b26591",
-     "d": "apnews.com",
-     "c": "us",
-     "l": "es",
-     "p": "2026-11-09T02:47:05Z"
-    }
-   ],
    "abroad_first": "2026-11-09T02:31:34Z",
    "markets_abroad": 4,
    "subjects": [
@@ -5626,10 +5504,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-08T21:05:27Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20255758",
-    "t": "Maastakarkotuspolitiikka ollut liian kovaa, sanoo Trump CBS: lle",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-12T09:30:55Z"
@@ -5853,9 +5728,6 @@
   "3698": {
    "id": "3698",
    "first_seen": "2026-11-10T07:09:27Z",
-   "headline": "Turkey steel plant blast kills at least 17",
-   "headline_en": "Turkey steel plant blast kills at least 17",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-15T21:54:27Z",
    "weekly": [
@@ -5872,32 +5744,6 @@
     "uk": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Turkey steel plant blast kills at least 17",
-     "u": "https://www.euronews.com/2026/11/09/a-huge-explosion-at-a-steel-factory-in-western-turkey-has-left-at-least-17-people-dead-and",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-09T20:14:35Z"
-    },
-    {
-     "t": "Turkey: Workers killed in Izmir steel plant blast",
-     "u": "https://www.dw.com/en/turkey-workers-killed-in-izmir-steel-plant-blast/a-79900748",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-09T15:52:52Z"
-    },
-    {
-     "t": "Explosion in Stahlwerk in Izmir: 16 Tote",
-     "u": "https://www.faz.net/aktuell/gesellschaft/ungluecke/explosion-in-stahlwerk-in-izmir-16-tote-201667382.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-09T18:21:55Z"
-    }
-   ],
    "abroad_first": "2026-11-09T13:30:28Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -6000,9 +5846,6 @@
   "3711": {
    "id": "3711",
    "first_seen": "2026-11-10T19:22:12Z",
-   "headline": "Qatar LNG Loadings Pick Up to Around Half of Pre-War Levels",
-   "headline_en": "Qatar LNG Loadings Pick Up to Around Half of Pre-War Levels",
-   "headline_fi": "Yhdysvallat pidättäytyy iskuista Iraniin, sanoo Trump",
    "state": "emergence",
    "last_seen": "2026-11-15T21:54:26Z",
    "weekly": [
@@ -6022,32 +5865,6 @@
     "de": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Qatar LNG Loadings Pick Up to Around Half of Pre-War Levels",
-     "u": "https://gcaptain.com/qatar-lng-loadings-pick-up-to-around-half-of-pre-war-levels/",
-     "d": "gcaptain.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-10T12:48:01Z"
-    },
-    {
-     "t": "'Positive momentum': Is the US war on Iran about to end?",
-     "u": "https://www.aljazeera.com/news/2026/11/10/positive-momentum-is-the-us-war-on-iran-about-to-end",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-10T15:18:32Z"
-    },
-    {
-     "t": "Trump om Irankriget: \"I princip över",
-     "u": "https://www.di.se/nyheter/trump-om-irankriget-i-princip-over/",
-     "d": "di.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-10T04:12:53Z"
-    }
-   ],
    "abroad_first": "2026-11-08T20:13:00Z",
    "markets_abroad": 5,
    "subjects": [
@@ -6059,10 +5876,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-10T03:29:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012400259.html",
-    "t": "Trump: Sota Iranissa \"käytännössä\" ohi",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-11T21:04:31Z"
@@ -7625,9 +7439,6 @@
   "3817": {
    "id": "3817",
    "first_seen": "2026-11-13T08:44:01Z",
-   "headline": "US Senate Banking Committee chair calls on Jensen Huang, Lutnick to testify",
-   "headline_en": "Stocks recover from Nvidia whiplash, dollar climbs with US yields",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-15T21:53:57Z",
    "weekly": [
@@ -7645,32 +7456,6 @@
     "us": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Nvidia-Affäre: Jensen Huang und Trumps Handelsminister Lutnick müssen sich im Senat erklären",
-     "u": "https://www.spiegel.de/ausland/nvidia-affaere-jensen-huang-und-trumps-handelsminister-lutnick-muessen-sich-im-senat-erklaeren-a-14e96682-03e3-4763-a673-f16a0bcfd5d1",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-13T04:04:00Z"
-    },
-    {
-     "t": "エヌビディア前ＣＥＯと商務長官の議会証言要請＝上院委員長",
-     "u": "https://www.reuters.com/jp/business/WKAU7DU7XFOWLDY6CBNVQL74OI-2026-11-13/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-13T02:09:00Z"
-    },
-    {
-     "t": "Stocks recover from Nvidia whiplash, dollar climbs with US yields",
-     "u": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-13/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-13T01:55:38Z"
-    }
-   ],
    "abroad_first": "2026-11-13T00:15:33Z",
    "markets_abroad": 4,
    "subjects": [
@@ -7683,10 +7468,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-11T22:41:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/taloussanomat/art-2000012406061.html",
-    "t": "WSJ: Nvidia valmistautuu erottamaan johtajansa - jo toinen väitetty salasuhde paljastui",
-    "s": 0.855
+    "d": "is.fi"
    },
    "fi_count": 5,
    "arrived_at": "2026-11-15T09:00:57Z"
@@ -8056,9 +7838,6 @@
   "3722": {
    "id": "3722",
    "first_seen": "2026-11-10T19:22:23Z",
-   "headline": "Resolution om riksrätt mot Hegseth lagd",
-   "headline_en": "Photos: Crowds greet Pope Leo in Argentina after 40-year wait",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-15T21:54:17Z",
    "weekly": [
@@ -8075,32 +7854,6 @@
     "uk": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Photos: Crowds greet Pope Leo in Argentina after 40-year wait",
-     "u": "https://www.aljazeera.com/gallery/2026/11/10/photos-historic-crowds-greet-pope-leo-xiv-in-argentina-after-40-year-wait",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-10T17:48:27Z"
-    },
-    {
-     "t": "Pope Leo draws 2.5 million to Argentina mass, warns against austerity",
-     "u": "https://www.dw.com/en/pope-leo-draws-25-million-in-buenos-aires-renews-warning-over-mileis-austerity/a-79904137",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-09T18:38:44Z"
-    },
-    {
-     "t": "Pope meets with clergy abuse survivors in Argentina",
-     "u": "https://www.aljazeera.com/news/2026/11/9/pope-meets-with-clergy-abuse-survivors-in-argentina",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-09T22:14:37Z"
-    }
-   ],
    "abroad_first": "2026-11-09T18:38:44Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -8558,9 +8311,6 @@
   "3725": {
    "id": "3725",
    "first_seen": "2026-11-10T19:22:26Z",
-   "headline": "Judo star Teddy Riner announces plan to run in France's presidential election",
-   "headline_en": "Judo star Teddy Riner announces plan to run in France's presidential election",
-   "headline_fi": "Judotähti Teddy Riner ilmoittautui mukaan presidenttikisaan",
    "state": "emergence",
    "last_seen": "2026-11-15T21:53:29Z",
    "weekly": [
@@ -8580,32 +8330,6 @@
     "de": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Judo star Teddy Riner announces plan to run in France's presidential election",
-     "u": "https://www.theguardian.com/world/2026/nov/09/judo-star-teddy-riner-plan-france-presidential-election",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-09T16:24:50Z"
-    },
-    {
-     "t": "Un magma de 39 candidatos para sustituir a Macron en Francia",
-     "u": "https://elpais.com/internacional/2026-11-11/un-magma-de-39-candidatos-para-sustituir-a-macron-en-francia.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-11-11T04:40:00Z"
-    },
-    {
-     "t": "Three-time Olympic judo champion announces bid for French presidency",
-     "u": "https://www.independent.co.uk/sport/olympics/teddy-riner-french-presidency-emmanuel-macron-b3081659.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-09T11:56:18Z"
-    }
-   ],
    "abroad_first": "2026-11-09T11:43:05Z",
    "markets_abroad": 5,
    "subjects": [],
