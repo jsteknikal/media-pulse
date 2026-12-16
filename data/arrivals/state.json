@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-16T00:01:18Z",
+  "last_run": "2026-12-16T03:15:41Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 32,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24233,7 +24233,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-15T21:01:06Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25222,7 +25222,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-15T21:01:06Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26262,7 +26262,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-15T21:01:06Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26388,43 +26388,27 @@
   "5356": {
    "id": "5356",
    "first_seen": "2026-12-08T13:27:27Z",
-   "headline": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
-   "headline_en": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+   "headline": "Live updates: White House taps $300M from TikTok settlement to pay for Trump's DC construction projects",
+   "headline_en": "Live updates: White House taps $300M from TikTok settlement to pay for Trump's DC construction projects",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-13T17:48:39Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-14T06:19:32Z",
    "weekly": [
     0,
     0,
-    0,
-    27
+    10,
+    17
    ],
-   "this_week": 27,
-   "velocity": 5,
+   "this_week": 17,
+   "velocity": 1.7,
    "markets": {
     "us": 3,
-    "intl": 1,
-    "uk": 3,
-    "se": 2
+    "uk": 2,
+    "se": 2,
+    "intl": 3
    },
-   "outlets": 7,
+   "outlets": 8,
    "samples": [
-    {
-     "t": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
-     "u": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-07T00:17:12Z"
-    },
-    {
-     "t": "White House taps US$300 million from TikTok settlement for Trump's projects",
-     "u": "https://www.scmp.com/news/world/united-states-canada/article/3377199/white-house-taps-us300-million-tiktok-settlement-trumps-construction-projects",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-07T22:37:22Z"
-    },
     {
      "t": "Live updates: White House taps $300M from TikTok settlement to pay for Trump's DC construction projects",
      "u": "https://apnews.com/live/trump-politics-congress-news-updates-12-8-2026",
@@ -26432,11 +26416,29 @@
      "c": "us",
      "l": "en",
      "p": "2026-12-08T06:48:00Z"
+    },
+    {
+     "t": "Senate Democrats Ask How $300 Million Was Transferred to Fund D.C. Makeover",
+     "u": "https://www.nytimes.com/2026/12/11/us/politics/senate-democrats-300-million-tiktok.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-11T13:00:05Z"
+    },
+    {
+     "t": "Seth Meyers on Trump's DC vanity projects: 'Blatantly unconstitutional stuff'",
+     "u": "https://www.theguardian.com/culture/2026/dec/09/seth-meyers-trump-construction-dc",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-09T15:51:12Z"
     }
    ],
    "abroad_first": "2026-12-07T00:00:00Z",
    "markets_abroad": 4,
-   "subjects": [],
+   "subjects": [
+    "business"
+   ],
    "relevant": false
   },
   "5178": {
@@ -26994,14 +26996,14 @@
    "headline_en": "Tomorrow's water security solutions must include rain enhancement | The National",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-13T17:48:35Z",
+   "last_seen": "2026-12-14T18:36:10Z",
    "weekly": [
-    0,
-    5,
+    1,
     4,
-    22
+    9,
+    17
    ],
-   "this_week": 22,
+   "this_week": 17,
    "velocity": 7.666666666666667,
    "markets": {
     "intl": 9,
@@ -27040,7 +27042,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-14T03:45:43Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27720,7 +27722,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-15T21:01:06Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27780,7 +27782,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-15T21:01:06Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28216,7 +28218,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-12T11:45:40Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29383,7 +29385,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-15T21:01:06Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29751,7 +29753,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-15T21:01:06Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29810,7 +29812,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-15T21:01:06Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29871,7 +29873,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-15T21:01:06Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30106,7 +30108,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-15T21:01:06Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30167,7 +30169,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-15T21:01:06Z",
+   "checked": "2026-12-16T03:15:41Z",
    "check_how": "url",
    "check_error": null
   },
