@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-16T15:37:27Z",
+  "last_run": "2026-12-16T18:45:42Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 31,
+  "similar_left": 45,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
