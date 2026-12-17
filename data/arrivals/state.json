@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-17T10:15:55Z",
+  "last_run": "2026-12-17T13:30:56Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 30,
+  "similar_left": 45,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -5716,9 +5716,6 @@
   "3733": {
    "id": "3733",
    "first_seen": "2026-11-11T07:42:12Z",
-   "headline": "米司法省、英基地攻撃準備で3人起訴　拘置所から計画調整か",
-   "headline_en": "Three Iran-backed suspects plotted attacks including RAF Fairford incident, US says",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-17T10:27:28Z",
    "weekly": [
@@ -5737,32 +5734,6 @@
     "es": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "米司法省、英基地攻撃準備で3人起訴　拘置所から計画調整か",
-     "u": "https://www.reuters.com/jp/world/security/JW5C2ESXA5LJXLFHNMDUR6RSZQ-2026-11-10/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-10T23:46:17Z"
-    },
-    {
-     "t": "واشنطن تتهم ثلاثة أشخاص مرتبطين بإيران بالتخطيط لهجمات، بينها استهداف قاعدة جوية في بريطانيا - BBC News عربي",
-     "u": "https://www.bbc.com/arabic/articles/c8dx16z6kyw5o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ar",
-     "p": "2026-11-11T04:48:03Z"
-    },
-    {
-     "t": "英國皇家空軍費爾福德基地反恐調查：美國稱三伊朗關聯者策劃",
-     "u": "https://www.bbc.com/zhongwen/articles/cmx20xpn40zyo/trad",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "zh",
-     "p": "2026-11-11T03:12:53Z"
-    }
-   ],
    "abroad_first": "2026-11-10T20:46:12Z",
    "markets_abroad": 5,
    "subjects": [
@@ -5774,10 +5745,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-10T21:01:51Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20256215",
-    "t": "Kolmea miestä syytetään terrori-iskun suunnitellusta Fairford lentotukikohtaan",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-11T21:04:31Z"
@@ -6868,9 +6836,6 @@
   "3852": {
    "id": "3852",
    "first_seen": "2026-11-14T09:14:26Z",
-   "headline": "Näin lennonjohto ilmoitti valtakunnallisesta lentokiellosta",
-   "headline_en": "Live Updates: FAA Declares Nationwide Ground Stop of Flights",
-   "headline_fi": "Näin lennonjohto ilmoitti valtakunnallisesta lentokiellosta",
    "state": "emergence",
    "last_seen": "2026-11-17T10:27:31Z",
    "weekly": [
@@ -6889,32 +6854,6 @@
     "de": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Live Updates: FAA Declares Nationwide Ground Stop of Flights",
-     "u": "https://www.nytimes.com/live/2026/11/13/us/ground-stop-nationwide-flights-faa/nationwide-ground-stop-flights-faa",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-13T21:24:05Z"
-    },
-    {
-     "t": "Claves del cierre del espacio aéreo en Estados Unidos: qué se sabe del fallo que ha dejado en tierra todos los vuelos",
-     "u": "https://elpais.com/us/2026-11-13/claves-del-cierre-del-espacio-aereo-en-estados-unidos-que-se-sabe-del-fallo-que-ha-dejado-en-tierra-todos-los-vuelos.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-11-13T23:39:38Z"
-    },
-    {
-     "t": "US FAA grounds all departing flights due to extraordinary circumstance, safety reasons",
-     "u": "https://www.reuters.com/world/us/faa-issues-national-ground-stop-due-extraordinary-circumstance-reasons-safety-2026-11-13/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-13T21:08:34Z"
-    }
-   ],
    "abroad_first": "2026-11-13T21:08:34Z",
    "markets_abroad": 4,
    "subjects": [],
