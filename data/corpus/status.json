@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-17T10:01:09Z",
+ "last_run": "2026-12-17T10:15:55Z",
  "source": "corpus-api",
  "high_water": "2026-12-17T09:52:51Z",
  "recent": {
@@ -65,8 +65,8 @@
   "9ec6b5634621": "2026-12-17T09:52:51Z"
  },
  "pages": 1,
- "received": 78,
- "tagged": 30,
+ "received": 60,
+ "tagged": 0,
  "rebuilt": false,
  "markets": [
   "de",

@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-17T07:15:45Z",
+  "last_run": "2026-12-17T10:15:55Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 30,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24046,7 +24046,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -24475,53 +24475,53 @@
   "5164": {
    "id": "5164",
    "first_seen": "2026-12-05T11:23:58Z",
-   "headline": "Macron calls for Zelensky invite to G20 summit in Miami",
-   "headline_en": "Macron calls for Zelensky invite to G20 summit in Miami",
-   "headline_fi": "Stubb osallistuu G20-kokoukseen Trumpin kutsusta",
+   "headline": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
+   "headline_en": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
+   "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-14T06:18:34Z",
+   "last_seen": "2026-12-17T08:44:47Z",
    "weekly": [
-    1,
-    5,
-    23,
-    54
+    27,
+    77,
+    96,
+    733
    ],
-   "this_week": 54,
-   "velocity": 1.65,
+   "this_week": 733,
+   "velocity": 7.635416666666667,
    "markets": {
-    "intl": 5,
-    "fi": 2,
+    "intl": 6,
+    "es": 1,
     "de": 3
    },
-   "outlets": 6,
+   "outlets": 10,
    "samples": [
     {
-     "t": "Macron calls for Zelensky invite to G20 summit in Miami",
-     "u": "https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/",
-     "d": "kyivindependent.com",
+     "t": "Trump says Putin agreed to Ukraine holiday ceasefires, prisoner swap",
+     "u": "https://www.channelnewsasia.com/world/trump-putin-russia-ukraine-ceasefire-holiday-prisoner-swap-6711246",
+     "d": "channelnewsasia.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-12T11:01:38Z"
+     "p": "2026-12-11T18:39:48Z"
     },
     {
-     "t": "Breaking news. - Trump says Putin has agreed to festive truces in Ukraine",
-     "u": "https://www.euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap",
-     "d": "euronews.com",
+     "t": "Trump says Putin agrees to 2 holiday ceasefires with Ukraine",
+     "u": "https://www.scmp.com/news/world/russia-central-asia/article/3377805/trump-says-putin-agrees-2-holiday-ceasefires-ukraine",
+     "d": "scmp.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-11T17:40:24Z"
+     "p": "2026-12-11T17:44:48Z"
     },
     {
-     "t": "Treffen in Florida: Putin nimmt per Zoom an G20-Gipfel teil - Außenminister Lawrow reist nach Miami",
-     "u": "https://www.welt.de/politik/ausland/article6b1dff91d86eb1fbaaa1854f/treffen-in-florida-putin-nimmt-per-zoom-an-g20-gipfel-teil-aussenminister-lawrow-reist-nach-miami.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-13T02:25:32Z"
+     "t": "Ukraine and Russia carry out largest POW exchange of the war",
+     "u": "https://english.elpais.com/international/2026-12-15/ukraine-and-russia-carry-out-largest-pow-exchange-of-the-war.html",
+     "d": "english.elpais.com",
+     "c": "es",
+     "l": "en",
+     "p": "2026-12-15T12:56:54Z"
     }
    ],
    "abroad_first": "2026-12-04T15:08:17Z",
-   "markets_abroad": 2,
+   "markets_abroad": 3,
    "subjects": [
     "geopolitics"
    ],
@@ -25035,7 +25035,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27535,25 +27535,25 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
   },
   "5647": {
    "id": "5647",
    "first_seen": "2026-12-11T16:07:54Z",
-   "headline": "Wall Street: Erneute Verkaufswelle | Nscale hat Finanzierungsprobleme",
+   "headline": "Nvidia-Partner Nscale stoppt Bau von Rechenzentrum für Anthropic",
    "headline_en": "The AI Boom Is Running Into A Neocloud Financing Problem",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T20:08:14Z",
+   "last_seen": "2026-12-17T08:45:19Z",
    "weekly": [
     0,
     0,
-    1,
-    53
+    16,
+    39
    ],
-   "this_week": 53,
+   "this_week": 39,
    "velocity": 52,
    "markets": {
     "de": 2,
@@ -27595,7 +27595,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28069,16 +28069,16 @@
    "headline": "Forskare säger sig ha hackat sex länders immigrationssystem",
    "headline_en": "Immigration systems breach exposes high-profile travel documents",
    "headline_fi": "BBC: Harryn, Meghanin ja Tony Blairin passit näyttävät paljastuneen tietomurrossa",
-   "state": "emergence",
-   "last_seen": "2026-12-16T20:07:59Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-17T08:45:23Z",
    "weekly": [
     0,
     0,
-    0,
-    52
+    1,
+    51
    ],
-   "this_week": 52,
-   "velocity": 10,
+   "this_week": 51,
+   "velocity": 51,
    "markets": {
     "fi": 2,
     "de": 2,
@@ -28485,14 +28485,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T20:07:49Z",
+   "last_seen": "2026-12-17T08:44:45Z",
    "weekly": [
     3,
     7,
-    9,
-    83
+    34,
+    71
    ],
-   "this_week": 83,
+   "this_week": 71,
    "velocity": 8.88888888888889,
    "markets": {
     "de": 10
@@ -28536,7 +28536,7 @@
    "headline_en": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T20:07:50Z",
+   "last_seen": "2026-12-17T08:45:01Z",
    "weekly": [
     0,
     0,
@@ -28589,7 +28589,7 @@
    "headline_en": "Ukrainian general among those killed in car blast in Kyiv",
    "headline_fi": "Mediat: Ukrainalaiskenraali kuoli autopommi-iskussa Kiovassa",
    "state": "emergence",
-   "last_seen": "2026-12-16T20:09:03Z",
+   "last_seen": "2026-12-17T08:46:07Z",
    "weekly": [
     0,
     0,
@@ -28698,7 +28698,7 @@
    "headline_en": "Ukraine war latest: General, officers killed in Kyiv car bombing attack, source says (Graphic Content)",
    "headline_fi": "Venäjä iski poikkeuksellisen julmasti - kymmeniä kuollut ja loukkaantunut",
    "state": "emergence",
-   "last_seen": "2026-12-16T20:09:23Z",
+   "last_seen": "2026-12-17T08:46:20Z",
    "weekly": [
     0,
     0,
@@ -28876,7 +28876,7 @@
    "headline_en": "Ryanair data breach exposes details of half a million passengers",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T20:08:58Z",
+   "last_seen": "2026-12-17T08:46:04Z",
    "weekly": [
     0,
     0,
@@ -29011,14 +29011,14 @@
    "headline_en": "Serbia begins national mourning after deadly factory blast",
    "headline_fi": "Serbian jättimäisessä tehdasräjähdyksessä kuollut toistakymmentä ja loukkaantunut noin 1 600 ihmistä",
    "state": "emergence",
-   "last_seen": "2026-12-16T20:07:46Z",
+   "last_seen": "2026-12-17T08:44:46Z",
    "weekly": [
     0,
     0,
     0,
-    230
+    235
    ],
-   "this_week": 230,
+   "this_week": 235,
    "velocity": 43,
    "markets": {
     "fi": 2,
@@ -29079,14 +29079,14 @@
    "headline_en": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T20:08:57Z",
+   "last_seen": "2026-12-17T08:45:09Z",
    "weekly": [
     7,
     0,
     2,
-    32
+    33
    ],
-   "this_week": 32,
+   "this_week": 33,
    "velocity": 16,
    "markets": {
     "us": 1,
@@ -29148,7 +29148,7 @@
    "headline_en": "The World in Brief: Russia and Ukraine signal support for ceasefire; America's government avoids shutdown",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T20:09:13Z",
+   "last_seen": "2026-12-17T08:46:13Z",
    "weekly": [
     0,
     0,
@@ -29197,25 +29197,25 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
   },
   "5760": {
    "id": "5760",
    "first_seen": "2026-12-12T16:59:40Z",
-   "headline": "Netflix kauft US-Rechte an Fußball-WM 2030 und 2034",
+   "headline": "Stämmer Doechii för virala låten",
    "headline_en": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
    "headline_fi": "3,75 miljardia! Netflix sai MM-kisat käsittämättömällä tarjouksella",
    "state": "acceleration",
-   "last_seen": "2026-12-16T20:08:07Z",
+   "last_seen": "2026-12-17T08:45:06Z",
    "weekly": [
     0,
     0,
-    1,
-    25
+    2,
+    26
    ],
-   "this_week": 25,
+   "this_week": 26,
    "velocity": 24,
    "markets": {
     "de": 1,
@@ -29273,18 +29273,18 @@
   "5851": {
    "id": "5851",
    "first_seen": "2026-12-13T17:47:41Z",
-   "headline": "Joulun sääennusteessa merkki, \"jota ei kukaan toivo\"",
+   "headline": "Ensin lumipyry, sitten silkkaa vettä - jouluksi voi tulla vielä sääkäänne",
    "headline_en": null,
    "headline_fi": "Joulun sääennusteessa merkki, \"jota ei kukaan toivo\"",
    "state": "acceleration",
-   "last_seen": "2026-12-16T20:07:45Z",
+   "last_seen": "2026-12-17T08:44:50Z",
    "weekly": [
-    29,
-    29,
-    22,
-    62
+    18,
+    24,
+    25,
+    54
    ],
-   "this_week": 62,
+   "this_week": 54,
    "velocity": 2.8181818181818183,
    "markets": {
     "fi": 10
@@ -29382,7 +29382,7 @@
    "headline_en": "Ethel Caterham, world's oldest person, dies at 117",
    "headline_fi": "Maailman vanhin ihminen on kuollut 117-vuotiaana",
    "state": "emergence",
-   "last_seen": "2026-12-16T20:09:14Z",
+   "last_seen": "2026-12-17T08:46:14Z",
    "weekly": [
     0,
     0,
@@ -29507,22 +29507,22 @@
    "headline_en": "Narendra Modi praises 'new momentum' in India-Canada ties during stadium speech to thousands",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T20:07:56Z",
+   "last_seen": "2026-12-17T08:45:06Z",
    "weekly": [
     2,
     1,
-    3,
-    35
+    8,
+    33
    ],
-   "this_week": 35,
-   "velocity": 25,
+   "this_week": 33,
+   "velocity": 4.125,
    "markets": {
-    "uk": 3,
+    "uk": 2,
+    "us": 2,
     "intl": 4,
-    "us": 1,
     "de": 2
    },
-   "outlets": 6,
+   "outlets": 7,
    "samples": [
     {
      "t": "Narendra Modi praises 'new momentum' in India-Canada ties during stadium speech to thousands",
@@ -29533,30 +29533,30 @@
      "p": "2026-12-12T07:53:30Z"
     },
     {
+     "t": "Carney, Back From G20 Summit, Says 'No One Can Tell Us What to Do'",
+     "u": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-16T23:44:38Z"
+    },
+    {
      "t": "Modi's Canada visit marks new chapter in ties as countries seek trade deal",
      "u": "https://www.channelnewsasia.com/asia/india-modi-canada-visit-mark-carney-trade-deal-6710086",
      "d": "channelnewsasia.com",
      "c": "intl",
      "l": "en",
      "p": "2026-12-11T09:13:42Z"
-    },
-    {
-     "t": "Modi visits Canada, critics accuse Carney of 'appeasement'",
-     "u": "https://www.channelnewsasia.com/world/modi-visits-canada-critics-accuse-carney-appeasement-6709656",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-11T08:08:00Z"
     }
    ],
    "abroad_first": "2026-12-09T23:55:30Z",
    "markets_abroad": 4,
    "subjects": [
-    "business",
-    "geopolitics"
+    "geopolitics",
+    "business"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29615,7 +29615,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29676,7 +29676,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29742,7 +29742,7 @@
    "headline_en": "Mourners pay tribute to Punch the lonely monkey in Japan",
    "headline_fi": "Someilmiöksi noussut apinavauva Punch on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-16T20:09:00Z",
+   "last_seen": "2026-12-17T08:46:06Z",
    "weekly": [
     0,
     0,
@@ -29750,7 +29750,7 @@
     26
    ],
    "this_week": 26,
-   "velocity": 4.8,
+   "velocity": 5.2,
    "markets": {
     "intl": 3,
     "fi": 2,
@@ -29769,20 +29769,20 @@
      "p": "2026-12-12T11:03:56Z"
     },
     {
-     "t": "Japan: Fans of Punch gather at zoo to mourn his death",
-     "u": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-12-12T15:49:17Z"
-    },
-    {
      "t": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
      "u": "https://www.reuters.com/world/japan-fans-mourn-death-punch-lonely-monkey-with-flowers-2026-12-12/",
      "d": "reuters.com",
      "c": "intl",
      "l": "en",
      "p": "2026-12-12T08:18:47Z"
+    },
+    {
+     "t": "Internetstar aus Japan: Der kleine Affe Punch ist tot",
+     "u": "https://www.spiegel.de/panorama/japan-der-kleine-affe-punch-ist-tot-a-690089da-7f82-45b8-93a6-c0bb8bd73318",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-11T10:19:00Z"
     }
    ],
    "abroad_first": "2026-12-11T09:17:46Z",
@@ -29921,21 +29921,21 @@
    "headline": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, 'not an accelerant'",
    "headline_en": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, 'not an accelerant'",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-16T20:07:54Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-17T08:45:03Z",
    "weekly": [
     0,
     0,
-    0,
-    25
+    1,
+    24
    ],
-   "this_week": 25,
-   "velocity": 4.6,
+   "this_week": 24,
+   "velocity": 24,
    "markets": {
-    "uk": 1,
-    "us": 1,
+    "uk": 2,
     "intl": 6,
-    "de": 2
+    "us": 1,
+    "de": 1
    },
    "outlets": 9,
    "samples": [
@@ -29948,33 +29948,42 @@
      "p": "2026-12-13T03:46:04Z"
     },
     {
-     "t": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
-     "u": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-11T06:29:27Z"
-    },
-    {
      "t": "Australia's Albanese calls for human oversight as AI cyberattacks escalate",
      "u": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate",
      "d": "aljazeera.com",
      "c": "intl",
      "l": "en",
      "p": "2026-12-14T03:41:08Z"
+    },
+    {
+     "t": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
+     "u": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-11T06:29:27Z"
     }
    ],
    "abroad_first": "2026-12-10T21:45:00Z",
    "markets_abroad": 4,
    "subjects": [
     "tech",
-    "business",
-    "policy"
+    "policy",
+    "business"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
-   "check_error": null
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-16T21:56:43Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20262809",
+    "t": "Trump sanoo keskustelleensa tekoälyn rajoituksista Kiinan presidentin Xi:n kanssa",
+    "s": 0.845
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-17T10:15:55Z"
   },
   "5889": {
    "id": "5889",
@@ -30183,10 +30192,10 @@
    "id": "5884",
    "first_seen": "2026-12-14T06:18:31Z",
    "headline": "People displaced by deadly quake in China face freezing temperatures",
-   "headline_en": "At least 39 people killed after strong 5.8-earthquake hits northwestern China",
+   "headline_en": "People displaced by deadly quake in China face freezing temperatures",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T20:08:03Z",
+   "last_seen": "2026-12-17T08:45:26Z",
    "weekly": [
     0,
     0,
@@ -30194,42 +30203,41 @@
     51
    ],
    "this_week": 51,
-   "velocity": 2.4,
+   "velocity": 10.2,
    "markets": {
-    "de": 1,
+    "intl": 4,
     "uk": 4,
-    "intl": 2,
-    "se": 2
+    "de": 2
    },
-   "outlets": 8,
+   "outlets": 6,
    "samples": [
     {
-     "t": "Hunderte Helfer im Einsatz: Zahlreiche Tote nach Erdbeben im Nordwesten Chinas",
-     "u": "https://www.spiegel.de/panorama/china-tote-und-verletzte-nach-erdbeben-in-gansu-a-68ccad77-2de9-49e4-8135-2d58c14c6c14",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-14T04:10:00Z"
-    },
-    {
-     "t": "At least 39 people killed after strong 5.8-earthquake hits northwestern China",
-     "u": "https://www.independent.co.uk/asia/china/china-earthquake-death-toll-gansu-huining-county-b3101998.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-14T03:37:07Z"
-    },
-    {
-     "t": "At least 39 killed in China's Gansu province after powerful earthquake",
-     "u": "https://www.euronews.com/2026/12/14/powerful-58-magnitude-earthquake-kills-at-least-39-people-in-chinas-northwestern-gansu-pro",
+     "t": "People displaced by deadly quake in China face freezing temperatures",
+     "u": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
      "d": "euronews.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-14T04:03:18Z"
+     "p": "2026-12-15T05:00:39Z"
+    },
+    {
+     "t": "People displaced by deadly earthquake in northwest China face freezing temperatures",
+     "u": "https://www.independent.co.uk/news/people-china-cctv-snow-gansu-b3102739.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-15T04:21:24Z"
+    },
+    {
+     "t": "Is it safe to travel to China after at least 62 killed in earthquake?",
+     "u": "https://www.independent.co.uk/travel/news-and-advice/china-gansu-earthquake-travel-advice-b3102139.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-14T14:50:13Z"
     }
    ],
    "abroad_first": "2026-12-14T01:18:10Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [
     "geopolitics"
    ],
@@ -30368,7 +30376,7 @@
    "headline_en": "BP strikes $3.6bn deal to sell North Sea business to Serica",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T20:08:24Z",
+   "last_seen": "2026-12-17T08:45:39Z",
    "weekly": [
     0,
     0,
@@ -30417,7 +30425,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30428,14 +30436,14 @@
    "headline_en": "Cash in Europe Gets a Makeover: It's Gone to the Birds.",
    "headline_fi": "Tässä ovat uudet eurosetelit",
    "state": "emergence",
-   "last_seen": "2026-12-16T20:08:04Z",
+   "last_seen": "2026-12-17T08:45:13Z",
    "weekly": [
     0,
     0,
     0,
-    26
+    27
    ],
-   "this_week": 26,
+   "this_week": 27,
    "velocity": 4,
    "markets": {
     "us": 1,
@@ -30492,18 +30500,18 @@
   "5584": {
    "id": "5584",
    "first_seen": "2026-12-10T15:11:54Z",
-   "headline": "Venäjän ulkoministeri Lavrovin pukeutuminen herätti taas huomiota",
+   "headline": "Stubb povasi tekoälykatastrofia - Kristersson: \"Varoitukset menettävät merkityksensä\"",
    "headline_en": null,
    "headline_fi": "Venäjän ulkoministeri Lavrovin pukeutuminen herätti taas huomiota",
    "state": "acceleration",
-   "last_seen": "2026-12-16T20:07:50Z",
+   "last_seen": "2026-12-17T08:44:48Z",
    "weekly": [
     0,
     0,
     5,
-    42
+    50
    ],
-   "this_week": 42,
+   "this_week": 50,
    "velocity": 5,
    "markets": {
     "fi": 8
@@ -30525,7 +30533,7 @@
    "headline_en": "'Era of globalism is over,' Vance to tell CEOs ahead of G20",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T20:07:51Z",
+   "last_seen": "2026-12-17T08:45:01Z",
    "weekly": [
     0,
     0,
@@ -30572,25 +30580,25 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
   },
   "5993": {
    "id": "5993",
    "first_seen": "2026-12-16T06:31:10Z",
-   "headline": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+   "headline": "Häuptling und Aktivist: Kämpfer für indigene Rechte: Regenwaldschützer Raoni ist tot",
    "headline_en": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T20:08:09Z",
+   "last_seen": "2026-12-17T08:45:15Z",
    "weekly": [
     0,
     0,
     0,
-    21
+    23
    ],
-   "this_week": 21,
+   "this_week": 23,
    "velocity": 3.6,
    "markets": {
     "uk": 1,
@@ -30648,48 +30656,48 @@
    "id": "5885",
    "first_seen": "2026-12-14T06:18:32Z",
    "headline": "Rescuers race to reach over 50 mine workers feared trapped in India",
-   "headline_en": "India mobilises air force, rescue teams after mine blast traps 40 workers",
+   "headline_en": "Rescuers race to reach over 50 mine workers feared trapped in India",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T20:07:48Z",
+   "last_seen": "2026-12-17T08:44:51Z",
    "weekly": [
     0,
     0,
     0,
-    31
+    33
    ],
-   "this_week": 31,
-   "velocity": 1,
+   "this_week": 33,
+   "velocity": 6.6,
    "markets": {
-    "intl": 3,
-    "uk": 1,
-    "us": 1
+    "intl": 5,
+    "uk": 3,
+    "de": 2
    },
-   "outlets": 5,
+   "outlets": 7,
    "samples": [
     {
-     "t": "India mobilises air force, rescue teams after mine blast traps 40 workers",
-     "u": "https://www.reuters.com/world/india/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers-2026-12-14/",
-     "d": "reuters.com",
+     "t": "Rescuers race to reach over 50 mine workers feared trapped in India",
+     "u": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast",
+     "d": "euronews.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-14T03:16:38Z"
+     "p": "2026-12-14T17:19:09Z"
     },
     {
-     "t": "India begins major rescue operation after mine blast traps 40 workers",
-     "u": "https://www.independent.co.uk/asia/india/india-west-bengal-mine-blast-workers-trapped-b3102003.html",
-     "d": "independent.co.uk",
+     "t": "Watch: Massive search operation after mine explosion in West Bengal",
+     "u": "https://www.bbc.co.uk/news/videos/cq62pyee722ko",
+     "d": "bbc.co.uk",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-14T04:13:34Z"
+     "p": "2026-12-15T11:15:07Z"
     },
     {
-     "t": "Indian Air Force joins rescue after West Bengal coal mine blast traps 40 workers",
-     "u": "https://www.scmp.com/news/asia/south-asia/article/3377935/indian-air-force-joins-rescue-after-west-bengal-coal-mine-blast-traps-40-workers",
-     "d": "scmp.com",
+     "t": "Forty Indian coal miners feared trapped after mine explosion",
+     "u": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion",
+     "d": "aljazeera.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-14T03:43:38Z"
+     "p": "2026-12-14T02:15:28Z"
     }
    ],
    "abroad_first": "2026-12-14T02:15:28Z",
@@ -30704,7 +30712,7 @@
    "headline_en": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87",
    "headline_fi": "Lee Majors on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-16T20:08:55Z",
+   "last_seen": "2026-12-17T08:46:02Z",
    "weekly": [
     0,
     0,
@@ -30814,7 +30822,7 @@
    "headline_en": "Workers are locked out of retirement accounts after 'suspicious activity' at Principal Financial Group",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T20:08:15Z",
+   "last_seen": "2026-12-17T08:45:34Z",
    "weekly": [
     0,
     0,
@@ -30822,10 +30830,10 @@
     18
    ],
    "this_week": 18,
-   "velocity": 7,
+   "velocity": 9,
    "markets": {
-    "us": 5,
-    "intl": 2
+    "us": 7,
+    "intl": 3
    },
    "outlets": 4,
    "samples": [
@@ -30846,22 +30854,22 @@
      "p": "2026-12-10T23:17:59Z"
     },
     {
-     "t": "Principal outage: What to know as some customers can't access funds",
-     "u": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+     "t": "Principal's 401(k) accounts are back online after outage. What to check when you log in",
+     "u": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html",
      "d": "cnbc.com",
      "c": "us",
      "l": "en",
-     "p": "2026-12-09T22:06:30Z"
+     "p": "2026-12-15T19:13:23Z"
     }
    ],
    "abroad_first": "2026-12-09T22:06:30Z",
    "markets_abroad": 2,
    "subjects": [
-    "business",
-    "tech"
+    "tech",
+    "business"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30872,14 +30880,14 @@
    "headline_en": "The big unknowns in Vietnam's US trade deal: rates and rules",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T20:07:49Z",
+   "last_seen": "2026-12-17T08:45:00Z",
    "weekly": [
     0,
     0,
     1,
-    52
+    55
    ],
-   "this_week": 52,
+   "this_week": 55,
    "velocity": 52,
    "markets": {
     "intl": 6,
@@ -30941,10 +30949,10 @@
    "headline_en": "Tesla's assisted driving system wins EU-wide approval",
    "headline_fi": "Nyt tuli päätös: Teslalla voi ajaa \"ilman käsiä\" koko EU:ssa",
    "state": "acceleration",
-   "last_seen": "2026-12-16T20:07:55Z",
+   "last_seen": "2026-12-17T08:45:21Z",
    "weekly": [
-    5,
-    2,
+    7,
+    0,
     3,
     26
    ],
@@ -31007,52 +31015,53 @@
    "id": "5978",
    "first_seen": "2026-12-16T06:30:56Z",
    "headline": "(LEAD) Lee, Trump to hold summit in Miami on Friday",
-   "headline_en": "Lee set to depart for U.S. to attend G20 summit in Miami",
+   "headline_en": "(LEAD) Lee, Trump to hold summit in Miami on Friday",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-16T20:07:46Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-17T08:44:50Z",
    "weekly": [
     0,
     0,
-    0,
-    21
+    3,
+    24
    ],
-   "this_week": 21,
-   "velocity": 3.2,
+   "this_week": 24,
+   "velocity": 8,
    "markets": {
     "intl": 10
    },
    "outlets": 1,
    "samples": [
     {
-     "t": "Lee set to depart for U.S. to attend G20 summit in Miami",
-     "u": "https://en.yna.co.kr/view/AEN20261213000500315",
+     "t": "(LEAD) Lee, Trump to hold summit in Miami on Friday",
+     "u": "https://en.yna.co.kr/view/AEN20261216002351315",
      "d": "en.yna.co.kr",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-13T01:33:55Z"
+     "p": "2026-12-16T01:05:29Z"
     },
     {
-     "t": "(LEAD) Lee to attend G20 summit in Miami next week, followed by official visit to Peru",
-     "u": "https://en.yna.co.kr/view/AEN20261210008351315",
+     "t": "Lee, Trump to hold summit in Miami on Friday",
+     "u": "https://en.yna.co.kr/view/AEN20261216002300315",
      "d": "en.yna.co.kr",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-10T07:34:47Z"
+     "p": "2026-12-16T00:44:40Z"
     },
     {
-     "t": "(LEAD) Lee leaves for Miami to attend G20 summit",
-     "u": "https://en.yna.co.kr/view/AEN20261213000551315",
+     "t": "(4th LD) Lee, Trump to hold summit in Miami on Friday",
+     "u": "https://en.yna.co.kr/view/AEN20261216002355315",
      "d": "en.yna.co.kr",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-13T07:57:24Z"
+     "p": "2026-12-16T03:41:59Z"
     }
    ],
    "abroad_first": "2026-12-10T06:29:33Z",
    "markets_abroad": 1,
    "subjects": [
-    "geopolitics"
+    "geopolitics",
+    "sustainability"
    ],
    "relevant": true
   },
@@ -31063,14 +31072,14 @@
    "headline_en": "5 Takeaways on the Charges in Alex Pretti's Death",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T20:07:47Z",
+   "last_seen": "2026-12-17T08:44:54Z",
    "weekly": [
     0,
     0,
     0,
-    35
+    43
    ],
-   "this_week": 35,
+   "this_week": 43,
    "velocity": 2.8,
    "markets": {
     "us": 7,
@@ -31163,10 +31172,10 @@
    "id": "5897",
    "first_seen": "2026-12-14T06:18:50Z",
    "headline": "In Richtung Hamburg unterwegs: Ein Toter und mehrere Verletzte bei Unfall mit Flixbus auf der A24",
-   "headline_en": "One dead after Flixbus coach crashes on way to Hamburg",
+   "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-16T20:08:26Z",
+   "last_seen": "2026-12-17T08:45:40Z",
    "weekly": [
     0,
     0,
@@ -31174,40 +31183,39 @@
     21
    ],
    "this_week": 21,
-   "velocity": 1.4,
+   "velocity": 4.2,
    "markets": {
-    "de": 6,
-    "intl": 1
+    "de": 10
    },
    "outlets": 5,
    "samples": [
     {
-     "t": "Mecklenburg-Vorpommern: Reisebus auf A24 wegen Glätte umgekippt - ein Toter und mehrere Verletzte",
-     "u": "https://www.welt.de/vermischtes/article6b1e4d248324fcf23b7428b2/mecklenburg-vorpommern-reisebus-auf-a24-wegen-glaette-umgekippt-ein-toter-und-mehrere-verletzte.html",
-     "d": "welt.de",
+     "t": "In Richtung Hamburg unterwegs: Ein Toter und mehrere Verletzte bei Unfall mit Flixbus auf der A24",
+     "u": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-in-richtung-hamburg-unterwegs-ein-toter-und-mehrere-verletzte-bei-unfall-mit-flixbus-auf-der-a24-16401426.html",
+     "d": "tagesspiegel.de",
      "c": "de",
      "l": "de",
-     "p": "2026-12-13T07:59:09Z"
+     "p": "2026-12-13T10:43:43Z"
     },
     {
-     "t": "Glätte-Chaos: Reisebus kippt auf A24 um - mehrere Verletzte",
-     "u": "https://www.nzz.ch/panorama/mehrere-verletzte-bei-unfall-mit-flixbus-auf-der-a24-in-deutschland-ld.10091094",
+     "t": "Zwei Tote bei Busunglück - schwangere Frau schwer verletzt",
+     "u": "https://www.nzz.ch/panorama/fahrer-nach-flixbus-unfall-mit-zwei-toten-in-untersuchungshaft-ld.10091094",
      "d": "nzz.ch",
      "c": "de",
      "l": "de",
-     "p": "2026-12-13T08:56:27Z"
+     "p": "2026-12-15T09:15:07Z"
     },
     {
-     "t": "Flixbus verunglückt auf der A24, Landkreis ruft \"Massenanfall von Verletzten\" aus",
-     "u": "https://www.spiegel.de/panorama/hagenow-hamburg-flixbus-verunglueckt-auf-der-a24-massenanfall-von-verletzten-a-45b6bd2b-a07d-4eee-90d3-86a211f954fd",
-     "d": "spiegel.de",
+     "t": "Schneeunfall auf A24: Tödlicher Busunfall - Großteil der Verletzten entlassen",
+     "u": "https://www.tagesspiegel.de/berlin/dpa-schneeunfall-auf-a24-todlicher-busunfall-grossteil-der-verletzten-entlassen-16404806.html",
+     "d": "tagesspiegel.de",
      "c": "de",
      "l": "de",
-     "p": "2026-12-13T08:50:00Z"
+     "p": "2026-12-14T10:22:59Z"
     }
    ],
-   "abroad_first": "2026-12-13T07:59:09Z",
-   "markets_abroad": 2,
+   "abroad_first": "2026-12-13T07:44:42Z",
+   "markets_abroad": 1,
    "subjects": [],
    "relevant": false
   },
@@ -31269,11 +31277,11 @@
    "headline_en": "Hacking of Woolworths and other businesses in Australia - your cyber-attack questions answered",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T20:07:44Z",
+   "last_seen": "2026-12-17T08:44:57Z",
    "weekly": [
     0,
     0,
-    2,
+    3,
     18
    ],
    "this_week": 18,
@@ -31318,9 +31326,144 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T04:01:09Z",
+   "checked": "2026-12-17T10:15:55Z",
    "check_how": "url",
    "check_error": null
+  },
+  "5901": {
+   "id": "5901",
+   "first_seen": "2026-12-14T06:19:32Z",
+   "headline": "\"Wenn ich der Preis dafür bin\": Selenskyj bietet Rücktritt an",
+   "headline_en": "Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-17T08:44:51Z",
+   "weekly": [
+    0,
+    0,
+    11,
+    24
+   ],
+   "this_week": 24,
+   "velocity": 2.1818181818181817,
+   "markets": {
+    "de": 4,
+    "us": 2,
+    "intl": 4
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "\"Wenn ich der Preis dafür bin\": Selenskyj bietet Rücktritt an",
+     "u": "https://www.diepresse.com/41554516/wenn-ich-der-preis-dafuer-bin-selenskyj-bietet-ruecktritt-an",
+     "d": "diepresse.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-16T04:55:03Z"
+    },
+    {
+     "t": "Exclusive: Kushner, Witkoff refuse to say whether Russia illegally invaded Ukraine",
+     "u": "https://www.cnn.com/2026/12/15/politics/jared-kushner-steve-witkoff-russia-ukraine",
+     "d": "cnn.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-15T17:53:34Z"
+    },
+    {
+     "t": "Ukraine-Liveticker: Ukraine und Russland tauschen am Mittwoch mehr als 1000 Kriegsgefangene aus",
+     "u": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukraine-und-russland-tauschen-am-mittwoch-mehr-als-1000-kriegsgefangene-aus-faz-110683325.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-16T14:52:08Z"
+    }
+   ],
+   "abroad_first": "2026-12-14T06:19:32Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-17T10:15:55Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-12T15:20:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/ulkomaat/art-2000012475420.html",
+    "t": "Axios: Trump korotti ääntään Zelenskyille ja veti esiin Elon Muskin",
+    "s": 0.851
+   },
+   "fi_count": 9,
+   "arrived_at": "2026-12-17T10:15:55Z"
+  },
+  "6119": {
+   "id": "6119",
+   "first_seen": "2026-12-17T08:44:44Z",
+   "headline": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
+   "headline_en": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-17T08:44:44Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    23
+   ],
+   "this_week": 23,
+   "velocity": 4.6,
+   "markets": {
+    "intl": 4,
+    "us": 3,
+    "uk": 2,
+    "de": 1
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
+     "u": "https://www.reuters.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-un-facility-syria-israeli-2026-12-16/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-16T15:25:47Z"
+    },
+    {
+     "t": "Israeli artillery fire kills 2 UN peacekeepers in Syria, official says",
+     "u": "https://www.cnn.com/2026/12/16/middleeast/israel-un-peacekeepers-syria-intl",
+     "d": "cnn.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-16T15:14:07Z"
+    },
+    {
+     "t": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
+     "u": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-16T17:23:37Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T15:14:07Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-17T10:15:55Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-16T15:26:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/ulkomaat/art-2000012484540.html",
+    "t": "Ensitiedot: Kaksi YK:n rauhanturvaajaa kuollut ja 15 muuta loukkaantunut Israelin iskussa Syyriassa",
+    "s": 0.869
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-17T10:15:55Z"
   }
  }
 }
