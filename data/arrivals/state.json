@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-16T21:45:43Z",
+  "last_run": "2026-12-17T01:01:04Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 32,
+  "similar_left": 45,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -5222,9 +5222,6 @@
   "3531": {
    "id": "3531",
    "first_seen": "2026-11-07T05:42:45Z",
-   "headline": "Pat Cummins calls Usman Khawaja sandpaper claims 'wrong' and 'nonsense'",
-   "headline_en": "Pat Cummins calls Usman Khawaja sandpaper claims 'wrong' and 'nonsense'",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-16T22:19:13Z",
    "weekly": [
@@ -5241,32 +5238,6 @@
     "us": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Pat Cummins calls Usman Khawaja sandpaper claims 'wrong' and 'nonsense'",
-     "u": "https://www.bbc.co.uk/sport/cricket/articles/cwq6e4y9525mo",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-12T23:47:22Z"
-    },
-    {
-     "t": "'नॉनसेंस'... बॉल टेंपरिंग पर उस्मान ख़्वाजा के दावों को पैट कमिंस ने बताया '100 फ़ीसदी ग़लत'",
-     "u": "https://www.bbc.com/hindi/articles/cv1j6dxx878go",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "hi",
-     "p": "2026-11-13T02:29:07Z"
-    },
-    {
-     "t": "Is Sandpapergate 'burning out of control'? How Australian media reacted to Pat Cummins news conference",
-     "u": "https://www.bbc.com/sport/cricket/articles/cq1k97y4e1rxo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-13T21:53:37Z"
-    }
-   ],
    "abroad_first": "2026-11-06T22:06:57Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -5512,9 +5483,6 @@
   "3750": {
    "id": "3750",
    "first_seen": "2026-11-11T07:42:33Z",
-   "headline": "Amerikansk soldat gripen - spionkopplingar till Ryssland",
-   "headline_en": "US soldier arrested in UK on suspicion of spying for Russia",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-16T22:19:47Z",
    "weekly": [
@@ -5533,32 +5501,6 @@
     "de": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Amerikansk soldat gripen - spionkopplingar till Ryssland",
-     "u": "https://www.svt.se/nyheter/utrikes/amerikansk-soldat-gripen-spionkopplingar-till-ryssland",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-10T19:06:36Z"
-    },
-    {
-     "t": "米陸軍兵士をイギリスで逮捕、ロシアのスパイ容疑で",
-     "u": "https://www.bbc.com/japanese/articles/c9x2ey0eky6no",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ja",
-     "p": "2026-11-11T00:40:01Z"
-    },
-    {
-     "t": "US soldier arrested in UK on suspicion of spying for Russia",
-     "u": "https://www.aljazeera.com/news/2026/11/10/us-soldier-arrested-in-uk-over-alleged-russian-espionage",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-10T20:41:53Z"
-    }
-   ],
    "abroad_first": "2026-11-10T18:58:45Z",
    "markets_abroad": 5,
    "subjects": [
@@ -5570,10 +5512,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-10T21:30:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012403067.html",
-    "t": "Epäily vakoilusta Venäjälle - amerikkalaissotilas pidätettiin Britanniassa",
-    "s": 0.87
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-11T08:30:52Z"
@@ -6572,9 +6511,6 @@
   "3823": {
    "id": "3823",
    "first_seen": "2026-11-13T08:44:06Z",
-   "headline": "Nvidia’s new boss is expected to rein in its AI financing, WSJ reports",
-   "headline_en": "Bessent calls for 'dramatic shakeup' at Nvidia, urges outside CEO",
-   "headline_fi": "Nvidia-kohussa uskomaton käänne - FT: Jensen Huang aikoo takaisin yhtiön johtoon",
    "state": "emergence",
    "last_seen": "2026-11-16T22:18:59Z",
    "weekly": [
@@ -6593,32 +6529,6 @@
     "fi": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Jensen Huang planea su regreso a Nvidia con el apoyo de Silicon Valley",
-     "u": "https://elpais.com/us/2026-11-15/jensen-huang-planea-su-regreso-a-nvidia-con-el-apoyo-de-silicon-valley.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-11-15T21:21:49Z"
-    },
-    {
-     "t": "Bessent calls for 'dramatic shakeup' at Nvidia, urges outside CEO",
-     "u": "https://www.cnbc.com/2026/11/15/bessent-nvidia-ceo-lutnick-megaspeed.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-15T16:49:11Z"
-    },
-    {
-     "t": "Jensen Huang is discussing a return to Nvidia, FT reports",
-     "u": "https://thenextweb.com/news/jensen-huang-is-discussing-a-return-to-nvidia-ft-reports",
-     "d": "thenextweb.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-15T20:22:54Z"
-    }
-   ],
    "abroad_first": "2026-11-12T16:23:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -6631,10 +6541,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-12T17:15:42Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/32e3e916-597e-4e63-9b85-5fadd7abb1fc",
-    "t": "Nvidiasta syrjäytetty Huang joutuu todistamaan kongressin eteen",
-    "s": 0.866
+    "d": "kauppalehti.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-13T20:01:02Z"
@@ -7310,9 +7217,6 @@
   "3763": {
    "id": "3763",
    "first_seen": "2026-11-11T19:58:07Z",
-   "headline": "THL viikolla 47/2026",
-   "headline_en": null,
-   "headline_fi": "THL viikolla 47/2026",
    "state": "emergence",
    "last_seen": "2026-11-16T22:19:26Z",
    "weekly": [
@@ -7327,7 +7231,6 @@
     "fi": 10
    },
    "outlets": 2,
-   "samples": [],
    "abroad_first": "2026-11-11T19:58:07Z",
    "markets_abroad": 0,
    "subjects": [
@@ -7469,9 +7372,6 @@
   "3738": {
    "id": "3738",
    "first_seen": "2026-11-11T07:42:17Z",
-   "headline": "WASHINGTON",
-   "headline_en": "WASHINGTON",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-16T22:19:51Z",
    "weekly": [
@@ -7489,32 +7389,6 @@
     "intl": 3
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "WASHINGTON",
-     "u": "https://www.nytimes.com/2026/11/10/us/politics/republican-house-leader-scalise-jordan.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-10T19:30:07Z"
-    },
-    {
-     "t": "USA: Republikaner Jim Jordan wird Minderheitsführer im Repräsentantenhaus",
-     "u": "https://www.spiegel.de/ausland/usa-republikaner-jim-jordan-wird-minderheitsfuehrer-im-repraesentantenhaus-a-a9c024db-837a-42ac-9beb-f7c0d0fba244",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-10T20:45:00Z"
-    },
-    {
-     "t": "Republicans elect Jim Jordan as House minority leader after midterm defeats",
-     "u": "https://www.theguardian.com/us-news/2026/nov/10/jim-jordan-house-republican-leader",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-10T19:40:10Z"
-    }
-   ],
    "abroad_first": "2026-11-10T14:28:00Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -8446,9 +8320,6 @@
   "3933": {
    "id": "3933",
    "first_seen": "2026-11-16T10:00:37Z",
-   "headline": "Huthirörelsen sex mil från regeringstrogna Aden",
-   "headline_en": "Yemeni government forces redeploy from Bab al-Mandeb to defend Aden",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-16T22:19:08Z",
    "weekly": [
@@ -8465,32 +8336,6 @@
     "intl": 3
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Huthirörelsen sex mil från regeringstrogna Aden",
-     "u": "https://www.dn.se/direkt/mellanostern/2026-11-15/huthirorelsen-sex-mil-fran-regeringstrogna-aden/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-15T21:09:31Z"
-    },
-    {
-     "t": "Regeringsstyrkor retirerar från Bab al-Mandab",
-     "u": "https://www.svt.se/nyheter/utrikes/regeringsstyrkor-retirerar-fran-bab-al-mandab",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-15T14:19:39Z"
-    },
-    {
-     "t": "Yemen hükümet güçleri Babülmendep Boğazı civarından çekiliyor",
-     "u": "https://www.bbc.com/turkce/articles/cm4gnznnnxvxo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "tr",
-     "p": "2026-11-16T00:48:13Z"
-    }
-   ],
    "abroad_first": "2026-11-15T12:32:21Z",
    "markets_abroad": 3,
    "subjects": [
@@ -8502,10 +8347,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-19T20:42:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012424951.html",
-    "t": "Huthit iskivät Saudi-Arabian pääkaupungin korkeimpaan pilvenpiirtäjään",
-    "s": 0.862
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-20T10:15:47Z"
