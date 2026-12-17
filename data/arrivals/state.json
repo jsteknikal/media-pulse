@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-17T13:30:56Z",
+  "last_run": "2026-12-17T16:31:05Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24974,7 +24974,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-17T10:15:55Z",
+   "checked": "2026-12-17T16:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27474,7 +27474,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T10:15:55Z",
+   "checked": "2026-12-17T16:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27534,7 +27534,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-17T10:15:55Z",
+   "checked": "2026-12-17T16:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29136,7 +29136,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-17T10:15:55Z",
+   "checked": "2026-12-17T16:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29495,7 +29495,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-17T10:15:55Z",
+   "checked": "2026-12-17T16:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29554,7 +29554,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T10:15:55Z",
+   "checked": "2026-12-17T16:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29615,7 +29615,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T10:15:55Z",
+   "checked": "2026-12-17T16:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30364,7 +30364,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-17T10:15:55Z",
+   "checked": "2026-12-17T16:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30519,7 +30519,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-17T10:15:55Z",
+   "checked": "2026-12-17T16:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30808,7 +30808,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-17T10:15:55Z",
+   "checked": "2026-12-17T16:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31265,7 +31265,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T10:15:55Z",
+   "checked": "2026-12-17T16:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31403,6 +31403,74 @@
    },
    "fi_count": 1,
    "arrived_at": "2026-12-17T10:15:55Z"
+  },
+  "6000": {
+   "id": "6000",
+   "first_seen": "2026-12-16T06:31:15Z",
+   "headline": "G20 leaders chart different course from Trump on key issues",
+   "headline_en": "Tariffs vs open trade: Trump, Xi set out competing hopes before Tuesday meeting",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-17T08:45:35Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 2.2,
+   "markets": {
+    "intl": 6,
+    "se": 2,
+    "uk": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Tariffs vs open trade: Trump, Xi set out competing hopes before Tuesday meeting",
+     "u": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-14T20:52:05Z"
+    },
+    {
+     "t": "Tullar, pikar och trötta ögon när G20 drog i gång",
+     "u": "https://www.di.se/nyheter/tullar-pikar-och-trotta-ogon-nar-g20-drog-i-gang/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-14T21:48:20Z"
+    },
+    {
+     "t": "G20 adopts 'Doral Declaration' without Brazil as China backs text after US spat",
+     "u": "https://www.scmp.com/news/china/diplomacy/article/3378226/g20-adopts-doral-declaration-without-brazil-china-signs-after-us-trade-fight",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-15T20:30:09Z"
+    }
+   ],
+   "abroad_first": "2026-12-14T13:55:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-17T16:31:05Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-16T11:26:06Z",
+    "d": "mtvuutiset.fi",
+    "u": "https://www.mtvuutiset.fi/artikkeli/trumpille-kirveleva-isku-maailman-katseiden-alla-kiina-voitti/9436120",
+    "t": "Trumpille kirvelevä isku maailman katseiden alla: \"Kiina voitti\"",
+    "s": 0.842
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-17T16:31:05Z"
   }
  }
 }
