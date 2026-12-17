@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-17T01:01:04Z",
+  "last_run": "2026-12-17T04:01:09Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 32,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24046,7 +24046,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T21:45:43Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25035,7 +25035,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-16T21:45:43Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27535,7 +27535,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T21:45:43Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27595,7 +27595,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-16T21:45:43Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29197,7 +29197,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T21:45:43Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29556,7 +29556,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T21:45:43Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29615,7 +29615,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T21:45:43Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29676,7 +29676,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T21:45:43Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29972,7 +29972,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-16T21:45:43Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30417,7 +30417,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T21:45:43Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30572,7 +30572,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-16T21:45:43Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30810,18 +30810,18 @@
   "5771": {
    "id": "5771",
    "first_seen": "2026-12-12T16:59:45Z",
-   "headline": "Principal's 401(k) accounts are back online after outage. What to check when you log in",
+   "headline": "Workers are locked out of retirement accounts after 'suspicious activity' at Principal Financial Group",
    "headline_en": "Workers are locked out of retirement accounts after 'suspicious activity' at Principal Financial Group",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-16T06:31:14Z",
+   "last_seen": "2026-12-16T20:08:15Z",
    "weekly": [
     0,
     0,
     2,
-    17
+    18
    ],
-   "this_week": 17,
+   "this_week": 18,
    "velocity": 7,
    "markets": {
     "us": 5,
@@ -30861,7 +30861,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-17T04:01:09Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31261,6 +31261,66 @@
    "markets_abroad": 1,
    "subjects": [],
    "relevant": false
+  },
+  "5791": {
+   "id": "5791",
+   "first_seen": "2026-12-12T17:00:12Z",
+   "headline": "Hacking of Woolworths and other businesses in Australia - your cyber-attack questions answered",
+   "headline_en": "Hacking of Woolworths and other businesses in Australia - your cyber-attack questions answered",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-16T20:07:44Z",
+   "weekly": [
+    0,
+    0,
+    2,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 6.5,
+   "markets": {
+    "uk": 5,
+    "intl": 4,
+    "us": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Hacking of Woolworths and other businesses in Australia - your cyber-attack questions answered",
+     "u": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-14T22:20:13Z"
+    },
+    {
+     "t": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber attacks",
+     "u": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-11T14:00:10Z"
+    },
+    {
+     "t": "Australia's Albanese calls for human oversight as AI cyberattacks escalate",
+     "u": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-14T03:41:08Z"
+    }
+   ],
+   "abroad_first": "2026-12-10T06:07:25Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "tech",
+    "business",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-17T04:01:09Z",
+   "check_how": "url",
+   "check_error": null
   }
  }
 }
