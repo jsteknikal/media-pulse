@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-18T02:16:01Z",
+  "last_run": "2026-12-18T05:30:55Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24734,7 +24734,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-17T23:01:18Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27234,7 +27234,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T23:01:18Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27294,7 +27294,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-17T23:01:18Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28896,7 +28896,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-17T23:01:18Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29255,7 +29255,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-17T23:01:18Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29314,7 +29314,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T23:01:18Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29375,7 +29375,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T23:01:18Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30124,7 +30124,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-17T23:01:18Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30279,7 +30279,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-17T23:01:18Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30521,7 +30521,7 @@
    "headline_en": "Workers are locked out of retirement accounts after 'suspicious activity' at Principal Financial Group",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-17T08:45:34Z",
+   "last_seen": "2026-12-17T21:11:23Z",
    "weekly": [
     0,
     0,
@@ -30568,7 +30568,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-17T16:31:05Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31025,7 +31025,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-17T23:01:18Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31411,7 +31411,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-17T23:01:18Z",
+   "checked": "2026-12-18T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
