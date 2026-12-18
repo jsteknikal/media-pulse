@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-18T14:31:03Z",
+  "last_run": "2026-12-18T17:31:21Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 32,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24734,7 +24734,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-18T11:31:00Z",
+   "checked": "2026-12-18T17:31:21Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27234,7 +27234,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-18T11:31:00Z",
+   "checked": "2026-12-18T17:31:21Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27294,7 +27294,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-18T11:31:00Z",
+   "checked": "2026-12-18T17:31:21Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28899,7 +28899,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-18T11:31:00Z",
+   "checked": "2026-12-18T17:31:21Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29258,7 +29258,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-18T11:31:00Z",
+   "checked": "2026-12-18T17:31:21Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29317,7 +29317,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-18T11:31:00Z",
+   "checked": "2026-12-18T17:31:21Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29378,7 +29378,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-18T11:31:00Z",
+   "checked": "2026-12-18T17:31:21Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29624,14 +29624,14 @@
    "headline_en": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, 'not an accelerant'",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-17T21:10:42Z",
+   "last_seen": "2026-12-18T09:41:19Z",
    "weekly": [
     0,
     0,
-    2,
-    24
+    8,
+    18
    ],
-   "this_week": 24,
+   "this_week": 18,
    "velocity": 24,
    "markets": {
     "uk": 2,
@@ -30127,7 +30127,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-18T11:31:00Z",
+   "checked": "2026-12-18T17:31:21Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30282,7 +30282,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-18T11:31:00Z",
+   "checked": "2026-12-18T17:31:21Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30414,7 +30414,7 @@
    "headline_en": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87",
    "headline_fi": "Lee Majors on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-17T21:11:48Z",
+   "last_seen": "2026-12-18T09:42:10Z",
    "weekly": [
     0,
     0,
@@ -31174,14 +31174,14 @@
    "headline_en": "Tariffs vs open trade: Trump, Xi set out competing hopes before Tuesday meeting",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-17T08:45:35Z",
+   "last_seen": "2026-12-18T09:40:50Z",
    "weekly": [
     0,
     0,
     0,
-    17
+    18
    ],
-   "this_week": 17,
+   "this_week": 18,
    "velocity": 2.2,
    "markets": {
     "intl": 6,
@@ -31413,7 +31413,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-18T11:31:00Z",
+   "checked": "2026-12-18T17:31:21Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31662,7 +31662,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-18T11:31:00Z",
+   "checked": "2026-12-18T17:31:21Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31935,6 +31935,123 @@
    "markets_abroad": 1,
    "subjects": [],
    "relevant": false
+  },
+  "6144": {
+   "id": "6144",
+   "first_seen": "2026-12-17T08:45:05Z",
+   "headline": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "headline_en": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-18T09:40:59Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 2.2,
+   "markets": {
+    "uk": 2,
+    "intl": 3,
+    "de": 5
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "u": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-16T21:15:58Z"
+    },
+    {
+     "t": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+     "u": "https://www.channelnewsasia.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-in-ftc-settlement-6720971",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-16T15:43:50Z"
+    },
+    {
+     "t": "Wirtschaft: die neuesten Meldungen",
+     "u": "https://www.nzz.ch/wirtschaft/wirtschaft-die-neuesten-meldungen-ld.10094736",
+     "d": "nzz.ch",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-16T19:01:49Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T15:43:50Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "tech",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-18T17:31:21Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "5996": {
+   "id": "5996",
+   "first_seen": "2026-12-16T06:31:12Z",
+   "headline": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing",
+   "headline_en": "OpenAI launches AI interface for controlling computer by voice",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-18T09:40:54Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 1,
+   "markets": {
+    "intl": 2,
+    "de": 2,
+    "us": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "OpenAI launches AI interface for controlling computer by voice",
+     "u": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-15T02:58:24Z"
+    },
+    {
+     "t": "Von Sprachbefehl zur Aktion: Open AI zeigt, wie KI Computer steuert",
+     "u": "https://www.nzz.ch/technologie/open-ai-kann-nun-auch-unsere-computer-steuern-ld.10092227",
+     "d": "nzz.ch",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T01:28:40Z"
+    },
+    {
+     "t": "Künstliche Intelligenz: \"Skydive\" - OpenAI lässt Computer mit KI steuern",
+     "u": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-skydive-openai-laesst-computer-mit-ki-steuern/100277764.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T02:06:50Z"
+    }
+   ],
+   "abroad_first": "2026-12-14T00:00:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-12-18T17:31:21Z",
+   "check_how": "url",
+   "check_error": null
   }
  }
 }
