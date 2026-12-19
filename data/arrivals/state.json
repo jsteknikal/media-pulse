@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-19T03:01:05Z",
+  "last_run": "2026-12-19T06:01:05Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24383,7 +24383,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26883,7 +26883,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26943,7 +26943,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28548,7 +28548,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28907,7 +28907,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28966,7 +28966,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29027,7 +29027,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29776,7 +29776,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29931,7 +29931,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30063,7 +30063,7 @@
    "headline_en": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87",
    "headline_fi": "Lee Majors on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-18T09:42:10Z",
+   "last_seen": "2026-12-18T22:10:53Z",
    "weekly": [
     0,
     0,
@@ -31062,7 +31062,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31311,9 +31311,18 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
-   "check_error": null
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-18T05:00:16Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20262939",
+    "t": "YK voi joutua turvautumaan väliaikaiseen johtajaan, jos sopua uudesta pääsihteeristä ei synny",
+    "s": 0.872
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-19T06:01:05Z"
   },
   "6210": {
    "id": "6210",
@@ -31640,7 +31649,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-18T23:53:09Z",
+   "checked": "2026-12-19T06:01:05Z",
    "check_how": "url",
    "check_error": null
   },
