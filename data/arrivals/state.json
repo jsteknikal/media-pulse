@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-19T21:30:59Z",
+  "last_run": "2026-12-20T00:31:16Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 34,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -8964,9 +8964,6 @@
   "3927": {
    "id": "3927",
    "first_seen": "2026-11-16T10:00:33Z",
-   "headline": "İngiltere'de Brand davasının ardından cinsel rıza yaşı tartışması",
-   "headline_en": "Will the 'powerful men' debate change Scotland's sexual consent law?",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-20T00:01:25Z",
    "weekly": [
@@ -8982,32 +8979,6 @@
     "de": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "İngiltere'de Brand davasının ardından cinsel rıza yaşı tartışması",
-     "u": "https://www.bbc.com/turkce/articles/cvp8678kx3gzo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "tr",
-     "p": "2026-11-16T00:06:08Z"
-    },
-    {
-     "t": "Will the 'powerful men' debate change Scotland's sexual consent law?",
-     "u": "https://www.bbc.co.uk/news/articles/cm79218jjpg3o",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-16T17:00:35Z"
-    },
-    {
-     "t": "Woman accusing David Walliams of grooming her backs staggered age of consent call",
-     "u": "https://www.theguardian.com/tv-and-radio/2026/nov/16/woman-accusing-david-walliams-grooming-backs-staggered-age-of-consent-call",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-16T18:30:20Z"
-    }
-   ],
    "abroad_first": "2026-11-14T21:30:32Z",
    "markets_abroad": 2,
    "subjects": [
@@ -24064,7 +24035,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-19T18:30:58Z",
+   "checked": "2026-12-20T00:31:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26317,14 +26288,14 @@
    "headline_en": "The World in Brief: Mangione sentenced in federal trial; BoJ raises rates",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:36Z",
+   "last_seen": "2026-12-19T23:12:35Z",
    "weekly": [
     0,
     7,
     29,
-    54
+    55
    ],
-   "this_week": 54,
+   "this_week": 55,
    "velocity": 1.8620689655172413,
    "markets": {
     "uk": 9,
@@ -26566,7 +26537,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-19T18:30:58Z",
+   "checked": "2026-12-20T00:31:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26626,7 +26597,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-19T18:30:58Z",
+   "checked": "2026-12-20T00:31:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27374,11 +27345,11 @@
    "headline_en": "Every UK household to pay for BBC under Burnham's licence fee overhaul",
    "headline_fi": "BBC:n rahoitukseen on tekeillä suuri muutos",
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:38:47Z",
+   "last_seen": "2026-12-19T23:13:46Z",
    "weekly": [
     0,
-    7,
-    22,
+    8,
+    21,
     38
    ],
    "this_week": 38,
@@ -28045,7 +28016,7 @@
    "headline_en": "Serbia begins national mourning after deadly factory blast",
    "headline_fi": "Tämä tiedetään nyt Serbian tehdasräjähdyksestä",
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:38:10Z",
+   "last_seen": "2026-12-19T23:13:10Z",
    "weekly": [
     0,
     0,
@@ -28232,7 +28203,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-19T18:30:58Z",
+   "checked": "2026-12-20T00:31:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28473,14 +28444,14 @@
    "headline_en": "Ukraine and Russia carry out largest POW exchange of the war",
    "headline_fi": "Mediat: Trump korotti ääntään Zelenskyille puhelimessa ja painosti häntä matkustamaan Moskovaan",
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:43Z",
+   "last_seen": "2026-12-19T23:12:44Z",
    "weekly": [
-    41,
+    40,
     82,
-    186,
-    793
+    189,
+    790
    ],
-   "this_week": 793,
+   "this_week": 790,
    "velocity": 5.985401459854015,
    "markets": {
     "es": 1,
@@ -28591,7 +28562,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-19T18:30:58Z",
+   "checked": "2026-12-20T00:31:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28650,7 +28621,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-19T18:30:58Z",
+   "checked": "2026-12-20T00:31:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28711,7 +28682,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-19T18:30:58Z",
+   "checked": "2026-12-20T00:31:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29230,7 +29201,7 @@
    "headline_en": "People displaced by deadly quake in China face freezing temperatures",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-19T10:38:24Z",
+   "last_seen": "2026-12-19T23:13:24Z",
    "weekly": [
     0,
     0,
@@ -29411,7 +29382,7 @@
    "headline_en": "BP strikes $3.6bn deal to sell North Sea business to Serica",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-19T10:39:34Z",
+   "last_seen": "2026-12-19T23:14:31Z",
    "weekly": [
     0,
     0,
@@ -29460,7 +29431,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-19T18:30:58Z",
+   "checked": "2026-12-20T00:31:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29471,7 +29442,7 @@
    "headline_en": "Cash in Europe Gets a Makeover: It's Gone to the Birds.",
    "headline_fi": "MUISTUTUS: Kutsu medialle Suomen Pankin tiedotustilaisuuteen Suomen talouden näkymistä 18.12.",
    "state": "emergence",
-   "last_seen": "2026-12-19T10:37:55Z",
+   "last_seen": "2026-12-19T23:12:56Z",
    "weekly": [
     0,
     0,
@@ -29537,7 +29508,7 @@
    "headline_en": "G20 leaders sound alarm on AI, skirting Trump rebrand",
    "headline_fi": "Stubb käynnisti katastrofilaskurin",
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:42Z",
+   "last_seen": "2026-12-19T23:12:43Z",
    "weekly": [
     0,
     0,
@@ -29607,7 +29578,7 @@
    "headline_en": "The G20 summit shows co-operation can survive a changing world | The National",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:38:21Z",
+   "last_seen": "2026-12-19T23:13:21Z",
    "weekly": [
     0,
     0,
@@ -29654,7 +29625,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-19T18:30:58Z",
+   "checked": "2026-12-20T00:31:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29665,7 +29636,7 @@
    "headline_en": "Chief Raoni Metuktire, the voice of the Amazon and a historic leader of the indigenous cause, has died",
    "headline_fi": "Eristyksissä eläneen heimon pojasta tuli suurmies ja Amazonin suojelun symboli",
    "state": "emergence",
-   "last_seen": "2026-12-19T10:37:49Z",
+   "last_seen": "2026-12-19T23:12:50Z",
    "weekly": [
     0,
     0,
@@ -29735,7 +29706,7 @@
    "headline_en": "Rescuers race to reach over 50 mine workers feared trapped in India",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-19T10:37:44Z",
+   "last_seen": "2026-12-19T23:12:45Z",
    "weekly": [
     0,
     0,
@@ -29956,22 +29927,23 @@
    "headline_en": "The big unknowns in Vietnam's US trade deal: rates and rules",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:38:48Z",
+   "last_seen": "2026-12-19T23:13:47Z",
    "weekly": [
     0,
     0,
-    3,
-    55
+    4,
+    54
    ],
-   "this_week": 55,
-   "velocity": 52,
+   "this_week": 54,
+   "velocity": 13.5,
    "markets": {
-    "intl": 6,
-    "us": 1,
+    "intl": 5,
     "se": 1,
+    "us": 1,
+    "de": 1,
     "uk": 1
    },
-   "outlets": 8,
+   "outlets": 9,
    "samples": [
     {
      "t": "The big unknowns in Vietnam's US trade deal: rates and rules",
@@ -29982,24 +29954,24 @@
      "p": "2026-12-15T06:49:01Z"
     },
     {
-     "t": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
-     "u": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-14T03:12:53Z"
-    },
-    {
      "t": "Sista dagen av G-20-mötet inleds",
      "u": "https://www.svt.se/nyheter/utrikes/sista-dagen-av-g-20-motet-inleds",
      "d": "svt.se",
      "c": "se",
      "l": "sv",
      "p": "2026-12-15T09:13:41Z"
+    },
+    {
+     "t": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+     "u": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-14T03:12:53Z"
     }
    ],
    "abroad_first": "2026-12-13T01:57:29Z",
-   "markets_abroad": 4,
+   "markets_abroad": 5,
    "subjects": [
     "geopolitics",
     "business"
@@ -30022,34 +29994,26 @@
    "id": "6064",
    "first_seen": "2026-12-16T20:07:55Z",
    "headline": "Nyt tuli päätös: Teslalla voi ajaa \"ilman käsiä\" koko EU:ssa",
-   "headline_en": "Tesla's assisted driving system wins EU-wide approval",
+   "headline_en": "EU countries vote to approve Tesla’s assisted driving across the bloc",
    "headline_fi": "Nyt tuli päätös: Teslalla voi ajaa \"ilman käsiä\" koko EU:ssa",
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:39:00Z",
+   "last_seen": "2026-12-19T23:13:59Z",
    "weekly": [
-    6,
+    5,
     3,
     1,
     27
    ],
    "this_week": 27,
-   "velocity": 8.666666666666666,
+   "velocity": 27,
    "markets": {
-    "fi": 3,
+    "fi": 4,
     "de": 3,
-    "intl": 3,
+    "intl": 2,
     "us": 1
    },
-   "outlets": 10,
+   "outlets": 9,
    "samples": [
-    {
-     "t": "Tesla: EU macht Weg frei für neues Fahrassistenzsystem",
-     "u": "https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-eu-macht-weg-frei-fuer-neues-fahrassistenzsystem-a-d3c22694-818b-4df6-8fb3-8ab690c1f6cf",
-     "d": "manager-magazin.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-15T12:30:00Z"
-    },
     {
      "t": "TAD: EU gibt grünes Licht für Teslas neues Fahrassistenzsystem",
      "u": "https://www.handelsblatt.com/unternehmen/industrie/tad-eu-gibt-gruenes-licht-fuer-teslas-neues-fahrassistenzsystem/100277942.html",
@@ -30057,6 +30021,14 @@
      "c": "de",
      "l": "de",
      "p": "2026-12-15T10:56:59Z"
+    },
+    {
+     "t": "Tesla: EU macht Weg frei für neues Fahrassistenzsystem",
+     "u": "https://www.manager-magazin.de/unternehmen/mobilitaet/tesla-eu-macht-weg-frei-fuer-neues-fahrassistenzsystem-a-d3c22694-818b-4df6-8fb3-8ab690c1f6cf",
+     "d": "manager-magazin.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T12:30:00Z"
     },
     {
      "t": "Vorstufe für selbstfahrende Autos: EU will Teslas teilautonomes...",
@@ -30094,7 +30066,7 @@
    "headline_en": "(LEAD) Lee, Trump to hold summit in Miami on Friday",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:35Z",
+   "last_seen": "2026-12-19T23:12:37Z",
    "weekly": [
     0,
     0,
@@ -30148,7 +30120,7 @@
    "headline_en": "5 Takeaways on the Charges in Alex Pretti's Death",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-19T10:39:04Z",
+   "last_seen": "2026-12-19T23:14:03Z",
    "weekly": [
     0,
     0,
@@ -30215,7 +30187,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:38:08Z",
+   "last_seen": "2026-12-19T23:13:08Z",
    "weekly": [
     0,
     1,
@@ -30266,7 +30238,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-19T10:39:35Z",
+   "last_seen": "2026-12-19T23:14:33Z",
    "weekly": [
     0,
     0,
@@ -30495,7 +30467,7 @@
    "headline_en": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-19T10:37:59Z",
+   "last_seen": "2026-12-19T23:12:59Z",
    "weekly": [
     0,
     0,
@@ -30563,7 +30535,7 @@
    "headline_en": "G20 leaders chart different course from Trump on key issues",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-19T10:38:48Z",
+   "last_seen": "2026-12-19T23:13:47Z",
    "weekly": [
     0,
     0,
@@ -30630,7 +30602,7 @@
    "headline_en": "EU and India sign free trade agreement",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:38:45Z",
+   "last_seen": "2026-12-19T23:13:44Z",
    "weekly": [
     0,
     0,
@@ -30698,7 +30670,7 @@
    "headline_en": "New BBC licence fee plan for every household set out by Nandy",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:53Z",
+   "last_seen": "2026-12-19T23:12:54Z",
    "weekly": [
     3,
     28,
@@ -30751,7 +30723,7 @@
    "headline_en": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-19T10:38:34Z",
+   "last_seen": "2026-12-19T23:13:33Z",
    "weekly": [
     0,
     0,
@@ -30801,7 +30773,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-19T18:30:58Z",
+   "checked": "2026-12-20T00:31:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30812,7 +30784,7 @@
    "headline_en": "Four US states sue AI companies over ‘unreasonably dangerous practices’",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-19T10:38:33Z",
+   "last_seen": "2026-12-19T23:13:32Z",
    "weekly": [
     0,
     0,
@@ -30882,7 +30854,7 @@
    "headline_en": "Judge tosses classified leak case against ex-FBI head James Comey",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-19T10:37:41Z",
+   "last_seen": "2026-12-19T23:12:42Z",
    "weekly": [
     0,
     0,
@@ -30935,7 +30907,7 @@
    "headline_en": "Trump faces fresh Republican fury as Epstein backlash erupts again",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:37Z",
+   "last_seen": "2026-12-19T23:12:39Z",
    "weekly": [
     0,
     45,
@@ -31002,7 +30974,7 @@
    "headline_en": "UK to oppose candidacy of UAE's Lana Nusseibeh for UN secretary general",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:42Z",
+   "last_seen": "2026-12-19T23:12:43Z",
    "weekly": [
     6,
     21,
@@ -31070,7 +31042,7 @@
    "headline_en": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:37Z",
+   "last_seen": "2026-12-19T23:12:39Z",
    "weekly": [
     2,
     7,
@@ -31134,10 +31106,10 @@
    "id": "5685",
    "first_seen": "2026-12-11T16:08:16Z",
    "headline": "US backs 15-year Chinese car ban that could spare Mercedes and Volvo",
-   "headline_en": "Beijing slams 'protectionist' US legislation banning Chinese autos",
-   "headline_fi": null,
+   "headline_en": "US backs 15-year Chinese car ban that could spare Mercedes and Volvo",
+   "headline_fi": "Yhdysvaltain edustajainhuone hyväksyi kiinalaisautojen kiellon ja lähetti sen Trumpille",
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:58Z",
+   "last_seen": "2026-12-19T23:12:58Z",
    "weekly": [
     0,
     0,
@@ -31145,40 +31117,42 @@
     47
    ],
    "this_week": 47,
-   "velocity": 1.6666666666666667,
+   "velocity": 5.875,
    "markets": {
-    "intl": 3,
+    "intl": 5,
+    "de": 2,
+    "fi": 1,
     "us": 2
    },
-   "outlets": 4,
+   "outlets": 8,
    "samples": [
     {
-     "t": "Beijing slams 'protectionist' US legislation banning Chinese autos",
-     "u": "https://www.channelnewsasia.com/asia/beijing-response-us-legislation-banning-chinese-autos-6660111",
-     "d": "channelnewsasia.com",
+     "t": "US backs 15-year Chinese car ban that could spare Mercedes and Volvo",
+     "u": "https://www.euronews.com/2026/12/18/us-congress-backs-15-year-ban-on-chinese-cars-after-last-minute-change-benefits-mercedes-b",
+     "d": "euronews.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-09T21:32:00Z"
+     "p": "2026-12-18T09:58:30Z"
     },
     {
-     "t": "Opinion | Without Chinese competition, US carmakers may lose more than they gain",
-     "u": "https://www.scmp.com/opinion/china-opinion/article/3377933/without-chinese-competition-us-carmakers-may-lose-more-they-gain",
-     "d": "scmp.com",
+     "t": "US passes bill to ban Chinese cars",
+     "u": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1",
+     "d": "ft.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-15T08:30:06Z"
+     "p": "2026-12-17T16:34:39Z"
     },
     {
-     "t": "Beijing summons US carmakers over bill to ban Chinese cars, tech",
-     "u": "https://www.scmp.com/economy/article/3377895/beijing-summons-us-carmakers-support-bill-ban-chinese-cars-tech",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-13T11:06:19Z"
+     "t": "Verkaufsverbot: Amerika sperrt Chinas Autobauer aus - aus Angst vor einem Desaster wie in Deutschland",
+     "u": "https://www.wiwo.de/politik/ausland/verkaufsverbot-amerika-sperrt-chinas-autobauer-aus-aus-angst-vor-einem-desaster-wie-in-deutschland/100278866.html",
+     "d": "wiwo.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-18T11:49:53Z"
     }
    ],
    "abroad_first": "2026-12-09T21:32:00Z",
-   "markets_abroad": 2,
+   "markets_abroad": 3,
    "subjects": [
     "policy",
     "geopolitics",
@@ -31205,7 +31179,7 @@
    "headline_en": null,
    "headline_fi": "SDP:n Pia Hiltunen: Suomen talous ei nouse kouluttautumisen mahdollisuuksia heikentämällä",
    "state": "emergence",
-   "last_seen": "2026-12-19T10:37:51Z",
+   "last_seen": "2026-12-19T23:12:52Z",
    "weekly": [
     0,
     0,
@@ -31235,14 +31209,14 @@
    "headline_en": "Burnham promises to scrap Lords in policy-packed 10-year plan",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:37Z",
+   "last_seen": "2026-12-19T23:12:38Z",
    "weekly": [
-    58,
-    6,
-    17,
-    161
+    57,
+    4,
+    19,
+    159
    ],
-   "this_week": 161,
+   "this_week": 159,
    "velocity": 5.928571428571429,
    "markets": {
     "uk": 6,
@@ -31289,7 +31263,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:38:41Z",
+   "last_seen": "2026-12-19T23:13:40Z",
    "weekly": [
     0,
     1,
@@ -31340,7 +31314,7 @@
    "headline_en": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-19T10:38:07Z",
+   "last_seen": "2026-12-19T23:13:07Z",
    "weekly": [
     0,
     0,
@@ -31388,7 +31362,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-19T18:30:58Z",
+   "checked": "2026-12-20T00:31:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31457,7 +31431,7 @@
    "headline_en": "TikTok fined $2B by EU over harmful impact of its 'addictive design'",
    "headline_fi": "Tiktokille rysähti 1,91 miljardin sakko - liian koukuttava",
    "state": "emergence",
-   "last_seen": "2026-12-19T10:38:06Z",
+   "last_seen": "2026-12-19T23:13:06Z",
    "weekly": [
     0,
     0,
@@ -31528,7 +31502,7 @@
    "headline_en": null,
    "headline_fi": "Patrik Bartosak palaa - Pelicansilta raju ratkaisu",
    "state": "emergence",
-   "last_seen": "2026-12-19T10:38:11Z",
+   "last_seen": "2026-12-19T23:13:11Z",
    "weekly": [
     0,
     0,
@@ -31554,7 +31528,7 @@
    "headline_en": "'Avengers Doomsday' Becomes Lowest Rated Marvel MCU Movie On Rotten Tomatoes",
    "headline_fi": "Uusi Avengers-elokuva saa tylyn vastaanoton, eräs kriitikko katsoisi mieluummin pesukonetta",
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:46Z",
+   "last_seen": "2026-12-19T23:12:47Z",
    "weekly": [
     0,
     0,
@@ -31609,7 +31583,7 @@
    "headline_en": "ECB raises key rate to 2.75% in final decision of 2026",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:38:11Z",
+   "last_seen": "2026-12-19T23:13:11Z",
    "weekly": [
     0,
     16,
@@ -31677,7 +31651,7 @@
    "headline_en": "Australia pays tribute to Bondi terror attack victims",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:56Z",
+   "last_seen": "2026-12-19T23:12:56Z",
    "weekly": [
     1,
     6,
@@ -31730,7 +31704,7 @@
    "headline_en": "Choosing The Best Cinema Format For Denis Villeneuve's 'Dune: Part 3'",
    "headline_fi": "Elokuvamaailmassa puhutaan nyt \"Dunesdaysta\" - tästä on kyse",
    "state": "acceleration",
-   "last_seen": "2026-12-19T10:37:45Z",
+   "last_seen": "2026-12-19T23:12:46Z",
    "weekly": [
     1,
     3,
