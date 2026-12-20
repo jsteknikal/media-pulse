@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-20T03:45:44Z",
+  "last_run": "2026-12-20T07:01:18Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 32,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24035,7 +24035,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-20T00:31:16Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26537,7 +26537,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-20T00:31:16Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26597,7 +26597,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-20T00:31:16Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28203,7 +28203,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-20T00:31:16Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28562,7 +28562,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-20T00:31:16Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28621,7 +28621,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-20T00:31:16Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28682,7 +28682,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-20T00:31:16Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28928,7 +28928,7 @@
    "headline_en": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, 'not an accelerant'",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-18T09:41:19Z",
+   "last_seen": "2026-12-19T23:14:11Z",
    "weekly": [
     0,
     0,
@@ -29431,7 +29431,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-20T00:31:16Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29625,7 +29625,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-20T00:31:16Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29759,7 +29759,7 @@
    "headline_en": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87",
    "headline_fi": "Lee Majors on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-18T22:10:53Z",
+   "last_seen": "2026-12-19T23:14:48Z",
    "weekly": [
     0,
     0,
@@ -30773,7 +30773,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-20T00:31:16Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31362,7 +31362,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-20T00:31:16Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31370,10 +31370,10 @@
    "id": "5996",
    "first_seen": "2026-12-16T06:31:12Z",
    "headline": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing",
-   "headline_en": "OpenAI launches AI interface for controlling computer by voice",
+   "headline_en": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-18T09:40:54Z",
+   "last_seen": "2026-12-19T23:13:50Z",
    "weekly": [
     0,
     0,
@@ -31381,37 +31381,37 @@
     18
    ],
    "this_week": 18,
-   "velocity": 1,
+   "velocity": 3.6,
    "markets": {
-    "intl": 2,
-    "de": 2,
-    "us": 1
+    "us": 2,
+    "intl": 4,
+    "de": 4
    },
-   "outlets": 5,
+   "outlets": 8,
    "samples": [
     {
-     "t": "OpenAI launches AI interface for controlling computer by voice",
-     "u": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
-     "d": "aljazeera.com",
+     "t": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing",
+     "u": "https://www.businessinsider.com/openai-skydive-jony-ive-ai-device-2026-12",
+     "d": "businessinsider.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-15T00:00:00Z"
+    },
+    {
+     "t": "Iron Man memes and astonishment: The first reactions are in for Skydive, OpenAI's 'game-changer' new release",
+     "u": "https://www.businessinsider.com/openai-skydive-chatgpt-reactions-iron-man-memes-praise-warnings-2026-12",
+     "d": "businessinsider.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-15T00:00:00Z"
+    },
+    {
+     "t": "OpenAI's Skydive hailed as new breakthrough in consumer AI",
+     "u": "https://www.ft.com/content/0f622af3-811c-43b8-98d8-1443c6174a9e",
+     "d": "ft.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-15T02:58:24Z"
-    },
-    {
-     "t": "Von Sprachbefehl zur Aktion: Open AI zeigt, wie KI Computer steuert",
-     "u": "https://www.nzz.ch/technologie/open-ai-kann-nun-auch-unsere-computer-steuern-ld.10092227",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-15T01:28:40Z"
-    },
-    {
-     "t": "Künstliche Intelligenz: \"Skydive\" - OpenAI lässt Computer mit KI steuern",
-     "u": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-skydive-openai-laesst-computer-mit-ki-steuern/100277764.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-15T02:06:50Z"
+     "p": "2026-12-16T18:57:29Z"
     }
    ],
    "abroad_first": "2026-12-14T00:00:00Z",
@@ -31420,7 +31420,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-18T17:31:21Z",
+   "checked": "2026-12-20T07:01:18Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31748,6 +31748,144 @@
    ],
    "abroad_first": "2026-12-10T15:11:38Z",
    "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "6121": {
+   "id": "6121",
+   "first_seen": "2026-12-17T08:44:45Z",
+   "headline": "Nvidia: New Yorks Generalstaatsanwältin ermittelt gegen Nvidia-Management",
+   "headline_en": "$200 million of Nvidia chips found in stolen trucks in California",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-19T23:13:40Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 1.6,
+   "markets": {
+    "de": 2,
+    "uk": 2,
+    "intl": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "$200 million of Nvidia chips found in stolen trucks in California",
+     "u": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-17T04:07:52Z"
+    },
+    {
+     "t": "Police foil $200M Nvidia chip heist after dramatic California freeway chase involving stolen big rig",
+     "u": "https://www.independent.co.uk/news/world/americas/crime/nvidia-chips-stolen-california-arrests-b3103915.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-16T15:11:11Z"
+    },
+    {
+     "t": "US police chase uncovers US$200 million worth of stolen Nvidia chips",
+     "u": "https://www.scmp.com/news/world/united-states-canada/article/3378383/us-police-chase-uncovers-us200-million-worth-stolen-nvidia-chips",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-16T19:48:16Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T15:11:11Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-12-20T07:01:18Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6247": {
+   "id": "6247",
+   "first_seen": "2026-12-18T09:40:52Z",
+   "headline": "Ylen vastaava päätoimittaja jo toisesta suru-uutisesta: \"Epäuskoinen tunne, onko tämä edes mahdollista\"",
+   "headline_en": "Yle announces death of editor-in-chief Riikka Räisänen",
+   "headline_fi": "Ylen vastaava päätoimittaja mrtuneena: \"Kerroin sen hyvin raskain sydämin",
+   "state": "emergence",
+   "last_seen": "2026-12-19T23:13:10Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 2,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 3,
+   "samples": [],
+   "abroad_first": "2026-12-18T09:40:52Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "5350": {
+   "id": "5350",
+   "first_seen": "2026-12-08T13:27:25Z",
+   "headline": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
+   "headline_en": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-19T23:12:38Z",
+   "weekly": [
+    0,
+    2,
+    8,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 2.25,
+   "markets": {
+    "de": 1,
+    "us": 3,
+    "uk": 3,
+    "intl": 3
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
+     "u": "https://www.dw.com/en/us-soldier-convicted-of-fraud-over-polymarket-bets-on-maduros-capture/a-80265434",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-19T01:54:02Z"
+    },
+    {
+     "t": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+     "u": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-18T23:34:28Z"
+    },
+    {
+     "t": "US soldier accused of $400k Maduro Polymarket bet ‘didn’t think it was illegal’",
+     "u": "https://www.independent.co.uk/news/world/americas/us-politics/maduro-raid-soldiers-betting-polymarket-gannon-van-dyke-b3103768.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-16T12:36:48Z"
+    }
+   ],
+   "abroad_first": "2026-12-08T13:27:25Z",
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   }
