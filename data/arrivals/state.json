@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-20T16:30:54Z",
+  "last_run": "2026-12-20T19:30:58Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 30,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -26264,7 +26264,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26324,7 +26324,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27930,7 +27930,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28289,7 +28289,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28348,7 +28348,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28409,7 +28409,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29158,7 +29158,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29352,7 +29352,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30125,7 +30125,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30509,7 +30509,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31097,7 +31097,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31155,7 +31155,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-20T13:16:04Z",
+   "checked": "2026-12-20T19:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31735,6 +31735,303 @@
    ],
    "abroad_first": "2026-12-17T18:21:02Z",
    "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
+  },
+  "6167": {
+   "id": "6167",
+   "first_seen": "2026-12-17T21:10:24Z",
+   "headline": "Dow, S&P 500, Nasdaq: US-Börsen erholen sich - Apple-Deal lässt Micron-Aktien steigen",
+   "headline_en": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-20T11:28:30Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 1.4,
+   "markets": {
+    "de": 2,
+    "us": 1,
+    "intl": 4
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Dow, S&P 500, Nasdaq: US-Börsen erholen sich - Apple-Deal lässt Micron-Aktien steigen",
+     "u": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-erholen-sich-apple-deal-laesst-micron-aktien-steigen/100278287.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-16T17:09:00Z"
+    },
+    {
+     "t": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+     "u": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-16T19:42:05Z"
+    },
+    {
+     "t": "Dow, S&P 500, Nasdaq: KI-Aktien erholen sich - Nasdaq startet im Plus",
+     "u": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-ki-aktien-erholen-sich-nasdaq-startet-im-plus/100278287.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-16T14:47:18Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T14:20:19Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "tech",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-20T19:30:58Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6385": {
+   "id": "6385",
+   "first_seen": "2026-12-20T11:28:12Z",
+   "headline": "Von Dalai Lama inspiriertes Kostüm: China sagt Premiere von \"Dune: Part Three\" ab",
+   "headline_en": "Dune: Part Three premiere in China cancelled",
+   "headline_fi": "Kiina perui Dyyni-elokuvan näytöksiä, lehden mukaan syynä on Dalai Laman mainitseminen",
+   "state": "emergence",
+   "last_seen": "2026-12-20T11:28:12Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.4,
+   "markets": {
+    "de": 1,
+    "uk": 2,
+    "intl": 2,
+    "us": 1,
+    "fi": 1,
+    "se": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Von Dalai Lama inspiriertes Kostüm: China sagt Premiere von \"Dune: Part Three\" ab",
+     "u": "https://www.tagesspiegel.de/kultur/von-dalai-lama-inspiriertes-kostum-china-sagt-premiere-von-dune-part-three-ab-16431207.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-19T13:06:45Z"
+    },
+    {
+     "t": "Dune: Part Three premiere in China cancelled",
+     "u": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-19T08:04:25Z"
+    },
+    {
+     "t": "China scraps 'Dune' premiere amid Dalai Lama-inspired costume controversy",
+     "u": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-19T18:04:30Z"
+    }
+   ],
+   "abroad_first": "2026-12-18T19:13:43Z",
+   "markets_abroad": 5,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-20T19:30:58Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-19T08:18:37Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20263292",
+    "t": "Dyyni: Osa kolme -elokuvan ensi-iltanäytökset Kiinassa peruttu - syynä mahdollisesti dalai-laman innoittama asu",
+    "s": 0.907
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-20T19:30:58Z"
+  },
+  "6302": {
+   "id": "6302",
+   "first_seen": "2026-12-19T10:37:35Z",
+   "headline": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+   "headline_en": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-20T11:28:11Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 1.2,
+   "markets": {
+    "us": 2,
+    "uk": 3,
+    "intl": 1
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+     "u": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-19T03:50:38Z"
+    },
+    {
+     "t": "Trump administration clears way to begin deporting thousands of Somali refugees",
+     "u": "https://www.cnn.com/2026/12/18/politics/trump-administration-deport-somali-refugees",
+     "d": "cnn.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-19T01:14:19Z"
+    },
+    {
+     "t": "World in Brief: Mangione sentenced in federal trial; BoJ raises rates",
+     "u": "https://www.economist.com/the-world-in-brief/2026/12/19/83f2dbc8-e178-4a60-ac2d-28c3381454c6",
+     "d": "economist.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-19T03:32:47Z"
+    }
+   ],
+   "abroad_first": "2026-12-18T00:00:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-20T19:30:58Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-19T05:20:24Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20263283",
+    "t": "Yhdysvaltain ulkoministeriö antoi luvan tuhansien somalien karkotuksille",
+    "s": 0.891
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-20T19:30:58Z"
+  },
+  "6089": {
+   "id": "6089",
+   "first_seen": "2026-12-16T20:08:16Z",
+   "headline": "Påkörd av tvärbana - allvarligt skadad",
+   "headline_en": "China's Geely Holding explores Volvo factory deals to crank up go-global drive",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-20T11:29:03Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.4,
+   "markets": {
+    "intl": 1,
+    "de": 1
+   },
+   "outlets": 2,
+   "samples": [
+    {
+     "t": "China's Geely Holding explores Volvo factory deals to crank up go-global drive",
+     "u": "https://www.scmp.com/business/china-business/article/3378416/chinas-geely-holding-explores-two-volvo-factory-deals-widen-global-footprint",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-17T06:04:19Z"
+    },
+    {
+     "t": "Volvo Cars: Schwedischer Autobauer verkauft Werke in Belgien und China an Geely",
+     "u": "https://www.manager-magazin.de/unternehmen/mobilitaet/volvo-cars-schwedischer-autobauer-verkauft-werke-in-belgien-und-china-an-geely-a-f412eea2-615d-481c-abf7-bd5d3c2356d2",
+     "d": "manager-magazin.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-18T15:29:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T20:08:16Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": false
+  },
+  "6142": {
+   "id": "6142",
+   "first_seen": "2026-12-17T08:45:04Z",
+   "headline": "Två lastbilar i trafikolycka",
+   "headline_en": "'Pet' raccoon kills baby girl in US day care",
+   "headline_fi": "Pesukarhu tappoi nelikuisen vauvan Floridassa",
+   "state": "emergence",
+   "last_seen": "2026-12-20T11:28:35Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.4,
+   "markets": {
+    "intl": 1,
+    "fi": 1,
+    "de": 1,
+    "us": 1,
+    "uk": 2
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "'Pet' raccoon kills baby girl in US day care",
+     "u": "https://www.scmp.com/news/world/united-states-canada/article/3378228/pet-raccoon-kills-baby-girl-us-day-care",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-15T20:47:36Z"
+    },
+    {
+     "t": "Florida: Wachbär tötet vier Monate altes Baby",
+     "u": "https://www.spiegel.de/panorama/justiz/florida-wachbaer-toetet-vier-monate-altes-baby-a-4279d542-51e6-4cee-9364-6c15ce09973e",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-16T07:05:00Z"
+    },
+    {
+     "t": "Infant Dies After Raccoon Attack at Unregistered Day Care Center in Florida",
+     "u": "https://www.nytimes.com/2026/12/15/us/baby-dead-raccoon-attack-florida.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-16T00:00:34Z"
+    }
+   ],
+   "abroad_first": "2026-12-15T15:26:40Z",
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   }
