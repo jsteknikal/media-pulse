@@ -1,6 +1,6 @@
 {
- "time": "2026-12-20T22:15:44Z",
- "new_articles": 1,
+ "time": "2026-12-20T22:30:56Z",
+ "new_articles": 0,
  "sources": [
   {
    "id": "yle-uutiset",
@@ -37,7 +37,7 @@
    "id": "svenska-yle",
    "state": "ok",
    "fetched": 20,
-   "new": 1,
+   "new": 0,
    "errors": [],
    "feeds_used": [
     "https://svenska.yle.fi/rss/articles/all"
