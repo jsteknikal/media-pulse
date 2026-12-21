@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-21T17:16:10Z",
+  "last_run": "2026-12-21T20:31:02Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 30,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -25990,7 +25990,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-21T14:15:47Z",
+   "checked": "2026-12-21T20:31:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27596,7 +27596,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T14:15:47Z",
+   "checked": "2026-12-21T20:31:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27955,7 +27955,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-21T14:15:47Z",
+   "checked": "2026-12-21T20:31:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28310,7 +28310,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T20:31:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28823,7 +28823,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-21T14:15:47Z",
+   "checked": "2026-12-21T20:31:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29017,7 +29017,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T14:15:47Z",
+   "checked": "2026-12-21T20:31:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29790,7 +29790,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-21T14:15:47Z",
+   "checked": "2026-12-21T20:31:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30185,7 +30185,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T14:15:47Z",
+   "checked": "2026-12-21T20:31:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30774,7 +30774,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-21T14:15:47Z",
+   "checked": "2026-12-21T20:31:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30832,7 +30832,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-21T14:15:47Z",
+   "checked": "2026-12-21T20:31:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31472,7 +31472,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T14:15:47Z",
+   "checked": "2026-12-21T20:31:02Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31791,7 +31791,7 @@
    "headline_en": "'A few of them I do not like,' Trump says about G20 leaders",
    "headline_fi": "Trump on nyt se, jota Merzin, Stubbin ja muiden EU-johtajien olisi syytä painostaa",
    "state": "emergence",
-   "last_seen": "2026-12-20T23:53:29Z",
+   "last_seen": "2026-12-21T12:09:07Z",
    "weekly": [
     0,
     0,
@@ -32318,6 +32318,522 @@
    ],
    "abroad_first": "2026-12-20T06:28:00Z",
    "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "6137": {
+   "id": "6137",
+   "first_seen": "2026-12-17T08:44:56Z",
+   "headline": "Trump’s bid to toss $83M defamation verdict for E Jean Carroll will be heard by Supreme Court",
+   "headline_en": "Trump’s bid to toss $83M defamation verdict for E Jean Carroll will be heard by Supreme Court",
+   "headline_fi": "Trumpin seksuaaliseen hyväksikäyttöön liittyvä korvauskiista jatkuu",
+   "state": "emergence",
+   "last_seen": "2026-12-21T12:07:49Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.2,
+   "markets": {
+    "uk": 3,
+    "us": 2,
+    "fi": 1,
+    "de": 2,
+    "intl": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Trump’s bid to toss $83M defamation verdict for E Jean Carroll will be heard by Supreme Court",
+     "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-e-jean-carroll-verdict-supreme-court-b3103926.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-16T14:55:49Z"
+    },
+    {
+     "t": "Supreme Court Will Hear Trump's Appeal of $83 Million E. Jean Carroll Payment",
+     "u": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-16T14:41:36Z"
+    },
+    {
+     "t": "Albanese's annus horribilis; Trump's defamation review; and the year's best TV shows",
+     "u": "https://www.theguardian.com/australia-news/2026/dec/17/morning-mail-thursday-ntwnfb",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-16T19:50:16Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T14:40:19Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-21T20:31:02Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-16T20:00:06Z",
+    "d": "mtvuutiset.fi",
+    "u": "https://www.mtvuutiset.fi/artikkeli/trumpin-seksuaaliseen-hyvaksikayttoon-liittyva-korvauskiista-jatkuu/9436396",
+    "t": "Trumpin seksuaaliseen hyväksikäyttöön liittyvä korvauskiista jatkuu",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-21T20:31:02Z"
+  },
+  "6224": {
+   "id": "6224",
+   "first_seen": "2026-12-18T09:40:33Z",
+   "headline": "Congress overrides Trump's Epstein files veto: What happens next?",
+   "headline_en": "Congress overrides Trump's Epstein files veto: What happens next?",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-21T12:07:46Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.4,
+   "markets": {
+    "intl": 2,
+    "fi": 1,
+    "de": 2,
+    "uk": 5
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Congress overrides Trump's Epstein files veto: What happens next?",
+     "u": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-17T20:26:51Z"
+    },
+    {
+     "t": "Todd Blanche und die Epstein-Akten: Trumps treuer Justizminister",
+     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/todd-blanche-und-die-epstein-akten-trumps-treuer-justizminister-201791693.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-20T19:42:08Z"
+    },
+    {
+     "t": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+     "u": "https://www.bbc.com/news/articles/cwx2e25pp62vo",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-19T03:33:24Z"
+    }
+   ],
+   "abroad_first": "2026-12-17T18:00:44Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-21T20:31:02Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-17T05:03:00Z",
+    "d": "hs.fi",
+    "u": "https://www.hs.fi/maailma/art-2000012485027.html",
+    "t": "Trump torppasi lain Epstein-asiakirjojen julkaisemisesta",
+    "s": 0.847
+   },
+   "fi_count": 10,
+   "arrived_at": "2026-12-21T20:31:02Z"
+  },
+  "6266": {
+   "id": "6266",
+   "first_seen": "2026-12-18T22:08:57Z",
+   "headline": "Opinion | New York City Wants to Crack Down on Amazon. This Could Be Seismic.",
+   "headline_en": "Opinion | New York City Wants to Crack Down on Amazon. This Could Be Seismic.",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-21T12:07:28Z",
+   "weekly": [
+    0,
+    0,
+    6,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 1.8333333333333333,
+   "markets": {
+    "us": 4,
+    "uk": 2,
+    "intl": 4
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Opinion | New York City Wants to Crack Down on Amazon. This Could Be Seismic.",
+     "u": "https://www.nytimes.com/2026/12/16/opinion/amazon-delivery-new-york-city.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-16T16:00:06Z"
+    },
+    {
+     "t": "How the Big Apple came to loathe Big Tech",
+     "u": "https://www.economist.com/united-states/2026/12/16/how-the-big-apple-came-to-loathe-big-tech",
+     "d": "economist.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-16T21:50:16Z"
+    },
+    {
+     "t": "NYC defies Amazon, passing new regulations the company fought to scrap",
+     "u": "https://www.businessinsider.com/amazon-new-york-delivery-workers-bill-mamdani-2026-12",
+     "d": "businessinsider.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-17T00:00:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T16:00:06Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "tech",
+    "business",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-21T20:31:02Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6329": {
+   "id": "6329",
+   "first_seen": "2026-12-19T10:38:00Z",
+   "headline": "Volvo Cars säljer fabrik i Kina",
+   "headline_en": null,
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-20T23:52:34Z",
+   "weekly": [
+    2,
+    6,
+    7,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 2.8333333333333335,
+   "markets": {
+    "se": 7
+   },
+   "outlets": 2,
+   "samples": [
+    {
+     "t": "Sämre influensavaccin än väntat oroar Folkhälsomyndigheten",
+     "u": "https://www.svt.se/nyheter/inrikes/samre-influensavaccin-an-vantat-oroar-folkhalsomyndigheten",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-13T21:40:50Z"
+    },
+    {
+     "t": "Smittspridningen av covid-19 och influensa ökar",
+     "u": "https://www.svt.se/nyheter/inrikes/smittpridningen-av-covid-19-och-influensa-okar",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-18T08:58:41Z"
+    },
+    {
+     "t": "Trippelsmockan\" slår till i jul och nyår",
+     "u": "https://www.dn.se/sverige/trippelsmockan-slar-till-i-jul-och-nyar/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-16T12:34:09Z"
+    }
+   ],
+   "abroad_first": "2026-12-13T21:40:50Z",
+   "markets_abroad": 1,
+   "subjects": [
+    "business"
+   ],
+   "relevant": true
+  },
+  "6127": {
+   "id": "6127",
+   "first_seen": "2026-12-17T08:44:49Z",
+   "headline": "Ensitiedot: Kaksi YK:n rauhanturvaajaa kuollut ja 15 muuta loukkaantunut Israelin iskussa Syyriassa",
+   "headline_en": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
+   "headline_fi": "Ensitiedot: Kaksi YK:n rauhanturvaajaa kuollut ja 15 muuta loukkaantunut Israelin iskussa Syyriassa",
+   "state": "acceleration",
+   "last_seen": "2026-12-17T21:10:19Z",
+   "weekly": [
+    0,
+    0,
+    4,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3,
+   "markets": {
+    "fi": 1,
+    "intl": 5,
+    "de": 2,
+    "us": 2
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
+     "u": "https://www.reuters.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-un-facility-syria-israeli-2026-12-16/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-16T15:25:47Z"
+    },
+    {
+     "t": "Nahost: Israel: Versehentlich UN-Einrichtung in Syrien getroffen",
+     "u": "https://www.wiwo.de/politik/ausland/nahost-israel-versehentlich-un-einrichtung-in-syrien-getroffen/100278381.html",
+     "d": "wiwo.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-16T15:09:41Z"
+    },
+    {
+     "t": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+     "u": "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-17T04:08:45Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T14:54:36Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-21T20:31:02Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-16T15:26:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/ulkomaat/art-2000012484540.html",
+    "t": "Ensitiedot: Kaksi YK:n rauhanturvaajaa kuollut ja 15 muuta loukkaantunut Israelin iskussa Syyriassa",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-21T20:31:02Z"
+  },
+  "6438": {
+   "id": "6438",
+   "first_seen": "2026-12-21T12:07:42Z",
+   "headline": "Lasse Kukkonen huokaa: Ei tällaista tapahdu muualla kiekkomaailmassa - \"Asiat eivät ole kauhean hyvin\"",
+   "headline_en": null,
+   "headline_fi": "Lasse Kukkonen huokaa: Ei tällaista tapahdu muualla kiekkomaailmassa - \"Asiat eivät ole kauhean hyvin\"",
+   "state": "emergence",
+   "last_seen": "2026-12-21T12:07:42Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-21T12:07:42Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "6400": {
+   "id": "6400",
+   "first_seen": "2026-12-20T11:28:27Z",
+   "headline": "Um Anschlag auf Weihnachtsmärkte zu verhindern: Berliner Polizei schickt islamistischen Gefährder bis zum ersten Feiertag in Gewahrsam",
+   "headline_en": null,
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-21T12:07:41Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 2.4,
+   "markets": {
+    "de": 10
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Um Anschlag auf Weihnachtsmärkte zu verhindern: Berliner Polizei schickt islamistischen Gefährder bis zum ersten Feiertag in Gewahrsam",
+     "u": "https://www.tagesspiegel.de/berlin/um-anschlag-auf-weihnachtsmarkte-zu-verhindern-berliner-polizei-schickt-islamistischen-gefahrder-bis-zum-ersten-feiertag-in-gewahrsam-16430857.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-19T18:05:00Z"
+    },
+    {
+     "t": "Möglicher Anschlag geplant?: Polizei nimmt islamistischen Gefährder vorsorglich fest",
+     "u": "https://www.handelsblatt.com/politik/deutschland/moeglicher-anschlag-geplant-polizei-nimmt-islamistischen-gefaehrder-vorsorglich-fest/100279155.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-19T13:12:16Z"
+    },
+    {
+     "t": "Sorge um Anschläge auf Weihnachtsmärkte: Berliner Polizei nimmt islamistischen Gefährder fest",
+     "u": "https://www.tagesspiegel.de/berlin/sorge-um-anschlage-auf-weihnachtsmarkte-berliner-polizei-nimmt-islamistischen-gefahrder-fest-16430857.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-19T11:17:45Z"
+    }
+   ],
+   "abroad_first": "2026-12-19T11:17:45Z",
+   "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
+  },
+  "6375": {
+   "id": "6375",
+   "first_seen": "2026-12-20T11:28:06Z",
+   "headline": "Zwei Tote bei ICE-Unfall in Brandenburg",
+   "headline_en": null,
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-21T12:07:33Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 2.2,
+   "markets": {
+    "de": 10
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Potsdam: Zwei Tote bei ICE-Unfall in Brandenburg",
+     "u": "https://www.spiegel.de/panorama/potsdam-zwei-tote-bei-ice-unfall-in-brandenburg-a-03c74453-cac0-4422-9c72-f21834c2d063",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-19T01:55:00Z"
+    },
+    {
+     "t": "Deutsche Bahn: Zwei Tote bei ICE-Unfall nahe Potsdam - nach Zusammenstoß mit Auto",
+     "u": "https://www.welt.de/vermischtes/article6b25dd0627544939c2f0f062/deutsche-bahn-zwei-tote-bei-ice-unfall-nahe-potsdam-nach-zusammenstoss-mit-auto.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-19T01:29:55Z"
+    },
+    {
+     "t": "Zwei Tote bei ICE-Unfall in Brandenburg",
+     "u": "https://www.derstandard.at/story/3000000355117/zwei-tote-bei-ice-unfall-in-brandenburg",
+     "d": "derstandard.at",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-19T07:22:45Z"
+    }
+   ],
+   "abroad_first": "2026-12-19T01:29:55Z",
+   "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
+  },
+  "5922": {
+   "id": "5922",
+   "first_seen": "2026-12-14T18:35:22Z",
+   "headline": "Eduard Hallberg hävisi kymmenystaiston Ranskassa, sijoittui silti upeasti neljänneksi",
+   "headline_en": null,
+   "headline_fi": "Eduard Hallberg hävisi kymmenystaiston Ranskassa, sijoittui silti upeasti neljänneksi",
+   "state": "emergence",
+   "last_seen": "2026-12-19T23:14:51Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 3,
+   "samples": [],
+   "abroad_first": "2026-12-14T18:35:22Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "6103": {
+   "id": "6103",
+   "first_seen": "2026-12-16T20:08:29Z",
+   "headline": "Socialdemokraterna kallar till pressträff",
+   "headline_en": "Sweden probes school attack that killed 17-year-old girl as terrorism",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-21T12:08:26Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 3,
+   "markets": {
+    "se": 1,
+    "intl": 1
+   },
+   "outlets": 2,
+   "samples": [
+    {
+     "t": "Uppgifter: Nebels raderade filer kan ge svar om motiv",
+     "u": "https://www.svt.se/nyheter/lokalt/vastmanland/uppgifter-nebels-raderade-filer-kan-ge-svar-om-motiv",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-17T14:38:40Z"
+    },
+    {
+     "t": "Sweden probes school attack that killed 17-year-old girl as terrorism",
+     "u": "https://www.euronews.com/2026/12/15/sweden-probes-school-attack-as-a-suspected-terrorist-crime",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-15T14:53:22Z"
+    }
+   ],
+   "abroad_first": "2026-12-15T14:53:22Z",
+   "markets_abroad": 2,
    "subjects": [],
    "relevant": false
   }
