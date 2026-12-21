@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-20T22:45:44Z",
+  "last_run": "2026-12-21T01:45:44Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -7129,9 +7129,6 @@
   "3928": {
    "id": "3928",
    "first_seen": "2026-11-16T10:00:34Z",
-   "headline": "Viron rajapäätös huolestuttaa rajakaupungin asukkaita - \"Tämä ala kärsii varmasti",
-   "headline_en": "Estonia to close border with Russia after second alleged sabotage attempt",
-   "headline_fi": "Viron rajapäätös huolestuttaa rajakaupungin asukkaita - \"Tämä ala kärsii varmasti",
    "state": "emergence",
    "last_seen": "2026-11-21T00:37:15Z",
    "weekly": [
@@ -7149,32 +7146,6 @@
     "uk": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "След нов опит за атентат: Естония затваря границата с Русия",
-     "u": "https://www.dw.com/bg/sled-nov-opit-za-atentat-estonia-zatvara-granicata-s-rusia/a-79956437",
-     "d": "dw.com",
-     "c": "de",
-     "l": "bul",
-     "p": "2026-11-16T10:05:17Z"
-    },
-    {
-     "t": "Estonia to close border with Russia after second alleged sabotage attempt",
-     "u": "https://www.ft.com/content/4dbb2c30-1649-4d0f-b1b6-3ca91c64e250",
-     "d": "ft.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-15T20:58:12Z"
-    },
-    {
-     "t": "Ukraine war briefing: Energy attacks made possible by continuing Starshield restrictions, says Zelenskyy",
-     "u": "https://www.theguardian.com/world/2026/nov/16/ukraine-war-briefing-energy-attacks-made-possible-by-continuing-starshield-restrictions-says-zelenskyy",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-16T02:40:38Z"
-    }
-   ],
    "abroad_first": "2026-11-15T15:59:13Z",
    "markets_abroad": 3,
    "subjects": [
@@ -7187,10 +7158,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-15T19:31:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/kotimaa/art-2000012414099.html",
-    "t": "Suomessa vahva reaktio Viron toimiin itärajalla - asiantuntijalta vakava viesti Venäjälle",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-16T12:45:53Z"
@@ -7198,9 +7166,6 @@
   "3946": {
    "id": "3946",
    "first_seen": "2026-11-16T10:00:52Z",
-   "headline": "Zehntausende demonstrieren in Prag gegen Abschaffung von Rundfunkgebühr",
-   "headline_en": "Thousands rally against Czech government's plan to switch public media funding",
-   "headline_fi": "Sadattuhannet marssivat Prahassa yleisradion puolesta - katso suorana",
    "state": "acceleration",
    "last_seen": "2026-11-21T00:38:15Z",
    "weekly": [
@@ -7218,32 +7183,6 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Zehntausende demonstrieren in Prag gegen Abschaffung von Rundfunkgebühr",
-     "u": "https://www.derstandard.at/story/3000000349321/zehntausende-demonstrieren-in-prag-gegen-abschaffung-von-rundfunkgebuehr",
-     "d": "derstandard.at",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-15T14:43:02Z"
-    },
-    {
-     "t": "Thousands rally against Czech government's plan to switch public media funding",
-     "u": "https://www.bbc.com/news/articles/cm8e0knr7604o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-15T16:36:42Z"
-    },
-    {
-     "t": "Czechia: Scores protest against public media reform",
-     "u": "https://www.dw.com/en/czechia-scores-protest-against-public-media-reform/a-79953057",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-15T19:12:44Z"
-    }
-   ],
    "abroad_first": "2026-11-15T14:09:27Z",
    "markets_abroad": 3,
    "subjects": [
@@ -7255,10 +7194,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-15T12:43:15Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20257057",
-    "t": "Sadattuhannet marssivat Prahassa yleisradion puolesta - katso suorana",
-    "s": null
+    "d": "yle.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-16T12:45:53Z"
@@ -7301,9 +7237,6 @@
   "3562": {
    "id": "3562",
    "first_seen": "2026-11-07T17:51:08Z",
-   "headline": "England end Spain's long unbeaten run, Italy crash out of Nations League",
-   "headline_en": "England end Spain's long unbeaten run, Italy crash out of Nations League",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-21T00:38:14Z",
    "weekly": [
@@ -7320,32 +7253,6 @@
     "de": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "England end Spain's long unbeaten run, Italy crash out of Nations League",
-     "u": "https://www.reuters.com/sports/soccer/england-end-spains-long-unbeaten-run-italy-crash-out-nations-league-2026-11-15/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-15T22:07:26Z"
-    },
-    {
-     "t": "World Champions Spain beaten 3-2 by 10-man England in Madrid",
-     "u": "https://www.aljazeera.com/sports/2026/11/15/england-stun-spain-to-end-la-rojas-43-game-unbeaten-run",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-15T22:40:01Z"
-    },
-    {
-     "t": "Spain v England player ratings: White silences doubters as Trafford makes case for No 1",
-     "u": "https://www.independent.co.uk/sport/football/spain-england-result-player-ratings-nations-league-b3085277.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-15T21:59:16Z"
-    }
-   ],
    "abroad_first": "2026-11-07T17:51:08Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -7354,9 +7261,6 @@
   "3883": {
    "id": "3883",
    "first_seen": "2026-11-15T09:38:07Z",
-   "headline": "SPD-Vorsitz: Giffey meldet Unterstützung für \"Herzens-Sozialdemokrat\" Heil an",
-   "headline_en": null,
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-21T00:37:19Z",
    "weekly": [
@@ -7371,32 +7275,6 @@
     "de": 10
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "SPD-Vorsitz: Giffey meldet Unterstützung für \"Herzens-Sozialdemokrat\" Heil an",
-     "u": "https://www.spiegel.de/politik/deutschland/spd-vorsitz-franziska-giffey-unterstuetzt-hubertus-heil-a-7e0da726-a2cf-45ef-8c8b-8b775e25468b",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-16T11:59:00Z"
-    },
-    {
-     "t": "Landtag MV: Schwesig als Ministerpräsidentin wiedergewählt - Schlüsselrolle in SPD",
-     "u": "https://www.handelsblatt.com/politik/deutschland/landtag-mv-schwesig-als-ministerpraesidentin-wiedergewaehlt-schluesselrolle-in-spd/100270242.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-16T12:30:46Z"
-    },
-    {
-     "t": "Hubertus Heil kandidiert für SPD-Vorsitz: Muss Lars Klingbeil weichen?",
-     "u": "https://www.faz.net/aktuell/politik/inland/hubertus-heil-kandidiert-fuer-spd-vorsitz-muss-lars-klingbeil-weichen-201685017.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-15T15:10:24Z"
-    }
-   ],
    "abroad_first": "2026-11-14T18:24:58Z",
    "markets_abroad": 1,
    "subjects": [],
@@ -7405,9 +7283,6 @@
   "3932": {
    "id": "3932",
    "first_seen": "2026-11-16T10:00:37Z",
-   "headline": "NFL injury roundup: QBs Drake Maye, Geno Smith hobbled",
-   "headline_en": "NFL injury roundup: QBs Drake Maye, Geno Smith hobbled",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-21T00:38:09Z",
    "weekly": [
@@ -7425,32 +7300,6 @@
     "us": 4
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "NFL injury roundup: QBs Drake Maye, Geno Smith hobbled",
-     "u": "https://www.reuters.com/sports/nfl-injury-roundup-qbs-drake-maye-geno-smith-hobbled--flm-2026-11-16/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-16T03:21:02Z"
-    },
-    {
-     "t": "St.-Brown-Touchdowns bei Lions-Triumph: \"Traum wird wahr\"",
-     "u": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/sport_nt/article6af9f1a64468a1e3991a3744/st-brown-touchdowns-bei-lions-triumph-traum-wird-wahr.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-15T17:53:42Z"
-    },
-    {
-     "t": "Lions beat Patriots as Aidan Hutchinson hurts knee celebrating sack on Drake Maye",
-     "u": "https://www.theguardian.com/sport/2026/nov/15/nfl-sunday-football-scores",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-15T18:21:11Z"
-    }
-   ],
    "abroad_first": "2026-11-15T15:06:21Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -7484,9 +7333,6 @@
   "3945": {
    "id": "3945",
    "first_seen": "2026-11-16T10:00:52Z",
-   "headline": "Huthirebellerna: Attackerade oljeledning",
-   "headline_en": "Kuwait reports drone attacks as Iran, US trade attacks on Qeshm and Bahrain",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-21T00:37:35Z",
    "weekly": [
@@ -7504,32 +7350,6 @@
     "uk": 3
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "گزارش: سومین ناو هواپیمابر امریکا وارد خاورمیانه شد",
-     "u": "https://www.dw.com/fa-af/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D9%86%D8%A7%D9%88-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7%D8%A8%D8%B1-%D8%A7%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88%D8%A7%D8%B1%D8%AF-%D8%AE%D8%A7%D9%88%D8%B1%D9%85%DB%8C%D8%A7%D9%86%D9%87-%D8%B4%D8%AF-%D8%AA%D9%86%D8%B4-%D8%AA%D8%B4%D8%AF%DB%8C%D8%AF-%D9%85%DB%8C%D8%B4%D9%88%D8%AF/a-79956832",
-     "d": "dw.com",
-     "c": "de",
-     "l": "fa",
-     "p": "2026-11-16T09:36:21Z"
-    },
-    {
-     "t": "Liveblog Nahost: Jemenitische Armee zieht sich von Bab al-Mandab zurück",
-     "u": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-jemenitische-armee-zieht-sich-von-bab-al-mandab-zurueck-faz-200583539.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-15T15:18:40Z"
-    },
-    {
-     "t": "Kuwait reports drone attacks as Iran, US trade attacks on Qeshm and Bahrain",
-     "u": "https://www.aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-17T23:38:38Z"
-    }
-   ],
    "abroad_first": "2026-11-13T04:21:58Z",
    "markets_abroad": 4,
    "subjects": [
@@ -7541,10 +7361,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-17T17:21:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012417685.html",
-    "t": "USA:n tiedustelu epäilee Iranin suunnittelevan iskua Washingtoniin, kertoo CNN",
-    "s": 0.843
+    "d": "hs.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-18T14:30:57Z"
@@ -7552,9 +7369,6 @@
   "3678": {
    "id": "3678",
    "first_seen": "2026-11-09T18:50:55Z",
-   "headline": "Inselgruppe im Atlantik: Rund 1.500 Migranten erreichen Kanaren an einem einzigen Tag",
-   "headline_en": "Nearly 2,200 migrants reach Canary Islands in 2 days, Spain says",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-21T00:37:56Z",
    "weekly": [
@@ -7572,32 +7386,6 @@
     "fi": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Inselgruppe im Atlantik: Rund 1.500 Migranten erreichen Kanaren an einem einzigen Tag",
-     "u": "https://www.handelsblatt.com/politik/international/inselgruppe-im-atlantik-rund-1500-migranten-erreichen-kanaren-an-einem-einzigen-tag/100270024.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-15T15:54:46Z"
-    },
-    {
-     "t": "Rund 1500 Migranten erreichen Kanaren an einem einzigen Tag",
-     "u": "https://www.diepresse.com/41456349/rund-1500-migranten-erreichen-kanaren-an-einem-einzigen-tag",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-15T17:00:33Z"
-    },
-    {
-     "t": "Migration: Fast 2.200 Migranten erreichen Kanaren binnen zwei Tagen",
-     "u": "https://www.handelsblatt.com/politik/international/migration-fast-2.200-migranten-erreichen-kanaren-binnen-zwei-tagen/100270002.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-15T12:07:46Z"
-    }
-   ],
    "abroad_first": "2026-11-08T01:37:55Z",
    "markets_abroad": 3,
    "subjects": [
@@ -7609,10 +7397,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-07T20:54:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012396637.html",
-    "t": "Kanaria: Hätätila",
-    "s": 0.859
+    "d": "is.fi"
    },
    "fi_count": 4,
    "arrived_at": "2026-11-17T10:30:57Z"
@@ -8352,9 +8137,6 @@
   "3934": {
    "id": "3934",
    "first_seen": "2026-11-16T10:00:38Z",
-   "headline": "Founder of Guadalajara cartel dies in hospital after decades in prison",
-   "headline_en": "Founder of Guadalajara cartel dies in hospital after decades in prison",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-21T00:38:07Z",
    "weekly": [
@@ -8373,32 +8155,6 @@
     "es": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Founder of Guadalajara cartel dies in hospital after decades in prison",
-     "u": "https://www.aljazeera.com/news/2026/11/16/founder-of-guadalajara-cartel-dies-in-hospital-after-decades-in-prison",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-16T00:51:23Z"
-    },
-    {
-     "t": "Notorious Mexican drug lord, who was convicted of killing US DEA agent, dies at 80",
-     "u": "https://www.cnn.com/2026/11/15/americas/mexico-gallardo-dead-dea-intl-latam",
-     "d": "cnn.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-15T23:37:37Z"
-    },
-    {
-     "t": "Morre Félix Gallardo, o \"chefe dos chefes\" do narcotráfico do México",
-     "u": "https://www.dw.com/pt-br/morre-miguel-%C3%A1ngel-f%C3%A9lix-gallardo-o-chefe-dos-chefes-do-tr%C3%A1fico-de-drogas-do-m%C3%A9xico/a-79956619",
-     "d": "dw.com",
-     "c": "de",
-     "l": "pt",
-     "p": "2026-11-16T10:02:49Z"
-    }
-   ],
    "abroad_first": "2026-11-15T16:30:00Z",
    "markets_abroad": 5,
    "subjects": [],
@@ -8522,9 +8278,6 @@
   "3930": {
    "id": "3930",
    "first_seen": "2026-11-16T10:00:36Z",
-   "headline": "全米で航空1万便以上が欠航・遅延　運行停止措置2日後も影響続く",
-   "headline_en": "Transportation head vows to find 'root cause' of ground stop. Trump breaks his silence on breakdown",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-21T00:38:01Z",
    "weekly": [
@@ -8541,32 +8294,6 @@
     "us": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "全米で航空1万便以上が欠航・遅延　運行停止措置2日後も影響続く",
-     "u": "https://www.bbc.com/japanese/articles/cwg7lr8vxx8go",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ja",
-     "p": "2026-11-16T03:46:20Z"
-    },
-    {
-     "t": "Luftverkehr in den USA: Sean Duffy geht von schneller Normalisierung im US-Flugverkehr aus",
-     "u": "https://www.zeit.de/politik/ausland/2026-11/us-flugstopp-sean-duffy-flugsicherung-system-ausfall-gxe",
-     "d": "zeit.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-15T16:34:32Z"
-    },
-    {
-     "t": "Transportation head vows to find 'root cause' of ground stop. Trump breaks his silence on breakdown",
-     "u": "https://www.independent.co.uk/news/world/americas/congress-federal-aviation-administration-trump-joe-biden-united-states-b3085291.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-15T18:27:03Z"
-    }
-   ],
    "abroad_first": "2026-11-14T02:45:52Z",
    "markets_abroad": 3,
    "subjects": [
@@ -8578,10 +8305,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-14T11:21:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/suomi/art-2000012412517.html",
-    "t": "Joonas Nurmi on jumissa New Orleansissa ainakin 36 tuntia",
-    "s": 0.879
+    "d": "hs.fi"
    },
    "fi_count": 9,
    "arrived_at": "2026-11-19T12:31:00Z"
@@ -9573,9 +9297,6 @@
   "4123": {
    "id": "4123",
    "first_seen": "2026-11-20T00:01:18Z",
-   "headline": "Ronaldinho oo dib garoomada ugu soo noqday isagoo 46 jir ah - BBC News Somali",
-   "headline_en": "Ronaldinho oo dib garoomada ugu soo noqday isagoo 46 jir ah - BBC News Somali",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-21T00:38:05Z",
    "weekly": [
@@ -9594,32 +9315,6 @@
     "se": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Ronaldinho oo dib garoomada ugu soo noqday isagoo 46 jir ah - BBC News Somali",
-     "u": "https://www.bbc.com/somali/articles/c6vg2mnjnnyxo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-17T03:29:47Z"
-    },
-    {
-     "t": "サッカー＝46歳ロナウジーニョ、11年ぶりに公式戦復帰　イタリア3部",
-     "u": "https://www.reuters.com/jp/life/sports/MGGN64ZURZKIDPWUP5NVW4ZERY-2026-11-15/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "ja",
-     "p": "2026-11-15T23:56:34Z"
-    },
-    {
-     "t": "Ronaldinho regresa al fútbol profesional y brilla a los 46 años: una asistencia y una ovación de la hinchada en el Rávena de la Serie C italiana",
-     "u": "https://elpais.com/deportes/futbol/2026-11-15/ronaldinho-regresa-al-futbol-profesional-y-brilla-a-los-46-anos-una-asistencia-y-una-ovacion-de-la-hinchada-en-el-ravena-de-la-serie-c-italiana.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-11-15T19:00:28Z"
-    }
-   ],
    "abroad_first": "2026-11-14T00:32:50Z",
    "markets_abroad": 5,
    "subjects": [],
@@ -10195,9 +9890,6 @@
   "4086": {
    "id": "4086",
    "first_seen": "2026-11-19T11:38:59Z",
-   "headline": "Vincent van Gogh: Blühende Kastanienbäume für 190,4 Millionen Dollar versteigert",
-   "headline_en": "Van Gogh painting sells for $190.4m after row over Nazi history",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-21T00:37:28Z",
    "weekly": [
@@ -10215,32 +9907,6 @@
     "se": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Vincent van Gogh: Blühende Kastanienbäume für 190,4 Millionen Dollar versteigert",
-     "u": "https://www.spiegel.de/kultur/vincent-van-gogh-bluehende-kastanienbaeume-fuer-190-4-millionen-dollar-versteigert-a-93094bbd-5436-401b-a926-b7196c6727ab",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-19T01:00:00Z"
-    },
-    {
-     "t": "Van Gogh painting sells for $190.4m after row over Nazi history",
-     "u": "https://www.bbc.co.uk/news/articles/c5dj1dkwzvzwo",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-19T00:49:19Z"
-    },
-    {
-     "t": "Vincent van Gogh painting auctioned for record $190.4m after dispute over Nazi era sale",
-     "u": "https://www.theguardian.com/artanddesign/2026/nov/19/vincent-van-gogh-painting-sells-for-record-190million",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-19T02:35:05Z"
-    }
-   ],
    "abroad_first": "2026-11-15T13:07:23Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -26015,7 +25681,7 @@
    "headline_en": "The World in Brief: Mangione sentenced in federal trial; BoJ raises rates",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:15Z",
+   "last_seen": "2026-12-20T23:51:57Z",
    "weekly": [
     0,
     9,
@@ -26264,7 +25930,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26324,7 +25990,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27072,7 +26738,7 @@
    "headline_en": "Every UK household to pay for BBC under Burnham's licence fee overhaul",
    "headline_fi": "BBC:n rahoitukseen on tekeillä suuri muutos",
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:33Z",
+   "last_seen": "2026-12-20T23:52:14Z",
    "weekly": [
     0,
     11,
@@ -27080,7 +26746,7 @@
     37
    ],
    "this_week": 37,
-   "velocity": 2.15,
+   "velocity": 1.85,
    "markets": {
     "intl": 5,
     "uk": 4,
@@ -27105,12 +26771,12 @@
      "p": "2026-12-15T23:12:28Z"
     },
     {
-     "t": "All Britons forced to pay licence fee in BBC overhaul",
-     "u": "https://www.cityam.com/all-britons-forced-to-pay-licence-fee-in-bbc-overhaul/",
-     "d": "cityam.com",
-     "c": "uk",
+     "t": "Burnham opts for household levy to rescue troubled BBC",
+     "u": "https://www.politico.eu/article/andy-burnham-household-levy-rescue-bbc/",
+     "d": "politico.eu",
+     "c": "intl",
      "l": "en",
-     "p": "2026-12-16T07:34:49Z"
+     "p": "2026-12-16T11:02:45Z"
     }
    ],
    "abroad_first": "2026-12-04T03:39:36Z",
@@ -27930,7 +27596,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28171,14 +27837,14 @@
    "headline_en": "Ukraine and Russia carry out largest POW exchange of the war",
    "headline_fi": "Mediat: Trump korotti ääntään Zelenskyille puhelimessa ja painosti häntä matkustamaan Moskovaan",
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:17Z",
+   "last_seen": "2026-12-20T23:51:58Z",
    "weekly": [
     38,
     90,
-    253,
-    727
+    258,
+    722
    ],
-   "this_week": 727,
+   "this_week": 722,
    "velocity": 5.985401459854015,
    "markets": {
     "es": 1,
@@ -28289,7 +27955,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28348,7 +28014,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28409,7 +28075,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28928,7 +28594,7 @@
    "headline_en": "People displaced by deadly quake in China face freezing temperatures",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:29:09Z",
+   "last_seen": "2026-12-20T23:52:50Z",
    "weekly": [
     0,
     0,
@@ -29109,14 +28775,14 @@
    "headline_en": "BP strikes $3.6bn deal to sell North Sea business to Serica",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:30:10Z",
+   "last_seen": "2026-12-20T23:53:50Z",
    "weekly": [
     0,
     0,
-    1,
-    25
+    2,
+    24
    ],
-   "this_week": 25,
+   "this_week": 24,
    "velocity": 25,
    "markets": {
     "intl": 3,
@@ -29158,7 +28824,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29169,7 +28835,7 @@
    "headline_en": "Cash in Europe Gets a Makeover: It's Gone to the Birds.",
    "headline_fi": "MUISTUTUS: Kutsu medialle Suomen Pankin tiedotustilaisuuteen Suomen talouden näkymistä 18.12.",
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:08Z",
+   "last_seen": "2026-12-20T23:51:50Z",
    "weekly": [
     0,
     0,
@@ -29235,7 +28901,7 @@
    "headline_en": "G20 leaders sound alarm on AI, skirting Trump rebrand",
    "headline_fi": "Stubb käynnisti katastrofilaskurin",
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:23Z",
+   "last_seen": "2026-12-20T23:52:04Z",
    "weekly": [
     0,
     0,
@@ -29352,7 +29018,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29363,7 +29029,7 @@
    "headline_en": "Chief Raoni Metuktire, the voice of the Amazon and a historic leader of the indigenous cause, has died",
    "headline_fi": "Eristyksissä eläneen heimon pojasta tuli suurmies ja Amazonin suojelun symboli",
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:46Z",
+   "last_seen": "2026-12-20T23:52:27Z",
    "weekly": [
     0,
     0,
@@ -29433,7 +29099,7 @@
    "headline_en": "Rescuers race to reach over 50 mine workers feared trapped in India",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:10Z",
+   "last_seen": "2026-12-20T23:51:52Z",
    "weekly": [
     0,
     0,
@@ -29654,7 +29320,7 @@
    "headline_en": "The big unknowns in Vietnam's US trade deal: rates and rules",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:29:30Z",
+   "last_seen": "2026-12-20T23:53:11Z",
    "weekly": [
     0,
     0,
@@ -29724,7 +29390,7 @@
    "headline_en": "EU countries vote to approve Tesla’s assisted driving across the bloc",
    "headline_fi": "Nyt tuli päätös: Teslalla voi ajaa \"ilman käsiä\" koko EU:ssa",
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:29:40Z",
+   "last_seen": "2026-12-20T23:53:20Z",
    "weekly": [
     5,
     3,
@@ -29793,7 +29459,7 @@
    "headline_en": "(LEAD) Lee, Trump to hold summit in Miami on Friday",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:06Z",
+   "last_seen": "2026-12-20T23:51:48Z",
    "weekly": [
     0,
     0,
@@ -29859,7 +29525,7 @@
    "headline_en": "5 Takeaways on the Charges in Alex Pretti's Death",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:37Z",
+   "last_seen": "2026-12-20T23:52:18Z",
    "weekly": [
     0,
     0,
@@ -29926,7 +29592,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:32Z",
+   "last_seen": "2026-12-20T23:52:13Z",
    "weekly": [
     0,
     1,
@@ -30079,7 +29745,7 @@
    "headline_en": "Hacking of Woolworths and other businesses in Australia - your cyber-attack questions answered",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:06Z",
+   "last_seen": "2026-12-20T23:51:48Z",
    "weekly": [
     0,
     0,
@@ -30125,7 +29791,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30203,7 +29869,7 @@
    "headline_en": "UN peacekeepers from Nepal killed in Israeli strike in Syria",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:30Z",
+   "last_seen": "2026-12-20T23:52:11Z",
    "weekly": [
     0,
     0,
@@ -30271,7 +29937,7 @@
    "headline_en": "G20 leaders chart different course from Trump on key issues",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:29:30Z",
+   "last_seen": "2026-12-20T23:53:11Z",
    "weekly": [
     0,
     0,
@@ -30338,7 +30004,7 @@
    "headline_en": "EU and India sign free trade agreement",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:29:28Z",
+   "last_seen": "2026-12-20T23:53:09Z",
    "weekly": [
     0,
     0,
@@ -30346,22 +30012,13 @@
     51
    ],
    "this_week": 51,
-   "velocity": 20.5,
+   "velocity": 25.5,
    "markets": {
-    "de": 4,
     "intl": 3,
-    "fi": 1
+    "de": 6
    },
    "outlets": 6,
    "samples": [
-    {
-     "t": "\"Mutter aller Deals\" - EU und Indien unterzeichnen gigantisches Freihandelsabkommen",
-     "u": "https://www.welt.de/politik/ausland/article6b22acf72f70ce7336a303f2/mutter-aller-deals-eu-und-indien-unterzeichnen-gigantisches-freihandelsabkommen.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-16T15:52:19Z"
-    },
     {
      "t": "EU and India sign free trade agreement",
      "u": "https://www.reuters.com/world/india/eu-india-sign-free-trade-agreement-2026-12-16/",
@@ -30371,19 +30028,26 @@
      "p": "2026-12-16T15:14:09Z"
     },
     {
-     "t": "EU und Indien unterzeichnen Abkommen für riesige Freihandelszone",
-     "u": "https://www.spiegel.de/wirtschaft/eu-und-indien-unterzeichnen-abkommen-fuer-riesige-freihandelszone-a-88db2dd1-e51f-4513-8fbf-dcb3b0a93d42",
-     "d": "spiegel.de",
+     "t": "EU and India seal long-awaited trade deal as both seek to diversify beyond US",
+     "u": "https://www.channelnewsasia.com/watch/eu-and-india-seal-long-awaited-trade-deal-both-seek-diversify-beyond-us-6722326",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-17T05:52:27Z"
+    },
+    {
+     "t": "Freihandelsabkommen: EU und Indien sehen große Chancen",
+     "u": "https://www.wiwo.de/politik/europa/freihandelsabkommen-eu-und-indien-sehen-grosse-chancen/100278192.html",
+     "d": "wiwo.de",
      "c": "de",
      "l": "de",
-     "p": "2026-12-16T15:54:00Z"
+     "p": "2026-12-16T06:56:42Z"
     }
    ],
-   "abroad_first": "2026-12-16T06:56:42Z",
+   "abroad_first": "2026-12-15T18:20:46Z",
    "markets_abroad": 2,
    "subjects": [
-    "business",
-    "geopolitics"
+    "business"
    ],
    "relevant": true,
    "checked": "2026-12-17T23:01:18Z",
@@ -30403,39 +30067,24 @@
    "id": "6164",
    "first_seen": "2026-12-17T21:10:21Z",
    "headline": "TV Licence: How is the BBC paid for and why are people talking about it?",
-   "headline_en": "New BBC licence fee plan for every household set out by Nandy",
+   "headline_en": "TV Licence: How is the BBC paid for and why are people talking about it?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:33Z",
+   "last_seen": "2026-12-20T23:52:14Z",
    "weekly": [
-    8,
-    28,
+    9,
+    27,
     16,
     38
    ],
    "this_week": 38,
-   "velocity": 1.6842105263157894,
+   "velocity": 2.375,
    "markets": {
-    "uk": 10
+    "uk": 8,
+    "intl": 2
    },
-   "outlets": 6,
+   "outlets": 7,
    "samples": [
-    {
-     "t": "New BBC licence fee plan for every household set out by Nandy",
-     "u": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-16T18:28:22Z"
-    },
-    {
-     "t": "Britain, inventor of the licence fee, abandons it to fund the BBC",
-     "u": "https://www.economist.com/britain/2026/12/16/britain-inventor-of-the-licence-fee-abandons-it-to-fund-the-bbc",
-     "d": "economist.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-16T17:38:02Z"
-    },
     {
      "t": "TV Licence: How is the BBC paid for and why are people talking about it?",
      "u": "https://www.bbc.co.uk/newsround/articles/c920x384xj36o",
@@ -30443,14 +30092,42 @@
      "c": "uk",
      "l": "en",
      "p": "2026-12-16T08:23:16Z"
+    },
+    {
+     "t": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+     "u": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-16T06:05:32Z"
+    },
+    {
+     "t": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+     "u": "https://www.bbc.com/news/articles/cjx2r3127yr2o",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-16T10:24:10Z"
     }
    ],
    "abroad_first": "2026-12-16T06:05:32Z",
-   "markets_abroad": 1,
+   "markets_abroad": 2,
    "subjects": [
     "policy"
    ],
-   "relevant": true
+   "relevant": true,
+   "checked": "2026-12-21T01:45:44Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-16T12:06:56Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20261930",
+    "t": "BBC:tä odottaa iso muutos - TV-luvan aika ohi",
+    "s": 0.841
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-21T01:45:44Z"
   },
   "6126": {
    "id": "6126",
@@ -30459,7 +30136,7 @@
    "headline_en": "The World in Brief: Congress overrides Epstein veto; Howard Lutnick under fire",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:29:17Z",
+   "last_seen": "2026-12-20T23:52:58Z",
    "weekly": [
     0,
     0,
@@ -30509,7 +30186,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30520,7 +30197,7 @@
    "headline_en": "Four US states sue AI companies over ‘unreasonably dangerous practices’",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:43Z",
+   "last_seen": "2026-12-20T23:52:24Z",
    "weekly": [
     0,
     0,
@@ -30588,7 +30265,7 @@
    "headline_en": "Judge tosses classified leak case against ex-FBI head James Comey",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:14Z",
+   "last_seen": "2026-12-20T23:51:56Z",
    "weekly": [
     0,
     0,
@@ -30641,7 +30318,7 @@
    "headline_en": "Trump faces fresh Republican fury as Epstein backlash erupts again",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:07Z",
+   "last_seen": "2026-12-20T23:51:49Z",
    "weekly": [
     0,
     45,
@@ -30708,7 +30385,7 @@
    "headline_en": "UK to oppose candidacy of UAE's Lana Nusseibeh for UN secretary general",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:22Z",
+   "last_seen": "2026-12-20T23:52:04Z",
    "weekly": [
     5,
     21,
@@ -30776,7 +30453,7 @@
    "headline_en": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:20Z",
+   "last_seen": "2026-12-20T23:52:01Z",
    "weekly": [
     3,
     6,
@@ -30843,14 +30520,14 @@
    "headline_en": "US backs 15-year Chinese car ban that could spare Mercedes and Volvo",
    "headline_fi": "Yhdysvaltain edustajainhuone hyväksyi kiinalaisautojen kiellon ja lähetti sen Trumpille",
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:51Z",
+   "last_seen": "2026-12-20T23:51:45Z",
    "weekly": [
     0,
     0,
     9,
-    46
+    47
    ],
-   "this_week": 46,
+   "this_week": 47,
    "velocity": 5.875,
    "markets": {
     "intl": 5,
@@ -30913,7 +30590,7 @@
    "headline_en": null,
    "headline_fi": "SDP:n Pia Hiltunen: Suomen talous ei nouse kouluttautumisen mahdollisuuksia heikentämällä",
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:47Z",
+   "last_seen": "2026-12-20T23:52:28Z",
    "weekly": [
     0,
     0,
@@ -30943,10 +30620,10 @@
    "headline_en": "Burnham promises to scrap Lords in policy-packed 10-year plan",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:04Z",
+   "last_seen": "2026-12-20T23:51:44Z",
    "weekly": [
     45,
-    3,
+    4,
     19,
     172
    ],
@@ -30997,7 +30674,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:29:24Z",
+   "last_seen": "2026-12-20T23:53:05Z",
    "weekly": [
     0,
     1,
@@ -31048,7 +30725,7 @@
    "headline_en": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:58Z",
+   "last_seen": "2026-12-20T23:52:38Z",
    "weekly": [
     0,
     0,
@@ -31097,7 +30774,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31108,7 +30785,7 @@
    "headline_en": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:29:32Z",
+   "last_seen": "2026-12-20T23:53:13Z",
    "weekly": [
     0,
     0,
@@ -31155,7 +30832,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31166,7 +30843,7 @@
    "headline_en": "TikTok fined $2B by EU over harmful impact of its 'addictive design'",
    "headline_fi": "Tiktokille rysähti 1,91 miljardin sakko - liian koukuttava",
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:57Z",
+   "last_seen": "2026-12-20T23:52:37Z",
    "weekly": [
     0,
     0,
@@ -31237,7 +30914,7 @@
    "headline_en": null,
    "headline_fi": "Patrik Bartosak palaa - Pelicansilta raju ratkaisu",
    "state": "emergence",
-   "last_seen": "2026-12-20T11:29:00Z",
+   "last_seen": "2026-12-20T23:52:40Z",
    "weekly": [
     0,
     0,
@@ -31263,7 +30940,7 @@
    "headline_en": "'Avengers Doomsday' Becomes Lowest Rated Marvel MCU Movie On Rotten Tomatoes",
    "headline_fi": "Uusi Avengers-elokuva saa tylyn vastaanoton, eräs kriitikko katsoisi mieluummin pesukonetta",
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:16Z",
+   "last_seen": "2026-12-20T23:51:57Z",
    "weekly": [
     0,
     0,
@@ -31318,7 +30995,7 @@
    "headline_en": "ECB raises key rate to 2.75% in final decision of 2026",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:59Z",
+   "last_seen": "2026-12-20T23:52:40Z",
    "weekly": [
     0,
     17,
@@ -31386,7 +31063,7 @@
    "headline_en": "Australia pays tribute to Bondi terror attack victims",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:28Z",
+   "last_seen": "2026-12-20T23:52:09Z",
    "weekly": [
     4,
     13,
@@ -31436,10 +31113,10 @@
    "id": "5560",
    "first_seen": "2026-12-10T15:11:38Z",
    "headline": "'Dunesday' Brings Marvel and Dune Fans to Sold-Out Screenings",
-   "headline_en": "Choosing The Best Cinema Format For Denis Villeneuve's 'Dune: Part 3'",
-   "headline_fi": "Elokuvamaailmassa puhutaan nyt \"Dunesdaysta\" - tästä on kyse",
+   "headline_en": "'Dunesday' Brings Marvel and Dune Fans to Sold-Out Screenings",
+   "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:26Z",
+   "last_seen": "2026-12-20T23:52:07Z",
    "weekly": [
     1,
     3,
@@ -31447,42 +31124,42 @@
     26
    ],
    "this_week": 26,
-   "velocity": 2,
+   "velocity": 4.333333333333333,
    "markets": {
-    "us": 4,
-    "fi": 4,
-    "se": 1,
-    "intl": 1
+    "us": 5,
+    "uk": 1,
+    "intl": 2,
+    "de": 2
    },
-   "outlets": 5,
+   "outlets": 7,
    "samples": [
     {
-     "t": "Choosing The Best Cinema Format For Denis Villeneuve's 'Dune: Part 3'",
-     "u": "https://www.forbes.com/sites/bennyhareven/2026/12/15/choosing-the-best-cinema-format-for-denis-villeneuves-dune-part-3/",
-     "d": "forbes.com",
+     "t": "'Dunesday' Brings Marvel and Dune Fans to Sold-Out Screenings",
+     "u": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+     "d": "nytimes.com",
      "c": "us",
      "l": "en",
-     "p": "2026-12-15T00:00:00Z"
+     "p": "2026-12-19T10:02:02Z"
     },
     {
-     "t": "Dunesday\" väntas bli en av årets största biohändelser",
-     "u": "https://www.svt.se/kultur/dunesday-vantas-bli-en-av-arets-storsta-biohandelser",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-12-15T16:27:25Z"
-    },
-    {
-     "t": "'Dunesday' Could Blow Away 'Barbenheimer' In Historic Box Office Boom",
-     "u": "https://www.forbes.com/sites/conormurray/2026/12/12/dunesday-could-blow-away-barbenheimer-in-historic-box-office-boom/",
-     "d": "forbes.com",
-     "c": "us",
+     "t": "'They're going to duke it out': Dunesday on track for huge box office returns",
+     "u": "https://www.theguardian.com/film/2026/dec/18/dunesday-huge-box-office-returns-avengers-doomsday-dune-3",
+     "d": "theguardian.com",
+     "c": "uk",
      "l": "en",
-     "p": "2026-12-12T00:00:00Z"
+     "p": "2026-12-18T12:12:00Z"
+    },
+    {
+     "t": "'Dunesday' draws crowds to cinemas for epic box office battle",
+     "u": "https://www.reuters.com/business/media-telecom/dunesday-draws-crowds-cinemas-epic-box-office-battle-2026-12-17/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-17T21:27:24Z"
     }
    ],
    "abroad_first": "2026-12-10T15:11:38Z",
-   "markets_abroad": 3,
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   },
@@ -31493,7 +31170,7 @@
    "headline_en": "Police foil $200M Nvidia chip heist after dramatic California freeway chase involving stolen big rig",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:29:24Z",
+   "last_seen": "2026-12-20T23:53:05Z",
    "weekly": [
     0,
     0,
@@ -31561,7 +31238,7 @@
    "headline_en": "Yle announces death of editor-in-chief Riikka Räisänen",
    "headline_fi": "Ylen vastaava päätoimittaja mrtuneena: \"Kerroin sen hyvin raskain sydämin",
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:59Z",
+   "last_seen": "2026-12-20T23:52:40Z",
    "weekly": [
     0,
     0,
@@ -31587,7 +31264,7 @@
    "headline_en": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T11:28:15Z",
+   "last_seen": "2026-12-20T23:51:57Z",
    "weekly": [
     0,
     2,
@@ -31641,7 +31318,7 @@
    "headline_en": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:37Z",
+   "last_seen": "2026-12-20T23:52:18Z",
    "weekly": [
     0,
     0,
@@ -31694,7 +31371,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:31Z",
+   "last_seen": "2026-12-20T23:52:12Z",
    "weekly": [
     0,
     0,
@@ -31742,10 +31419,10 @@
    "id": "6167",
    "first_seen": "2026-12-17T21:10:24Z",
    "headline": "Dow, S&P 500, Nasdaq: US-Börsen erholen sich - Apple-Deal lässt Micron-Aktien steigen",
-   "headline_en": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+   "headline_en": "Micron deepens US chipmaking push with $25 billion New York investment",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:30Z",
+   "last_seen": "2026-12-20T23:52:11Z",
    "weekly": [
     0,
     0,
@@ -31753,11 +31430,12 @@
     17
    ],
    "this_week": 17,
-   "velocity": 1.4,
+   "velocity": 3.4,
    "markets": {
     "de": 2,
-    "us": 1,
-    "intl": 4
+    "intl": 4,
+    "us": 3,
+    "uk": 1
    },
    "outlets": 5,
    "samples": [
@@ -31770,30 +31448,31 @@
      "p": "2026-12-16T17:09:00Z"
     },
     {
-     "t": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
-     "u": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+     "t": "Micron deepens US chipmaking push with $25 billion New York investment",
+     "u": "https://www.channelnewsasia.com/business/micron-deepens-us-chipmaking-push-25-billion-new-york-investment-6723616",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-17T16:37:35Z"
+    },
+    {
+     "t": "Micron beats on earnings as revenue more than quadruples",
+     "u": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
      "d": "cnbc.com",
      "c": "us",
      "l": "en",
-     "p": "2026-12-16T19:42:05Z"
-    },
-    {
-     "t": "Dow, S&P 500, Nasdaq: KI-Aktien erholen sich - Nasdaq startet im Plus",
-     "u": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-ki-aktien-erholen-sich-nasdaq-startet-im-plus/100278287.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-16T14:47:18Z"
+     "p": "2026-12-17T21:06:58Z"
     }
    ],
    "abroad_first": "2026-12-16T14:20:19Z",
-   "markets_abroad": 3,
+   "markets_abroad": 4,
    "subjects": [
     "tech",
-    "business"
+    "business",
+    "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-20T19:30:58Z",
+   "checked": "2026-12-21T01:45:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31804,7 +31483,7 @@
    "headline_en": "Dune: Part Three premiere in China cancelled",
    "headline_fi": "Kiina perui Dyyni-elokuvan näytöksiä, lehden mukaan syynä on Dalai Laman mainitseminen",
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:12Z",
+   "last_seen": "2026-12-20T23:51:54Z",
    "weekly": [
     0,
     0,
@@ -31874,7 +31553,7 @@
    "headline_en": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:11Z",
+   "last_seen": "2026-12-20T23:51:53Z",
    "weekly": [
     0,
     0,
@@ -31941,7 +31620,7 @@
    "headline_en": "China's Geely Holding explores Volvo factory deals to crank up go-global drive",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T11:29:03Z",
+   "last_seen": "2026-12-20T23:52:44Z",
    "weekly": [
     0,
     0,
@@ -31987,7 +31666,7 @@
    "headline_en": "'Pet' raccoon kills baby girl in US day care",
    "headline_fi": "Pesukarhu tappoi nelikuisen vauvan Floridassa",
    "state": "emergence",
-   "last_seen": "2026-12-20T11:28:35Z",
+   "last_seen": "2026-12-20T23:52:16Z",
    "weekly": [
     0,
     0,
