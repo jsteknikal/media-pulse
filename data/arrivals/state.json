@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-21T11:01:27Z",
+  "last_run": "2026-12-21T14:15:47Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -25681,14 +25681,14 @@
    "headline_en": "The World in Brief: Mangione sentenced in federal trial; BoJ raises rates",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:51:57Z",
+   "last_seen": "2026-12-21T12:07:55Z",
    "weekly": [
     0,
     9,
     27,
-    65
+    66
    ],
-   "this_week": 65,
+   "this_week": 66,
    "velocity": 1.8620689655172413,
    "markets": {
     "uk": 9,
@@ -25930,7 +25930,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T14:15:47Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25990,7 +25990,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T14:15:47Z",
    "check_how": "url",
    "check_error": null
   },
@@ -26738,10 +26738,10 @@
    "headline_en": "Every UK household to pay for BBC under Burnham's licence fee overhaul",
    "headline_fi": "BBC:n rahoitukseen on tekeillä suuri muutos",
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:52:14Z",
+   "last_seen": "2026-12-21T12:08:05Z",
    "weekly": [
-    0,
-    11,
+    2,
+    9,
     20,
     37
    ],
@@ -27596,7 +27596,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T14:15:47Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27955,7 +27955,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T14:15:47Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28823,7 +28823,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T14:15:47Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28900,14 +28900,14 @@
    "headline_en": "G20 leaders sound alarm on AI, skirting Trump rebrand",
    "headline_fi": "Stubb käynnisti katastrofilaskurin",
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:52:04Z",
+   "last_seen": "2026-12-21T12:07:26Z",
    "weekly": [
     0,
     0,
-    8,
-    60
+    28,
+    45
    ],
-   "this_week": 60,
+   "this_week": 45,
    "velocity": 12.6,
    "markets": {
     "fi": 6,
@@ -29017,7 +29017,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T14:15:47Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29094,18 +29094,18 @@
   "5885": {
    "id": "5885",
    "first_seen": "2026-12-14T06:18:32Z",
-   "headline": "Rescuers race to reach over 50 mine workers feared trapped in India",
+   "headline": "Death toll from India coal mine explosion rises to 42",
    "headline_en": "Rescuers race to reach over 50 mine workers feared trapped in India",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:51:52Z",
+   "last_seen": "2026-12-21T12:07:36Z",
    "weekly": [
     0,
     0,
-    1,
-    64
+    17,
+    50
    ],
-   "this_week": 64,
+   "this_week": 50,
    "velocity": 64,
    "markets": {
     "intl": 8,
@@ -29319,14 +29319,14 @@
    "headline_en": "The big unknowns in Vietnam's US trade deal: rates and rules",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:53:11Z",
+   "last_seen": "2026-12-21T12:07:25Z",
    "weekly": [
     0,
-    0,
-    6,
-    52
+    1,
+    18,
+    42
    ],
-   "this_week": 52,
+   "this_week": 42,
    "velocity": 13.5,
    "markets": {
     "intl": 5,
@@ -29389,9 +29389,9 @@
    "headline_en": "EU countries vote to approve Tesla’s assisted driving across the bloc",
    "headline_fi": "Nyt tuli päätös: Teslalla voi ajaa \"ilman käsiä\" koko EU:ssa",
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:53:20Z",
+   "last_seen": "2026-12-21T12:08:59Z",
    "weekly": [
-    5,
+    4,
     3,
     1,
     27
@@ -29458,14 +29458,14 @@
    "headline_en": "(LEAD) Lee, Trump to hold summit in Miami on Friday",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:51:48Z",
+   "last_seen": "2026-12-21T12:07:24Z",
    "weekly": [
     0,
     0,
-    8,
-    63
+    11,
+    66
    ],
-   "this_week": 63,
+   "this_week": 66,
    "velocity": 7.875,
    "markets": {
     "intl": 8,
@@ -29524,14 +29524,14 @@
    "headline_en": "5 Takeaways on the Charges in Alex Pretti's Death",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:18Z",
+   "last_seen": "2026-12-21T12:07:50Z",
    "weekly": [
     0,
     0,
     0,
-    49
+    50
    ],
-   "this_week": 49,
+   "this_week": 50,
    "velocity": 9.6,
    "markets": {
     "us": 7,
@@ -29591,28 +29591,20 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:52:13Z",
+   "last_seen": "2026-12-21T12:07:51Z",
    "weekly": [
     0,
     1,
-    3,
-    46
+    8,
+    42
    ],
-   "this_week": 46,
-   "velocity": 17.5,
+   "this_week": 42,
+   "velocity": 5.25,
    "markets": {
     "de": 10
    },
    "outlets": 3,
    "samples": [
-    {
-     "t": "\"Rigaer 94\": Erster Protest formiert sich - Teilräumung von besetztem Haus in Berlin erwartet",
-     "u": "https://www.welt.de/politik/deutschland/article6b20bf96f68742fe093ef7b0/rigaer-94-erster-protest-formiert-sich-teilraeumung-von-besetztem-haus-in-berlin-erwartet.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-15T04:26:41Z"
-    },
     {
      "t": "Rigaer Straße 94: Vier Wohnungen in Berlin-Friedrichshain geräumt - mehrere Autos brennen in der Nacht",
      "u": "https://www.tagesspiegel.de/berlin/rigaer-strasse-94-vier-wohnungen-in-berlin-friedrichshain-geraumt--mehrere-autos-brennen-in-der-nacht-16408778.html",
@@ -29620,6 +29612,14 @@
      "c": "de",
      "l": "de",
      "p": "2026-12-16T07:33:00Z"
+    },
+    {
+     "t": "\"Rigaer 94\": Erster Protest formiert sich - Teilräumung von besetztem Haus in Berlin erwartet",
+     "u": "https://www.welt.de/politik/deutschland/article6b20bf96f68742fe093ef7b0/rigaer-94-erster-protest-formiert-sich-teilraeumung-von-besetztem-haus-in-berlin-erwartet.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T04:26:41Z"
     },
     {
      "t": "Rigaer Straße 94: Vier Wohnungen in Berlin-Friedrichshain geräumt - Eskalationen bei linksradikalem Protest",
@@ -29790,7 +29790,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T14:15:47Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29868,14 +29868,14 @@
    "headline_en": "UN peacekeepers from Nepal killed in Israeli strike in Syria",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:11Z",
+   "last_seen": "2026-12-21T12:07:31Z",
    "weekly": [
     0,
     0,
     0,
-    62
+    63
    ],
-   "this_week": 62,
+   "this_week": 63,
    "velocity": 12.4,
    "markets": {
     "de": 3,
@@ -30003,7 +30003,7 @@
    "headline_en": "EU and India sign free trade agreement",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:53:09Z",
+   "last_seen": "2026-12-21T12:08:48Z",
    "weekly": [
     0,
     0,
@@ -30069,11 +30069,11 @@
    "headline_en": "TV Licence: How is the BBC paid for and why are people talking about it?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:52:14Z",
+   "last_seen": "2026-12-21T12:08:05Z",
    "weekly": [
-    9,
-    27,
-    16,
+    14,
+    23,
+    14,
     38
    ],
    "this_week": 38,
@@ -30135,7 +30135,7 @@
    "headline_en": "The World in Brief: Congress overrides Epstein veto; Howard Lutnick under fire",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:58Z",
+   "last_seen": "2026-12-21T12:08:39Z",
    "weekly": [
     0,
     0,
@@ -30185,7 +30185,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T14:15:47Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30196,7 +30196,7 @@
    "headline_en": "Four US states sue AI companies over ‘unreasonably dangerous practices’",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:24Z",
+   "last_seen": "2026-12-21T12:08:12Z",
    "weekly": [
     0,
     0,
@@ -30314,33 +30314,27 @@
    "id": "6209",
    "first_seen": "2026-12-18T09:40:23Z",
    "headline": "US Congress overrides Trump's veto of Epstein files bill",
-   "headline_en": "Trump faces fresh Republican fury as Epstein backlash erupts again",
+   "headline_en": "US Congress overrides Trump's veto of Epstein files bill",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:51:49Z",
+   "last_seen": "2026-12-21T12:07:34Z",
    "weekly": [
     0,
     45,
-    4,
-    238
+    5,
+    247
    ],
-   "this_week": 238,
-   "velocity": 43.666666666666664,
+   "this_week": 247,
+   "velocity": 49.4,
    "markets": {
+    "de": 2,
     "uk": 4,
-    "de": 5,
-    "intl": 1
+    "us": 2,
+    "intl": 1,
+    "se": 1
    },
-   "outlets": 7,
+   "outlets": 9,
    "samples": [
-    {
-     "t": "Trump faces fresh Republican fury as Epstein backlash erupts again",
-     "u": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-17T18:12:44Z"
-    },
     {
      "t": "US Congress overrides Trump's veto of Epstein files bill",
      "u": "https://www.dw.com/en/us-congress-overrides-trumps-veto-of-epstein-files-bill/a-80257955",
@@ -30350,18 +30344,26 @@
      "p": "2026-12-17T15:50:41Z"
     },
     {
-     "t": "US House votes to override Trump veto on Epstein files",
-     "u": "https://www.dw.com/en/us-house-votes-to-override-trump-veto-on-epstein-files/video-80259399",
-     "d": "dw.com",
-     "c": "de",
+     "t": "The World in Brief: Congress overrides Epstein veto; Ukraine targets Kerch bridge",
+     "u": "https://www.economist.com/the-world-in-brief/2026/12/18/e69f52a4-f2f7-4d20-b025-2601ecd3ccb2",
+     "d": "economist.com",
+     "c": "uk",
      "l": "en",
-     "p": "2026-12-17T17:46:06Z"
+     "p": "2026-12-18T00:00:00Z"
+    },
+    {
+     "t": "Melania Trump calls Thomas Massie's Epstein allegations 'lies'",
+     "u": "https://www.bbc.com/news/articles/c6wy4y2m19vdo",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-19T20:38:17Z"
     }
    ],
    "abroad_first": "2026-12-17T04:57:37Z",
-   "markets_abroad": 3,
+   "markets_abroad": 5,
    "subjects": [
-    "business"
+    "geopolitics"
    ],
    "relevant": true,
    "checked": "2026-12-18T11:31:00Z",
@@ -30381,23 +30383,22 @@
    "id": "6235",
    "first_seen": "2026-12-18T09:40:40Z",
    "headline": "YK voi joutua turvautumaan väliaikaiseen johtajaan, jos sopua uudesta pääsihteeristä ei synny",
-   "headline_en": "UK to oppose candidacy of UAE's Lana Nusseibeh for UN secretary general",
-   "headline_fi": null,
+   "headline_en": "Houthis attack Saudi power plant, Israel strikes UN base in Syria and Fifa delays Dubai awards event | The National",
+   "headline_fi": "YK voi joutua turvautumaan väliaikaiseen johtajaan, jos sopua uudesta pääsihteeristä ei synny",
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:52:04Z",
+   "last_seen": "2026-12-21T12:07:51Z",
    "weekly": [
-    5,
+    8,
     21,
-    18,
-    49
+    20,
+    47
    ],
-   "this_week": 49,
-   "velocity": 1.7222222222222223,
+   "this_week": 47,
+   "velocity": 2.35,
    "markets": {
-    "de": 5,
-    "uk": 2,
-    "es": 1,
-    "intl": 2
+    "fi": 1,
+    "de": 4,
+    "intl": 5
    },
    "outlets": 7,
    "samples": [
@@ -30410,24 +30411,24 @@
      "p": "2026-12-16T10:25:46Z"
     },
     {
-     "t": "UK to oppose candidacy of UAE's Lana Nusseibeh for UN secretary general",
-     "u": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-14T14:00:53Z"
+     "t": "EZB hat einen neuen Chef * UNO droht Führungsvakuum * Zwei...",
+     "u": "https://www.diepresse.com/41557717/ezb-hat-einen-neuen-chef-uno-droht-fuehrungsvakuum-zwei-praesidenten-am",
+     "d": "diepresse.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-17T04:39:18Z"
     },
     {
-     "t": "Lana Nusseibeh, Trump's candidate for the UN, tainted by the war in Sudan",
-     "u": "https://english.elpais.com/international/2026-12-14/lana-nusseibeh-trumps-candidate-for-the-un-tainted-by-the-war-in-sudan.html",
-     "d": "english.elpais.com",
-     "c": "es",
+     "t": "Houthis attack Saudi power plant, Israel strikes UN base in Syria and Fifa delays Dubai awards event | The National",
+     "u": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/17/houthis-attack-saudi-power-plant-israel-strikes-un-base-in-syria-and-fifa-delays-dubai-awards-event/",
+     "d": "thenationalnews.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-12-14T16:28:31Z"
+     "p": "2026-12-17T05:46:56Z"
     }
    ],
    "abroad_first": "2026-12-14T13:22:00Z",
-   "markets_abroad": 4,
+   "markets_abroad": 2,
    "subjects": [
     "geopolitics"
    ],
@@ -30449,25 +30450,42 @@
    "id": "6210",
    "first_seen": "2026-12-18T09:40:24Z",
    "headline": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-   "headline_en": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+   "headline_en": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:52:01Z",
+   "last_seen": "2026-12-21T12:07:20Z",
    "weekly": [
     3,
     6,
     1,
-    54
+    56
    ],
-   "this_week": 54,
-   "velocity": 28,
+   "this_week": 56,
+   "velocity": 56,
    "markets": {
-    "uk": 4,
+    "uk": 3,
+    "intl": 5,
     "us": 1,
-    "intl": 5
+    "de": 1
    },
-   "outlets": 8,
+   "outlets": 9,
    "samples": [
+    {
+     "t": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+     "u": "https://www.bbc.com/news/articles/c6e9kkejj9gzo",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T07:05:36Z"
+    },
+    {
+     "t": "Philippines' ex-VP Duterte accepts removal, asks followers not to protest",
+     "u": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-19T02:44:29Z"
+    },
     {
      "t": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
      "u": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
@@ -30475,26 +30493,10 @@
      "c": "uk",
      "l": "en",
      "p": "2026-12-17T09:29:10Z"
-    },
-    {
-     "t": "Philippine Senate to Vote on Vice President Sara Duterte's Impeachment Trial",
-     "u": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-16T12:13:27Z"
-    },
-    {
-     "t": "Sara Duterte impeachment vote live updates",
-     "u": "https://www.bbc.co.uk/news/live/cq4gny03l7xxt",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-17T08:48:32Z"
     }
    ],
    "abroad_first": "2026-12-16T12:13:27Z",
-   "markets_abroad": 3,
+   "markets_abroad": 4,
    "subjects": [
     "business"
    ],
@@ -30519,14 +30521,14 @@
    "headline_en": "US backs 15-year Chinese car ban that could spare Mercedes and Volvo",
    "headline_fi": "Yhdysvaltain edustajainhuone hyväksyi kiinalaisautojen kiellon ja lähetti sen Trumpille",
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:51:45Z",
+   "last_seen": "2026-12-21T12:07:29Z",
    "weekly": [
     0,
     0,
-    9,
-    47
+    10,
+    46
    ],
-   "this_week": 47,
+   "this_week": 46,
    "velocity": 5.875,
    "markets": {
     "intl": 5,
@@ -30589,15 +30591,15 @@
    "headline_en": null,
    "headline_fi": "SDP:n Pia Hiltunen: Suomen talous ei nouse kouluttautumisen mahdollisuuksia heikentämällä",
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:28Z",
+   "last_seen": "2026-12-21T12:07:20Z",
    "weekly": [
     0,
     0,
     0,
-    23
+    24
    ],
-   "this_week": 23,
-   "velocity": 4.2,
+   "this_week": 24,
+   "velocity": 4.8,
    "markets": {
     "fi": 10
    },
@@ -30616,53 +30618,52 @@
    "id": "6218",
    "first_seen": "2026-12-18T09:40:30Z",
    "headline": "Palace makes dramatic intervention over Burnham’s plan to abolish House of Lords",
-   "headline_en": "Burnham promises to scrap Lords in policy-packed 10-year plan",
+   "headline_en": "Palace makes dramatic intervention over Burnham’s plan to abolish House of Lords",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:51:44Z",
+   "last_seen": "2026-12-21T12:07:28Z",
    "weekly": [
-    45,
-    4,
-    19,
-    172
+    21,
+    3,
+    22,
+    176
    ],
-   "this_week": 172,
-   "velocity": 5.928571428571429,
+   "this_week": 176,
+   "velocity": 8,
    "markets": {
-    "uk": 6,
-    "us": 1,
-    "intl": 2,
-    "de": 1
+    "uk": 7,
+    "de": 2,
+    "intl": 1
    },
-   "outlets": 8,
+   "outlets": 6,
    "samples": [
     {
-     "t": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-     "u": "https://www.bbc.com/news/articles/c50mddrpy3j4o",
-     "d": "bbc.com",
+     "t": "Palace makes dramatic intervention over Burnham’s plan to abolish House of Lords",
+     "u": "https://www.independent.co.uk/news/uk/politics/king-charles-andy-burnham-lords-senate-plan-b3104673.html",
+     "d": "independent.co.uk",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-17T18:41:42Z"
+     "p": "2026-12-17T16:12:44Z"
     },
     {
-     "t": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-     "u": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
-     "d": "bbc.co.uk",
+     "t": "Burnham locked in dispute with the King over abolishing House of Lords",
+     "u": "https://www.independent.co.uk/news/uk/home-news/andy-burnham-buckingham-palace-house-of-lords-prime-minister-britain-b3105588.html",
+     "d": "independent.co.uk",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-17T15:02:31Z"
+     "p": "2026-12-19T12:33:35Z"
     },
     {
-     "t": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-     "u": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-17T09:22:07Z"
+     "t": "Zweite Kammer des Parlaments: Andy Burnham will das House of Lords abschaffen",
+     "u": "https://www.tagesspiegel.de/internationales/dpa-andy-burnham-will-das-house-of-lords-abschaffen-16422272.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-17T13:19:22Z"
     }
    ],
    "abroad_first": "2026-12-17T09:22:07Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [],
    "relevant": false
   },
@@ -30670,10 +30671,10 @@
    "id": "6236",
    "first_seen": "2026-12-18T09:40:41Z",
    "headline": "Maut-Prozess: Scheuer-Anwalt kündigt Revision an",
-   "headline_en": null,
+   "headline_en": "Germany: Former transport minister sentenced for deceiving parliament",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:53:05Z",
+   "last_seen": "2026-12-21T12:08:45Z",
    "weekly": [
     0,
     1,
@@ -30681,11 +30682,11 @@
     23
    ],
    "this_week": 23,
-   "velocity": 3.8,
+   "velocity": 5.75,
    "markets": {
     "de": 10
    },
-   "outlets": 7,
+   "outlets": 8,
    "samples": [
     {
      "t": "Maut-Prozess: Scheuer-Anwalt kündigt Revision an",
@@ -30724,7 +30725,7 @@
    "headline_en": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:38Z",
+   "last_seen": "2026-12-21T12:08:24Z",
    "weekly": [
     0,
     0,
@@ -30773,7 +30774,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T14:15:47Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30783,16 +30784,16 @@
    "headline": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing",
    "headline_en": "OpenAI hasn't shown its AI device, but Skydive hints at what Jony Ive is designing",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-20T23:53:13Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-21T12:08:52Z",
    "weekly": [
     0,
     0,
-    0,
-    18
+    1,
+    17
    ],
-   "this_week": 18,
-   "velocity": 3.6,
+   "this_week": 17,
+   "velocity": 17,
    "markets": {
     "us": 2,
     "intl": 4,
@@ -30831,7 +30832,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T14:15:47Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30839,10 +30840,10 @@
    "id": "6223",
    "first_seen": "2026-12-18T09:40:32Z",
    "headline": "Frist für den Online-Riesen: EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen TikTok",
-   "headline_en": "TikTok fined $2B by EU over harmful impact of its 'addictive design'",
-   "headline_fi": "Tiktokille rysähti 1,91 miljardin sakko - liian koukuttava",
+   "headline_en": "EU fines TikTok US$2 billion for 'harmful impact' on users",
+   "headline_fi": "EU lätkäisi Tiktokille jättisakot",
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:37Z",
+   "last_seen": "2026-12-21T12:08:22Z",
    "weekly": [
     0,
     0,
@@ -30850,47 +30851,45 @@
     38
    ],
    "this_week": 38,
-   "velocity": 2.4,
+   "velocity": 7.6,
    "markets": {
-    "us": 2,
-    "fi": 1,
-    "intl": 4,
-    "de": 1,
-    "uk": 2
+    "de": 4,
+    "fi": 2,
+    "intl": 3,
+    "us": 1
    },
    "outlets": 10,
    "samples": [
     {
-     "t": "TikTok fined $2B by EU over harmful impact of its 'addictive design'",
-     "u": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-     "d": "techcrunch.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-17T15:14:50Z"
+     "t": "Frist für den Online-Riesen: EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen TikTok",
+     "u": "https://www.tagesspiegel.de/wirtschaft/dpa-eu-verhangt-rekordstrafe-von-19-milliarden-euro-gegen-tiktok-16421290.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-17T11:29:52Z"
     },
     {
-     "t": "EU fines TikTok €1.91B for addictive design and orders app changes",
-     "u": "https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design",
-     "d": "thenextweb.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-17T13:23:35Z"
+     "t": "TikTok: EU-Kommission verhängt Rekordstrafe wegen Suchtgefahr",
+     "u": "https://www.manager-magazin.de/unternehmen/tech/tiktok-eu-kommission-verhaengt-rekordstrafe-wegen-suchtgefahr-a-9d568411-24a2-48a2-a479-365ee94932bd",
+     "d": "manager-magazin.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-17T11:28:00Z"
     },
     {
-     "t": "EU slaps TikTok with record US$2 billion fine over alleged 'addictive design'",
-     "u": "https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-17T13:35:43Z"
+     "t": "Meinung: News des Tages: Mautprozess gegen Andreas Scheuer, EU-Sanktion für TikTok, Schlagzeuger-Fluch",
+     "u": "https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch-a-55a9f448-4b2b-4774-9b14-b14a15d49399",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-17T17:11:00Z"
     }
    ],
-   "abroad_first": "2026-12-17T12:14:33Z",
-   "markets_abroad": 4,
+   "abroad_first": "2026-12-17T11:28:00Z",
+   "markets_abroad": 3,
    "subjects": [
-    "policy",
     "business",
-    "tech"
+    "policy"
    ],
    "relevant": true,
    "checked": "2026-12-18T23:53:09Z",
@@ -30935,18 +30934,18 @@
   "6238": {
    "id": "6238",
    "first_seen": "2026-12-18T09:40:44Z",
-   "headline": "Review | Avengers: Doomsday - bloated Marvel crossover is for diehard fans only",
+   "headline": "'Avengers Doomsday' Becomes Lowest Rated Marvel MCU Movie On Rotten Tomatoes",
    "headline_en": "'Avengers Doomsday' Becomes Lowest Rated Marvel MCU Movie On Rotten Tomatoes",
    "headline_fi": "Uusi Avengers-elokuva saa tylyn vastaanoton, eräs kriitikko katsoisi mieluummin pesukonetta",
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:51:57Z",
+   "last_seen": "2026-12-21T12:07:27Z",
    "weekly": [
     0,
     0,
-    1,
-    54
+    4,
+    57
    ],
-   "this_week": 54,
+   "this_week": 57,
    "velocity": 50,
    "markets": {
     "us": 5,
@@ -30994,10 +30993,10 @@
    "headline_en": "ECB raises key rate to 2.75% in final decision of 2026",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:52:40Z",
+   "last_seen": "2026-12-21T12:08:24Z",
    "weekly": [
-    0,
-    17,
+    1,
+    16,
     3,
     27
    ],
@@ -31111,18 +31110,18 @@
   "5560": {
    "id": "5560",
    "first_seen": "2026-12-10T15:11:38Z",
-   "headline": "'Dunesday' Brings Marvel and Dune Fans to Sold-Out Screenings",
+   "headline": "'They're going to duke it out': Dunesday on track for huge box office returns",
    "headline_en": "'Dunesday' Brings Marvel and Dune Fans to Sold-Out Screenings",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:52:07Z",
+   "last_seen": "2026-12-21T12:07:21Z",
    "weekly": [
     1,
     3,
     6,
-    26
+    32
    ],
-   "this_week": 26,
+   "this_week": 32,
    "velocity": 4.333333333333333,
    "markets": {
     "us": 5,
@@ -31169,7 +31168,7 @@
    "headline_en": "Police foil $200M Nvidia chip heist after dramatic California freeway chase involving stolen big rig",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T23:53:05Z",
+   "last_seen": "2026-12-21T12:08:45Z",
    "weekly": [
     0,
     0,
@@ -31234,18 +31233,18 @@
    "id": "6247",
    "first_seen": "2026-12-18T09:40:52Z",
    "headline": "Ylen vastaava päätoimittaja jo toisesta suru-uutisesta: \"Epäuskoinen tunne, onko tämä edes mahdollista\"",
-   "headline_en": "Yle announces death of editor-in-chief Riikka Räisänen",
-   "headline_fi": "Ylen vastaava päätoimittaja mrtuneena: \"Kerroin sen hyvin raskain sydämin",
+   "headline_en": null,
+   "headline_fi": "Ylen vastaava päätoimittaja jo toisesta suru-uutisesta: \"Epäuskoinen tunne, onko tämä edes mahdollista\"",
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:40Z",
+   "last_seen": "2026-12-21T12:07:45Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    20
    ],
-   "this_week": 18,
-   "velocity": 2,
+   "this_week": 20,
+   "velocity": 4,
    "markets": {
     "fi": 10
    },
@@ -31263,11 +31262,11 @@
    "headline_en": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-20T23:51:57Z",
+   "last_seen": "2026-12-21T12:07:56Z",
    "weekly": [
     0,
-    2,
-    8,
+    4,
+    6,
     29
    ],
    "this_week": 29,
@@ -31314,10 +31313,10 @@
    "id": "6211",
    "first_seen": "2026-12-18T09:40:24Z",
    "headline": "Justin Timberlake avoimena kokemastaan hyväksikäytöstä: \"Olin vasta taapero",
-   "headline_en": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
-   "headline_fi": null,
+   "headline_en": "The Justin Timberlake documentary shows how broken we are as a society",
+   "headline_fi": "Justin Timberlake avoimena kokemastaan hyväksikäytöstä: \"Olin vasta taapero",
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:18Z",
+   "last_seen": "2026-12-21T12:08:08Z",
    "weekly": [
     0,
     0,
@@ -31325,14 +31324,32 @@
     18
    ],
    "this_week": 18,
-   "velocity": 1,
+   "velocity": 3.6,
    "markets": {
-    "uk": 1,
-    "se": 2,
-    "us": 1
+    "fi": 3,
+    "de": 1,
+    "uk": 3,
+    "us": 1,
+    "es": 1
    },
-   "outlets": 4,
+   "outlets": 9,
    "samples": [
+    {
+     "t": "Justin Timberlake: Sänger spricht über sexuellen Missbrauch als Kind",
+     "u": "https://www.spiegel.de/panorama/leute/justin-timberlake-saenger-spricht-ueber-sexuellen-missbrauch-als-kind-a-f5eae7d3-c2f8-4cfb-95a3-ab7619ef8d55",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-18T09:50:00Z"
+    },
+    {
+     "t": "The Justin Timberlake documentary shows how broken we are as a society",
+     "u": "https://www.independent.co.uk/arts-entertainment/music/features/justin-timberlake-documentary-abuse-britney-spears-revelations-b3105247.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T14:34:30Z"
+    },
     {
      "t": "Justin Timberlake: I was abused as a toddler by daycare centre pastor",
      "u": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
@@ -31340,26 +31357,10 @@
      "c": "uk",
      "l": "en",
      "p": "2026-12-18T02:00:54Z"
-    },
-    {
-     "t": "Timberlake: Utsattes för övergrepp som barn",
-     "u": "https://www.dn.se/direkt/2026-12-18/timberlake-utsattes-for-overgrepp-som-barn/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-12-18T04:45:09Z"
-    },
-    {
-     "t": "Timberlake: Utsattes för övergrepp som barn",
-     "u": "https://www.svt.se/kultur/timberlake-utsattes-for-overgrepp-som-barn",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-12-18T04:42:48Z"
     }
    ],
    "abroad_first": "2026-12-18T02:00:05Z",
-   "markets_abroad": 3,
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   },
@@ -31369,16 +31370,16 @@
    "headline": "Auch Thüringen stimmt nun zu: Siegmund kritisiert Bundesrats-Initiative zu Chancen von AfD-Verbot scharf",
    "headline_en": null,
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-20T23:52:12Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-21T12:07:22Z",
    "weekly": [
     0,
     0,
-    0,
-    18
+    1,
+    29
    ],
-   "this_week": 18,
-   "velocity": 3.2,
+   "this_week": 29,
+   "velocity": 29,
    "markets": {
     "de": 10
    },
@@ -31401,12 +31402,12 @@
      "p": "2026-12-18T10:51:00Z"
     },
     {
-     "t": "Checkout - was vom Tag bleibt: Demokratie lässt sich auch demokratisch zerstören",
-     "u": "https://www.tagesspiegel.de/checkout/checkout--was-vom-tag-bleibt-demokratie-lasst-sich-auch-demokratisch-zerstoren-16429165.html",
-     "d": "tagesspiegel.de",
+     "t": "Liveblog Politik Deutschland: AfD-Verbotsprüfung: SPD erwartet Unterstützung von Dobrindt",
+     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-afd-verbotspruefung-spd-erwartet-unterstuetzung-von-dobrindt-faz-110093143.html",
+     "d": "faz.net",
      "c": "de",
      "l": "de",
-     "p": "2026-12-18T16:55:46Z"
+     "p": "2026-12-20T05:07:39Z"
     }
    ],
    "abroad_first": "2026-12-17T18:21:02Z",
@@ -31421,7 +31422,7 @@
    "headline_en": "Micron deepens US chipmaking push with $25 billion New York investment",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:11Z",
+   "last_seen": "2026-12-21T12:08:04Z",
    "weekly": [
     0,
     0,
@@ -31471,25 +31472,25 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T08:01:16Z",
+   "checked": "2026-12-21T14:15:47Z",
    "check_how": "url",
    "check_error": null
   },
   "6385": {
    "id": "6385",
    "first_seen": "2026-12-20T11:28:12Z",
-   "headline": "Von Dalai Lama inspiriertes Kostüm: China sagt Premiere von \"Dune: Part Three\" ab",
+   "headline": "What to know about the 'Dune: Part Three' cancellations and China's political 'red lines'",
    "headline_en": "Dune: Part Three premiere in China cancelled",
    "headline_fi": "Kiina perui Dyyni-elokuvan näytöksiä, lehden mukaan syynä on Dalai Laman mainitseminen",
    "state": "emergence",
-   "last_seen": "2026-12-20T23:51:54Z",
+   "last_seen": "2026-12-21T12:07:23Z",
    "weekly": [
     0,
     0,
     0,
-    17
+    25
    ],
-   "this_week": 17,
+   "this_week": 25,
    "velocity": 3.4,
    "markets": {
     "de": 1,
@@ -31548,18 +31549,18 @@
   "6302": {
    "id": "6302",
    "first_seen": "2026-12-19T10:37:35Z",
-   "headline": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+   "headline": "Silvia lämnar över barnrättsorganisation till Madeleine",
    "headline_en": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T23:51:53Z",
+   "last_seen": "2026-12-21T12:07:37Z",
    "weekly": [
     0,
     0,
     0,
-    17
+    24
    ],
-   "this_week": 17,
+   "this_week": 24,
    "velocity": 1.2,
    "markets": {
     "us": 2,
@@ -31619,7 +31620,7 @@
    "headline_en": "China's Geely Holding explores Volvo factory deals to crank up go-global drive",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:44Z",
+   "last_seen": "2026-12-21T12:08:27Z",
    "weekly": [
     0,
     0,
@@ -31665,7 +31666,7 @@
    "headline_en": "'Pet' raccoon kills baby girl in US day care",
    "headline_fi": "Pesukarhu tappoi nelikuisen vauvan Floridassa",
    "state": "emergence",
-   "last_seen": "2026-12-20T23:52:16Z",
+   "last_seen": "2026-12-21T12:08:06Z",
    "weekly": [
     0,
     0,
@@ -31716,18 +31717,18 @@
   "6383": {
    "id": "6383",
    "first_seen": "2026-12-20T11:28:10Z",
-   "headline": "Serbien: US-Geheimdienste vermuten laut \"NYT\" russischen Geheimdienst hinter Explosion",
+   "headline": "Explosion in Rüstungsfabrik: US-Bericht: Moskau nach Explosion in Serbien verdächtigt",
    "headline_en": "Fire breaks out at major aviation, defense company in France",
    "headline_fi": "NYT: Yhdysvaltojen tiedustelulähteet väittävät Venäjän olleen tehdasräjähdysten takana",
    "state": "emergence",
-   "last_seen": "2026-12-20T23:51:52Z",
+   "last_seen": "2026-12-21T12:07:22Z",
    "weekly": [
     0,
     0,
     0,
-    17
+    29
    ],
-   "this_week": 17,
+   "this_week": 29,
    "velocity": 3.4,
    "markets": {
     "de": 2,
@@ -31930,6 +31931,393 @@
    ],
    "abroad_first": "2026-12-14T13:10:21Z",
    "markets_abroad": 5,
+   "subjects": [],
+   "relevant": false
+  },
+  "6351": {
+   "id": "6351",
+   "first_seen": "2026-12-19T10:38:16Z",
+   "headline": "Ukraine greift Krim-Brücke mit Drohnen und Raketen an",
+   "headline_en": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
+   "headline_fi": "Ukraina iski jälleen Krimin siltaan - tämä tiedetään sen kunnosta",
+   "state": "emergence",
+   "last_seen": "2026-12-21T12:07:27Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    30
+   ],
+   "this_week": 30,
+   "velocity": 2.4,
+   "markets": {
+    "fi": 3,
+    "uk": 3,
+    "intl": 2,
+    "de": 2
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
+     "u": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T10:34:15Z"
+    },
+    {
+     "t": "The World in Brief: Congress overrides Epstein veto; Ukraine targets Kerch bridge",
+     "u": "https://www.economist.com/the-world-in-brief/2026/12/18/e69f52a4-f2f7-4d20-b025-2601ecd3ccb2",
+     "d": "economist.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T00:00:00Z"
+    },
+    {
+     "t": "Ukraine strikes key bridge that connects Russia with Crimea",
+     "u": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-18T10:34:43Z"
+    }
+   ],
+   "abroad_first": "2026-12-18T00:00:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-21T14:15:47Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-18T06:54:00Z",
+    "d": "hs.fi",
+    "u": "https://www.hs.fi/maailma/art-2000012488009.html",
+    "t": "Ukraina iski jälleen Krimin siltaan",
+    "s": null
+   },
+   "fi_count": 5,
+   "arrived_at": "2026-12-21T14:15:47Z"
+  },
+  "6376": {
+   "id": "6376",
+   "first_seen": "2026-12-20T11:28:07Z",
+   "headline": "JD Vance booed by young conservatives at Turning Point event",
+   "headline_en": "Vance Is Jeered During Speech at Conservative Conference",
+   "headline_fi": "J. D. Vance otettiin vastaan buuauksin konservatiivien tapahtumassa: \"Lopettakaa sota",
+   "state": "emergence",
+   "last_seen": "2026-12-21T12:07:33Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    28
+   ],
+   "this_week": 28,
+   "velocity": 2.4,
+   "markets": {
+    "de": 1,
+    "us": 1,
+    "uk": 4,
+    "fi": 3,
+    "intl": 1
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "US-Vizepräsident: \"Warum bewegst Du Deinen Arsch nicht hierher?\" - J.D. Vance auf Jugendkonferenz ausgebuht",
+     "u": "https://www.welt.de/politik/ausland/article6b272f9ab95cbfb855acca46/us-vizepraesident-warum-bewegst-du-deinen-arsch-nicht-hierher-j-d-vance-auf-jugendkonferenz-ausgebuht.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-20T01:38:39Z"
+    },
+    {
+     "t": "Vance Is Jeered During Speech at Conservative Conference",
+     "u": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-19T21:28:49Z"
+    },
+    {
+     "t": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+     "u": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-19T22:38:37Z"
+    }
+   ],
+   "abroad_first": "2026-12-19T20:18:45Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-21T14:15:47Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-20T00:59:57Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20263329",
+    "t": "Ei koskaan Vancea!\" USA:n varapresidentti sai tylyn vastaanoton konservatiivitapahtumassa",
+    "s": null
+   },
+   "fi_count": 4,
+   "arrived_at": "2026-12-21T14:15:47Z"
+  },
+  "6078": {
+   "id": "6078",
+   "first_seen": "2026-12-16T20:08:06Z",
+   "headline": "Turkey offloads Russian missiles, winning F-35 pledge from Trump",
+   "headline_en": "Turkey offloads Russian missiles, winning F-35 pledge from Trump",
+   "headline_fi": "Trump: Turkilla mahdollisuus ostaa F-35-hävittäjiä",
+   "state": "acceleration",
+   "last_seen": "2026-12-21T12:08:31Z",
+   "weekly": [
+    0,
+    6,
+    2,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 9,
+   "markets": {
+    "intl": 7,
+    "fi": 1,
+    "de": 2
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Turkey offloads Russian missiles, winning F-35 pledge from Trump",
+     "u": "https://www.japantimes.co.jp/news/2026/12/15/world/politics/turkey-russian-missiles-f-35-trump/",
+     "d": "japantimes.co.jp",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-15T03:23:00Z"
+    },
+    {
+     "t": "Trump says Türkiye made a deal to get rid of Russian S-400 missile defences",
+     "u": "https://www.channelnewsasia.com/world/trump-says-turkiye-made-deal-get-rid-russian-s-400-missile-defences-6716071",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-15T04:49:06Z"
+    },
+    {
+     "t": "Trump says Turkiye's purchase of F-35s 'all set to go'",
+     "u": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-15T17:08:03Z"
+    }
+   ],
+   "abroad_first": "2026-12-15T03:23:00Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-21T14:15:47Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-15T00:40:38Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20262383",
+    "t": "Trump: Turkilla mahdollisuus ostaa F-35-hävittäjiä",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-21T14:15:47Z"
+  },
+  "6426": {
+   "id": "6426",
+   "first_seen": "2026-12-21T12:07:24Z",
+   "headline": "Ishockeyvärlden sörjer Antti Niemi - tyst stund i både Düsseldorf och Helsingfors",
+   "headline_en": null,
+   "headline_fi": "MTV: Antti Niemi kuoli tapaturman seurauksena",
+   "state": "emergence",
+   "last_seen": "2026-12-21T12:07:24Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    28
+   ],
+   "this_week": 28,
+   "velocity": 5.6,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 3,
+   "samples": [],
+   "abroad_first": "2026-12-21T12:07:24Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "6454": {
+   "id": "6454",
+   "first_seen": "2026-12-21T12:08:19Z",
+   "headline": "Wohnungsmangel: Darum geht es bei der Vergesellschaftung von Wohnungen",
+   "headline_en": null,
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-21T12:08:19Z",
+   "weekly": [
+    3,
+    0,
+    1,
+    20
+   ],
+   "this_week": 20,
+   "velocity": 20,
+   "markets": {
+    "de": 10
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Wohnungsmangel: Darum geht es bei der Vergesellschaftung von Wohnungen",
+     "u": "https://www.wiwo.de/politik/deutschland/wohnungsmangel-darum-geht-es-bei-der-vergesellschaftung-von-wohnungen/100278158.html",
+     "d": "wiwo.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-16T03:15:05Z"
+    },
+    {
+     "t": "SPD-Abgeordneter droht mit Parteitagsbeschluss: Kabinett soll Dobrindts Pläne für Anti-Vergesellschaftungsgesetz beschließen",
+     "u": "https://www.tagesspiegel.de/politik/wohnungsmangel-dobrindt-macht-bei-gesetz-gegen-vergesellschaftung-tempo-16408713.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T10:00:00Z"
+    },
+    {
+     "t": "Liveblog Politik Deutschland: Schwesig: Stehe \"selbstverständlich\" zur Koalition mit der Union",
+     "u": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-schwesig-stehe-selbstverstaendlich-zur-koalition-mit-der-union-faz-110093143.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-17T08:20:21Z"
+    }
+   ],
+   "abroad_first": "2026-12-15T04:58:06Z",
+   "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
+  },
+  "6456": {
+   "id": "6456",
+   "first_seen": "2026-12-21T12:08:50Z",
+   "headline": "Grünes Licht für US-Werk von Audi - Hoffnung hierzulande",
+   "headline_en": "Volkswagen clears way for Audi division's first US plant",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-21T12:08:50Z",
+   "weekly": [
+    0,
+    12,
+    5,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 3.6,
+   "markets": {
+    "de": 9,
+    "intl": 1
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Grünes Licht für US-Werk von Audi - Hoffnung hierzulande",
+     "u": "https://www.faz.net/agenturmeldungen/dpa/gruenes-licht-fuer-us-werk-von-audi-hoffnung-hierzulande-201781184.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-16T11:08:26Z"
+    },
+    {
+     "t": "Volkswagen clears way for Audi division's first US plant",
+     "u": "https://www.reuters.com/world/volkswagen-board-clears-way-audi-units-first-plant-us-2026-12-16/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-16T11:11:14Z"
+    },
+    {
+     "t": "Audi baut erstes US-Werk für rund vier Milliarden Dollar",
+     "u": "https://www.diepresse.com/41556984/audi-baut-erstes-us-werk-fuer-rund-vier-milliarden-dollar",
+     "d": "diepresse.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-16T15:07:02Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T07:45:25Z",
+   "markets_abroad": 2,
+   "subjects": [],
+   "relevant": false
+  },
+  "6378": {
+   "id": "6378",
+   "first_seen": "2026-12-20T11:28:08Z",
+   "headline": "Spekulationen über US-Invasion: Kubas Präsident droht Angreifern mit \"Hölle auf Erden\"",
+   "headline_en": "Cuba 'ready for dialogue', ambassador to UN says",
+   "headline_fi": "Kuuban johtaja varoitti hyökkääjää \"helvetistä maan päällä\" Trumpin uhkausten jälkeen",
+   "state": "acceleration",
+   "last_seen": "2026-12-21T12:07:35Z",
+   "weekly": [
+    0,
+    0,
+    1,
+    18
+   ],
+   "this_week": 18,
+   "velocity": 18,
+   "markets": {
+    "de": 1,
+    "fi": 2,
+    "intl": 1,
+    "se": 1
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "Spekulationen über US-Invasion: Kubas Präsident droht Angreifern mit \"Hölle auf Erden\"",
+     "u": "https://www.spiegel.de/ausland/kuba-spekulationen-ueber-us-invasion-praesident-miguel-diaz-canel-droht-angreifern-a-20e3f7f8-67ba-4ab8-980c-a37196c11bd4",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-20T06:28:00Z"
+    },
+    {
+     "t": "Cuba 'ready for dialogue', ambassador to UN says",
+     "u": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-20T17:46:07Z"
+    },
+    {
+     "t": "Kubas ledare om USA-hot: Helvetet väntar",
+     "u": "https://www.di.se/nyheter/kubas-ledare-om-usa-hot-helvetet-vantar/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-20T07:45:14Z"
+    }
+   ],
+   "abroad_first": "2026-12-20T06:28:00Z",
+   "markets_abroad": 3,
    "subjects": [],
    "relevant": false
   }
