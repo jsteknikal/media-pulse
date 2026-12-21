@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-21T05:01:14Z",
+  "last_run": "2026-12-21T08:01:16Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -25930,7 +25930,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-21T01:45:44Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -25990,7 +25990,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-21T01:45:44Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27596,7 +27596,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T01:45:44Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27955,7 +27955,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-21T01:45:44Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28310,42 +28310,33 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-16T15:37:27Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
   "5789": {
    "id": "5789",
    "first_seen": "2026-12-12T17:00:07Z",
-   "headline": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, 'not an accelerant'",
-   "headline_en": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, 'not an accelerant'",
+   "headline": "Australia's Albanese calls for human oversight as AI cyberattacks escalate",
+   "headline_en": "Australia's Albanese calls for human oversight as AI cyberattacks escalate",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-19T23:14:11Z",
+   "last_seen": "2026-12-20T23:53:32Z",
    "weekly": [
     0,
     0,
-    8,
-    18
+    10,
+    16
    ],
-   "this_week": 18,
-   "velocity": 24,
+   "this_week": 16,
+   "velocity": 1.6,
    "markets": {
-    "uk": 2,
-    "intl": 6,
-    "us": 1,
-    "de": 1
+    "intl": 7,
+    "de": 2,
+    "uk": 1
    },
    "outlets": 9,
    "samples": [
-    {
-     "t": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, 'not an accelerant'",
-     "u": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-13T03:46:04Z"
-    },
     {
      "t": "Australia's Albanese calls for human oversight as AI cyberattacks escalate",
      "u": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate",
@@ -28355,20 +28346,28 @@
      "p": "2026-12-14T03:41:08Z"
     },
     {
-     "t": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
-     "u": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
-     "d": "nytimes.com",
-     "c": "us",
+     "t": "Australia cyberattacks leave store shelves bare and expose patient details",
+     "u": "https://www.japantimes.co.jp/business/2026/12/14/tech/australia-cyberassault-origin-hack-leaks/",
+     "d": "japantimes.co.jp",
+     "c": "intl",
      "l": "en",
-     "p": "2026-12-11T06:29:27Z"
+     "p": "2026-12-14T02:17:00Z"
+    },
+    {
+     "t": "Albanese calls for human control of AI amid major Australian cyberattacks",
+     "u": "https://www.scmp.com/news/asia/australasia/article/3377925/australias-albanese-calls-human-control-ai-amid-major-cyberattacks",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-14T00:59:35Z"
     }
    ],
    "abroad_first": "2026-12-10T21:45:00Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [
     "tech",
-    "policy",
-    "business"
+    "business",
+    "geopolitics"
    ],
    "relevant": true,
    "checked": "2026-12-17T10:15:55Z",
@@ -28824,7 +28823,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-21T01:45:44Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29018,7 +29017,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T01:45:44Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29791,7 +29790,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-21T01:45:44Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30186,7 +30185,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T01:45:44Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30774,7 +30773,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-21T01:45:44Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30832,7 +30831,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-21T01:45:44Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31472,7 +31471,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-21T01:45:44Z",
+   "checked": "2026-12-21T08:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31711,6 +31710,226 @@
    ],
    "abroad_first": "2026-12-15T15:26:40Z",
    "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
+  },
+  "6383": {
+   "id": "6383",
+   "first_seen": "2026-12-20T11:28:10Z",
+   "headline": "Serbien: US-Geheimdienste vermuten laut \"NYT\" russischen Geheimdienst hinter Explosion",
+   "headline_en": "Fire breaks out at major aviation, defense company in France",
+   "headline_fi": "NYT: Yhdysvaltojen tiedustelulähteet väittävät Venäjän olleen tehdasräjähdysten takana",
+   "state": "emergence",
+   "last_seen": "2026-12-20T23:51:52Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.4,
+   "markets": {
+    "de": 2,
+    "intl": 4,
+    "fi": 2,
+    "se": 1,
+    "us": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Serbien: US-Geheimdienste vermuten laut \"NYT\" russischen Geheimdienst hinter Explosion",
+     "u": "https://www.welt.de/politik/article6b26dcb9b95cbfb855acc79e/serbien-us-geheimdienste-vermuten-laut-nyt-russischen-geheimdienst-hinter-explosion.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-19T19:59:49Z"
+    },
+    {
+     "t": "Explosionen in Serbien: Russland unter Verdacht, Serbien will internationale Untersuchung",
+     "u": "https://www.derstandard.at/story/3000000355166/explosionen-in-serbien-russland-unter-verdacht-serbien-will-internationale-untersuchung",
+     "d": "derstandard.at",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-19T20:41:42Z"
+    },
+    {
+     "t": "Fire breaks out at major aviation, defense company in France",
+     "u": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/",
+     "d": "kyivindependent.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-19T19:30:45Z"
+    }
+   ],
+   "abroad_first": "2026-12-19T15:20:00Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-21T08:01:16Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-19T19:20:26Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/7-10110813",
+    "t": "NYT: USA pekar ut ryska spioner för explosionen i Serbien",
+    "s": null
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-21T08:01:16Z"
+  },
+  "6058": {
+   "id": "6058",
+   "first_seen": "2026-12-16T20:07:50Z",
+   "headline": "'A few of them I do not like,' Trump says about G20 leaders",
+   "headline_en": "'A few of them I do not like,' Trump says about G20 leaders",
+   "headline_fi": "Trump on nyt se, jota Merzin, Stubbin ja muiden EU-johtajien olisi syytä painostaa",
+   "state": "emergence",
+   "last_seen": "2026-12-20T23:53:29Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "intl": 3,
+    "de": 3,
+    "se": 1,
+    "uk": 2,
+    "fi": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "'A few of them I do not like,' Trump says about G20 leaders",
+     "u": "https://www.euronews.com/2026/12/15/a-few-of-them-i-dont-respect-even-in-the-slightest-trump-says-of-g20-leaders",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-15T14:34:18Z"
+    },
+    {
+     "t": "Als hätte Russland die Ukraine nie angegriffen: Musk, Rubio und...",
+     "u": "https://www.diepresse.com/41551920/als-haette-russland-die-ukraine-nie-angegriffen-elon-musk-marco-rubio",
+     "d": "diepresse.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T13:36:56Z"
+    },
+    {
+     "t": "Am Rande des G20-Gipfels: Lawrow plaudert bei Trumps Prunk-Dinner mit Marco Rubio und Elon Musk",
+     "u": "https://www.tagesspiegel.de/internationales/am-rande-des-g20-gipfels-lawrow-plaudert-bei-trumps-prunk-dinner-mit-marco-rubio-und-elon-musk-16412803.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T16:01:01Z"
+    }
+   ],
+   "abroad_first": "2026-12-15T13:36:56Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-21T08:01:16Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-15T08:46:02Z",
+    "d": "mtvuutiset.fi",
+    "u": "https://www.mtvuutiset.fi/artikkeli/kuvat-paljastavat-ulkoministeri-lavrov-paatyi-drinkeille-yllattavaan-seuraan/9435522",
+    "t": "Kuvat paljastavat: Ulkoministeri Lavrov päätyi drinkeille yllättävään seuraan",
+    "s": 0.869
+   },
+   "fi_count": 8,
+   "arrived_at": "2026-12-21T08:01:16Z"
+  },
+  "5995": {
+   "id": "5995",
+   "first_seen": "2026-12-16T06:31:11Z",
+   "headline": "Tällainen mies tulee mukaan Alisa Vainion valmennukseen - yllättävä yhteys Usain Boltiin",
+   "headline_en": null,
+   "headline_fi": "Tällainen mies tulee mukaan Alisa Vainion valmennukseen - yllättävä yhteys Usain Boltiin",
+   "state": "acceleration",
+   "last_seen": "2026-12-19T23:13:49Z",
+   "weekly": [
+    0,
+    0,
+    2,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 7,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-16T06:31:11Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "5967": {
+   "id": "5967",
+   "first_seen": "2026-12-15T07:09:32Z",
+   "headline": "En hel poliskår avgår - pepparsprejat 70-årig kvinna",
+   "headline_en": "Police footage shows officer pepper-spraying and tasing 70-year-old woman - video",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-20T23:53:30Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "se": 1,
+    "uk": 4,
+    "intl": 1,
+    "us": 2,
+    "de": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "En hel poliskår avgår - pepparsprejat 70-årig kvinna",
+     "u": "https://www.dn.se/direkt/2026-12-15/en-hel-poliskar-avgar-pepparsprejat-70-arig-kvinna/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-15T08:21:30Z"
+    },
+    {
+     "t": "Police footage shows officer pepper-spraying and tasing 70-year-old woman - video",
+     "u": "https://www.theguardian.com/us-news/video/2026/dec/14/howe-oklahoma-police-bodycam-video-pepper-spray-taser-woman",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-15T00:35:51Z"
+    },
+    {
+     "t": "Video. Entire Oklahoma police force resigns after bodycam shows officer tasering 70-year-old woman",
+     "u": "https://www.euronews.com/video/2026/12/15/entire-oklahoma-police-force-resigns-after-bodycam-shows-officer-tasering-70-year-old-woma",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-15T12:45:25Z"
+    }
+   ],
+   "abroad_first": "2026-12-14T13:10:21Z",
+   "markets_abroad": 5,
    "subjects": [],
    "relevant": false
   }
