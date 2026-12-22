@@ -1,5 +1,5 @@
 {
- "time": "2026-12-22T18:15:42Z",
+ "time": "2026-12-22T18:31:00Z",
  "new_articles": 0,
  "sources": [
   {
@@ -24,13 +24,13 @@
   },
   {
    "id": "carbon-brief",
-   "state": "failed",
-   "fetched": 0,
+   "state": "ok",
+   "fetched": 12,
    "new": 0,
-   "errors": [
-    "https://www.carbonbrief.org/feed/: URLError: <urlopen error [Errno 104] Connection reset by peer>"
-   ],
-   "feeds_used": []
+   "errors": [],
+   "feeds_used": [
+    "https://www.carbonbrief.org/feed/"
+   ]
   },
   {
    "id": "climate-home",
