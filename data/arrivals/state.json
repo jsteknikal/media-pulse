@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-22T06:01:05Z",
+  "last_run": "2026-12-22T09:01:05Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 45,
+  "similar_left": 43,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -30231,20 +30231,20 @@
    "headline": "Judge tosses classified leak case against ex-FBI head James Comey",
    "headline_en": "Judge tosses classified leak case against ex-FBI head James Comey",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-20T23:51:56Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-21T12:07:56Z",
    "weekly": [
     0,
     0,
-    0,
-    22
+    7,
+    15
    ],
-   "this_week": 22,
-   "velocity": 4,
+   "this_week": 15,
+   "velocity": 2.142857142857143,
    "markets": {
     "uk": 3,
-    "intl": 2,
-    "us": 1
+    "intl": 1,
+    "us": 2
    },
    "outlets": 5,
    "samples": [
@@ -32982,6 +32982,238 @@
    ],
    "abroad_first": "2026-12-16T05:41:11Z",
    "markets_abroad": 2,
+   "subjects": [],
+   "relevant": false
+  },
+  "6208": {
+   "id": "6208",
+   "first_seen": "2026-12-18T09:40:23Z",
+   "headline": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike",
+   "headline_en": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-22T00:36:05Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 3,
+   "markets": {
+    "intl": 8,
+    "uk": 1,
+    "de": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike",
+     "u": "https://www.channelnewsasia.com/business/japans-nikkei-extends-gains-yen-remains-firm-after-boj-rate-hike-6724721",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-18T03:18:51Z"
+    },
+    {
+     "t": "Japan: BOJ lifts interest rate again, ending the year with most hikes since 1989",
+     "u": "https://www.bbc.com/news/articles/c5y4jj91yrlyo",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T06:11:17Z"
+    },
+    {
+     "t": "Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023",
+     "u": "https://www.channelnewsasia.com/business/yen-firms-boj-delivers-expected-hike-dollar-eyes-best-run-2023-6724466",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-18T00:56:27Z"
+    }
+   ],
+   "abroad_first": "2026-12-18T00:56:27Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-22T09:01:05Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "5896": {
+   "id": "5896",
+   "first_seen": "2026-12-14T06:18:43Z",
+   "headline": "Eisenkot condemns violence at rightwing protests in Israel as 29 police injured",
+   "headline_en": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-22T00:35:46Z",
+   "weekly": [
+    0,
+    0,
+    6,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 5,
+   "markets": {
+    "fi": 1,
+    "de": 3,
+    "us": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Regierungswechsel in Israel: Netanjahu-Anhänger legen stundenlang Autobahn lahm - Ex-Minister von Wasserwerferstrahl getroffen",
+     "u": "https://www.welt.de/politik/ausland/article6b1e6979f3313e1952cca3ac/regierungswechsel-in-israel-netanjahu-anhaenger-legen-stundenlang-autobahn-lahm-ex-minister-von-wasserwerferstrahl-getroffen.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-13T10:15:51Z"
+    },
+    {
+     "t": "Tel Aviv: Israelische Polizei setzt Wasserwerfer gegen Demonstranten ein",
+     "u": "https://www.spiegel.de/ausland/tel-aviv-israels-polizei-setzt-wasserwerfer-gegen-demonstranten-ein-a-3fe2a18c-0fae-4bff-871c-5d4ce8b1cd26",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-13T04:13:00Z"
+    },
+    {
+     "t": "Netanjahu mit Kampfansage: Nach Machtwechsel in Israel: Zusammenstöße bei Protesten",
+     "u": "https://www.handelsblatt.com/politik/international/netanjahu-mit-kampfansage-nach-machtwechsel-in-israel-zusammenstoesse-bei-protesten/100277335.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-13T03:15:04Z"
+    }
+   ],
+   "abroad_first": "2026-12-13T03:15:04Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-22T09:01:05Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-12T23:05:58Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20262109",
+    "t": "Israelissa mielenosoituksia uuden hallituksen puolesta ja sitä vastaan",
+    "s": 0.852
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-22T09:01:05Z"
+  },
+  "6311": {
+   "id": "6311",
+   "first_seen": "2026-12-19T10:37:41Z",
+   "headline": "Death toll from mudslide in Peruvian Andes rises to 21",
+   "headline_en": "Death toll from mudslide in Peruvian Andes rises to 21",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-22T00:36:09Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 2.8,
+   "markets": {
+    "intl": 3,
+    "uk": 2,
+    "de": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Death toll from mudslide in Peruvian Andes rises to 21",
+     "u": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-19T01:08:07Z"
+    },
+    {
+     "t": "At least 13 killed by massive mudslide in Peruvian Andes",
+     "u": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-17T20:51:07Z"
+    },
+    {
+     "t": "Landslide kills 20 in Peru as El Niño continues to devastate Latin America",
+     "u": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T19:23:13Z"
+    }
+   ],
+   "abroad_first": "2026-12-17T16:43:08Z",
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "5969": {
+   "id": "5969",
+   "first_seen": "2026-12-15T07:09:34Z",
+   "headline": "Rankkasade aiheutti maanvyöryn Andeilla - ainakin 19 kuollut",
+   "headline_en": "'Worst dengue season in history': El Niño fuels health emergency in Peru",
+   "headline_fi": "Rankkasade aiheutti maanvyöryn Andeilla - ainakin 19 kuollut",
+   "state": "acceleration",
+   "last_seen": "2026-12-20T23:52:20Z",
+   "weekly": [
+    2,
+    0,
+    3,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 7,
+   "markets": {
+    "fi": 1,
+    "de": 6,
+    "uk": 2,
+    "intl": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Ecuador ruft wegen El Niño den nationalen Notstand aus",
+     "u": "https://www.dw.com/de/ecuador-ruft-wegen-el-ni%C3%B1o-den-nationalen-notstand-aus/a-80220552",
+     "d": "dw.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-14T13:58:49Z"
+    },
+    {
+     "t": "'Worst dengue season in history': El Niño fuels health emergency in Peru",
+     "u": "https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T13:00:09Z"
+    },
+    {
+     "t": "Peru declares national health emergency as El Nino heatwave fuels dengue outbreak",
+     "u": "https://www.independent.co.uk/news/world/americas/peru-dengue-el-nino-heatwave-national-emergency-b3102598.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-14T18:52:51Z"
+    }
+   ],
+   "abroad_first": "2026-12-13T12:12:00Z",
+   "markets_abroad": 3,
    "subjects": [],
    "relevant": false
   }
