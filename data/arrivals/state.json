@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-23T04:01:22Z",
+  "last_run": "2026-12-23T07:15:43Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 43,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -27413,7 +27413,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-23T00:45:51Z",
+   "checked": "2026-12-23T07:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28281,7 +28281,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-23T00:45:51Z",
+   "checked": "2026-12-23T07:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28475,7 +28475,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-23T00:45:51Z",
+   "checked": "2026-12-23T07:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29248,7 +29248,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-23T00:45:51Z",
+   "checked": "2026-12-23T07:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29643,7 +29643,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-23T00:45:51Z",
+   "checked": "2026-12-23T07:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30232,7 +30232,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-23T00:45:51Z",
+   "checked": "2026-12-23T07:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30290,7 +30290,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-23T00:45:51Z",
+   "checked": "2026-12-23T07:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30936,7 +30936,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-23T00:45:51Z",
+   "checked": "2026-12-23T07:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32357,7 +32357,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-23T00:45:51Z",
+   "checked": "2026-12-23T07:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32368,7 +32368,7 @@
    "headline_en": "France deploys 70,000 police to prevent repeat of October riots",
    "headline_fi": "Pelko nousee Ranskassa: Rytiseekö pian?",
    "state": "emergence",
-   "last_seen": "2026-12-22T00:36:10Z",
+   "last_seen": "2026-12-23T01:27:09Z",
    "weekly": [
     0,
     0,
@@ -32436,7 +32436,7 @@
    "headline_en": "BBC World Service - Focus on Africa, Anthrax-infected hippo meat kills five Kenyans",
    "headline_fi": "Virtahevon lihaa jaettiin pilkkahintaan - kuolleiden joukossa 12-vuotias tyttö",
    "state": "emergence",
-   "last_seen": "2026-12-22T00:36:25Z",
+   "last_seen": "2026-12-22T12:52:46Z",
    "weekly": [
     0,
     0,
@@ -32489,7 +32489,7 @@
    "headline_en": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-22T00:36:05Z",
+   "last_seen": "2026-12-23T01:27:05Z",
    "weekly": [
     0,
     0,
@@ -32536,7 +32536,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-22T09:01:05Z",
+   "checked": "2026-12-23T07:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32614,7 +32614,7 @@
    "headline_en": "Death toll from mudslide in Peruvian Andes rises to 21",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-22T00:36:09Z",
+   "last_seen": "2026-12-23T01:27:08Z",
    "weekly": [
     0,
     0,
@@ -32622,9 +32622,9 @@
     15
    ],
    "this_week": 15,
-   "velocity": 2.8,
+   "velocity": 3,
    "markets": {
-    "intl": 3,
+    "intl": 2,
     "uk": 2,
     "de": 1
    },
@@ -33186,14 +33186,14 @@
    "headline_en": "France's Macron to visit peacekeepers as tension rises in Lebanon",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-22T12:52:00Z",
+   "last_seen": "2026-12-23T01:26:40Z",
    "weekly": [
     1,
     2,
-    1,
-    16
+    2,
+    15
    ],
-   "this_week": 16,
+   "this_week": 15,
    "velocity": 16,
    "markets": {
     "intl": 8,
@@ -33233,7 +33233,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-22T21:40:15Z",
+   "checked": "2026-12-23T07:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33467,6 +33467,119 @@
     }
    ],
    "abroad_first": "2026-12-21T00:00:00Z",
+   "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
+  },
+  "6439": {
+   "id": "6439",
+   "first_seen": "2026-12-21T12:07:43Z",
+   "headline": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+   "headline_en": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-23T01:26:24Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 2,
+   "markets": {
+    "us": 3,
+    "de": 3,
+    "intl": 4
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+     "u": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-20T10:05:08Z"
+    },
+    {
+     "t": "Liveticker USA unter Trump: Senat blockiert Budget für das Pentagon",
+     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-senat-blockiert-budget-fuer-das-pentagon-faz-19444916.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-20T14:44:06Z"
+    },
+    {
+     "t": "Senate blocks defense policy bill; approves FISA renewal",
+     "u": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-20T10:17:50Z"
+    }
+   ],
+   "abroad_first": "2026-12-20T09:59:52Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-23T07:15:43Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6505": {
+   "id": "6505",
+   "first_seen": "2026-12-22T12:51:56Z",
+   "headline": "Island: Zwei Eisbären erschossen - Behörden bestätigen Abschuss",
+   "headline_en": "Iceland kills two stray polar bears over public safety concerns",
+   "headline_fi": "Islannissa lopetettiin maahan harhautunut jääkarhuemo ja sen poikanen",
+   "state": "emergence",
+   "last_seen": "2026-12-23T01:26:37Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 3,
+   "markets": {
+    "de": 4,
+    "se": 1,
+    "intl": 2,
+    "fi": 2,
+    "uk": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Island: Zwei Eisbären erschossen - Behörden bestätigen Abschuss",
+     "u": "https://www.spiegel.de/wissenschaft/island-zwei-eisbaeren-erschossen-behoerden-bestaetigen-abschuss-a-8a3b6ca1-53e3-4107-be7c-f1ca67d057e9",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-21T11:09:00Z"
+    },
+    {
+     "t": "Iceland kills two stray polar bears over public safety concerns",
+     "u": "https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-21T19:48:36Z"
+    },
+    {
+     "t": "Två isbjörnar skjutna till döds på Island",
+     "u": "https://www.dn.se/direkt/2026-12-21/tva-isbjornar-skjutna-till-dods-pa-island/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-21T12:04:12Z"
+    }
+   ],
+   "abroad_first": "2026-12-21T04:15:00Z",
    "markets_abroad": 4,
    "subjects": [],
    "relevant": false
