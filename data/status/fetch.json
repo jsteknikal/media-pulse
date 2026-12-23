@@ -1,16 +1,15 @@
 {
- "time": "2026-12-23T01:01:02Z",
- "new_articles": 0,
+ "time": "2026-12-23T01:15:40Z",
+ "new_articles": 2,
  "sources": [
   {
    "id": "yle-uutiset",
-   "state": "partial",
-   "fetched": 13,
-   "new": 0,
-   "errors": [
-    "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET: URLError: <urlopen error [Errno 104] Connection reset by peer>"
-   ],
+   "state": "ok",
+   "fetched": 33,
+   "new": 1,
+   "errors": [],
    "feeds_used": [
+    "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_UUTISET",
     "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss"
    ]
   },
@@ -48,7 +47,7 @@
    "id": "hs",
    "state": "ok",
    "fetched": 100,
-   "new": 0,
+   "new": 1,
    "errors": [],
    "feeds_used": [
     "https://www.hs.fi/rss/tuoreimmat.xml"
@@ -136,13 +135,13 @@
   },
   {
    "id": "kaleva",
-   "state": "failed",
-   "fetched": 0,
+   "state": "ok",
+   "fetched": 25,
    "new": 0,
-   "errors": [
-    "https://www.kaleva.fi/feedit/rss/managed-listing/rss-uusimmat/: URLError: <urlopen error [Errno 104] Connection reset by peer>"
-   ],
-   "feeds_used": []
+   "errors": [],
+   "feeds_used": [
+    "https://www.kaleva.fi/feedit/rss/managed-listing/rss-uusimmat/"
+   ]
   },
   {
    "id": "hbl",
