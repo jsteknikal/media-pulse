@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-23T19:45:46Z",
+  "last_run": "2026-12-23T23:01:06Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 36,
+  "similar_left": 40,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -30463,7 +30463,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-23T16:31:03Z",
+   "checked": "2026-12-23T23:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32980,7 +32980,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-23T16:31:03Z",
+   "checked": "2026-12-23T23:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33327,7 +33327,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-23T16:31:03Z",
+   "checked": "2026-12-23T23:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33454,7 +33454,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-23T16:31:03Z",
+   "checked": "2026-12-23T23:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33511,7 +33511,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-23T16:31:03Z",
+   "checked": "2026-12-23T23:01:06Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33861,6 +33861,62 @@
    "samples": [],
    "abroad_first": "2026-12-22T12:51:33Z",
    "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "6544": {
+   "id": "6544",
+   "first_seen": "2026-12-23T13:35:22Z",
+   "headline": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
+   "headline_en": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
+   "headline_fi": "Washington Post: Trumpin hallinto hyväksyi Amerikan Punaisen Ristin päämajan myynnin Trumpin kirjaston säätiölle",
+   "state": "emergence",
+   "last_seen": "2026-12-23T13:35:22Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 3.2,
+   "markets": {
+    "uk": 2,
+    "intl": 1,
+    "fi": 2,
+    "de": 3,
+    "us": 1,
+    "se": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
+     "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-red-cross-headquarters-corrupt-b3107036.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-22T12:37:42Z"
+    },
+    {
+     "t": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+     "u": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-22T18:34:17Z"
+    },
+    {
+     "t": "‘No legal basis’: Red Cross blindsided by deal selling century-old DC HQ to Trump’s library for $25M",
+     "u": "https://www.independent.co.uk/news/world/americas/us-politics/american-red-cross-trump-headquarters-b3106902.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-22T09:13:33Z"
+    }
+   ],
+   "abroad_first": "2026-12-22T08:20:40Z",
+   "markets_abroad": 5,
    "subjects": [],
    "relevant": false
   }
