@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-24T05:30:55Z",
+  "last_run": "2026-12-24T08:31:01Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 40,
+  "similar_left": 36,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -27014,7 +27014,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-24T02:15:44Z",
+   "checked": "2026-12-24T08:31:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27882,7 +27882,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-24T02:15:44Z",
+   "checked": "2026-12-24T08:31:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28076,7 +28076,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-24T02:15:44Z",
+   "checked": "2026-12-24T08:31:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28849,7 +28849,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-24T02:15:44Z",
+   "checked": "2026-12-24T08:31:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29244,7 +29244,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-24T02:15:44Z",
+   "checked": "2026-12-24T08:31:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29833,7 +29833,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-24T02:15:44Z",
+   "checked": "2026-12-24T08:31:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29891,7 +29891,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-24T02:15:44Z",
+   "checked": "2026-12-24T08:31:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30537,7 +30537,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-24T02:15:44Z",
+   "checked": "2026-12-24T08:31:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31953,7 +31953,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-24T02:15:44Z",
+   "checked": "2026-12-24T08:31:01Z",
    "check_how": "url",
    "check_error": null
   },
