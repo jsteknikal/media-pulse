@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-24T14:45:45Z",
+  "last_run": "2026-12-24T17:45:53Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 32,
+  "similar_left": 39,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -7459,9 +7459,6 @@
   "3959": {
    "id": "3959",
    "first_seen": "2026-11-17T10:27:26Z",
-   "headline": "Trump, Putin ja Xi kohtaavat historiallisessa huippukokouksessa, Euroopassa pelätään seurauksia",
-   "headline_en": "APEC summit: Xi, Trump and Putin to hold historic trilateral in China",
-   "headline_fi": "Trump, Putin ja Xi kohtaavat historiallisessa huippukokouksessa, Euroopassa pelätään seurauksia",
    "state": "acceleration",
    "last_seen": "2026-11-24T15:11:47Z",
    "weekly": [
@@ -7479,32 +7476,6 @@
     "uk": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Takimi historik në Shenzhen: A është ky një \"Jaltë e re\"?",
-     "u": "https://www.dw.com/sq/takimi-historik-n%C3%AB-shenzhen-a-%C3%ABsht%C3%AB-ky-nj%C3%AB-jalt%C3%AB-e-re/a-79967157",
-     "d": "dw.com",
-     "c": "de",
-     "l": "sqi",
-     "p": "2026-11-17T19:52:19Z"
-    },
-    {
-     "t": "APEC summit: Xi, Trump and Putin to hold historic trilateral in China",
-     "u": "https://www.dw.com/en/apec-summit-xi-trump-and-putin-to-hold-first-ever-trilateral-in-china/live-79964719",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-17T07:34:20Z"
-    },
-    {
-     "t": "FirstFT: Anthropic prices IPO at $83 a share",
-     "u": "https://www.ft.com/content/5f8b63e0-aaf7-48d4-8695-c8195043c537",
-     "d": "ft.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-18T22:20:12Z"
-    }
-   ],
    "abroad_first": "2026-11-14T00:48:00Z",
    "markets_abroad": 3,
    "subjects": [
@@ -7518,10 +7489,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-16T02:32:48Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20257116",
-    "t": "Kiinan ulkoministeriö: Xi, Putin ja Trump tapaavat torstaina",
-    "s": 0.857
+    "d": "yle.fi"
    },
    "fi_count": 5,
    "arrived_at": "2026-11-17T10:30:57Z"
@@ -8362,9 +8330,6 @@
   "4087": {
    "id": "4087",
    "first_seen": "2026-11-19T11:39:00Z",
-   "headline": "Hegseth alardea de la captura de Maduro en la primera visita a Venezuela de un secretario de Defensa de EE.UU. en décadas",
-   "headline_en": "US Defense Secretary Hegseth vows to boost Venezuela military cooperation",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-24T15:12:55Z",
    "weekly": [
@@ -8383,32 +8348,6 @@
     "de": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Hegseth alardea de la captura de Maduro en la primera visita a Venezuela de un secretario de Defensa de EE.UU. en décadas",
-     "u": "https://www.bbc.com/mundo/articles/cw30gd28rjn9o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "es",
-     "p": "2026-11-18T23:11:04Z"
-    },
-    {
-     "t": "US Defense Secretary Hegseth vows to boost Venezuela military cooperation",
-     "u": "https://www.reuters.com/world/americas/us-defense-secretary-hegseth-vows-boost-venezuela-military-cooperation-2026-11-18/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-18T12:57:00Z"
-    },
-    {
-     "t": "US and Venezuela sign military agreement as Trump administration seeks to deepen ties",
-     "u": "https://apnews.com/live/trump-asia-china-xi-putin-ai-news-updates-11-18-2026",
-     "d": "apnews.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-18T07:01:00Z"
-    }
-   ],
    "abroad_first": "2026-11-18T07:01:00Z",
    "markets_abroad": 5,
    "subjects": [
@@ -8886,9 +8825,6 @@
   "4133": {
    "id": "4133",
    "first_seen": "2026-11-20T12:11:20Z",
-   "headline": "Ukraine-Krieg: Aktuelle News und Entwicklungen im Live-Ticker",
-   "headline_en": "Explainer: What is the EU's new €45 billion Ukraine loan plan?",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-24T15:12:38Z",
    "weekly": [
@@ -8905,32 +8841,6 @@
     "uk": 2
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Ukraine-Krieg: Aktuelle News und Entwicklungen im Live-Ticker",
-     "u": "https://www.nzz.ch/international/krieg-in-der-ukraine-zugverkehr-ueber-krim-bruecke-nach-erneutem-angriff-eingestellt-ld.10021245",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-18T23:33:47Z"
-    },
-    {
-     "t": "Explainer: What is the EU's new €45 billion Ukraine loan plan?",
-     "u": "https://www.reuters.com/world/what-is-eus-new-45-billion-ukraine-loan-plan-2026-11-18/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-18T14:17:35Z"
-    },
-    {
-     "t": "La coalition des volontaires réunie à Berlin en soutien de l'Ukraine",
-     "u": "https://www.dw.com/fr/la-coalition-des-volontaires-r%C3%A9unie-%C3%A0-berlin-en-soutien-de-lukraine-apr%C3%A8s-shenzhen/a-79993555",
-     "d": "dw.com",
-     "c": "de",
-     "l": "fr",
-     "p": "2026-11-19T14:53:48Z"
-    }
-   ],
    "abroad_first": "2026-11-18T14:17:35Z",
    "markets_abroad": 3,
    "subjects": [
@@ -9139,9 +9049,6 @@
   "4135": {
    "id": "4135",
    "first_seen": "2026-11-20T12:11:21Z",
-   "headline": "Police fear drug-rape cases could be ‘significantly’ more widespread after Philip Young conviction",
-   "headline_en": "Police fear drug-rape cases could be ‘significantly’ more widespread after Philip Young conviction",
-   "headline_fi": "Aviomies ja muut miehet raiskasivat huumattua Joanne Youngia vuosien ajan",
    "state": "acceleration",
    "last_seen": "2026-11-24T15:12:43Z",
    "weekly": [
@@ -9158,32 +9065,6 @@
     "fi": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Police fear drug-rape cases could be ‘significantly’ more widespread after Philip Young conviction",
-     "u": "https://www.independent.co.uk/news/uk/crime/philip-young-joanne-young-drugs-sexual-abuse-b3088051.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-19T15:49:47Z"
-    },
-    {
-     "t": "Four men guilty of abusing woman drugged and advertised for sex by ‘vile monster’ husband",
-     "u": "https://www.independent.co.uk/news/uk/crime/joanne-young-husband-philip-young-sexual-abuse-men-guilty-b3088033.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-19T15:20:43Z"
-    },
-    {
-     "t": "بیوی کو نشہ آور ادویات دے کر اجنبیوں سے ریپ کروانے کے مقدمے میں شوہر سمیت چار افراد مجرم قرار",
-     "u": "https://www.bbc.com/urdu/articles/cxdd1y99j0m9o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "urd",
-     "p": "2026-11-20T04:17:50Z"
-    }
-   ],
    "abroad_first": "2026-11-19T12:55:00Z",
    "markets_abroad": 2,
    "subjects": [],
@@ -9217,9 +9098,6 @@
   "4105": {
    "id": "4105",
    "first_seen": "2026-11-19T11:39:26Z",
-   "headline": "Muslims to outnumber Christians globally by 2035, research shows",
-   "headline_en": "Muslims to outnumber Christians globally by 2035, research shows",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-24T15:12:24Z",
    "weekly": [
@@ -9237,32 +9115,6 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Muslims to outnumber Christians globally by 2035, research shows",
-     "u": "https://www.dw.com/en/muslims-to-outnumber-christians-by-2035-research-shows/a-79984307",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-18T17:52:34Z"
-    },
-    {
-     "t": "Dal Soomaaliya deris la ah oo ka mid ah 10-ka wadan ee la filayo inay yeeshaan tirada ugu badan ee Muslimiinta 2050 - BBC News Somali",
-     "u": "https://www.bbc.com/somali/articles/cr0jxgygjxp8o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-20T18:01:39Z"
-    },
-    {
-     "t": "Prognose: Islam wird größte Weltreligion - Studie erwartet mehr Muslime als Christen ab 2035",
-     "u": "https://www.welt.de/vermischtes/article6afdc4ffff9ae12be89e1300/prognose-islam-wird-groesste-weltreligion-studie-erwartet-mehr-muslime-als-christen-ab-2035.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-18T15:48:44Z"
-    }
-   ],
    "abroad_first": "2026-11-18T14:59:00Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -9307,9 +9159,6 @@
   "4100": {
    "id": "4100",
    "first_seen": "2026-11-19T11:39:14Z",
-   "headline": "Donald Trump: Technikprobleme in Serie - Kritik in eigenen Reihen wächst",
-   "headline_en": "As Outages Multiply, New Yorkers Are Bracing? For What? No One Is Sure.",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-24T15:11:44Z",
    "weekly": [
@@ -9328,32 +9177,6 @@
     "intl": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Donald Trump: Technikprobleme in Serie - Kritik in eigenen Reihen wächst",
-     "u": "https://www.spiegel.de/ausland/donald-trump-technikprobleme-in-serie-kritik-in-eigenen-reihen-waechst-a-ac69b24a-5440-4007-a586-c375f20b6b68",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-18T00:32:00Z"
-    },
-    {
-     "t": "As Outages Multiply, New Yorkers Are Bracing? For What? No One Is Sure.",
-     "u": "https://www.nytimes.com/2026/11/18/nyregion/technology-disruptions-new-york-prepping.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-18T23:23:49Z"
-    },
-    {
-     "t": "BBC News - Americast, Are Americans right to believe they're under cyber attack?",
-     "u": "https://www.bbc.co.uk/programmes/w3ct8m03",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-20T23:08:48Z"
-    }
-   ],
    "abroad_first": "2026-11-17T18:24:58Z",
    "markets_abroad": 5,
    "subjects": [
@@ -9366,10 +9189,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-20T02:01:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/digitoday/art-2000012425427.html",
-    "t": "Trumpin kyberjohtaja sai potkut - Yhdysvaltoja koetellut poikkeuksellinen häiriöaalto",
-    "s": 0.854
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-21T11:30:51Z"
@@ -9961,9 +9781,6 @@
   "4009": {
    "id": "4009",
    "first_seen": "2026-11-17T10:28:00Z",
-   "headline": "Van Gogh painting sells for $190.4m after row over Nazi history",
-   "headline_en": "Van Gogh painting sells for $190.4m after row over Nazi history",
-   "headline_fi": "Posketon soppa ökyhuutokaupassa - perilliset vetosivat natsivainoihin",
    "state": "acceleration",
    "last_seen": "2026-11-24T15:12:32Z",
    "weekly": [
@@ -9981,32 +9798,6 @@
     "us": 4
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Van Gogh painting sells for $190.4m after row over Nazi history",
-     "u": "https://www.bbc.co.uk/news/articles/c5dj1dkwzvzwo",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-19T00:49:19Z"
-    },
-    {
-     "t": "Vincent van Gogh painting auctioned for record $190.4m after dispute over Nazi era sale",
-     "u": "https://www.theguardian.com/artanddesign/2026/nov/19/vincent-van-gogh-painting-sells-for-record-190million",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-19T02:35:05Z"
-    },
-    {
-     "t": "Vincent van Gogh: Blühende Kastanienbäume für 190,4 Millionen Dollar versteigert",
-     "u": "https://www.spiegel.de/kultur/vincent-van-gogh-bluehende-kastanienbaeume-fuer-190-4-millionen-dollar-versteigert-a-93094bbd-5436-401b-a926-b7196c6727ab",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-19T01:00:00Z"
-    }
-   ],
    "abroad_first": "2026-11-15T12:31:22Z",
    "markets_abroad": 3,
    "subjects": [
@@ -10018,10 +9809,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-19T18:45:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012423611.html",
-    "t": "Posketon soppa ökyhuutokaupassa - perilliset vetosivat natsivainoihin",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-22T15:30:53Z"
@@ -10186,9 +9974,6 @@
   "4092": {
    "id": "4092",
    "first_seen": "2026-11-19T11:39:02Z",
-   "headline": "Putin puhui \"tuskallisesta\" kostosta",
-   "headline_en": "What the Crimean bridge attack means for Russia",
-   "headline_fi": "Putin puhui \"tuskallisesta\" kostosta",
    "state": "emergence",
    "last_seen": "2026-11-24T15:12:22Z",
    "weekly": [
@@ -10207,32 +9992,6 @@
     "intl": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "What the Crimean bridge attack means for Russia",
-     "u": "https://www.dw.com/en/what-the-crimean-bridge-attack-means-for-russia/a-79985991",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-18T20:30:26Z"
-    },
-    {
-     "t": "Ukraine hits symbolic Crimea Bridge for second time in 24 hours",
-     "u": "https://www.independent.co.uk/news/world/europe/ukraine-crimea-bridge-strike-putin-war-b3086202.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-17T20:54:33Z"
-    },
-    {
-     "t": "Selenskyj: Krim-Brücke wird nicht stehen bleiben",
-     "u": "https://www.diepresse.com/41476242/selenskyj-krim-bruecke-wird-nicht-stehen-bleiben",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-21T10:45:16Z"
-    }
-   ],
    "abroad_first": "2026-11-17T16:47:04Z",
    "markets_abroad": 4,
    "subjects": [
@@ -10244,10 +10003,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-17T19:35:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012417785.html",
-    "t": "Kertshinsalmen silta on Krimin napanuora - sen katkeaminen on kova isku Putinille",
-    "s": 0.859
+    "d": "is.fi"
    },
    "fi_count": 4,
    "arrived_at": "2026-11-22T15:30:53Z"
@@ -30370,7 +30126,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-24T11:31:17Z",
+   "checked": "2026-12-24T17:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32159,7 +31915,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-24T11:31:17Z",
+   "checked": "2026-12-24T17:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32915,7 +32671,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-24T11:31:17Z",
+   "checked": "2026-12-24T17:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33263,7 +33019,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-24T11:31:17Z",
+   "checked": "2026-12-24T17:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33390,7 +33146,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-24T11:31:17Z",
+   "checked": "2026-12-24T17:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33449,7 +33205,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-24T11:31:17Z",
+   "checked": "2026-12-24T17:45:53Z",
    "check_how": "url",
    "check_error": null
   },
