@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-24T08:31:01Z",
+  "last_run": "2026-12-24T11:31:17Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -30370,7 +30370,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-24T05:30:55Z",
+   "checked": "2026-12-24T11:31:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31964,7 +31964,7 @@
    "headline_en": "France deploys 70,000 police to prevent repeat of October riots",
    "headline_fi": "Pelko nousee Ranskassa: Rytiseekö pian?",
    "state": "emergence",
-   "last_seen": "2026-12-23T01:27:09Z",
+   "last_seen": "2026-12-24T02:13:36Z",
    "weekly": [
     0,
     0,
@@ -32085,7 +32085,7 @@
    "headline_en": "Japan's Nikkei extends gains, yen remains firm after BOJ rate hike",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T01:27:05Z",
+   "last_seen": "2026-12-24T02:13:32Z",
    "weekly": [
     0,
     0,
@@ -32132,7 +32132,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-23T13:30:59Z",
+   "checked": "2026-12-24T11:31:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32887,7 +32887,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-24T05:30:55Z",
+   "checked": "2026-12-24T11:31:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33073,7 +33073,7 @@
    "headline_en": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T01:26:24Z",
+   "last_seen": "2026-12-24T02:12:50Z",
    "weekly": [
     0,
     0,
@@ -33120,7 +33120,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-23T13:30:59Z",
+   "checked": "2026-12-24T11:31:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33234,7 +33234,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-24T05:30:55Z",
+   "checked": "2026-12-24T11:31:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33361,7 +33361,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-24T05:30:55Z",
+   "checked": "2026-12-24T11:31:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33418,7 +33418,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-24T05:30:55Z",
+   "checked": "2026-12-24T11:31:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33824,6 +33824,194 @@
    ],
    "abroad_first": "2026-12-22T08:20:40Z",
    "markets_abroad": 5,
+   "subjects": [],
+   "relevant": false
+  },
+  "6436": {
+   "id": "6436",
+   "first_seen": "2026-12-21T12:07:41Z",
+   "headline": "Ikean asiakkaiden tietoja joutunut vääriin käsiin",
+   "headline_en": "Cyber breaches: IKEA customers who left reviews on products could have data compromised",
+   "headline_fi": "Ikean asiakkaiden tietoja joutunut vääriin käsiin",
+   "state": "emergence",
+   "last_seen": "2026-12-24T02:13:02Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 2,
+   "markets": {
+    "fi": 4,
+    "se": 1,
+    "intl": 2
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Ikea drabbat av dataläcka",
+     "u": "https://www.di.se/nyheter/ikea-drabbat-av-datalacka/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-20T18:34:04Z"
+    },
+    {
+     "t": "Cyber breaches: IKEA customers who left reviews on products could have data compromised",
+     "u": "https://www.channelnewsasia.com/watch/cyber-breaches-ikea-customers-who-left-reviews-products-could-have-data-compromised-6728036",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-20T14:47:23Z"
+    },
+    {
+     "t": "IKEA Singapore customer data exposed in breach involving third-party vendor Yotpo",
+     "u": "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-20T08:55:22Z"
+    }
+   ],
+   "abroad_first": "2026-12-20T08:55:22Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-12-24T11:31:17Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-19T17:07:45Z",
+    "d": "mtvuutiset.fi",
+    "u": "https://www.mtvuutiset.fi/artikkeli/saitko-viestin-ikealta-liittyy-tietoturvamurtoon/9437570",
+    "t": "Saitko viestin Ikealta? Liittyy tietoturvamurtoon",
+    "s": null
+   },
+   "fi_count": 4,
+   "arrived_at": "2026-12-24T11:31:17Z"
+  },
+  "6539": {
+   "id": "6539",
+   "first_seen": "2026-12-23T13:35:20Z",
+   "headline": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
+   "headline_en": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
+   "headline_fi": "Zelenskyi: Ukraina iski ensimmäistä kertaa onnistuneesti omalla ballistisella FP-7-ohjuksellaan",
+   "state": "emergence",
+   "last_seen": "2026-12-24T02:12:25Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 3,
+   "markets": {
+    "intl": 3,
+    "fi": 3,
+    "de": 3
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
+     "u": "https://www.politico.eu/article/ukraine-hit-first-russian-target-with-homegrown-ballistic-missile-zelenskyy-says/",
+     "d": "politico.eu",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-22T12:52:38Z"
+    },
+    {
+     "t": "Zelenskyy claims first strike on Russian target using own FP-7 missile",
+     "u": "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-22T11:54:06Z"
+    },
+    {
+     "t": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+     "u": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-22T16:03:45Z"
+    }
+   ],
+   "abroad_first": "2026-12-22T11:00:46Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-24T11:31:17Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-22T09:44:00Z",
+    "d": "hs.fi",
+    "u": "https://www.hs.fi/maailma/art-2000012496954.html",
+    "t": "Zelenskyi: Ukraina iski ensimmäistä kertaa onnistuneesti omalla ballistisella FP-7-ohjuksellaan",
+    "s": null
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-24T11:31:17Z"
+  },
+  "6339": {
+   "id": "6339",
+   "first_seen": "2026-12-19T10:38:09Z",
+   "headline": "Thailand: 120 migranter funna på ö",
+   "headline_en": "Belgian forgery investigators seize thousands of artworks",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-24T02:13:02Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 2.8,
+   "markets": {
+    "intl": 2,
+    "us": 1,
+    "uk": 1,
+    "de": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Belgian forgery investigators seize thousands of artworks",
+     "u": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-18T17:04:16Z"
+    },
+    {
+     "t": "Thousands of Artworks Suspected as Forgeries Seized in Europe",
+     "u": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-18T22:31:51Z"
+    },
+    {
+     "t": "Thousands of artworks seized as experts say pieces in Picasso show were fake",
+     "u": "https://www.theguardian.com/world/2026/dec/18/thousands-of-artworks-seized-as-experts-say-pieces-in-picasso-show-were-fake",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T15:28:37Z"
+    }
+   ],
+   "abroad_first": "2026-12-18T14:47:18Z",
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   }
