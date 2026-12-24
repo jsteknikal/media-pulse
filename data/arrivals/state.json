@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-23T23:01:06Z",
+  "last_run": "2026-12-24T02:15:44Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 40,
+  "similar_left": 36,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -24831,11 +24831,11 @@
    "headline_en": "World in Brief: Mangione sentenced in federal trial; France manages to push through a budget",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-23T13:36:35Z",
+   "last_seen": "2026-12-24T02:13:32Z",
    "weekly": [
     0,
-    9,
-    28,
+    25,
+    12,
     65
    ],
    "this_week": 65,
@@ -27107,7 +27107,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-23T19:45:46Z",
+   "checked": "2026-12-24T02:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27975,7 +27975,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-23T19:45:46Z",
+   "checked": "2026-12-24T02:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28169,7 +28169,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-23T19:45:46Z",
+   "checked": "2026-12-24T02:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28610,14 +28610,14 @@
    "headline_en": "Trump threatens to pull troops from South Korea unless Seoul pays more",
    "headline_fi": "Trumpilta tyly viesti Etelä-Korealle",
    "state": "acceleration",
-   "last_seen": "2026-12-23T13:35:36Z",
+   "last_seen": "2026-12-24T02:12:40Z",
    "weekly": [
     0,
-    0,
-    26,
-    60
+    3,
+    28,
+    55
    ],
-   "this_week": 60,
+   "this_week": 55,
    "velocity": 2.3076923076923075,
    "markets": {
     "de": 4,
@@ -28942,7 +28942,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-23T19:45:46Z",
+   "checked": "2026-12-24T02:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29337,7 +29337,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-23T19:45:46Z",
+   "checked": "2026-12-24T02:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29926,7 +29926,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-23T19:45:46Z",
+   "checked": "2026-12-24T02:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29984,7 +29984,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-23T19:45:46Z",
+   "checked": "2026-12-24T02:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30413,10 +30413,10 @@
    "headline_en": "US soldier convicted of fraud over Polymarket bets on Maduro's capture",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-23T13:35:26Z",
+   "last_seen": "2026-12-24T02:12:31Z",
    "weekly": [
-    1,
-    9,
+    2,
+    8,
     6,
     29
    ],
@@ -30474,7 +30474,7 @@
    "headline_en": "The Justin Timberlake documentary shows how broken we are as a society",
    "headline_fi": "Justin Timberlake avoimena kokemastaan hyväksikäytöstä: \"Olin vasta taapero",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:21Z",
+   "last_seen": "2026-12-24T02:12:26Z",
    "weekly": [
     0,
     0,
@@ -30630,7 +30630,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-23T19:45:46Z",
+   "checked": "2026-12-24T02:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30641,7 +30641,7 @@
    "headline_en": "What to know about the 'Dune: Part Three' cancellations and China's political 'red lines'",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:36:04Z",
+   "last_seen": "2026-12-24T02:13:06Z",
    "weekly": [
     0,
     0,
@@ -30709,7 +30709,7 @@
    "headline_en": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:23Z",
+   "last_seen": "2026-12-24T02:12:29Z",
    "weekly": [
     0,
     0,
@@ -31097,7 +31097,7 @@
    "headline_en": "The World in Brief: China threatens America over chips; indictment over Beirut port explosion",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:38Z",
+   "last_seen": "2026-12-24T02:12:43Z",
    "weekly": [
     0,
     0,
@@ -31166,7 +31166,7 @@
    "headline_en": "JD Vance booed by young conservatives at Turning Point event",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:27Z",
+   "last_seen": "2026-12-24T02:12:32Z",
    "weekly": [
     0,
     0,
@@ -31299,7 +31299,7 @@
    "headline_en": null,
    "headline_fi": "MTV: Antti Niemi kuoli tapaturman seurauksena",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:36:05Z",
+   "last_seen": "2026-12-24T02:13:06Z",
    "weekly": [
     0,
     0,
@@ -31428,7 +31428,7 @@
    "headline_en": "Cuba 'ready for dialogue', ambassador to UN says",
    "headline_fi": "Kuuban johtaja varoitti hyökkääjää \"helvetistä maan päällä\" Trumpin uhkausten jälkeen",
    "state": "acceleration",
-   "last_seen": "2026-12-23T13:35:32Z",
+   "last_seen": "2026-12-24T02:12:37Z",
    "weekly": [
     0,
     0,
@@ -31801,7 +31801,7 @@
    "headline_en": null,
    "headline_fi": "Lasse Kukkonen huokaa: Ei tällaista tapahdu muualla kiekkomaailmassa - \"Asiat eivät ole kauhean hyvin\"",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:18Z",
+   "last_seen": "2026-12-24T02:12:24Z",
    "weekly": [
     0,
     0,
@@ -31827,7 +31827,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:36:01Z",
+   "last_seen": "2026-12-24T02:13:03Z",
    "weekly": [
     0,
     0,
@@ -31878,7 +31878,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:36:20Z",
+   "last_seen": "2026-12-24T02:13:19Z",
    "weekly": [
     0,
     0,
@@ -32046,7 +32046,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-23T19:45:46Z",
+   "checked": "2026-12-24T02:15:44Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32356,14 +32356,14 @@
    "headline_en": "Ecuador flash flood leaves 19 dead in fishing town",
    "headline_fi": "Rankkasade aiheutti maanvyöryn Andeilla - ainakin 19 kuollut",
    "state": "acceleration",
-   "last_seen": "2026-12-23T13:35:28Z",
+   "last_seen": "2026-12-24T02:12:33Z",
    "weekly": [
     7,
-    3,
-    13,
-    28
+    5,
+    14,
+    25
    ],
-   "this_week": 28,
+   "this_week": 25,
    "velocity": 2.1538461538461537,
    "markets": {
     "se": 3,
@@ -32410,7 +32410,7 @@
    "headline_en": "OpenAI pauses an experimental model after agents pursue their own goals",
    "headline_fi": "OpenAI:n agentit rakensivat luvatta oman \"tyttären\" ja järjestivät itselleen hääjuhlat",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:45Z",
+   "last_seen": "2026-12-24T02:12:49Z",
    "weekly": [
     0,
     0,
@@ -32478,14 +32478,14 @@
    "headline_en": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-23T13:35:16Z",
+   "last_seen": "2026-12-24T02:12:22Z",
    "weekly": [
-    8,
+    11,
     15,
-    16,
-    118
+    15,
+    117
    ],
-   "this_week": 118,
+   "this_week": 117,
    "velocity": 18.5,
    "markets": {
     "us": 3,
@@ -32548,16 +32548,16 @@
    "headline": "Utan enighet om ny FN-chef: Catherine Pollard föreslås som mellanlösning",
    "headline_en": "BBC World Service - Global News Podcast, Interim head chosen to lead United Nations",
    "headline_fi": "YK on saamassa väliaikaisen pääsihteerin - poikkeuksellinen ratkaisu kertoo turvallisuusneuvoston umpisolmusta",
-   "state": "emergence",
-   "last_seen": "2026-12-23T13:35:40Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-24T02:12:44Z",
    "weekly": [
     0,
     0,
-    0,
-    47
+    1,
+    46
    ],
-   "this_week": 47,
-   "velocity": 9.4,
+   "this_week": 46,
+   "velocity": 46,
    "markets": {
     "fi": 2,
     "uk": 1,
@@ -32669,7 +32669,7 @@
    "headline_en": "China confirms first Mers virus cases since 2015, including one death",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:28Z",
+   "last_seen": "2026-12-24T02:12:34Z",
    "weekly": [
     0,
     0,
@@ -32738,7 +32738,7 @@
    "headline_en": "Former Serbian prime minister and others arrested for alleged corruption",
    "headline_fi": "Serbian ex-pääministeri pidätettiin - taustalla epäilty juoni ja rakentamatta jäänyt tie",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:36:10Z",
+   "last_seen": "2026-12-24T02:13:11Z",
    "weekly": [
     0,
     0,
@@ -32806,7 +32806,7 @@
    "headline_en": "Ukraine's ambassador to UK resigns from high-profile post",
    "headline_fi": "Zelenskyin kilpailijana pidetty \"Rautakenraali\" Zalužnyi jätti suurlähettilään pestin Lontoossa",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:53Z",
+   "last_seen": "2026-12-24T02:12:56Z",
    "weekly": [
     0,
     0,
@@ -32929,10 +32929,10 @@
    "id": "6419",
    "first_seen": "2026-12-20T23:51:46Z",
    "headline": "Anthropic's Claude research ban 'hobbles tech development': Chinese expert",
-   "headline_en": "Nvidia joins the backlash over Anthropic’s research block, and Musk agrees",
+   "headline_en": "Anthropic's Claude research ban 'hobbles tech development': Chinese expert",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:36:01Z",
+   "last_seen": "2026-12-24T02:13:03Z",
    "weekly": [
     0,
     0,
@@ -32940,21 +32940,29 @@
     18
    ],
    "this_week": 18,
-   "velocity": 1.2,
+   "velocity": 3.6,
    "markets": {
-    "intl": 3,
-    "de": 2,
-    "us": 1
+    "intl": 5,
+    "us": 4,
+    "de": 1
    },
-   "outlets": 5,
+   "outlets": 8,
    "samples": [
     {
-     "t": "Nvidia joins the backlash over Anthropic’s research block, and Musk agrees",
-     "u": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
-     "d": "thenextweb.com",
+     "t": "Anthropic's Claude research ban 'hobbles tech development': Chinese expert",
+     "u": "https://www.scmp.com/tech/big-tech/article/3378882/anthropics-claude-research-ban-goes-against-spirit-science-chinese-expert",
+     "d": "scmp.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-20T16:51:52Z"
+     "p": "2026-12-21T12:22:56Z"
+    },
+    {
+     "t": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+     "u": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-22T12:00:01Z"
     },
     {
      "t": "Anthropic expands Claude safeguards on AI research",
@@ -32963,14 +32971,6 @@
      "c": "intl",
      "l": "en",
      "p": "2026-12-19T02:01:04Z"
-    },
-    {
-     "t": "Anthropic’s next Opus will refuse pretraining research, and critics object",
-     "u": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus",
-     "d": "thenextweb.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-20T16:01:44Z"
     }
    ],
    "abroad_first": "2026-12-19T02:01:04Z",
@@ -32991,7 +32991,7 @@
    "headline_en": "Greenland had prepared for US to seize prime minister like Maduro",
    "headline_fi": "Grönlannin pääministeri pelkäsi joutuvansa Yhdysvaltain vangiksi",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:46Z",
+   "last_seen": "2026-12-24T02:12:49Z",
    "weekly": [
     0,
     0,
@@ -33059,7 +33059,7 @@
    "headline_en": "Joanne Young’s victim impact statements in full as ex-husband jailed",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-23T13:35:32Z",
+   "last_seen": "2026-12-24T02:12:37Z",
    "weekly": [
     0,
     0,
@@ -33112,7 +33112,7 @@
    "headline_en": "Frankie Valli, Four Seasons lead singer, dies at 92",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-23T13:36:03Z",
+   "last_seen": "2026-12-24T02:13:05Z",
    "weekly": [
     0,
     0,
@@ -33224,7 +33224,7 @@
    "headline_en": "Iceland kills two stray polar bears over public safety concerns",
    "headline_fi": "Islannissa lopetettiin maahan harhautunut jääkarhuemo ja sen poikanen",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:48Z",
+   "last_seen": "2026-12-24T02:12:51Z",
    "weekly": [
     0,
     0,
@@ -33279,14 +33279,14 @@
    "headline_en": "SpaceX Shares Hit Trump Accounts",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-23T13:35:51Z",
+   "last_seen": "2026-12-24T02:12:54Z",
    "weekly": [
-    17,
+    11,
     3,
-    2,
-    24
+    7,
+    19
    ],
-   "this_week": 24,
+   "this_week": 19,
    "velocity": 12,
    "markets": {
     "us": 5,
@@ -33338,7 +33338,7 @@
    "headline_en": "Beirut port blast judge issues new arrest warrants for former senior officials",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-23T13:35:18Z",
+   "last_seen": "2026-12-24T02:12:24Z",
    "weekly": [
     0,
     0,
@@ -33407,7 +33407,7 @@
    "headline_en": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:36Z",
+   "last_seen": "2026-12-24T02:12:41Z",
    "weekly": [
     0,
     0,
@@ -33465,7 +33465,7 @@
    "headline_en": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:41Z",
+   "last_seen": "2026-12-24T02:12:45Z",
    "weekly": [
     0,
     0,
@@ -33522,7 +33522,7 @@
    "headline_en": "SpaceX tries again today to catch both Starship stages after a pad leak",
    "headline_fi": "Suora lähetys: SpaceX aikoo laukaista raketin kello 23.10 - tavoitteena historiallinen temppu",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:17Z",
+   "last_seen": "2026-12-24T02:12:23Z",
    "weekly": [
     0,
     0,
@@ -33576,7 +33576,7 @@
    "headline_en": "Trump Says Administration Agreed to Sell Red Cross HQ to His Library for $25 Million",
    "headline_fi": "WP: Trumpin säätiö maksaa neljäsosan historiallisen korttelin arvosta",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:26Z",
+   "last_seen": "2026-12-24T02:12:31Z",
    "weekly": [
     0,
     0,
@@ -33630,7 +33630,7 @@
    "headline_en": "Clint Eastwood, Hollywood actor and Oscar-winning director, dies aged 96 - follow latest updates",
    "headline_fi": "Clint Eastwood on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:17Z",
+   "last_seen": "2026-12-24T02:12:23Z",
    "weekly": [
     0,
     0,
@@ -33685,7 +33685,7 @@
    "headline_en": "Argentine court convicts six in Diego Maradona homicide trial and gives doctor 10 years | The National",
    "headline_fi": "Kuolleen Diego Maradonan oikeudenkäynti ratkesi - lääkäreille jättimäiset tuomiot",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:30Z",
+   "last_seen": "2026-12-24T02:12:35Z",
    "weekly": [
     0,
     0,
@@ -33740,7 +33740,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:22Z",
+   "last_seen": "2026-12-24T02:12:27Z",
    "weekly": [
     0,
     0,
@@ -33791,7 +33791,7 @@
    "headline_en": "Cambridge embroiled in new row over allegations against chancellor",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:52Z",
+   "last_seen": "2026-12-24T02:12:55Z",
    "weekly": [
     0,
     0,
@@ -33845,7 +33845,7 @@
    "headline_en": null,
    "headline_fi": "Työttömyysajan ilmoituksessa häiriö",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:32Z",
+   "last_seen": "2026-12-24T02:12:38Z",
    "weekly": [
     0,
     0,
@@ -33871,7 +33871,7 @@
    "headline_en": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
    "headline_fi": "Washington Post: Trumpin hallinto hyväksyi Amerikan Punaisen Ristin päämajan myynnin Trumpin kirjaston säätiölle",
    "state": "emergence",
-   "last_seen": "2026-12-23T13:35:22Z",
+   "last_seen": "2026-12-24T02:12:27Z",
    "weekly": [
     0,
     0,
