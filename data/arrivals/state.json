@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-24T02:15:44Z",
+  "last_run": "2026-12-24T05:30:55Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 36,
+  "similar_left": 40,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -8451,9 +8451,6 @@
   "4025": {
    "id": "4025",
    "first_seen": "2026-11-18T11:05:00Z",
-   "headline": "Indigene im Amazonasgebiet zeigen sich am Waldrand und bitten um Hilfe",
-   "headline_en": "Uncontacted Awá of Brazil Emerge From Rainforest Seeking Food",
-   "headline_fi": "Harvinainen video: Eristäytyneen alkuperäiskansan jäseniä ilmestyi viidakosta Brasiliassa",
    "state": "acceleration",
    "last_seen": "2026-11-24T03:05:19Z",
    "weekly": [
@@ -8472,32 +8469,6 @@
     "fi": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Indigene im Amazonasgebiet zeigen sich am Waldrand und bitten um Hilfe",
-     "u": "https://www.nzz.ch/international/erster-kontakt-seit-50-jahren-indigene-im-amazonasgebiet-zeigen-sich-am-waldrand-und-bitten-um-hilfe-ld.10068101",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-19T01:05:43Z"
-    },
-    {
-     "t": "Uncontacted Awá of Brazil Emerge From Rainforest Seeking Food",
-     "u": "https://www.nytimes.com/2026/11/18/world/americas/brazil-amazon-indigenous-contact.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-18T23:45:30Z"
-    },
-    {
-     "t": "Amazonasregenwald: Isoliert lebende Indigene tauchen überraschend in Dorf auf",
-     "u": "https://www.spiegel.de/wissenschaft/amazonasregenwald-in-brasilien-isoliert-lebende-awa-indigene-tauchen-in-dorf-auf-a-e70fbe07-91e0-4299-ad41-65592122178e",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-18T01:12:00Z"
-    }
-   ],
    "abroad_first": "2026-11-17T17:17:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -8509,10 +8480,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-18T02:31:05Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20257573",
-    "t": "Harvinainen video eristyksissä elävästä alkuperäiskansasta herättää huolta",
-    "s": 0.843
+    "d": "yle.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-22T03:01:00Z"
@@ -9764,9 +9732,6 @@
   "4167": {
    "id": "4167",
    "first_seen": "2026-11-20T12:11:54Z",
-   "headline": "BASF stoppt Evonik-Übernahme: Warum der Plan gescheitert ist",
-   "headline_en": "BASF says it ends pursuit of Evonik after rejection of $12 billion bid",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-24T03:05:11Z",
    "weekly": [
@@ -9782,32 +9747,6 @@
     "intl": 2
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "BASF stoppt Evonik-Übernahme: Warum der Plan gescheitert ist",
-     "u": "https://www.wiwo.de/unternehmen/industrie/basf-stoppt-evonik-uebernahme-warum-der-plan-gescheitert-ist/100271329.html",
-     "d": "wiwo.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-19T16:42:36Z"
-    },
-    {
-     "t": "Keine Fusion in der Chemiebranche: BASF sagt Evonik-Übernahme ab",
-     "u": "https://www.spiegel.de/wirtschaft/basf-sagt-evonik-uebernahme-ab-a-8ac0a370-d80e-4f40-834b-6ebbaec30a90",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-19T14:46:00Z"
-    },
-    {
-     "t": "Chemieindustrie: BASF zieht Angebot für Evonik zurück",
-     "u": "https://www.handelsblatt.com/unternehmen/industrie/chemieindustrie-basf-zieht-angebot-fuer-evonik-zurueck/100271324.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-19T14:18:31Z"
-    }
-   ],
    "abroad_first": "2026-11-18T09:16:44Z",
    "markets_abroad": 2,
    "subjects": [
@@ -10756,9 +10695,6 @@
   "4302": {
    "id": "4302",
    "first_seen": "2026-11-23T14:36:47Z",
-   "headline": "COP31: Climate deal 'not adopted,' summit president says",
-   "headline_en": "COP31: Climate deal 'not adopted,' summit president says",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-24T03:04:36Z",
    "weekly": [
@@ -10776,32 +10712,6 @@
     "intl": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "COP31: Climate deal 'not adopted,' summit president says",
-     "u": "https://www.dw.com/en/cop31-climate-deal-not-adopted-as-eu-others-reject-draft-declaration-over-fossil-fuels-omission/live-79999516",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-20T09:52:58Z"
-    },
-    {
-     "t": "COP31: Einigung bei Weltklimakonferenz gescheitert",
-     "u": "https://www.handelsblatt.com/politik/deutschland/cop31-einigung-bei-weltklimakonferenz-gescheitert/100270720.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-21T01:40:00Z"
-    },
-    {
-     "t": "COP31: Climate deal 'not adopted,' summit president says",
-     "u": "https://www.dw.com/en/cop31-climate-deal-not-adopted-summit-president-says/live-79999516",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-20T09:52:58Z"
-    }
-   ],
    "abroad_first": "2026-11-20T09:52:58Z",
    "markets_abroad": 4,
    "subjects": [
@@ -10814,10 +10724,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-22T10:00:20Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/7-10109167",
-    "t": "Klimatmötet: Rika länder sviker löfte om klimatpengar till fattiga länder",
-    "s": 0.851
+    "d": "yle.fi"
    },
    "fi_count": 8,
    "arrived_at": "2026-11-23T16:30:54Z"
@@ -30463,7 +30370,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-23T23:01:06Z",
+   "checked": "2026-12-24T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32980,7 +32887,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-23T23:01:06Z",
+   "checked": "2026-12-24T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33327,7 +33234,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-23T23:01:06Z",
+   "checked": "2026-12-24T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33454,7 +33361,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-23T23:01:06Z",
+   "checked": "2026-12-24T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33511,7 +33418,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-23T23:01:06Z",
+   "checked": "2026-12-24T05:30:55Z",
    "check_how": "url",
    "check_error": null
   },
