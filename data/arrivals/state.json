@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-25T15:46:01Z",
+  "last_run": "2026-12-25T19:01:20Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 30,
+  "similar_left": 40,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -5456,9 +5456,6 @@
   "3743": {
    "id": "3743",
    "first_seen": "2026-11-11T07:42:21Z",
-   "headline": "Ringen um Billionen-Haushalt: Neue EU-Digitalsteuer soll Streit um Haushalt entschärfen",
-   "headline_en": "EU budget: Costa pitches more cuts, Big Tech tax to break deadlock",
-   "headline_fi": "Merz: Putinin, Xin ja Trumpin huippukokous oli \"vain valokuvatilaisuus",
    "state": "acceleration",
    "last_seen": "2026-11-25T15:57:48Z",
    "weekly": [
@@ -5476,32 +5473,6 @@
     "uk": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Ringen um Billionen-Haushalt: Neue EU-Digitalsteuer soll Streit um Haushalt entschärfen",
-     "u": "https://www.handelsblatt.com/politik/international/ringen-um-billionen-haushalt-neue-eu-digitalsteuer-soll-streit-um-haushalt-entschaerfen/100271742.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-21T12:54:18Z"
-    },
-    {
-     "t": "EU budget: Costa pitches more cuts, Big Tech tax to break deadlock",
-     "u": "https://www.euronews.com/2026/11/21/eu-budget-costa-pitches-more-cuts-big-tech-tax-to-break-deadlock",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-21T12:29:23Z"
-    },
-    {
-     "t": "Мерц: Лише з Україною та Європою переговори будуть успішними",
-     "u": "https://www.dw.com/uk/merc-uspisnimi-mozut-buti-lise-peregovori-za-ucastu-ukraini-ta-evropi/a-79997136",
-     "d": "dw.com",
-     "c": "de",
-     "l": "uk",
-     "p": "2026-11-19T18:43:26Z"
-    }
-   ],
    "abroad_first": "2026-11-09T18:36:55Z",
    "markets_abroad": 3,
    "subjects": [
@@ -5516,10 +5487,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-10T16:00:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/paakirjoitukset/art-2000012400469.html",
-    "t": "Eurooppa ei ole uhri vaan saamaton",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-11T08:30:52Z"
@@ -8199,9 +8167,6 @@
   "3747": {
    "id": "3747",
    "first_seen": "2026-11-11T07:42:24Z",
-   "headline": "Anthropic shares to open 20 per cent higher on blockbuster debut",
-   "headline_en": "Anthropic shares to open 20 per cent higher on blockbuster debut",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-25T15:57:17Z",
    "weekly": [
@@ -8219,32 +8184,6 @@
     "us": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Anthropic shares to open 20 per cent higher on blockbuster debut",
-     "u": "https://www.cityam.com/us-stocks-open-higher-as-anthropic-makes-blockbuster-debut/",
-     "d": "cityam.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-19T14:45:55Z"
-    },
-    {
-     "t": "Erstnotiz: Anthropic legt Aktienpreis für Mega-IPO bei 83 Dollar fest",
-     "u": "https://www.handelsblatt.com/finanzen/maerkte/erstnotiz-anthropic-legt-aktienpreis-fuer-mega-ipo-bei-83-dollar-fest/100270370.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-18T22:44:46Z"
-    },
-    {
-     "t": "Wall Street: Anthropic gelingt Mega-IPO. Zündet jetzt die KI-Rally?",
-     "u": "https://www.handelsblatt.com/audio/wall-street/wall-street-anthropic-gelingt-mega-ipo-zuendet-jetzt-die-ki-rally/100271359.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-19T15:40:00Z"
-    }
-   ],
    "abroad_first": "2026-11-10T12:38:18Z",
    "markets_abroad": 4,
    "subjects": [
@@ -8257,10 +8196,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-10T14:35:43Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/a85058d8-8765-4a52-838e-322ed699e2f2",
-    "t": "PÖRSSIT: Wall Streetilla laskuavaus, Anthropicin anti fokuksessa",
-    "s": 0.863
+    "d": "kauppalehti.fi"
    },
    "fi_count": 6,
    "arrived_at": "2026-11-19T12:31:00Z"
@@ -8690,9 +8626,6 @@
   "4077": {
    "id": "4077",
    "first_seen": "2026-11-19T11:38:54Z",
-   "headline": "UN court rules Myanmar committed genocide in landmark verdict",
-   "headline_en": "UN court rules Myanmar committed genocide in landmark verdict",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-25T15:57:44Z",
    "weekly": [
@@ -8710,32 +8643,6 @@
     "de": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "UN court rules Myanmar committed genocide in landmark verdict",
-     "u": "https://www.ft.com/content/411d28f3-5adf-4a2f-9390-bc3372b4b3a9",
-     "d": "ft.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-19T11:44:14Z"
-    },
-    {
-     "t": "What are the implications of the ICJ Rohingya genocide ruling?",
-     "u": "https://www.aljazeera.com/video/inside-story/2026/11/20/what-are-the-implications-of-the-icj-rohingya-genocide-ruling",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-20T19:28:51Z"
-    },
-    {
-     "t": "BBC Audio | The Global Story | How to prove a genocide",
-     "u": "https://www.bbc.com/audio/play/w3ct8md1",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T13:34:22Z"
-    }
-   ],
    "abroad_first": "2026-11-18T11:47:15Z",
    "markets_abroad": 4,
    "subjects": [
@@ -8747,10 +8654,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-19T16:34:28Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/7-10109054",
-    "t": "Folkrättsexpert positivt överraskad av folkmordsdomen mot Myanmar",
-    "s": 0.904
+    "d": "yle.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-22T15:30:53Z"
@@ -8855,9 +8759,6 @@
   "4081": {
    "id": "4081",
    "first_seen": "2026-11-19T11:38:56Z",
-   "headline": "South Korea’s education minister quits over AI cheating scandal",
-   "headline_en": "South Korea’s education minister quits over AI cheating scandal",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-25T15:57:28Z",
    "weekly": [
@@ -8875,32 +8776,6 @@
     "de": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "South Korea’s education minister quits over AI cheating scandal",
-     "u": "https://www.independent.co.uk/asia/east-asia/south-korea-ai-cheating-scandal-education-minister-resigns-b3089581.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T04:57:47Z"
-    },
-    {
-     "t": "South Korea education minister resigns over exam cheating scandal",
-     "u": "https://www.bbc.com/news/articles/cw3dgk29d37no",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-22T09:20:45Z"
-    },
-    {
-     "t": "South Korean education chief quits amid backlash over anti-cheating exam checks",
-     "u": "https://www.scmp.com/news/asia/east-asia/article/3375362/south-koreas-education-minister-quits-amid-backlash-over-anti-cheating-exam-checks",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-22T06:36:57Z"
-    }
-   ],
    "abroad_first": "2026-11-15T03:05:05Z",
    "markets_abroad": 4,
    "subjects": [
@@ -8914,10 +8789,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-19T18:49:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012424874.html",
-    "t": "Etelä-Koreassa yliopistojen pääsykokeen hiljaisuus on niin tärkeää, että lentokoneetkin jäivät maahan",
-    "s": 0.889
+    "d": "hs.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-20T13:30:58Z"
@@ -9494,9 +9366,6 @@
   "4217": {
    "id": "4217",
    "first_seen": "2026-11-22T01:43:28Z",
-   "headline": "高市首相首次访华被冷遇 或激发日本国内更多拥护",
-   "headline_en": "China's summit snub could strengthen Takaichi's standing at home",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-25T15:57:29Z",
    "weekly": [
@@ -9513,32 +9382,6 @@
     "uk": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "高市首相首次访华被冷遇 或激发日本国内更多拥护",
-     "u": "https://www.dw.com/zh/%E9%AB%98%E5%B8%82%E9%A6%96%E7%9B%B8%E9%A6%96%E6%AC%A1%E8%AE%BF%E5%8D%8E%E8%A2%AB%E5%86%B7%E9%81%87-%E6%88%96%E6%BF%80%E5%8F%91%E6%97%A5%E6%9C%AC%E5%9B%BD%E5%86%85%E6%9B%B4%E5%A4%9A%E6%8B%A5%E6%8A%A4/a-80005039",
-     "d": "dw.com",
-     "c": "de",
-     "l": "zh",
-     "p": "2026-11-20T15:12:21Z"
-    },
-    {
-     "t": "China's summit snub could strengthen Takaichi's standing at home",
-     "u": "https://www.japantimes.co.jp/news/2026/11/21/japan/politics/china-snub-boost-takaichi-base/",
-     "d": "japantimes.co.jp",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-20T23:07:00Z"
-    },
-    {
-     "t": "Power plays, verbal displays, Xi-Trump-Putin talk: historic Apec summit explained",
-     "u": "https://www.scmp.com/news/china/diplomacy/article/3375122/power-plays-verbal-displays-xi-trump-putin-talk-historic-apec-summit-explained",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-19T15:13:57Z"
-    }
-   ],
    "abroad_first": "2026-11-16T10:09:16Z",
    "markets_abroad": 3,
    "subjects": [
@@ -9642,9 +9485,6 @@
   "4204": {
    "id": "4204",
    "first_seen": "2026-11-22T01:43:15Z",
-   "headline": "\"Vetinen\" käänne säässä näköpiirissä",
-   "headline_en": null,
-   "headline_fi": "\"Vetinen\" käänne säässä näköpiirissä",
    "state": "acceleration",
    "last_seen": "2026-11-25T15:57:12Z",
    "weekly": [
@@ -9659,7 +9499,6 @@
     "fi": 10
    },
    "outlets": 5,
-   "samples": [],
    "abroad_first": "2026-11-22T01:43:15Z",
    "markets_abroad": 0,
    "subjects": [],
@@ -11754,9 +11593,6 @@
   "4335": {
    "id": "4335",
    "first_seen": "2026-11-24T15:11:43Z",
-   "headline": "Karolina Ramqvist vinner Augustpriset",
-   "headline_en": "Women’s World Cup to be held in UK in 2035 after Fifa approves bid",
-   "headline_fi": "Naisten MM-kisat 2031 Pohjois-Amerikkaan - Iso-Britannia järjestää vuoden 2035 turnauksen",
    "state": "acceleration",
    "last_seen": "2026-11-25T15:57:53Z",
    "weekly": [
@@ -11772,16 +11608,6 @@
     "uk": 1
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Women’s World Cup to be held in UK in 2035 after Fifa approves bid",
-     "u": "https://www.cityam.com/womens-world-cup-2035-uk-fifa-approves-bid/",
-     "d": "cityam.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T15:16:34Z"
-    }
-   ],
    "abroad_first": "2026-11-23T15:16:34Z",
    "markets_abroad": 1,
    "subjects": [],
@@ -12654,9 +12480,6 @@
   "4427": {
    "id": "4427",
    "first_seen": "2026-11-25T15:57:19Z",
-   "headline": "You Can See Everything's chaotic battle for the narrative about Elizabeth Holmes",
-   "headline_en": "You Can See Everything's chaotic battle for the narrative about Elizabeth Holmes",
-   "headline_fi": "Vuoden puhuttavin dokumentti saa epäilemään, onko yhtään mikään totta",
    "state": "acceleration",
    "last_seen": "2026-11-25T15:57:19Z",
    "weekly": [
@@ -12674,32 +12497,6 @@
     "us": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "You Can See Everything's chaotic battle for the narrative about Elizabeth Holmes",
-     "u": "https://www.theguardian.com/culture/2026/nov/23/you-can-see-everythings-chaotic-battle-for-the-narrative-about-elizabeth-holmes",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T16:37:54Z"
-    },
-    {
-     "t": "BBC Radio 4 - Front Row, Review show: You Can See Everything, Grand Theft Auto 6, Van Eyck: The Portraits",
-     "u": "https://www.bbc.co.uk/programmes/m00349t9",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-19T19:26:39Z"
-    },
-    {
-     "t": "You Can See Everything in Elizabeth Holmes's unblinking eyes. Or can you? | Jason Okundaye",
-     "u": "https://www.theguardian.com/commentisfree/2026/nov/24/you-can-see-everything-elizabeth-holmes-eyes",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T11:52:44Z"
-    }
-   ],
    "abroad_first": "2026-11-19T19:26:39Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -30004,7 +29801,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-25T12:45:53Z",
+   "checked": "2026-12-25T19:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32551,7 +32348,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-25T12:45:53Z",
+   "checked": "2026-12-25T19:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32899,7 +32696,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-25T12:45:53Z",
+   "checked": "2026-12-25T19:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33025,7 +32822,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T12:45:53Z",
+   "checked": "2026-12-25T19:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33084,7 +32881,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-25T12:45:53Z",
+   "checked": "2026-12-25T19:01:20Z",
    "check_how": "url",
    "check_error": null
   },
