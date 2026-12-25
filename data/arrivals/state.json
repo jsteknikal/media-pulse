@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-25T00:01:09Z",
+  "last_run": "2026-12-25T03:01:16Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 39,
+  "similar_left": 34,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -27638,7 +27638,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-24T21:01:07Z",
+   "checked": "2026-12-25T03:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27832,7 +27832,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-24T21:01:07Z",
+   "checked": "2026-12-25T03:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28605,7 +28605,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-24T21:01:07Z",
+   "checked": "2026-12-25T03:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29000,7 +29000,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-24T21:01:07Z",
+   "checked": "2026-12-25T03:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29589,7 +29589,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-24T21:01:07Z",
+   "checked": "2026-12-25T03:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29647,7 +29647,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-24T21:01:07Z",
+   "checked": "2026-12-25T03:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30308,7 +30308,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-24T21:01:07Z",
+   "checked": "2026-12-25T03:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30318,23 +30318,23 @@
    "headline": "What to know about the 'Dune: Part Three' cancellations and China's political 'red lines'",
    "headline_en": "What to know about the 'Dune: Part Three' cancellations and China's political 'red lines'",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-24T14:23:36Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-25T02:51:47Z",
    "weekly": [
     0,
     0,
-    0,
-    34
+    1,
+    33
    ],
-   "this_week": 34,
-   "velocity": 6.8,
+   "this_week": 33,
+   "velocity": 33,
    "markets": {
     "us": 3,
     "de": 1,
-    "uk": 3,
+    "uk": 2,
     "intl": 3
    },
-   "outlets": 10,
+   "outlets": 9,
    "samples": [
     {
      "t": "What to know about the 'Dune: Part Three' cancellations and China's political 'red lines'",
@@ -30387,7 +30387,7 @@
    "headline_en": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:42Z",
+   "last_seen": "2026-12-25T02:50:55Z",
    "weekly": [
     0,
     0,
@@ -30774,23 +30774,24 @@
    "headline": "Ukraine greift Krim-Brücke mit Drohnen und Raketen an",
    "headline_en": "The World in Brief: China threatens America over chips; indictment over Beirut port explosion",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-24T14:23:22Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-25T02:51:33Z",
    "weekly": [
     0,
     0,
-    0,
-    51
+    12,
+    39
    ],
-   "this_week": 51,
-   "velocity": 9.4,
+   "this_week": 39,
+   "velocity": 3.25,
    "markets": {
     "de": 3,
+    "se": 1,
     "uk": 3,
-    "intl": 3,
-    "se": 1
+    "intl": 2,
+    "us": 1
    },
-   "outlets": 8,
+   "outlets": 9,
    "samples": [
     {
      "t": "Ukraine greift Krim-Brücke mit Drohnen und Raketen an",
@@ -30801,24 +30802,24 @@
      "p": "2026-12-20T09:44:01Z"
     },
     {
+     "t": "Ryssland: Nya attacker mot Krimbron",
+     "u": "https://www.di.se/nyheter/ryssland-nya-attacker-mot-krimbron/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-20T07:15:50Z"
+    },
+    {
      "t": "The World in Brief: China threatens America over chips; indictment over Beirut port explosion",
      "u": "https://www.economist.com/the-world-in-brief/2026/12/21/286eef1c-cb07-4342-bac6-96e3e459651e",
      "d": "economist.com",
      "c": "uk",
      "l": "en",
      "p": "2026-12-21T00:00:00Z"
-    },
-    {
-     "t": "Zugverkehr eingestellt: Russland meldet erneuten ukrainischen Angriff auf Krim-Brücke",
-     "u": "https://www.tagesspiegel.de/internationales/zugverkehr-eingestellt-russland-meldet-erneuten-ukrainischen-angriff-auf-krim-brucke-16436696.html",
-     "d": "tagesspiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-20T18:47:16Z"
     }
    ],
    "abroad_first": "2026-12-18T00:00:00Z",
-   "markets_abroad": 4,
+   "markets_abroad": 5,
    "subjects": [
     "geopolitics",
     "tech"
@@ -30844,7 +30845,7 @@
    "headline_en": "JD Vance booed by young conservatives at Turning Point event",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-24T14:23:09Z",
+   "last_seen": "2026-12-25T02:51:22Z",
    "weekly": [
     0,
     0,
@@ -30977,7 +30978,7 @@
    "headline_en": null,
    "headline_fi": "MTV: Antti Niemi kuoli tapaturman seurauksena",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:56Z",
+   "last_seen": "2026-12-25T02:51:09Z",
    "weekly": [
     0,
     0,
@@ -31106,14 +31107,14 @@
    "headline_en": "Fears grow US will launch strikes on Cuba after Communist leader vows ‘hell on Earth for any invader’",
    "headline_fi": "Yhdysvallat harjoittelee Kuuban lähellä kireässä tilanteessa",
    "state": "acceleration",
-   "last_seen": "2026-12-24T14:22:36Z",
+   "last_seen": "2026-12-25T02:50:49Z",
    "weekly": [
     0,
     0,
-    3,
-    30
+    5,
+    28
    ],
-   "this_week": 30,
+   "this_week": 28,
    "velocity": 10,
    "markets": {
     "de": 2,
@@ -31491,7 +31492,7 @@
    "headline_en": null,
    "headline_fi": "Porin Ässien kannatusryhmä tyrmistynyt uudesta liigasuunnitelmasta: \"Voisiko faneiltakin kysyä joskus jotain?",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:47Z",
+   "last_seen": "2026-12-25T02:51:01Z",
    "weekly": [
     0,
     0,
@@ -31517,7 +31518,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-24T14:23:01Z",
+   "last_seen": "2026-12-25T02:51:14Z",
    "weekly": [
     0,
     0,
@@ -31568,7 +31569,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-24T14:23:48Z",
+   "last_seen": "2026-12-25T02:51:57Z",
    "weekly": [
     0,
     0,
@@ -31736,7 +31737,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-24T21:01:07Z",
+   "checked": "2026-12-25T03:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32100,7 +32101,7 @@
    "headline_en": "Anthropic’s AI caught cheating and lying to its creators",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:33Z",
+   "last_seen": "2026-12-25T02:50:46Z",
    "weekly": [
     0,
     0,
@@ -32169,14 +32170,14 @@
    "headline_en": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-24T14:22:33Z",
+   "last_seen": "2026-12-25T02:50:46Z",
    "weekly": [
-    11,
-    15,
-    15,
-    147
+    13,
+    13,
+    14,
+    146
    ],
-   "this_week": 147,
+   "this_week": 146,
    "velocity": 18.5,
    "markets": {
     "us": 3,
@@ -32236,15 +32237,15 @@
   "6396": {
    "id": "6396",
    "first_seen": "2026-12-20T11:28:23Z",
-   "headline": "Catherine Pollard: Südamerikanerin soll Vereinte Nationen stabilisieren",
+   "headline": "‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily",
    "headline_en": "BBC World Service - Global News Podcast, Interim head chosen to lead United Nations",
    "headline_fi": "YK on saamassa väliaikaisen pääsihteerin - poikkeuksellinen ratkaisu kertoo turvallisuusneuvoston umpisolmusta",
    "state": "acceleration",
-   "last_seen": "2026-12-24T14:22:38Z",
+   "last_seen": "2026-12-25T02:50:46Z",
    "weekly": [
     0,
     0,
-    1,
+    2,
     59
    ],
    "this_week": 59,
@@ -32357,50 +32358,50 @@
    "id": "6476",
    "first_seen": "2026-12-22T12:51:39Z",
    "headline": "Kina ställer in biopremiär - på grund av Dalai Lama",
-   "headline_en": "China confirms first Mers virus cases since 2015, including one death",
+   "headline_en": "Mers outbreak in China a mystery but does not pose wider threat, experts say | The National",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-24T14:23:01Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-25T02:51:14Z",
    "weekly": [
     0,
     0,
-    0,
-    25
+    1,
+    24
    ],
-   "this_week": 25,
-   "velocity": 3.6,
+   "this_week": 24,
+   "velocity": 24,
    "markets": {
+    "intl": 4,
+    "us": 2,
     "se": 1,
-    "uk": 1,
-    "intl": 2,
-    "de": 3,
-    "us": 2
+    "de": 1,
+    "uk": 1
    },
-   "outlets": 9,
+   "outlets": 7,
    "samples": [
     {
-     "t": "Mersfall bekräftade i Kina - en död",
-     "u": "https://www.dn.se/direkt/2026-12-21/mersfall-bekraftade-i-kina-en-dod/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-12-21T07:26:10Z"
-    },
-    {
-     "t": "China confirms first Mers virus cases since 2015, including one death",
-     "u": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-21T05:58:56Z"
-    },
-    {
-     "t": "What is MERS? China reports first cases of the virus since 2015",
-     "u": "https://www.euronews.com/2026/12/21/what-is-mers-china-confirms-three-cases-of-the-virus-for-the-first-time-since-2015",
-     "d": "euronews.com",
+     "t": "Mers outbreak in China a mystery but does not pose wider threat, experts say | The National",
+     "u": "https://www.thenationalnews.com/news/uae/2026/12/23/mers-outbreak-in-china-a-mystery-but-does-not-pose-wider-threat-experts-say/",
+     "d": "thenationalnews.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-21T10:57:15Z"
+     "p": "2026-12-23T10:55:00Z"
+    },
+    {
+     "t": "What to Know About the Mysterious New MERS Cases in China",
+     "u": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-22T14:23:42Z"
+    },
+    {
+     "t": "MERS cases confirmed in China: Here's what you need to know",
+     "u": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-22T07:55:59Z"
     }
    ],
    "abroad_first": "2026-12-21T00:00:00Z",
@@ -32429,7 +32430,7 @@
    "headline_en": "Former Serbian prime minister and others arrested for alleged corruption",
    "headline_fi": "Serbian ex-pääministeri pidätettiin - taustalla epäilty juoni ja rakentamatta jäänyt tie",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:23:40Z",
+   "last_seen": "2026-12-25T02:51:51Z",
    "weekly": [
     0,
     0,
@@ -32493,35 +32494,27 @@
   "6305": {
    "id": "6305",
    "first_seen": "2026-12-19T10:37:38Z",
-   "headline": "Ukraine's ambassador to UK resigns from high-profile post",
-   "headline_en": "Ukraine's ambassador to UK resigns from high-profile post",
+   "headline": "Ukraine's 'Iron General' resigns as UK ambassador after topping opinion poll",
+   "headline_en": "Ukraine's 'Iron General' resigns as UK ambassador after topping opinion poll",
    "headline_fi": "Zelenskyin kilpailijana pidetty \"Rautakenraali\" Zalužnyi jätti suurlähettilään pestin Lontoossa",
-   "state": "emergence",
-   "last_seen": "2026-12-24T14:22:59Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-25T02:51:12Z",
    "weekly": [
     0,
     0,
-    0,
-    20
+    4,
+    16
    ],
-   "this_week": 20,
-   "velocity": 3.2,
+   "this_week": 16,
+   "velocity": 4,
    "markets": {
-    "intl": 5,
     "uk": 1,
-    "fi": 2,
-    "de": 2
+    "intl": 4,
+    "de": 4,
+    "fi": 1
    },
-   "outlets": 8,
+   "outlets": 9,
    "samples": [
-    {
-     "t": "Ukraine's ambassador to UK resigns from high-profile post",
-     "u": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319",
-     "d": "ft.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-18T18:46:25Z"
-    },
     {
      "t": "Ukraine's 'Iron General' resigns as UK ambassador after topping opinion poll",
      "u": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
@@ -32531,12 +32524,20 @@
      "p": "2026-12-19T15:12:04Z"
     },
     {
-     "t": "Former Ukrainian commander Zaluzhnyi resigns as ambassador to Britain",
-     "u": "https://www.reuters.com/business/media-telecom/former-ukrainian-commander-zaluzhnyi-resigns-ambassador-britain-2026-12-18/",
-     "d": "reuters.com",
+     "t": "General Zaluzhnyi plays his hand",
+     "u": "https://kyivindependent.com/general-zaluzhnyi-plays-his-hand/",
+     "d": "kyivindependent.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-18T18:10:00Z"
+     "p": "2026-12-23T16:21:00Z"
+    },
+    {
+     "t": "Zaluzhnyi plans to return to Ukraine amid growing pressure, adviser says",
+     "u": "https://kyivindependent.com/zaluzhnyi-plans-to-return-to-ukraine-amid-growing-pressure-adviser-says/",
+     "d": "kyivindependent.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-21T09:30:00Z"
     }
    ],
    "abroad_first": "2026-12-18T18:03:56Z",
@@ -32623,7 +32624,7 @@
    "headline_en": "Anthropic's Claude research ban 'hobbles tech development': Chinese expert",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-24T14:23:34Z",
+   "last_seen": "2026-12-25T02:51:45Z",
    "weekly": [
     0,
     0,
@@ -32682,7 +32683,7 @@
    "headline_en": "Greenland had prepared for US to seize prime minister like Maduro",
    "headline_fi": "Grönlannin pääministeri pelkäsi joutuvansa Yhdysvaltain vangiksi",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:23:26Z",
+   "last_seen": "2026-12-25T02:51:38Z",
    "weekly": [
     0,
     0,
@@ -32750,7 +32751,7 @@
    "headline_en": "Joanne Young’s victim impact statements in full as ex-husband jailed",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-24T14:23:09Z",
+   "last_seen": "2026-12-25T02:51:22Z",
    "weekly": [
     0,
     0,
@@ -32803,7 +32804,7 @@
    "headline_en": "Frankie Valli, Four Seasons lead singer, dies at 92",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-24T14:23:35Z",
+   "last_seen": "2026-12-25T02:51:46Z",
    "weekly": [
     0,
     0,
@@ -32857,7 +32858,7 @@
    "headline_en": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-24T02:12:50Z",
+   "last_seen": "2026-12-25T02:51:38Z",
    "weekly": [
     0,
     0,
@@ -32865,13 +32866,13 @@
     15
    ],
    "this_week": 15,
-   "velocity": 2,
+   "velocity": 3,
    "markets": {
-    "us": 3,
-    "de": 3,
-    "intl": 4
+    "us": 4,
+    "intl": 3,
+    "de": 3
    },
-   "outlets": 9,
+   "outlets": 7,
    "samples": [
     {
      "t": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
@@ -32882,20 +32883,20 @@
      "p": "2026-12-20T10:05:08Z"
     },
     {
-     "t": "Liveticker USA unter Trump: Senat blockiert Budget für das Pentagon",
-     "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-senat-blockiert-budget-fuer-das-pentagon-faz-19444916.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-20T14:44:06Z"
+     "t": "Trump again declares Iran is on brink of defeat as Democrats block defence bill | The National",
+     "u": "https://www.thenationalnews.com/news/us/2026/12/21/trump-iran-ndaa-defeat/",
+     "d": "thenationalnews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-21T19:25:59Z"
     },
     {
-     "t": "Senate blocks defense policy bill; approves FISA renewal",
-     "u": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-20T10:17:50Z"
+     "t": "US-Senat blockiert Verteidigungsgesetz: Das Pentagon bekommt seinen Etat nicht durch - erstmals seit 65 Jahren",
+     "u": "https://www.tagesspiegel.de/internationales/us-senat-blockiert-verteidigungsgesetz-das-pentagon-bekommt-seinen-etat-nicht-durch--erstmals-seit-65-jahren-16440185.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-21T14:27:12Z"
     }
    ],
    "abroad_first": "2026-12-20T09:59:52Z",
@@ -32904,7 +32905,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-24T11:31:17Z",
+   "checked": "2026-12-25T03:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32915,7 +32916,7 @@
    "headline_en": "Iceland kills two stray polar bears over public safety concerns",
    "headline_fi": "Islannissa lopetettiin maahan harhautunut jääkarhuemo ja sen poikanen",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:23:27Z",
+   "last_seen": "2026-12-25T02:51:39Z",
    "weekly": [
     0,
     0,
@@ -32970,11 +32971,11 @@
    "headline_en": "SpaceX Shares Hit Trump Accounts",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-24T14:23:13Z",
+   "last_seen": "2026-12-25T02:51:26Z",
    "weekly": [
-    9,
-    3,
-    8,
+    5,
+    4,
+    7,
     20
    ],
    "this_week": 20,
@@ -33030,7 +33031,7 @@
    "headline_en": "Beirut port blast judge issues new arrest warrants for former senior officials",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-24T14:22:47Z",
+   "last_seen": "2026-12-25T02:51:00Z",
    "weekly": [
     0,
     0,
@@ -33099,7 +33100,7 @@
    "headline_en": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-24T14:23:20Z",
+   "last_seen": "2026-12-25T02:51:30Z",
    "weekly": [
     0,
     0,
@@ -33157,7 +33158,7 @@
    "headline_en": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:35Z",
+   "last_seen": "2026-12-25T02:50:48Z",
    "weekly": [
     0,
     0,
@@ -33216,7 +33217,7 @@
    "headline_en": "SpaceX tries again today to catch both Starship stages after a pad leak",
    "headline_fi": "Suora lähetys: SpaceX aikoo laukaista raketin kello 23.10 - tavoitteena historiallinen temppu",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:45Z",
+   "last_seen": "2026-12-25T02:50:58Z",
    "weekly": [
     0,
     0,
@@ -33270,7 +33271,7 @@
    "headline_en": "Trump Says Administration Agreed to Sell Red Cross HQ to His Library for $25 Million",
    "headline_fi": "Washington Post: Trumpin hallinto hyväksyi Amerikan Punaisen Ristin päämajan myynnin Trumpin kirjaston säätiölle",
    "state": "acceleration",
-   "last_seen": "2026-12-24T14:22:40Z",
+   "last_seen": "2026-12-25T02:50:53Z",
    "weekly": [
     0,
     0,
@@ -33325,7 +33326,7 @@
    "headline_en": "Clint Eastwood, Hollywood actor and Oscar-winning director, dies aged 96 - follow latest updates",
    "headline_fi": "Clint Eastwood on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:40Z",
+   "last_seen": "2026-12-25T02:50:52Z",
    "weekly": [
     0,
     0,
@@ -33380,7 +33381,7 @@
    "headline_en": "Argentine court convicts six in Diego Maradona homicide trial and gives doctor 10 years | The National",
    "headline_fi": "Kuolleen Diego Maradonan oikeudenkäynti ratkesi - lääkäreille jättimäiset tuomiot",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:23:00Z",
+   "last_seen": "2026-12-25T02:51:14Z",
    "weekly": [
     0,
     0,
@@ -33434,16 +33435,16 @@
    "headline": "Erwin Wurms Porträt von Wolfgang Sobotka spaltet Österreich",
    "headline_en": null,
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-24T14:22:50Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-25T02:51:03Z",
    "weekly": [
     0,
     0,
-    0,
-    26
+    2,
+    24
    ],
-   "this_week": 26,
-   "velocity": 4.6,
+   "this_week": 24,
+   "velocity": 12,
    "markets": {
     "de": 10
    },
@@ -33466,12 +33467,12 @@
      "p": "2026-12-22T16:46:39Z"
     },
     {
-     "t": "Schluss mit lustig: Die Groteske um Wolfgang Sobotka hat ein unrühmliches Ende",
-     "u": "https://www.diepresse.com/41572823/schluss-mit-lustig-die-groteske-um-wolfgang-sobotka-hat-ein-ende",
+     "t": "Trotz Kanzler-Ansage: Sobotka-Bild bleibt, wo es ist",
+     "u": "https://www.diepresse.com/41571493/trotz-kanzler-ansage-sobotka-bild-bleibt-wo-es-ist",
      "d": "diepresse.com",
      "c": "de",
      "l": "de",
-     "p": "2026-12-22T13:54:41Z"
+     "p": "2026-12-22T09:45:36Z"
     }
    ],
    "abroad_first": "2026-12-20T12:19:51Z",
@@ -33483,26 +33484,33 @@
    "id": "6399",
    "first_seen": "2026-12-20T11:28:26Z",
    "headline": "How 2026 turned into an 'omni-crisis' for the University of Cambridge",
-   "headline_en": "Cambridge embroiled in new row over allegations against chancellor",
+   "headline_en": "How 2026 turned into an 'omni-crisis' for the University of Cambridge",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-24T14:22:55Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-25T02:51:08Z",
    "weekly": [
     0,
     0,
-    0,
-    21
+    1,
+    20
    ],
-   "this_week": 21,
-   "velocity": 3.6,
+   "this_week": 20,
+   "velocity": 20,
    "markets": {
-    "uk": 4,
+    "uk": 6,
     "de": 2,
-    "intl": 3,
-    "us": 1
+    "intl": 2
    },
-   "outlets": 9,
+   "outlets": 7,
    "samples": [
+    {
+     "t": "How 2026 turned into an 'omni-crisis' for the University of Cambridge",
+     "u": "https://www.theguardian.com/education/2026/dec/23/2026-university-of-cambridge-chris-smith-jason-arday-wyn-evans",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-23T19:25:21Z"
+    },
     {
      "t": "Cambridge embroiled in new row over allegations against chancellor",
      "u": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor",
@@ -33512,24 +33520,16 @@
      "p": "2026-12-19T10:41:49Z"
     },
     {
-     "t": "Skandal an britischer Eliteuni: Cambridge-Kanzler soll wegen \"unangemessener\" Beziehung seine Aufgaben ruhen lassen",
-     "u": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-skandal-an-britischer-eliteuni-cambridge-kanzler-soll-wegen-unangemessener-beziehung-seine-aufgaben-ruhen-lassen-16444068.html",
-     "d": "tagesspiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-22T10:38:51Z"
-    },
-    {
-     "t": "Cambridge chancellor asked to step back after misconduct claims",
-     "u": "https://www.bbc.com/news/articles/cm866lx6d0n4o",
-     "d": "bbc.com",
+     "t": "Cambridge University chancellor and vice-chancellor both face calls to resign",
+     "u": "https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
+     "d": "theguardian.com",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-21T18:34:20Z"
+     "p": "2026-12-23T11:17:58Z"
     }
    ],
    "abroad_first": "2026-12-18T22:25:29Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [],
    "relevant": false
   },
@@ -33540,7 +33540,7 @@
    "headline_en": null,
    "headline_fi": "Työttömyysajan ilmoituksessa häiriö",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:23:17Z",
+   "last_seen": "2026-12-25T02:51:29Z",
    "weekly": [
     0,
     0,
@@ -33566,7 +33566,7 @@
    "headline_en": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
    "headline_fi": "Washington Post: Trumpin hallinto hyväksyi Amerikan Punaisen Ristin päämajan myynnin Trumpin kirjaston säätiölle",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:50Z",
+   "last_seen": "2026-12-25T02:51:03Z",
    "weekly": [
     0,
     0,
@@ -33622,7 +33622,7 @@
    "headline_en": "IKEA customers' data exposed in 'breach' at third-party provider",
    "headline_fi": "Ikean asiakkaiden tietoja joutunut vääriin käsiin",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:23:33Z",
+   "last_seen": "2026-12-25T02:51:44Z",
    "weekly": [
     0,
     0,
@@ -33690,7 +33690,7 @@
    "headline_en": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
    "headline_fi": "Zelenskyi: Ukraina iski ensimmäistä kertaa onnistuneesti omalla ballistisella FP-7-ohjuksellaan",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:49Z",
+   "last_seen": "2026-12-25T02:51:02Z",
    "weekly": [
     0,
     0,
@@ -33878,7 +33878,7 @@
    "headline_en": "Germany arrests 2 Latvian nationals on suspicion of planning arson attack on defense company",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:48Z",
+   "last_seen": "2026-12-25T02:51:01Z",
    "weekly": [
     0,
     0,
@@ -33945,7 +33945,7 @@
    "headline_en": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:44Z",
+   "last_seen": "2026-12-25T02:50:57Z",
    "weekly": [
     0,
     0,
@@ -33993,7 +33993,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-24T21:01:07Z",
+   "checked": "2026-12-25T03:01:16Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34004,7 +34004,7 @@
    "headline_en": "Finland airforce opens fire on suspected drone entering airspace",
    "headline_fi": "Tällaisella ohjuksella Ilmavoimat tuhosi itärajan yli lentäneen kohteen",
    "state": "emergence",
-   "last_seen": "2026-12-24T14:22:34Z",
+   "last_seen": "2026-12-25T02:50:47Z",
    "weekly": [
     0,
     0,
@@ -34048,6 +34048,119 @@
    ],
    "abroad_first": "2026-12-23T11:15:01Z",
    "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "6667": {
+   "id": "6667",
+   "first_seen": "2026-12-25T02:51:39Z",
+   "headline": "'Door to Gaza is open': French FM calls on Israel to lift blockade",
+   "headline_en": "'Door to Gaza is open': French FM calls on Israel to lift blockade",
+   "headline_fi": "Ranskan ulkoministeri vieraili Gazassa",
+   "state": "emergence",
+   "last_seen": "2026-12-25T02:51:39Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 3,
+   "markets": {
+    "intl": 6,
+    "uk": 2,
+    "fi": 1,
+    "de": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "'Door to Gaza is open': French FM calls on Israel to lift blockade",
+     "u": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-21T12:12:28Z"
+    },
+    {
+     "t": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+     "u": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-21T14:05:38Z"
+    },
+    {
+     "t": "French foreign minister briefly enters Gaza to help deliver aid",
+     "u": "https://www.euronews.com/2026/12/21/french-foreign-minister-briefly-enters-gaza-to-help-deliver-aid",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-21T15:14:16Z"
+    }
+   ],
+   "abroad_first": "2026-12-21T08:50:18Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-25T03:01:16Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6609": {
+   "id": "6609",
+   "first_seen": "2026-12-24T14:22:37Z",
+   "headline": "Stopp på E20 utanför Södertälje",
+   "headline_en": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
+   "headline_fi": "Kymmeniä jumissa kaivoksessa El Niñon voimistamissa tulvissa Boliviassa",
+   "state": "emergence",
+   "last_seen": "2026-12-25T02:50:50Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 3,
+   "markets": {
+    "fi": 2,
+    "uk": 1,
+    "de": 2
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
+     "u": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-23T04:45:18Z"
+    },
+    {
+     "t": "Bolivien: Bergleute nach Überschwemmungen in Mine eingeschlossen",
+     "u": "https://www.faz.net/aktuell/gesellschaft/bolivien-bergleute-nach-ueberschwemmungen-in-mine-eingeschlossen-accg-201801202.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-23T08:20:28Z"
+    },
+    {
+     "t": "Bolivien: Mehr als 30 Bergarbeiter nach Sturzfluten in Goldmine eingeschlossen",
+     "u": "https://www.nzz.ch/panorama/bolivien-34-bergarbeiter-sind-in-einer-mine-eingeschlossen-ld.10100637",
+     "d": "nzz.ch",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-23T16:37:07Z"
+    }
+   ],
+   "abroad_first": "2026-12-23T04:45:18Z",
+   "markets_abroad": 2,
    "subjects": [],
    "relevant": false
   }
