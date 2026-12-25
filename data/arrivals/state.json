@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-25T19:01:20Z",
+  "last_run": "2026-12-25T22:15:42Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 40,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -27313,7 +27313,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27507,7 +27507,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28280,7 +28280,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28675,7 +28675,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29264,7 +29264,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29322,7 +29322,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29983,7 +29983,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31413,7 +31413,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32581,7 +32581,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33683,7 +33683,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33797,7 +33797,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33911,7 +33911,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33971,7 +33971,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T15:46:01Z",
+   "checked": "2026-12-25T22:15:42Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34150,6 +34150,77 @@
    "markets_abroad": 4,
    "subjects": [],
    "relevant": false
+  },
+  "6552": {
+   "id": "6552",
+   "first_seen": "2026-12-23T13:35:28Z",
+   "headline": "US government sues Roblox for alleged failure to protect children from predators",
+   "headline_en": "US government sues Roblox for alleged failure to protect children from predators",
+   "headline_fi": "Viranomainen haastoi lasten suosiman Roblox-pelialustan oikeuteen",
+   "state": "emergence",
+   "last_seen": "2026-12-25T15:01:02Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 2.8,
+   "markets": {
+    "uk": 3,
+    "fi": 1,
+    "de": 1,
+    "intl": 1,
+    "us": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "US government sues Roblox for alleged failure to protect children from predators",
+     "u": "https://www.independent.co.uk/tech/roblox-lawsuit-children-safety-b3107282.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-22T19:04:40Z"
+    },
+    {
+     "t": "Federal government joins states for first time in lawsuit against Roblox",
+     "u": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-22T19:24:37Z"
+    },
+    {
+     "t": "Feds, 2 states sue Roblox and accuse the popular game of deceiving parents that it is safe for kids",
+     "u": "https://www.independent.co.uk/news/federal-trade-commission-harrisburg-utah-snapchat-ceo-b3107302.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-22T19:48:21Z"
+    }
+   ],
+   "abroad_first": "2026-12-21T21:13:24Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "policy",
+    "tech",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-25T22:15:42Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-22T14:38:10Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20263765",
+    "t": "Yhdysvaltain kuluttajasuojavirasto haastaa verkkopelialusta Robloxin oikeuteen",
+    "s": 0.882
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-25T22:15:42Z"
   }
  }
 }
