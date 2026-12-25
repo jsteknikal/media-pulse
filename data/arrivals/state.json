@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-25T03:01:16Z",
+  "last_run": "2026-12-25T06:15:45Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 34,
+  "similar_left": 40,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -9580,9 +9580,6 @@
   "4072": {
    "id": "4072",
    "first_seen": "2026-11-18T23:29:57Z",
-   "headline": "Trump nominee refuses to call Jan 6 an attack: ‘Were you alive on the planet’",
-   "headline_en": "Trump nominee refuses to call Jan 6 an attack: ‘Were you alive on the planet’",
-   "headline_fi": "Trumpin kyberjohtaja sai potkut - Yhdysvaltoja koetellut poikkeuksellinen häiriöaalto",
    "state": "acceleration",
    "last_seen": "2026-11-25T03:48:52Z",
    "weekly": [
@@ -9600,32 +9597,6 @@
     "fi": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Trump nominee refuses to call Jan 6 an attack: ‘Were you alive on the planet’",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-nominee-michael-losapio-jan-6-attack-b3088251.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-19T20:28:53Z"
-    },
-    {
-     "t": "The Latest: Mullin faces Congress over flight disruptions, football trip and immigration",
-     "u": "https://www.independent.co.uk/news/world/americas/markwayne-mullin-donald-trump-hakeem-jeffries-xi-jinping-pete-hegseth-b3087367.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-18T16:32:52Z"
-    },
-    {
-     "t": "Rubio says tech outages are not part of 'systemic attack' against US",
-     "u": "https://www.bbc.com/news/articles/crkgvxxwpwz2o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-18T02:15:19Z"
-    }
-   ],
    "abroad_first": "2026-11-17T21:34:50Z",
    "markets_abroad": 3,
    "subjects": [
@@ -9638,10 +9609,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-20T01:52:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012425424.html",
-    "t": "Trumpin hallinnon kyberjohtaja sai potkut, erottamista edelsivät useat tekniset häiriöt",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-22T03:01:00Z"
@@ -10784,9 +10752,6 @@
   "4213": {
    "id": "4213",
    "first_seen": "2026-11-22T01:43:24Z",
-   "headline": "در سایه تهدید حملات تازه؛ آلمان و قطر خواستار دیپلماسی برای ایران",
-   "headline_en": "Germany's Merz says Qatar pledged €15 billion in investments",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-25T03:49:14Z",
    "weekly": [
@@ -10802,32 +10767,6 @@
     "intl": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "در سایه تهدید حملات تازه؛ آلمان و قطر خواستار دیپلماسی برای ایران",
-     "u": "https://www.dw.com/fa-ir/%D8%AF%D8%B1-%D8%B3%D8%A7%DB%8C%D9%87-%D8%AA%D9%87%D8%AF%DB%8C%D8%AF-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%AA%D8%A7%D8%B2%D9%87-%D8%A2%D9%84%D9%85%D8%A7%D9%86-%D9%88-%D9%82%D8%B7%D8%B1-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AF%DB%8C%D9%BE%D9%84%D9%85%D8%A7%D8%B3%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86/live-79998720",
-     "d": "dw.com",
-     "c": "de",
-     "l": "fa",
-     "p": "2026-11-20T07:11:33Z"
-    },
-    {
-     "t": "Katar: Friedrich Merz begrüßt Milliarden-Investitionen in Deutschland",
-     "u": "https://www.spiegel.de/wirtschaft/katar-friedrich-merz-begruesst-milliarden-investitionen-in-deutschland-a-43570797-3fed-4b48-91a3-5bcd3d31d2d0",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-20T15:52:00Z"
-    },
-    {
-     "t": "News kompakt: Klimagipfel in Antalya geht in die Verlängerung",
-     "u": "https://www.dw.com/de/klimagipfel-in-antalya-geht-in-die-verl%C3%A4ngerung-news-kompakt-das-wichtigste-kurz-gefasst/a-80007922",
-     "d": "dw.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-21T08:01:06Z"
-    }
-   ],
    "abroad_first": "2026-11-20T06:41:49Z",
    "markets_abroad": 2,
    "subjects": [
@@ -11049,9 +10988,6 @@
   "4199": {
    "id": "4199",
    "first_seen": "2026-11-22T01:43:08Z",
-   "headline": "Texas execution took over an hour as staff struggled to find vein; Reinaldo Dennes moaned about pain",
-   "headline_en": "Texas execution took over an hour as staff struggled to find vein; Reinaldo Dennes moaned about pain",
-   "headline_fi": "Teloitus sai vangin huutamaan kivusta Texasissa",
    "state": "emergence",
    "last_seen": "2026-11-25T03:49:11Z",
    "weekly": [
@@ -11069,32 +11005,6 @@
     "intl": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Texas execution took over an hour as staff struggled to find vein; Reinaldo Dennes moaned about pain",
-     "u": "https://www.cnn.com/2026/11/19/us/texas-execution-reinaldo-dennes",
-     "d": "cnn.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-20T02:36:11Z"
-    },
-    {
-     "t": "Во время казни в Техасе, продлившейся более часа, осужденный кричал от боли",
-     "u": "https://www.bbc.com/russian/articles/cr894y2q752xo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ru",
-     "p": "2026-11-20T17:59:43Z"
-    },
-    {
-     "t": "Witness recounts a botched execution in Texas: 'Just such horror and terror and pain'",
-     "u": "https://www.theguardian.com/us-news/2026/nov/21/texas-witness-botched-execution-reinaldo-dennes",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-21T15:00:00Z"
-    }
-   ],
    "abroad_first": "2026-11-20T02:36:11Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -11676,9 +11586,6 @@
   "4322": {
    "id": "4322",
    "first_seen": "2026-11-24T15:11:34Z",
-   "headline": "Nvidia reinstates Jensen Huang as CEO | The National",
-   "headline_en": "Nvidia reinstates Jensen Huang as CEO | The National",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-25T03:48:14Z",
    "weekly": [
@@ -11696,32 +11603,6 @@
     "de": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Nvidia reinstates Jensen Huang as CEO | The National",
-     "u": "https://www.thenationalnews.com/news/us/2026/11/23/jensen-huang-statement-nvidia-returns-trump/",
-     "d": "thenationalnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T16:05:50Z"
-    },
-    {
-     "t": "Trump says he gave Nvidia’s board assurances before Jensen Huang’s return",
-     "u": "https://thenextweb.com/news/trump-nvidia-board-assurance-jensen-huang-return",
-     "d": "thenextweb.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T15:30:51Z"
-    },
-    {
-     "t": "Donald Trump says he 'convinced' Nvidia to reinstate Jensen Huang",
-     "u": "https://www.bbc.com/news/articles/cq5y1k8ez407o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T16:49:51Z"
-    }
-   ],
    "abroad_first": "2026-11-23T14:26:58Z",
    "markets_abroad": 4,
    "subjects": [
@@ -11734,10 +11615,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-23T14:48:28Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/322605f8-fe14-468c-baae-ad8d6b1a7b77",
-    "t": "Näin Jensen Huang kommentoi paluutaan Nvidian johtoon",
-    "s": 0.89
+    "d": "kauppalehti.fi"
    },
    "fi_count": 8,
    "arrived_at": "2026-11-24T17:45:45Z"
@@ -30126,7 +30004,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-25T00:01:09Z",
+   "checked": "2026-12-25T06:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32672,7 +32550,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-25T00:01:09Z",
+   "checked": "2026-12-25T06:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33020,7 +32898,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-25T00:01:09Z",
+   "checked": "2026-12-25T06:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33147,7 +33025,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T00:01:09Z",
+   "checked": "2026-12-25T06:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33206,7 +33084,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-25T00:01:09Z",
+   "checked": "2026-12-25T06:15:45Z",
    "check_how": "url",
    "check_error": null
   },
