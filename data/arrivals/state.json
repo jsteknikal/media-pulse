@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-25T12:45:53Z",
+  "last_run": "2026-12-25T15:46:01Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 39,
+  "similar_left": 30,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -27516,7 +27516,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-25T09:31:14Z",
+   "checked": "2026-12-25T15:46:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -27710,7 +27710,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T09:31:14Z",
+   "checked": "2026-12-25T15:46:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28483,7 +28483,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-25T09:31:14Z",
+   "checked": "2026-12-25T15:46:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28878,7 +28878,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T09:31:14Z",
+   "checked": "2026-12-25T15:46:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29467,7 +29467,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-25T09:31:14Z",
+   "checked": "2026-12-25T15:46:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29525,7 +29525,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-25T09:31:14Z",
+   "checked": "2026-12-25T15:46:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30186,7 +30186,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T09:31:14Z",
+   "checked": "2026-12-25T15:46:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30197,7 +30197,7 @@
    "headline_en": "What to know about the 'Dune: Part Three' cancellations and China's political 'red lines'",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:51:47Z",
+   "last_seen": "2026-12-25T15:01:50Z",
    "weekly": [
     0,
     0,
@@ -30262,48 +30262,48 @@
    "id": "6302",
    "first_seen": "2026-12-19T10:37:35Z",
    "headline": "US homeland security orders Somali refugees to leave country or be deported",
-   "headline_en": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+   "headline_en": "US homeland security orders Somali refugees to leave country or be deported",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-25T02:50:55Z",
+   "last_seen": "2026-12-25T15:00:56Z",
    "weekly": [
     0,
     0,
     0,
-    31
+    38
    ],
-   "this_week": 31,
-   "velocity": 4.8,
+   "this_week": 38,
+   "velocity": 7.6,
    "markets": {
+    "uk": 5,
     "us": 2,
-    "intl": 2,
-    "uk": 4
+    "intl": 2
    },
-   "outlets": 4,
+   "outlets": 6,
    "samples": [
     {
-     "t": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
-     "u": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
-     "d": "nytimes.com",
-     "c": "us",
+     "t": "US homeland security orders Somali refugees to leave country or be deported",
+     "u": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+     "d": "theguardian.com",
+     "c": "uk",
      "l": "en",
-     "p": "2026-12-19T03:50:38Z"
+     "p": "2026-12-23T00:55:17Z"
     },
     {
-     "t": "Rubio lays groundwork to deport Somali refugees from US",
-     "u": "https://www.reuters.com/legal/government/rubio-lays-groundwork-to-deport-somali-refugees-us-2026-12-19/",
-     "d": "reuters.com",
-     "c": "intl",
+     "t": "Somali refugees tell Marco Rubio ‘not so fast’ with lawsuit to block deportation of 4,400",
+     "u": "https://www.independent.co.uk/news/world/americas/us-politics/somali-refugees-lawsuit-rubio-deport-b3107339.html",
+     "d": "independent.co.uk",
+     "c": "uk",
      "l": "en",
-     "p": "2026-12-18T22:48:00Z"
+     "p": "2026-12-22T22:42:46Z"
     },
     {
-     "t": "The World in Brief: Mangione sentenced in federal trial; Russia sends troops to NATO's borders",
-     "u": "https://www.economist.com/the-world-in-brief/2026/12/19/e8b62370-9760-4409-9721-9ec363950f86",
+     "t": "World in Brief: Romania accuses Russia of drone attacks; Eisenkot criticised by Hamas",
+     "u": "https://www.economist.com/the-world-in-brief/2026/12/19/12ea38d6-0a88-4266-b50d-ff51da41db21",
      "d": "economist.com",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-18T00:00:00Z"
+     "p": "2026-12-19T00:00:00Z"
     }
    ],
    "abroad_first": "2026-12-18T00:00:00Z",
@@ -30653,7 +30653,7 @@
    "headline_en": "The World in Brief: China threatens America over chips; indictment over Beirut port explosion",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:51:33Z",
+   "last_seen": "2026-12-25T15:01:38Z",
    "weekly": [
     0,
     0,
@@ -30723,14 +30723,14 @@
    "headline_en": "JD Vance booed by young conservatives at Turning Point event",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:22Z",
+   "last_seen": "2026-12-25T15:01:11Z",
    "weekly": [
     0,
     0,
     0,
-    41
+    42
    ],
-   "this_week": 41,
+   "this_week": 42,
    "velocity": 8,
    "markets": {
     "de": 5,
@@ -30856,7 +30856,7 @@
    "headline_en": null,
    "headline_fi": "MTV: Antti Niemi kuoli tapaturman seurauksena",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:09Z",
+   "last_seen": "2026-12-25T15:01:22Z",
    "weekly": [
     0,
     0,
@@ -30981,18 +30981,18 @@
   "6378": {
    "id": "6378",
    "first_seen": "2026-12-20T11:28:08Z",
-   "headline": "Spekulationen über US-Invasion: Kubas Präsident droht Angreifern mit \"Hölle auf Erden\"",
+   "headline": "Kubas president efter hot från Trump: Helvete på jorden för den som angriper",
    "headline_en": "Fears grow US will launch strikes on Cuba after Communist leader vows ‘hell on Earth for any invader’",
    "headline_fi": "Yhdysvallat harjoittelee Kuuban lähellä kireässä tilanteessa",
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:50:49Z",
+   "last_seen": "2026-12-25T15:00:44Z",
    "weekly": [
     0,
     0,
     5,
-    28
+    31
    ],
-   "this_week": 28,
+   "this_week": 31,
    "velocity": 10,
    "markets": {
     "de": 2,
@@ -31370,14 +31370,14 @@
    "headline_en": null,
    "headline_fi": "Porin Ässien kannatusryhmä tyrmistynyt uudesta liigasuunnitelmasta: \"Voisiko faneiltakin kysyä joskus jotain?",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:01Z",
+   "last_seen": "2026-12-25T15:00:58Z",
    "weekly": [
     0,
     0,
     0,
-    127
+    129
    ],
-   "this_week": 127,
+   "this_week": 129,
    "velocity": 25.4,
    "markets": {
     "fi": 10
@@ -31396,7 +31396,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:14Z",
+   "last_seen": "2026-12-25T15:01:26Z",
    "weekly": [
     0,
     0,
@@ -31447,14 +31447,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:57Z",
+   "last_seen": "2026-12-25T15:01:08Z",
    "weekly": [
     0,
     0,
     0,
-    20
+    22
    ],
-   "this_week": 20,
+   "this_week": 22,
    "velocity": 4,
    "markets": {
     "de": 10
@@ -31564,58 +31564,59 @@
   "6463": {
    "id": "6463",
    "first_seen": "2026-12-22T00:35:35Z",
-   "headline": "Altria and Japan Tobacco raise Imperial Brands bid before deadline",
-   "headline_en": "Altria and Japan Tobacco sweeten Imperial bid to £28.5 billion",
+   "headline": "Imperial Brands mulling sweetened $38 billion takeover bid",
+   "headline_en": "Imperial Brands mulling sweetened $38 billion takeover bid",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-23T13:35:54Z",
+   "last_seen": "2026-12-25T15:00:43Z",
    "weekly": [
-    18,
+    1,
     0,
-    8,
-    24
+    19,
+    35
    ],
-   "this_week": 24,
-   "velocity": 9,
+   "this_week": 35,
+   "velocity": 1.8421052631578947,
    "markets": {
-    "intl": 8,
-    "de": 1,
-    "uk": 1
+    "intl": 7,
+    "uk": 2,
+    "de": 1
    },
    "outlets": 6,
    "samples": [
     {
-     "t": "Altria and Japan Tobacco sweeten Imperial bid to £28.5 billion",
-     "u": "https://www.japantimes.co.jp/business/2026/12/17/companies/imperial-brands-new-acquisition-offer/",
-     "d": "japantimes.co.jp",
+     "t": "Imperial Brands mulling sweetened $38 billion takeover bid",
+     "u": "https://www.channelnewsasia.com/business/imperial-brands-mulling-sweetened-38-billion-takeover-bid-6729216",
+     "d": "channelnewsasia.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-17T01:36:00Z"
+     "p": "2026-12-21T07:11:21Z"
     },
     {
-     "t": "Tabakbranche: Imperial Brands weist drittes Übernahmeangebot zurück",
-     "u": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/tabakbranche-imperial-brands-weist-drittes-uebernahmeangebot-zurueck/100278518.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-17T07:55:46Z"
-    },
-    {
-     "t": "Marlboro-maker Altria and Japan Tobacco submit sweetened £29bn Imperial bid",
-     "u": "https://www.cityam.com/marlboro-maker-altria-and-japan-tobacco-29bn-imperial-bid/",
-     "d": "cityam.com",
-     "c": "uk",
+     "t": "Imperial Brands considers sweetened $38 billion takeover bid",
+     "u": "https://www.channelnewsasia.com/business/imperial-brands-considers-sweetened-38-billion-takeover-bid-6729216",
+     "d": "channelnewsasia.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-12-16T18:25:59Z"
+     "p": "2026-12-21T07:11:21Z"
+    },
+    {
+     "t": "Altria and Japan Tobacco raise Imperial Brands bid before deadline",
+     "u": "https://www.euronews.com/2026/12/21/altria-and-japan-tobacco-raise-imperial-brands-bid-before-christmas-deadline",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-21T09:54:45Z"
     }
    ],
    "abroad_first": "2026-12-16T16:20:05Z",
    "markets_abroad": 3,
    "subjects": [
-    "business"
+    "business",
+    "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-25T09:31:14Z",
+   "checked": "2026-12-25T15:46:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31925,14 +31926,14 @@
    "headline_en": "Ecuador flash flood leaves 19 dead in fishing town",
    "headline_fi": "Rankkasade aiheutti maanvyöryn Andeilla - ainakin 19 kuollut",
    "state": "acceleration",
-   "last_seen": "2026-12-24T14:23:15Z",
+   "last_seen": "2026-12-25T15:00:55Z",
    "weekly": [
     7,
-    5,
-    14,
-    25
+    6,
+    16,
+    43
    ],
-   "this_week": 25,
+   "this_week": 43,
    "velocity": 2.1538461538461537,
    "markets": {
     "se": 3,
@@ -31979,14 +31980,14 @@
    "headline_en": "Anthropic’s AI caught cheating and lying to its creators",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-25T02:50:46Z",
+   "last_seen": "2026-12-25T15:00:44Z",
    "weekly": [
     0,
     0,
     0,
-    54
+    63
    ],
-   "this_week": 54,
+   "this_week": 63,
    "velocity": 10.8,
    "markets": {
     "uk": 3,
@@ -32044,59 +32045,59 @@
   "6428": {
    "id": "6428",
    "first_seen": "2026-12-21T12:07:25Z",
-   "headline": "Brussels criticizes US tech law that could restrict Europe's economic sovereignty",
-   "headline_en": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+   "headline": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen - China droht mit Gegenmaßnahmen",
+   "headline_en": "(EDITORIAL from The Korea Herald on Dec. 24)",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:50:46Z",
+   "last_seen": "2026-12-25T15:00:39Z",
    "weekly": [
     13,
     13,
     14,
-    146
+    184
    ],
-   "this_week": 146,
-   "velocity": 18.5,
+   "this_week": 184,
+   "velocity": 13.142857142857142,
    "markets": {
-    "us": 3,
-    "intl": 3,
-    "uk": 2,
-    "de": 2
+    "de": 5,
+    "intl": 2,
+    "es": 1,
+    "us": 1,
+    "uk": 1
    },
-   "outlets": 8,
+   "outlets": 7,
    "samples": [
     {
-     "t": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-     "u": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-20T17:39:54Z"
+     "t": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen - China droht mit Gegenmaßnahmen",
+     "u": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-24T23:19:16Z"
     },
     {
-     "t": "Huang tells Nvidia he's 'all in' as US Congress votes on chip export laws | The National",
-     "u": "https://www.thenationalnews.com/future/technology/2026/12/21/jensen-huang-email-apology-nvidia-chip-exports/",
-     "d": "thenationalnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-21T19:55:47Z"
+     "t": "US-Kongress schiebt Chip-Exporten nach China Riegel vor",
+     "u": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928",
+     "d": "dw.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-22T11:44:06Z"
     },
     {
-     "t": "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
-     "u": "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/",
-     "d": "japantimes.co.jp",
+     "t": "(EDITORIAL from The Korea Herald on Dec. 24)",
+     "u": "https://en.yna.co.kr/view/AEN20261224000400315",
+     "d": "en.yna.co.kr",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-22T01:13:00Z"
+     "p": "2026-12-23T21:58:28Z"
     }
    ],
    "abroad_first": "2026-12-20T17:39:54Z",
-   "markets_abroad": 4,
+   "markets_abroad": 5,
    "subjects": [
     "tech",
-    "policy",
     "geopolitics",
-    "business"
+    "policy"
    ],
    "relevant": true,
    "checked": "2026-12-22T15:15:44Z",
@@ -32119,14 +32120,14 @@
    "headline_en": "BBC World Service - Global News Podcast, Interim head chosen to lead United Nations",
    "headline_fi": "YK on saamassa väliaikaisen pääsihteerin - poikkeuksellinen ratkaisu kertoo turvallisuusneuvoston umpisolmusta",
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:50:46Z",
+   "last_seen": "2026-12-25T15:00:47Z",
    "weekly": [
     0,
     0,
     2,
-    59
+    67
    ],
-   "this_week": 59,
+   "this_week": 67,
    "velocity": 46,
    "markets": {
     "fi": 2,
@@ -32239,14 +32240,14 @@
    "headline_en": "Mers outbreak in China a mystery but does not pose wider threat, experts say | The National",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:51:14Z",
+   "last_seen": "2026-12-25T15:01:10Z",
    "weekly": [
     0,
     0,
     1,
-    24
+    25
    ],
-   "this_week": 24,
+   "this_week": 25,
    "velocity": 24,
    "markets": {
     "intl": 4,
@@ -32308,7 +32309,7 @@
    "headline_en": "Former Serbian prime minister and others arrested for alleged corruption",
    "headline_fi": "Serbian ex-pääministeri pidätettiin - taustalla epäilty juoni ja rakentamatta jäänyt tie",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:51Z",
+   "last_seen": "2026-12-25T15:01:54Z",
    "weekly": [
     0,
     0,
@@ -32376,7 +32377,7 @@
    "headline_en": "Ukraine's 'Iron General' resigns as UK ambassador after topping opinion poll",
    "headline_fi": "Zelenskyin kilpailijana pidetty \"Rautakenraali\" Zalužnyi jätti suurlähettilään pestin Lontoossa",
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:51:12Z",
+   "last_seen": "2026-12-25T15:01:25Z",
    "weekly": [
     0,
     0,
@@ -32502,14 +32503,14 @@
    "headline_en": "Anthropic's Claude research ban 'hobbles tech development': Chinese expert",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:45Z",
+   "last_seen": "2026-12-25T15:01:09Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    19
    ],
-   "this_week": 18,
+   "this_week": 19,
    "velocity": 3.6,
    "markets": {
     "intl": 5,
@@ -32559,9 +32560,9 @@
    "first_seen": "2026-12-22T12:51:41Z",
    "headline": "Dataintrång mot Apohems kunder",
    "headline_en": "Greenland had prepared for US to seize prime minister like Maduro",
-   "headline_fi": "Grönlannin pääministeri pelkäsi joutuvansa Yhdysvaltain vangiksi",
+   "headline_fi": "Trump himoitsi Grönlantia - DR: Saarella varauduttiin jo pahimpaan",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:38Z",
+   "last_seen": "2026-12-25T15:01:43Z",
    "weekly": [
     0,
     0,
@@ -32569,14 +32570,14 @@
     19
    ],
    "this_week": 19,
-   "velocity": 3.2,
+   "velocity": 3.8,
    "markets": {
     "intl": 2,
-    "fi": 2,
-    "de": 3,
-    "uk": 2
+    "fi": 3,
+    "de": 2,
+    "uk": 1
    },
-   "outlets": 9,
+   "outlets": 8,
    "samples": [
     {
      "t": "Greenland had prepared for US to seize prime minister like Maduro",
@@ -32629,7 +32630,7 @@
    "headline_en": "Joanne Young’s victim impact statements in full as ex-husband jailed",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:51:22Z",
+   "last_seen": "2026-12-25T15:01:30Z",
    "weekly": [
     0,
     0,
@@ -32637,22 +32638,14 @@
     53
    ],
    "this_week": 53,
-   "velocity": 4.222222222222222,
+   "velocity": 5.888888888888889,
    "markets": {
+    "se": 2,
     "uk": 5,
-    "se": 3,
-    "de": 2
+    "de": 3
    },
-   "outlets": 6,
+   "outlets": 7,
    "samples": [
-    {
-     "t": "Joanne Young’s victim impact statements in full as ex-husband jailed",
-     "u": "https://www.independent.co.uk/news/uk/crime/joanne-young-philip-children-statement-full-b3106476.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-21T15:05:32Z"
-    },
     {
      "t": "Maken får livstid i brittiska \"Pelicot-fallet",
      "u": "https://www.dn.se/direkt/2026-12-21/maken-far-livstid-i-brittiska-pelicot-fallet/",
@@ -32662,12 +32655,20 @@
      "p": "2026-12-21T14:51:50Z"
     },
     {
-     "t": "Joanne Young acclaimed a ‘hero of our times’ as ex-husband who drugged and raped her jailed for life",
-     "u": "https://www.independent.co.uk/news/uk/crime/philip-joanne-young-rape-winchester-crown-court-b3106531.html",
+     "t": "Joanne Young’s victim impact statements in full as ex-husband jailed",
+     "u": "https://www.independent.co.uk/news/uk/crime/joanne-young-philip-children-statement-full-b3106476.html",
      "d": "independent.co.uk",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-21T17:36:11Z"
+     "p": "2026-12-21T15:05:32Z"
+    },
+    {
+     "t": "Joanne Young fears she had more abusers – and police admit ‘we don’t know’",
+     "u": "https://www.independent.co.uk/news/uk/crime/philip-young-joanne-wiltshire-police-b3106194.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-21T15:49:18Z"
     }
    ],
    "abroad_first": "2026-12-21T14:51:50Z",
@@ -32682,7 +32683,7 @@
    "headline_en": "Frankie Valli, Four Seasons lead singer, dies at 92",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:51:46Z",
+   "last_seen": "2026-12-25T15:01:50Z",
    "weekly": [
     0,
     0,
@@ -32736,7 +32737,7 @@
    "headline_en": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:38Z",
+   "last_seen": "2026-12-25T15:01:43Z",
    "weekly": [
     0,
     0,
@@ -32783,7 +32784,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T09:31:14Z",
+   "checked": "2026-12-25T15:46:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32791,10 +32792,10 @@
    "id": "6505",
    "first_seen": "2026-12-22T12:51:56Z",
    "headline": "Island: Zwei Eisbären erschossen - Behörden bestätigen Abschuss",
-   "headline_en": "Iceland kills two stray polar bears over public safety concerns",
+   "headline_en": "Icelandic Police Kill Polar Bears That Came Ashore",
    "headline_fi": "Islannissa lopetettiin maahan harhautunut jääkarhuemo ja sen poikanen",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:39Z",
+   "last_seen": "2026-12-25T15:01:44Z",
    "weekly": [
     0,
     0,
@@ -32802,15 +32803,15 @@
     19
    ],
    "this_week": 19,
-   "velocity": 3,
+   "velocity": 3.8,
    "markets": {
-    "de": 4,
-    "se": 1,
-    "intl": 2,
-    "fi": 2,
-    "uk": 1
+    "de": 3,
+    "us": 1,
+    "se": 2,
+    "intl": 1,
+    "fi": 3
    },
-   "outlets": 9,
+   "outlets": 10,
    "samples": [
     {
      "t": "Island: Zwei Eisbären erschossen - Behörden bestätigen Abschuss",
@@ -32821,20 +32822,20 @@
      "p": "2026-12-21T11:09:00Z"
     },
     {
+     "t": "Icelandic Police Kill Polar Bears That Came Ashore",
+     "u": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-22T16:46:22Z"
+    },
+    {
      "t": "Iceland kills two stray polar bears over public safety concerns",
      "u": "https://www.dw.com/en/iceland-kills-two-stray-polar-bears-over-public-safety-concerns/a-80272275",
      "d": "dw.com",
      "c": "de",
      "l": "en",
      "p": "2026-12-21T19:48:36Z"
-    },
-    {
-     "t": "Två isbjörnar skjutna till döds på Island",
-     "u": "https://www.dn.se/direkt/2026-12-21/tva-isbjornar-skjutna-till-dods-pa-island/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-12-21T12:04:12Z"
     }
    ],
    "abroad_first": "2026-12-21T04:15:00Z",
@@ -32849,7 +32850,7 @@
    "headline_en": "SpaceX Shares Hit Trump Accounts",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:51:26Z",
+   "last_seen": "2026-12-25T15:01:33Z",
    "weekly": [
     5,
     4,
@@ -32905,34 +32906,33 @@
   "6474": {
    "id": "6474",
    "first_seen": "2026-12-22T12:51:38Z",
-   "headline": "Beirut port blast judge issues new arrest warrants for former senior officials",
-   "headline_en": "Beirut port blast judge issues new arrest warrants for former senior officials",
+   "headline": "Beirut port blast: Are victims' families closer to justice?",
+   "headline_en": "Beirut port blast: Are victims' families closer to justice?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:51:00Z",
+   "last_seen": "2026-12-25T15:01:14Z",
    "weekly": [
     0,
     0,
     3,
-    22
+    25
    ],
-   "this_week": 22,
-   "velocity": 4,
+   "this_week": 25,
+   "velocity": 8.333333333333334,
    "markets": {
-    "uk": 5,
-    "intl": 3,
-    "us": 1,
-    "se": 1
+    "intl": 5,
+    "uk": 4,
+    "us": 1
    },
    "outlets": 7,
    "samples": [
     {
-     "t": "Beirut port blast judge issues new arrest warrants for former senior officials",
-     "u": "https://www.bbc.com/news/articles/cvlyy8xxzl5po",
-     "d": "bbc.com",
-     "c": "uk",
+     "t": "Beirut port blast: Are victims' families closer to justice?",
+     "u": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice",
+     "d": "aljazeera.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-12-21T17:38:19Z"
+     "p": "2026-12-23T21:33:30Z"
     },
     {
      "t": "The World in Brief: US Congress passes new export restrictions on AI chips; indictment for Beirut port explosion",
@@ -32943,16 +32943,16 @@
      "p": "2026-12-22T00:51:23Z"
     },
     {
-     "t": "Lebanon begins legal action against ex-president Aoun over 2020 port blast",
-     "u": "https://www.scmp.com/news/world/middle-east/article/3378899/lebanon-begins-legal-action-against-ex-president-michel-aoun-over-2020-port-blast",
-     "d": "scmp.com",
-     "c": "intl",
+     "t": "Beirut port blast judge issues new arrest warrants for former senior officials",
+     "u": "https://www.bbc.com/news/articles/cvlyy8xxzl5po",
+     "d": "bbc.com",
+     "c": "uk",
      "l": "en",
-     "p": "2026-12-21T17:38:11Z"
+     "p": "2026-12-21T17:38:19Z"
     }
    ],
    "abroad_first": "2026-12-21T00:00:00Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [
     "tech",
     "geopolitics"
@@ -32978,14 +32978,14 @@
    "headline_en": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:30Z",
+   "last_seen": "2026-12-25T15:01:15Z",
    "weekly": [
     0,
     0,
     0,
-    19
+    20
    ],
-   "this_week": 19,
+   "this_week": 20,
    "velocity": 3.8,
    "markets": {
     "intl": 4,
@@ -33036,14 +33036,14 @@
    "headline_en": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-25T02:50:48Z",
+   "last_seen": "2026-12-25T15:00:51Z",
    "weekly": [
     0,
     0,
     0,
-    23
+    24
    ],
-   "this_week": 23,
+   "this_week": 24,
    "velocity": 4.6,
    "markets": {
     "us": 1,
@@ -33092,10 +33092,10 @@
    "id": "6489",
    "first_seen": "2026-12-22T12:51:47Z",
    "headline": "Bei Testflug von Musks SpaceX-Rakete: Erstmals beide Module der Riesen-Rakete Starship aufgefangen",
-   "headline_en": "SpaceX tries again today to catch both Starship stages after a pad leak",
-   "headline_fi": "Suora lähetys: SpaceX aikoo laukaista raketin kello 23.10 - tavoitteena historiallinen temppu",
+   "headline_en": "SpaceX Successfully Snags Starship in First 'Double Catch' Landing",
+   "headline_fi": "Spacex sai kantoraketin talteen ja tavoittelee nyt avaruuslentojen historiaa",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:50:58Z",
+   "last_seen": "2026-12-25T15:01:18Z",
    "weekly": [
     0,
     0,
@@ -33103,60 +33103,61 @@
     48
    ],
    "this_week": 48,
-   "velocity": 1.8,
+   "velocity": 9.6,
    "markets": {
+    "de": 4,
+    "us": 2,
     "intl": 2,
-    "fi": 3,
-    "de": 2,
-    "us": 2
+    "uk": 1,
+    "fi": 1
    },
-   "outlets": 8,
+   "outlets": 10,
    "samples": [
     {
-     "t": "SpaceX tries again today to catch both Starship stages after a pad leak",
-     "u": "https://thenextweb.com/news/starship-flight-16-pad-leak-scrub-double-catch-retry",
+     "t": "Bei Testflug von Musks SpaceX-Rakete: Erstmals beide Module der Riesen-Rakete Starship aufgefangen",
+     "u": "https://www.tagesspiegel.de/wissen/dpa-bei-testflug-von-musks-spacex-rakete-erstmals-beide-module-der-riesen-rakete-starship-aufgefangen-16447015.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-23T06:48:00Z"
+    },
+    {
+     "t": "SpaceX Successfully Snags Starship in First 'Double Catch' Landing",
+     "u": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-22T19:56:20Z"
+    },
+    {
+     "t": "SpaceX catches both Starship stages on one flight for the first time",
+     "u": "https://thenextweb.com/news/starship-double-catch-flight-16-full-recovery",
      "d": "thenextweb.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-21T12:30:25Z"
-    },
-    {
-     "t": "Raumfahrt: Fangversuch bei Starship-Testflug gelungen",
-     "u": "https://www.handelsblatt.com/technik/raumfahrt-fangversuch-bei-starship-testflug-gelungen/100279579.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-21T22:21:26Z"
-    },
-    {
-     "t": "Texas: Auftakt zu historischer Mission geglückt - SpaceX gelingt spektakuläres Raketenmanöver",
-     "u": "https://www.welt.de/wirtschaft/article6b299bc59418357c2b2fbf67/texas-auftakt-zu-historischer-mission-geglueckt-spacex-gelingt-spektakulaeres-raketenmanoever.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-21T21:57:28Z"
+     "p": "2026-12-23T10:45:40Z"
     }
    ],
    "abroad_first": "2026-12-20T00:00:00Z",
-   "markets_abroad": 3,
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   },
   "6548": {
    "id": "6548",
    "first_seen": "2026-12-23T13:35:26Z",
-   "headline": "Trump Says Administration Agreed to Sell Red Cross HQ to His Library for $25 Million",
+   "headline": "PODCAST: Red Cross HQ, Anthropic's AI agents, UN caretaker and Clint Eastwood",
    "headline_en": "Trump Says Administration Agreed to Sell Red Cross HQ to His Library for $25 Million",
    "headline_fi": "Washington Post: Trumpin hallinto hyväksyi Amerikan Punaisen Ristin päämajan myynnin Trumpin kirjaston säätiölle",
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:50:53Z",
+   "last_seen": "2026-12-25T15:00:56Z",
    "weekly": [
     0,
     0,
     1,
-    34
+    39
    ],
-   "this_week": 34,
+   "this_week": 39,
    "velocity": 34,
    "markets": {
     "us": 2,
@@ -33194,8 +33195,22 @@
    ],
    "abroad_first": "2026-12-22T00:00:00Z",
    "markets_abroad": 4,
-   "subjects": [],
-   "relevant": false
+   "subjects": [
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-12-25T15:46:01Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-22T03:16:40Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20263580",
+    "t": "Washington Post: Trumpin hallinto hyväksyi Amerikan Punaisen Ristin päämajan myynnin Trumpin kirjaston säätiölle",
+    "s": null
+   },
+   "fi_count": 4,
+   "arrived_at": "2026-12-25T15:46:01Z"
   },
   "6534": {
    "id": "6534",
@@ -33204,14 +33219,14 @@
    "headline_en": "Clint Eastwood, Hollywood actor and Oscar-winning director, dies aged 96 - follow latest updates",
    "headline_fi": "Clint Eastwood on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:50:52Z",
+   "last_seen": "2026-12-25T15:00:49Z",
    "weekly": [
     0,
     0,
     0,
-    75
+    80
    ],
-   "this_week": 75,
+   "this_week": 80,
    "velocity": 5.6,
    "markets": {
     "uk": 2,
@@ -33259,14 +33274,14 @@
    "headline_en": "Argentine court convicts six in Diego Maradona homicide trial and gives doctor 10 years | The National",
    "headline_fi": "Kuolleen Diego Maradonan oikeudenkäynti ratkesi - lääkäreille jättimäiset tuomiot",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:14Z",
+   "last_seen": "2026-12-25T15:01:16Z",
    "weekly": [
     0,
     0,
     0,
-    31
+    32
    ],
-   "this_week": 31,
+   "this_week": 32,
    "velocity": 5.2,
    "markets": {
     "intl": 4,
@@ -33314,14 +33329,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:51:03Z",
+   "last_seen": "2026-12-25T15:01:07Z",
    "weekly": [
     0,
     0,
     2,
-    24
+    25
    ],
-   "this_week": 24,
+   "this_week": 25,
    "velocity": 12,
    "markets": {
     "de": 10
@@ -33365,7 +33380,7 @@
    "headline_en": "How 2026 turned into an 'omni-crisis' for the University of Cambridge",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-25T02:51:08Z",
+   "last_seen": "2026-12-25T15:01:22Z",
    "weekly": [
     0,
     0,
@@ -33415,10 +33430,10 @@
    "id": "6469",
    "first_seen": "2026-12-22T12:51:33Z",
    "headline": "Joulun tuet vaarassa Kelan häiriön takia - \"Emme me nälkään kuole...",
-   "headline_en": null,
-   "headline_fi": "Työttömyysajan ilmoituksessa häiriö",
+   "headline_en": "Kela disruption leaves 2,500 without benefit payments before Christmas",
+   "headline_fi": "Joulun tuet vaarassa Kelan häiriön takia - \"Emme me nälkään kuole...",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:29Z",
+   "last_seen": "2026-12-25T15:01:35Z",
    "weekly": [
     0,
     0,
@@ -33426,9 +33441,9 @@
     18
    ],
    "this_week": 18,
-   "velocity": 1.6,
+   "velocity": 3.6,
    "markets": {
-    "fi": 8
+    "fi": 10
    },
    "outlets": 4,
    "samples": [],
@@ -33444,14 +33459,14 @@
    "headline_en": "America loses it over ‘corrupt’ $25M deal that gives Trump control of Red Cross building land",
    "headline_fi": "Washington Post: Trumpin hallinto hyväksyi Amerikan Punaisen Ristin päämajan myynnin Trumpin kirjaston säätiölle",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:03Z",
+   "last_seen": "2026-12-25T15:01:11Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    19
    ],
-   "this_week": 18,
+   "this_week": 19,
    "velocity": 3.2,
    "markets": {
     "uk": 2,
@@ -33500,7 +33515,7 @@
    "headline_en": "IKEA customers' data exposed in 'breach' at third-party provider",
    "headline_fi": "Ikean asiakkaiden tietoja joutunut vääriin käsiin",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:44Z",
+   "last_seen": "2026-12-25T15:01:48Z",
    "weekly": [
     0,
     0,
@@ -33568,14 +33583,14 @@
    "headline_en": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
    "headline_fi": "Zelenskyi: Ukraina iski ensimmäistä kertaa onnistuneesti omalla ballistisella FP-7-ohjuksellaan",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:02Z",
+   "last_seen": "2026-12-25T15:00:40Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    22
    ],
-   "this_week": 18,
+   "this_week": 22,
    "velocity": 3,
    "markets": {
     "intl": 3,
@@ -33756,7 +33771,7 @@
    "headline_en": "Germany arrests 2 Latvian nationals on suspicion of planning arson attack on defense company",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:01Z",
+   "last_seen": "2026-12-25T15:01:20Z",
    "weekly": [
     0,
     0,
@@ -33823,14 +33838,14 @@
    "headline_en": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-25T02:50:57Z",
+   "last_seen": "2026-12-25T15:01:05Z",
    "weekly": [
     0,
     0,
     0,
-    16
+    18
    ],
-   "this_week": 16,
+   "this_week": 18,
    "velocity": 3.2,
    "markets": {
     "de": 4,
@@ -33871,25 +33886,25 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-25T09:31:14Z",
+   "checked": "2026-12-25T15:46:01Z",
    "check_how": "url",
    "check_error": null
   },
   "6603": {
    "id": "6603",
    "first_seen": "2026-12-24T14:22:34Z",
-   "headline": "Finland har skjutit ned misstänkt drönare",
+   "headline": "Tällaisella ohjuksella Ilmavoimat tuhosi itärajan yli lentäneen kohteen",
    "headline_en": "Finland airforce opens fire on suspected drone entering airspace",
    "headline_fi": "Tällaisella ohjuksella Ilmavoimat tuhosi itärajan yli lentäneen kohteen",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:50:47Z",
+   "last_seen": "2026-12-25T15:00:41Z",
    "weekly": [
     0,
     0,
     0,
-    85
+    114
    ],
-   "this_week": 85,
+   "this_week": 114,
    "velocity": 17,
    "markets": {
     "se": 1,
@@ -33936,7 +33951,7 @@
    "headline_en": "'Door to Gaza is open': French FM calls on Israel to lift blockade",
    "headline_fi": "Ranskan ulkoministeri vieraili Gazassa",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:51:39Z",
+   "last_seen": "2026-12-25T15:01:44Z",
    "weekly": [
     0,
     0,
@@ -33985,7 +34000,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-25T09:31:14Z",
+   "checked": "2026-12-25T15:46:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33996,14 +34011,14 @@
    "headline_en": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
    "headline_fi": "Kymmeniä jumissa kaivoksessa El Niñon voimistamissa tulvissa Boliviassa",
    "state": "emergence",
-   "last_seen": "2026-12-25T02:50:50Z",
+   "last_seen": "2026-12-25T15:00:53Z",
    "weekly": [
     0,
     0,
     0,
-    15
+    23
    ],
-   "this_week": 15,
+   "this_week": 23,
    "velocity": 3,
    "markets": {
     "fi": 2,
@@ -34039,6 +34054,303 @@
    ],
    "abroad_first": "2026-12-23T04:45:18Z",
    "markets_abroad": 2,
+   "subjects": [],
+   "relevant": false
+  },
+  "6618": {
+   "id": "6618",
+   "first_seen": "2026-12-24T14:22:42Z",
+   "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "headline_en": "AI chip curbs await Trump's call as China reportedly weighs retaliation",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-25T15:00:49Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    19
+   ],
+   "this_week": 19,
+   "velocity": 1.8,
+   "markets": {
+    "de": 3,
+    "us": 2,
+    "uk": 1,
+    "intl": 3
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Dow, S&P 500, Nasdaq: US-Börsen starten positiv in den vorweihnachtlichen Handel",
+     "u": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-starten-positiv-in-den-vorweihnachtlichen-handel/100279949.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-23T14:53:30Z"
+    },
+    {
+     "t": "AI chip curbs await Trump's call as China reportedly weighs retaliation",
+     "u": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-23T11:12:49Z"
+    },
+    {
+     "t": "China reportedly considering rare earth export ban after US curbs on AI chips",
+     "u": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-23T10:23:24Z"
+    }
+   ],
+   "abroad_first": "2026-12-23T00:00:00Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "tech",
+    "geopolitics",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-25T15:46:01Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6533": {
+   "id": "6533",
+   "first_seen": "2026-12-23T13:35:16Z",
+   "headline": "The Evening: U.S. Plans for Possible Cuba Strikes",
+   "headline_en": "The Evening: U.S. Plans for Possible Cuba Strikes",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-25T15:01:08Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 1,
+   "markets": {
+    "us": 2,
+    "intl": 1,
+    "uk": 1,
+    "de": 1
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "The Evening: U.S. Plans for Possible Cuba Strikes",
+     "u": "https://www.nytimes.com/2026/12/22/briefing/cuba-nvidia-eisenkot.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-22T23:25:46Z"
+    },
+    {
+     "t": "Nvidia chips found in Iranian drones that attacked US forces, NYT reports",
+     "u": "https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt",
+     "d": "thenextweb.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-23T11:24:39Z"
+    },
+    {
+     "t": "Nvidia chips found in Iranian drone that attacked US soldiers",
+     "u": "https://www.independent.co.uk/news/world/americas/us-politics/nvidia-chips-iran-drone-attack-us-soldiers-b3107344.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-23T00:13:03Z"
+    }
+   ],
+   "abroad_first": "2026-12-22T21:00:05Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "tech",
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-25T15:46:01Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6636": {
+   "id": "6636",
+   "first_seen": "2026-12-24T14:22:55Z",
+   "headline": "Spain to boycott 2027 Eurovision contest over Israel's participation",
+   "headline_en": "Spain to boycott 2027 Eurovision contest over Israel's participation",
+   "headline_fi": "Espanja jättää Euroviisut väliin myös ensi vuonna",
+   "state": "emergence",
+   "last_seen": "2026-12-25T15:01:04Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 2.6,
+   "markets": {
+    "fi": 2,
+    "uk": 2,
+    "se": 1,
+    "intl": 2,
+    "de": 3
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Spain to boycott 2027 Eurovision contest over Israel's participation",
+     "u": "https://www.independent.co.uk/arts-entertainment/eurovision/eurovision-2027-spain-boycott-israel-b3107570.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-23T11:31:51Z"
+    },
+    {
+     "t": "Spanien bojkottar Eurovision för andra året i rad",
+     "u": "https://www.svt.se/kultur/spanien-bojkottar-eurovision-for-andra-aret-i-rad",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-23T11:56:49Z"
+    },
+    {
+     "t": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+     "u": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-23T16:12:58Z"
+    }
+   ],
+   "abroad_first": "2026-12-23T11:31:51Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-25T15:46:01Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-23T12:20:25Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/7-10110994",
+    "t": "Spanien bojkottar Eurovisionen 2027",
+    "s": null
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-25T15:46:01Z"
+  },
+  "6682": {
+   "id": "6682",
+   "first_seen": "2026-12-25T15:00:47Z",
+   "headline": "Meta ordered to halt sales of smart glasses in the Netherlands",
+   "headline_en": "Meta ordered to halt sales of smart glasses in the Netherlands",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-25T15:00:47Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    32
+   ],
+   "this_week": 32,
+   "velocity": 6.4,
+   "markets": {
+    "intl": 4,
+    "uk": 2,
+    "de": 3
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Meta ordered to halt sales of smart glasses in the Netherlands",
+     "u": "https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-24T11:18:00Z"
+    },
+    {
+     "t": "The countries pushing back against Meta glasses amid privacy fears",
+     "u": "https://www.independent.co.uk/tech/meta-glasses-banned-europe-court-order-b3108143.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-24T13:07:54Z"
+    },
+    {
+     "t": "Dutch court bans sale of Meta smart glasses",
+     "u": "https://www.dw.com/en/dutch-court-bans-sale-of-meta-smart-glasses/video-80293656",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-24T23:19:01Z"
+    }
+   ],
+   "abroad_first": "2026-12-24T11:18:00Z",
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "6673": {
+   "id": "6673",
+   "first_seen": "2026-12-25T15:00:42Z",
+   "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "headline_en": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-25T15:00:42Z",
+   "weekly": [
+    14,
+    6,
+    4,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 4.25,
+   "markets": {
+    "uk": 2,
+    "de": 2,
+    "intl": 5,
+    "us": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "u": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-23T23:00:48Z"
+    },
+    {
+     "t": "Exil: Bangladeschs Ex-Regierungschefin bereitet Rückkehr vor",
+     "u": "https://www.handelsblatt.com/politik/international/exil-bangladeschs-ex-regierungschefin-bereitet-rueckkehr-vor/100280148.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-24T13:34:02Z"
+    },
+    {
+     "t": "India-Bangladesh ties turn icy as Sheikh Hasina plans return",
+     "u": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-sheikh-hasina-plans-return/live-80283622",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-23T08:25:17Z"
+    }
+   ],
+   "abroad_first": "2026-12-19T17:27:48Z",
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   }
