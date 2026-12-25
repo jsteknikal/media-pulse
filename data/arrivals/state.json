@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-25T09:31:14Z",
+  "last_run": "2026-12-25T12:45:53Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 34,
+  "similar_left": 39,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -30004,7 +30004,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-25T06:15:45Z",
+   "checked": "2026-12-25T12:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31794,7 +31794,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-25T00:01:09Z",
+   "checked": "2026-12-25T12:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32185,18 +32185,18 @@
    "headline": "Ännu en minderårig kan häktas för Gävleskjutning",
    "headline_en": null,
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-23T13:35:49Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-24T14:23:07Z",
    "weekly": [
     0,
     0,
-    0,
-    21
+    7,
+    15
    ],
-   "this_week": 21,
-   "velocity": 4.2,
+   "this_week": 15,
+   "velocity": 2,
    "markets": {
-    "se": 8
+    "se": 7
    },
    "outlets": 3,
    "samples": [
@@ -32209,20 +32209,20 @@
      "p": "2026-12-18T06:54:39Z"
     },
     {
-     "t": "17 december: Missa inte dagens nyheter",
-     "u": "https://www.dn.se/sverige/17-december-missa-inte-dagens-nyheter/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-12-17T20:01:41Z"
-    },
-    {
      "t": "Man anhållen efter kryptorån - misstänks för grov våldtäkt",
      "u": "https://www.dn.se/sverige/man-anhallen-efter-kryptoran-misstanks-for-grov-valdtakt/",
      "d": "dn.se",
      "c": "se",
      "l": "sv",
      "p": "2026-12-21T13:50:27Z"
+    },
+    {
+     "t": "Åklagaren: Rånarna i Tyresö var ute efter krypto",
+     "u": "https://www.di.se/nyheter/aklagaren-ranarna-i-tyreso-var-ute-efter-krypto/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-19T10:44:33Z"
     }
    ],
    "abroad_first": "2026-12-17T06:08:36Z",
@@ -32550,7 +32550,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-25T06:15:45Z",
+   "checked": "2026-12-25T12:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32898,7 +32898,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-25T06:15:45Z",
+   "checked": "2026-12-25T12:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33025,7 +33025,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-25T06:15:45Z",
+   "checked": "2026-12-25T12:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33084,7 +33084,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-25T06:15:45Z",
+   "checked": "2026-12-25T12:45:53Z",
    "check_how": "url",
    "check_error": null
   },
