@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-26T10:30:59Z",
+  "last_run": "2026-12-26T13:31:00Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 31,
+  "similar_left": 39,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -29743,7 +29743,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-26T07:30:56Z",
+   "checked": "2026-12-26T13:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32243,22 +32243,21 @@
    "headline": "Anthropic's Claude research ban 'hobbles tech development': Chinese expert",
    "headline_en": "Anthropic's Claude research ban 'hobbles tech development': Chinese expert",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-25T15:01:09Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-26T03:21:51Z",
    "weekly": [
     0,
     0,
-    0,
-    19
+    5,
+    14
    ],
-   "this_week": 19,
-   "velocity": 3.6,
+   "this_week": 14,
+   "velocity": 2.8,
    "markets": {
     "intl": 5,
-    "us": 4,
-    "de": 1
+    "us": 5
    },
-   "outlets": 8,
+   "outlets": 5,
    "samples": [
     {
      "t": "Anthropic's Claude research ban 'hobbles tech development': Chinese expert",
@@ -32277,22 +32276,23 @@
      "p": "2026-12-22T12:00:01Z"
     },
     {
-     "t": "Anthropic expands Claude safeguards on AI research",
-     "u": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601",
-     "d": "channelnewsasia.com",
+     "t": "Anthropic faces antitrust questions over Claude’s pretraining block",
+     "u": "https://thenextweb.com/news/anthropic-claude-research-block-antitrust-caffarra-lecun",
+     "d": "thenextweb.com",
      "c": "intl",
      "l": "en",
-     "p": "2026-12-19T02:01:04Z"
+     "p": "2026-12-21T17:10:29Z"
     }
    ],
    "abroad_first": "2026-12-19T02:01:04Z",
-   "markets_abroad": 3,
+   "markets_abroad": 2,
    "subjects": [
     "tech",
-    "policy"
+    "policy",
+    "business"
    ],
    "relevant": true,
-   "checked": "2026-12-26T01:30:53Z",
+   "checked": "2026-12-26T13:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32640,7 +32640,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-26T07:30:56Z",
+   "checked": "2026-12-26T13:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32766,7 +32766,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-26T07:30:56Z",
+   "checked": "2026-12-26T13:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32825,7 +32825,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-26T07:30:56Z",
+   "checked": "2026-12-26T13:31:00Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33255,23 +33255,23 @@
    "headline": "Ikean asiakkaiden tietoja joutunut vääriin käsiin",
    "headline_en": "IKEA customers' data exposed in 'breach' at third-party provider",
    "headline_fi": "Ikean asiakkaiden tietoja joutunut vääriin käsiin",
-   "state": "emergence",
-   "last_seen": "2026-12-25T15:01:48Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-26T03:22:29Z",
    "weekly": [
     0,
     0,
-    0,
-    15
+    1,
+    14
    ],
-   "this_week": 15,
-   "velocity": 3,
+   "this_week": 14,
+   "velocity": 14,
    "markets": {
-    "fi": 4,
+    "fi": 3,
     "intl": 2,
     "se": 1,
     "de": 1
    },
-   "outlets": 8,
+   "outlets": 7,
    "samples": [
     {
      "t": "IKEA customers' data exposed in 'breach' at third-party provider",
@@ -34214,6 +34214,232 @@
     }
    ],
    "abroad_first": "2026-12-23T08:03:46Z",
+   "markets_abroad": 2,
+   "subjects": [],
+   "relevant": false
+  },
+  "6197": {
+   "id": "6197",
+   "first_seen": "2026-12-17T21:11:04Z",
+   "headline": "Jerusalem: Gadi Eisenkot verurteilt rassistische Gewalt bei Protest gegen neue Regierung",
+   "headline_en": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "headline_fi": "Hallituksen vastaiset mielenosoitukset jatkuvat Israelissa - poliisi varautuu uusiin väkivaltaisuuksiin",
+   "state": "emergence",
+   "last_seen": "2026-12-20T23:52:08Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 3,
+   "markets": {
+    "de": 4,
+    "intl": 2,
+    "uk": 2,
+    "us": 1,
+    "fi": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Jerusalem: Gadi Eisenkot verurteilt rassistische Gewalt bei Protest gegen neue Regierung",
+     "u": "https://www.spiegel.de/ausland/jerusalem-gadi-eisenkot-verurteilt-rassistische-gewalt-bei-protest-gegen-neue-regierung-a-6a57496e-9799-40c9-bcbd-643ca55f10db",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-16T10:53:00Z"
+    },
+    {
+     "t": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+     "u": "https://www.reuters.com/world/middle-east/netanyahu-calls-toppling-eisenkots-government-tel-aviv-protests-again-turn-2026-12-19/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-19T21:33:28Z"
+    },
+    {
+     "t": "Gadi Eisenkot accuses Israeli far-right of inciting racist violence after attacks on Palestinians",
+     "u": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T17:00:44Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T08:01:20Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-26T13:31:00Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-18T13:21:27Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20263129",
+    "t": "Israelissa Netanjahun lietsomat mielenosoittajat ovat hyökänneet arabeja ja mediaa vastaan - uusi mielenosoitus huomenna",
+    "s": 0.85
+   },
+   "fi_count": 6,
+   "arrived_at": "2026-12-26T13:31:00Z"
+  },
+  "6444": {
+   "id": "6444",
+   "first_seen": "2026-12-21T12:07:48Z",
+   "headline": "Deutsche Bahn: Verkehrsminister Bilger will Ticketschranken an Bahnhöfen testen lassen",
+   "headline_en": null,
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-26T03:22:27Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    14
+   ],
+   "this_week": 14,
+   "velocity": 2.8,
+   "markets": {
+    "de": 10
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Deutsche Bahn: Verkehrsminister Bilger will Ticketschranken an Bahnhöfen testen lassen",
+     "u": "https://www.manager-magazin.de/unternehmen/mobilitaet/deutsche-bahn-verkehrsminister-bilger-will-ticketschranken-an-bahnhoefen-testen-lassen-a-7aa0777a-2741-42c7-9acb-97849944d9bf",
+     "d": "manager-magazin.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-20T10:38:00Z"
+    },
+    {
+     "t": "Verkehrsminister Bilger: Deshalb soll die Bahn nun Ticketschranken testen",
+     "u": "https://www.faz.net/aktuell/wirtschaft/auto-verkehr/verkehrsminister-bilger-deshalb-soll-die-bahn-nun-ticketschranken-testen-accg-201792963.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-20T15:03:13Z"
+    },
+    {
+     "t": "Zugangskontrollen an Bahnhöfen: Verkehrsminister Bilger will Ticketschranken testen",
+     "u": "https://www.tagesspiegel.de/politik/zugangskontrollen-an-bahnhofen-verkehrsminister-bilger-will-ticketschranken-testen-16434700.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-20T13:35:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-20T07:27:51Z",
+   "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
+  },
+  "6487": {
+   "id": "6487",
+   "first_seen": "2026-12-22T12:51:45Z",
+   "headline": "Man convicted of threatening Andrew Mountbatten-Windsor",
+   "headline_en": "Man convicted of threatening Andrew Mountbatten-Windsor",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-26T03:21:47Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    14
+   ],
+   "this_week": 14,
+   "velocity": 2.8,
+   "markets": {
+    "uk": 7,
+    "intl": 3
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Man convicted of threatening Andrew Mountbatten-Windsor",
+     "u": "https://www.bbc.com/news/articles/cw200mzxd5y2o",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-22T14:59:36Z"
+    },
+    {
+     "t": "Masked man guilty of threatening Andrew Mountbatten-Windsor after chase near his home",
+     "u": "https://www.independent.co.uk/news/uk/home-news/alex-jenkinson-prince-andrew-mountbatten-court-b3107145.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-22T15:05:37Z"
+    },
+    {
+     "t": "Ex-prince Andrew tells court man who sprinted at Land Rover seemed like 'hostile threat'",
+     "u": "https://www.theguardian.com/uk-news/2026/dec/21/former-prince-andrew-tells-court-man-who-sprinted-at-land-rover-seemed-hostile-threat",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-21T16:33:02Z"
+    }
+   ],
+   "abroad_first": "2026-12-21T12:19:50Z",
+   "markets_abroad": 2,
+   "subjects": [],
+   "relevant": false
+  },
+  "6543": {
+   "id": "6543",
+   "first_seen": "2026-12-23T13:35:22Z",
+   "headline": "Vampirroman als Anstiftung zum Mord? Verfahren gegen Autor vom Tisch",
+   "headline_en": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+   "headline_fi": "Epäily: Mies luki vampyyriromaanin ja tappoi naisen - kirjailija pidätettiin",
+   "state": "emergence",
+   "last_seen": "2026-12-26T03:21:33Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    14
+   ],
+   "this_week": 14,
+   "velocity": 1,
+   "markets": {
+    "fi": 1,
+    "de": 3,
+    "us": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Vampirroman soll Mord inspiriert haben - Autor in Gewahrsam genommen",
+     "u": "https://www.spiegel.de/panorama/justiz/mexiko-vampirroman-soll-mord-inspiriert-haben-autor-in-gewahrsam-genommen-a-1a5902b6-6fd9-4d7f-99a4-944140297dd3",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-22T19:46:00Z"
+    },
+    {
+     "t": "Vampirroman als Mordanstiftung? Autor Sergio-Jesús Rodríguez in Mexiko festgenommen",
+     "u": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/vampirroman-als-mordanstiftung-autor-sergio-jesus-rodriguez-in-mexiko-festgenommen-201800520.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-22T20:26:36Z"
+    },
+    {
+     "t": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+     "u": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-22T17:48:53Z"
+    }
+   ],
+   "abroad_first": "2026-12-22T16:43:46Z",
    "markets_abroad": 2,
    "subjects": [],
    "relevant": false
