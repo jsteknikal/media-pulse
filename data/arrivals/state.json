@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-26T04:30:56Z",
+  "last_run": "2026-12-26T07:30:56Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 31,
+  "similar_left": 41,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -11540,9 +11540,6 @@
   "4298": {
    "id": "4298",
    "first_seen": "2026-11-23T14:36:41Z",
-   "headline": "Maxaad ka taqaan dahablaha caanka ahaa ee geeriyooday ee la sawiran qalanjada Soomaaliyeed - BBC News Somali",
-   "headline_en": "Italian jeweller and businessman Paolo Bulgari dies aged 89",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-26T04:39:07Z",
    "weekly": [
@@ -11559,32 +11556,6 @@
     "de": 4
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Italian jeweller and businessman Paolo Bulgari dies aged 89",
-     "u": "https://www.bbc.com/news/articles/c8e39qk5vrpdo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-22T07:12:41Z"
-    },
-    {
-     "t": "Paolo Bulgari, chairman of Italian luxury jeweller Bvlgari, dies aged 89 | The National",
-     "u": "https://www.thenationalnews.com/lifestyle/fashion-beauty/2026/11/22/paolo-bulgari-chairman-of-italian-luxury-jeweller-bvlgari-dies-aged-89/",
-     "d": "thenationalnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-22T08:42:06Z"
-    },
-    {
-     "t": "Juwelier der Stars: Paolo Bulgari ist tot",
-     "u": "https://www.spiegel.de/panorama/leute/paolo-bulgari-ist-tot-a-ab7092f4-e320-4cd2-8262-9f86d8399442",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-21T19:00:00Z"
-    }
-   ],
    "abroad_first": "2026-11-21T14:15:36Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -12505,9 +12476,6 @@
   "4327": {
    "id": "4327",
    "first_seen": "2026-11-24T15:11:38Z",
-   "headline": "Trump urges justice department to speed up federal executions in dig at Gavin Newsom",
-   "headline_en": "Trump calls to 'expedite' US federal executions, blasts Gavin Newsom",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-26T04:38:46Z",
    "weekly": [
@@ -12525,32 +12493,6 @@
     "de": 2
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Trump calls to 'expedite' US federal executions, blasts Gavin Newsom",
-     "u": "https://www.aljazeera.com/news/2026/11/24/trump-calls-to-expedite-us-federal-executions-blasts-gavin-newsom",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T00:04:15Z"
-    },
-    {
-     "t": "Trump urges justice department to speed up federal executions in dig at Gavin Newsom",
-     "u": "https://www.theguardian.com/us-news/2026/nov/23/trump-justice-department-federal-executions-gavin-newsom",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T01:55:36Z"
-    },
-    {
-     "t": "Trump, victims’ families rail against Newsom’s death row clemency decision: ‘shocking act of injustice’",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-newsom-death-row-california-clemency-b3090251.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T22:24:56Z"
-    }
-   ],
    "abroad_first": "2026-11-23T13:26:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -29801,7 +29743,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-26T01:30:53Z",
+   "checked": "2026-12-26T07:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32698,7 +32640,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-26T01:30:53Z",
+   "checked": "2026-12-26T07:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32824,7 +32766,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-26T01:30:53Z",
+   "checked": "2026-12-26T07:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32883,7 +32825,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-26T01:30:53Z",
+   "checked": "2026-12-26T07:30:56Z",
    "check_how": "url",
    "check_error": null
   },
