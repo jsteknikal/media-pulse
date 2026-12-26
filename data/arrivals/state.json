@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-26T16:38:29Z",
+  "last_run": "2026-12-26T19:45:45Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 27,
+  "similar_left": 41,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -8662,9 +8662,6 @@
   "4129": {
    "id": "4129",
    "first_seen": "2026-11-20T12:11:17Z",
-   "headline": "Monday briefing: What could Andy Burnham's reset mean for the UK?",
-   "headline_en": "Monday briefing: What could Andy Burnham's reset mean for the UK?",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-26T16:46:31Z",
    "weekly": [
@@ -8680,32 +8677,6 @@
     "intl": 2
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Monday briefing: What could Andy Burnham's reset mean for the UK?",
-     "u": "https://www.theguardian.com/world/2026/nov/23/monday-briefing-what-could-andy-burnhams-reset-mean-for-the-uk",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T06:46:49Z"
-    },
-    {
-     "t": "Badenoch: Rejoining EU won't fix Britain's economic woes",
-     "u": "https://www.politico.eu/article/kemi-badenoch-rejoining-eu-wont-fix-britains-economic-woes/",
-     "d": "politico.eu",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T14:31:56Z"
-    },
-    {
-     "t": "UK should only rejoin EU if it innovates on technology, Blair warns",
-     "u": "https://www.bbc.co.uk/news/articles/c893r4923wngo",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-21T19:33:49Z"
-    }
-   ],
    "abroad_first": "2026-11-15T15:29:14Z",
    "markets_abroad": 2,
    "subjects": [
@@ -8718,10 +8689,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-20T03:36:03Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/7-10108919",
-    "t": "Andy Burnham vill ha en nystart med EU som märks i britternas plånböcker",
-    "s": 0.849
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-20T13:30:58Z"
@@ -8797,9 +8765,6 @@
   "4134": {
    "id": "4134",
    "first_seen": "2026-11-20T12:11:20Z",
-   "headline": "Trumpin hallinnon kyberjohtaja sai potkut, erottamista edelsivät useat tekniset häiriöt",
-   "headline_en": "White House fires cyber chief after tech chaos rattles US",
-   "headline_fi": "Trumpin hallinnon kyberjohtaja sai potkut, erottamista edelsivät useat tekniset häiriöt",
    "state": "emergence",
    "last_seen": "2026-11-26T16:46:51Z",
    "weekly": [
@@ -8818,32 +8783,6 @@
     "us": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "White House fires cyber chief after tech chaos rattles US",
-     "u": "https://www.scmp.com/news/world/united-states-canada/article/3375152/white-house-fires-cybersecurity-chief-after-tech-chaos-rattles-us",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-20T03:04:01Z"
-    },
-    {
-     "t": "White House replaces cyber security chief after tech outages",
-     "u": "https://www.dw.com/en/white-house-replaces-cyber-security-chief-after-tech-outages/a-79998531",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-20T04:21:43Z"
-    },
-    {
-     "t": "White House cyber director ousted after US hit by wave of tech outages",
-     "u": "https://www.theguardian.com/us-news/2026/nov/19/white-house-cyber-director-ousted",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-20T01:25:05Z"
-    }
-   ],
    "abroad_first": "2026-11-20T00:56:20Z",
    "markets_abroad": 4,
    "subjects": [
@@ -8855,10 +8794,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-20T01:52:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012425424.html",
-    "t": "Trumpin hallinnon kyberjohtaja sai potkut, erottamista edelsivät useat tekniset häiriöt",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-20T13:30:58Z"
@@ -8866,9 +8802,6 @@
   "4109": {
    "id": "4109",
    "first_seen": "2026-11-19T11:39:27Z",
-   "headline": "Fiona the hippo dies 11 days after swallowing visitor’s hat, Cincinnati Zoo says",
-   "headline_en": "Fiona the hippo dies 11 days after swallowing visitor’s hat, Cincinnati Zoo says",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-26T16:46:18Z",
    "weekly": [
@@ -8887,32 +8820,6 @@
     "se": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Fiona the hippo dies 11 days after swallowing visitor’s hat, Cincinnati Zoo says",
-     "u": "https://www.independent.co.uk/news/world/americas/fiona-hippo-cincinnati-zoo-dead-hat-b3088445.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-20T07:45:45Z"
-    },
-    {
-     "t": "Fiona the hippo will be honored at Macy’s Thanksgiving Day Parade after tragic death",
-     "u": "https://www.independent.co.uk/news/world/americas/fiona-hippo-macy-thanksgiving-day-parade-b3089475.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-22T19:55:49Z"
-    },
-    {
-     "t": "Fans near and far mourn Fiona the hippo after her death at the Cincinnati Zoo",
-     "u": "https://www.independent.co.uk/news/cincinnati-zoo-usha-vance-chelsea-clinton-jd-vance-dayton-b3088895.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-20T17:23:17Z"
-    }
-   ],
    "abroad_first": "2026-11-17T01:18:28Z",
    "markets_abroad": 5,
    "subjects": [],
@@ -9158,9 +9065,6 @@
   "4191": {
    "id": "4191",
    "first_seen": "2026-11-22T01:43:03Z",
-   "headline": "Poland says Russia allegedly twice tried to kill a Ukrainian American rapper",
-   "headline_en": "Poland says Russia allegedly twice tried to kill a Ukrainian American rapper",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-26T16:47:46Z",
    "weekly": [
@@ -9179,32 +9083,6 @@
     "se": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Poland says Russia allegedly twice tried to kill a Ukrainian American rapper",
-     "u": "https://www.independent.co.uk/news/poland-russia-warsaw-foreign-ministry-ursula-von-der-leyen-b3089474.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-22T18:12:20Z"
-    },
-    {
-     "t": "Dinamarca acusa a Rusia de intentar asesinar en su territorio a un rapero ucranio-estadounidense",
-     "u": "https://elpais.com/internacional/2026-11-20/dinamarca-acusa-a-rusia-de-intentar-asesinar-en-su-territorio-a-un-rapero-ucranio-estadounidense.html",
-     "d": "elpais.com",
-     "c": "es",
-     "l": "es",
-     "p": "2026-11-20T19:37:05Z"
-    },
-    {
-     "t": "Denmark says it thwarted Russian plot to assassinate US-Ukrainian rapper",
-     "u": "https://www.reuters.com/world/europe/two-danes-suspected-being-hired-by-russia-kill-us-ukrainian-rapper-2026-11-20/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-20T18:11:30Z"
-    }
-   ],
    "abroad_first": "2026-11-20T15:43:39Z",
    "markets_abroad": 5,
    "subjects": [
@@ -9216,10 +9094,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-20T16:12:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012427847.html",
-    "t": "Epäily: Venäjän tiedustelu värväsi tanskalaisia murhaamaan ukrainalaisen rap-artistin Tanskassa",
-    "s": 0.847
+    "d": "is.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-22T03:01:00Z"
@@ -9227,9 +9102,6 @@
   "4051": {
    "id": "4051",
    "first_seen": "2026-11-18T11:05:14Z",
-   "headline": "英・EU、食品輸出や青少年プログラムなどで合意　関係深化を検討するとバーナム英首相",
-   "headline_en": "EU and UK strike post-Brexit reset deal as Russian missiles hit Poland",
-   "headline_fi": "Suomalaisten pääsy vaihto-opiskelijoiksi Britannian yliopistoihin helpottuu",
    "state": "acceleration",
    "last_seen": "2026-11-26T16:47:05Z",
    "weekly": [
@@ -9247,32 +9119,6 @@
     "intl": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "英・EU、食品輸出や青少年プログラムなどで合意　関係深化を検討するとバーナム英首相",
-     "u": "https://www.bbc.com/japanese/articles/c61wr0wnnpxpo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "ja",
-     "p": "2026-11-21T03:45:57Z"
-    },
-    {
-     "t": "Samiti BE - Mbretëri e Bashkuar: \"Marrëveshje historike\"",
-     "u": "https://www.dw.com/sq/samiti-be-mbret%C3%ABri-e-bashkuar-marr%C3%ABveshje-historike/a-80007501",
-     "d": "dw.com",
-     "c": "de",
-     "l": "sqi",
-     "p": "2026-11-20T23:34:15Z"
-    },
-    {
-     "t": "EU and UK strike post-Brexit reset deal as Russian missiles hit Poland",
-     "u": "https://www.euronews.com/2026/11/20/europe-tonight-eu-and-uk-strike-post-brexit-reset-deal-as-russian-missiles-hit-poland",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-20T17:02:14Z"
-    }
-   ],
    "abroad_first": "2026-11-17T20:00:00Z",
    "markets_abroad": 3,
    "subjects": [
@@ -9285,10 +9131,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-20T03:36:03Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/7-10108919",
-    "t": "Andy Burnham vill ha en nystart med EU som märks i britternas plånböcker",
-    "s": 0.876
+    "d": "yle.fi"
    },
    "fi_count": 5,
    "arrived_at": "2026-11-25T06:15:45Z"
@@ -9888,9 +9731,6 @@
   "4183": {
    "id": "4183",
    "first_seen": "2026-11-22T01:42:58Z",
-   "headline": "Harry Kanelle ikävä takaisku - edessä kuukausien sairausloma",
-   "headline_en": "Bayern Munich's Harry Kane facing around three months out with torn ankle ligaments",
-   "headline_fi": "Harry Kanelle ikävä takaisku - edessä kuukausien sairausloma",
    "state": "emergence",
    "last_seen": "2026-11-26T16:48:02Z",
    "weekly": [
@@ -9908,32 +9748,6 @@
     "uk": 3
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Bayern Munich's Harry Kane facing around three months out with torn ankle ligaments",
-     "u": "https://www.nytimes.com/athletic/7798802/2026/11/20/harry-kane-michael-olise-injury-bayern-munich-cologne/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-20T21:21:02Z"
-    },
-    {
-     "t": "Has the curse of Harry Kane's ankle struck again or is his latest setback an anomaly?",
-     "u": "https://www.nytimes.com/athletic/7800646/2026/11/22/harry-kane-ankle-syndesmotic-ligament-surgery/",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-22T05:13:38Z"
-    },
-    {
-     "t": "Kane out for next few months with ankle injury, Bayern says",
-     "u": "https://www.reuters.com/sports/soccer/kane-out-next-few-months-with-ankle-injury-bayern-says-2026-11-20/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-20T23:31:30Z"
-    }
-   ],
    "abroad_first": "2026-11-20T21:21:02Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -10011,9 +9825,6 @@
   "4275": {
    "id": "4275",
    "first_seen": "2026-11-23T02:29:18Z",
-   "headline": "Donald Trump vill stoppa AI-center utanför USA: \"Enorm skatt",
-   "headline_en": "Donald Trump threatens 'tremendous' tax on data centres built outside US",
-   "headline_fi": "Muhoksen kunnanjohtaja Trumpin uhkauksesta: En menetä yöuniani",
    "state": "emergence",
    "last_seen": "2026-11-26T16:46:19Z",
    "weekly": [
@@ -10032,32 +9843,6 @@
     "fi": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Donald Trump vill stoppa AI-center utanför USA: \"Enorm skatt",
-     "u": "https://www.svt.se/nyheter/utrikes/donald-trump-vill-stoppa-ai-center-utanfor-usa-enorm-skatt",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-20T18:20:11Z"
-    },
-    {
-     "t": "Anthropic und Co: Trump droht KI-Konzernen, wenn sie Rechenzentren im Ausland bauen",
-     "u": "https://www.manager-magazin.de/politik/weltwirtschaft/anthropic-und-co-trump-droht-ki-konzernen-wenn-sie-rechenzentren-im-ausland-bauen-a-1134a73c-e73c-46e6-8794-a1f89dc0f7e3",
-     "d": "manager-magazin.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-21T08:38:00Z"
-    },
-    {
-     "t": "KI-Industrie: Trump warnt US-Konzerne vor Bau von KI-Rechenzentren im Ausland",
-     "u": "https://www.handelsblatt.com/politik/international/ki-industrie-trump-warnt-us-konzerne-vor-bau-von-ki-rechenzentren-im-ausland/100271667.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-20T19:15:12Z"
-    }
-   ],
    "abroad_first": "2026-11-20T18:08:18Z",
    "markets_abroad": 4,
    "subjects": [
@@ -10070,10 +9855,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-21T16:57:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/taloussanomat/art-2000012428572.html",
-    "t": "Muhoksen kunnanjohtaja Trumpin uhkauksesta: En menetä yöuniani",
-    "s": 0.885
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-23T04:01:03Z"
@@ -10081,9 +9863,6 @@
   "4277": {
    "id": "4277",
    "first_seen": "2026-11-23T02:29:25Z",
-   "headline": "Ungdomsutbyte mellan EU och Storbritannien",
-   "headline_en": "Transcript: Burnham's Brexit reset",
-   "headline_fi": "Analyysi: Britannia saa nuoret ja makkarat liikkeelle, mutta EU piti saneluvallan - ja suojautui Nigel Faragelta",
    "state": "acceleration",
    "last_seen": "2026-11-26T16:46:28Z",
    "weekly": [
@@ -10101,32 +9880,6 @@
     "de": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Transcript: Burnham's Brexit reset",
-     "u": "https://www.ft.com/content/f94736b9-11d4-49b6-83a1-f32bd6295546",
-     "d": "ft.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-20T21:51:43Z"
-    },
-    {
-     "t": "Burnham to set out EU deal in Commons, as Badenoch says Europe 'not market of the future'",
-     "u": "https://www.bbc.co.uk/news/live/c65y195llkvyt",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T09:44:10Z"
-    },
-    {
-     "t": "Samiti BE - Mbretëri e Bashkuar: \"Marrëveshje historike\"",
-     "u": "https://www.dw.com/sq/samiti-be-mbret%C3%ABri-e-bashkuar-marr%C3%ABveshje-historike/a-80007501",
-     "d": "dw.com",
-     "c": "de",
-     "l": "sqi",
-     "p": "2026-11-20T23:34:15Z"
-    }
-   ],
    "abroad_first": "2026-11-20T10:02:56Z",
    "markets_abroad": 3,
    "subjects": [
@@ -10140,9 +9893,6 @@
   "4139": {
    "id": "4139",
    "first_seen": "2026-11-20T12:11:23Z",
-   "headline": "Volkswagen: IG Metall rechnet vor, wie tief die VW-Gehälter fallen könnten",
-   "headline_en": null,
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-26T16:47:14Z",
    "weekly": [
@@ -10157,32 +9907,6 @@
     "de": 10
    },
    "outlets": 4,
-   "samples": [
-    {
-     "t": "Volkswagen: IG Metall rechnet vor, wie tief die VW-Gehälter fallen könnten",
-     "u": "https://www.handelsblatt.com/unternehmen/industrie/volkswagen-ig-metall-rechnet-vor-wie-tief-die-vw-gehaelter-fallen-koennten/100272475.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T16:34:21Z"
-    },
-    {
-     "t": "83.000 Euro Brutto-Gehalt in der Autoindustrie: So viel verdienen Beschäftigte trotz Krise",
-     "u": "https://www.wiwo.de/erfolg/beruf/83.000-euro-brutto-gehalt-in-der-autoindustrie-so-viel-verdienen-beschaeftigte-trotz-krise/100271966.html",
-     "d": "wiwo.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T19:59:00Z"
-    },
-    {
-     "t": "Tarifstreit: \"Volkswagen zeigt die eiskalte Fratze des Kapitalismus",
-     "u": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tarifstreit-volkswagen-zeigt-die-eiskalte-fratze-des-kapitalismus-201712613.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T15:27:22Z"
-    }
-   ],
    "abroad_first": "2026-11-19T15:00:00Z",
    "markets_abroad": 1,
    "subjects": [],
@@ -29743,7 +29467,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-26T13:31:00Z",
+   "checked": "2026-12-26T19:45:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32639,7 +32363,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-26T13:31:00Z",
+   "checked": "2026-12-26T19:45:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32765,7 +32489,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-26T13:31:00Z",
+   "checked": "2026-12-26T19:45:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32824,7 +32548,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-26T13:31:00Z",
+   "checked": "2026-12-26T19:45:45Z",
    "check_how": "url",
    "check_error": null
   },
