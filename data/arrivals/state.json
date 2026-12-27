@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-27T05:15:43Z",
+  "last_run": "2026-12-27T08:15:50Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 33,
+  "similar_left": 41,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -11082,9 +11082,6 @@
   "4285": {
    "id": "4285",
    "first_seen": "2026-11-23T14:36:33Z",
-   "headline": "Ukraine-Liveticker: Brand auf russischem Frachter vor finnischer Küste dauert an",
-   "headline_en": "Polish authorities find Russian missile remains at three sites following airspace incursion",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-27T05:25:33Z",
    "weekly": [
@@ -11101,32 +11098,6 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Ukraine-Liveticker: Brand auf russischem Frachter vor finnischer Küste dauert an",
-     "u": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-brand-auf-russischem-frachter-vor-finnischer-kueste-dauert-an-faz-110683325.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-22T09:32:31Z"
-    },
-    {
-     "t": "Polens Staatsanwaltschaft: Flugobjekt war russische Rakete",
-     "u": "https://www.diepresse.com/41478302/polens-staatsanwaltschaft-flugobjekt-war-russische-rakete",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-22T07:44:27Z"
-    },
-    {
-     "t": "Polen: Flugobjekt in Polen war russische Rakete - Nato spricht von einem \"gefährlichen Vorfall\"",
-     "u": "https://www.spiegel.de/ausland/polen-flugobjekt-in-polen-war-russische-rakete-nato-spricht-von-einem-gefaehrlichen-vorfall-a-e82b2c83-f347-4ef6-b4b6-970b0d909be3",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-21T19:50:00Z"
-    }
-   ],
    "abroad_first": "2026-11-20T15:03:34Z",
    "markets_abroad": 3,
    "subjects": [
@@ -11138,10 +11109,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-23T13:27:53Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20258427",
-    "t": "Uutta tietoa ohjusvälikohtauksesta Puolassa: Ruotsin hävittäjät yrittivät torjua",
-    "s": 0.863
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-24T17:45:45Z"
@@ -11740,9 +11708,6 @@
   "4250": {
    "id": "4250",
    "first_seen": "2026-11-22T14:08:11Z",
-   "headline": "Lewis Pugh über seine Schwimmaktion in der Straße von Hormus",
-   "headline_en": "Briton swims length of strait of Hormuz to highlight environmental cost of war",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-27T05:25:38Z",
    "weekly": [
@@ -11759,32 +11724,6 @@
     "intl": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Lewis Pugh über seine Schwimmaktion in der Straße von Hormus",
-     "u": "https://www.faz.net/aktuell/politik/ausland/lewis-pugh-ueber-seine-schwimmaktion-in-der-strasse-von-hormus-201710192.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T15:52:52Z"
-    },
-    {
-     "t": "Briton swims length of strait of Hormuz to highlight environmental cost of war",
-     "u": "https://www.theguardian.com/world/2026/nov/22/briton-lewis-pugh-swims-strait-of-hormuz-environment-war",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-22T13:36:01Z"
-    },
-    {
-     "t": "British endurance swimmer Lewis Pugh swims in Strait of Hormuz to highlight Iran war’s impact on wildlife",
-     "u": "https://www.independent.co.uk/news/world/middle-east/uk-endurance-swimmer-lewis-pugh-strait-of-hormuz-b3089066.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-21T05:35:53Z"
-    }
-   ],
    "abroad_first": "2026-11-21T05:35:53Z",
    "markets_abroad": 3,
    "subjects": [
@@ -13271,9 +13210,6 @@
   "4341": {
    "id": "4341",
    "first_seen": "2026-11-24T15:11:46Z",
-   "headline": "BYD eyes a French plant days after a Dutch court bars its Ti7 from the EU",
-   "headline_en": "JLR wants to ban the ‘Chinese Defender’ - what about the ‘Temu Range Rover’?",
-   "headline_fi": "Kiinalaisjätille karvas tappio klassikkomaasturin kopiokiistassa",
    "state": "acceleration",
    "last_seen": "2026-11-27T05:24:56Z",
    "weekly": [
@@ -13291,32 +13227,6 @@
     "intl": 2
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Jaguar Land Rover: Gericht stoppt BYD-SUV-Verkauf in EU wegen Defender-Kopievorwurf",
-     "u": "https://www.manager-magazin.de/unternehmen/mobilitaet/jaguar-land-rover-gericht-stoppt-byd-suv-verkauf-in-eu-wegen-defender-kopievorwurf-a-7034f853-22d5-4210-8ec3-01378c27b61e",
-     "d": "manager-magazin.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-23T11:23:00Z"
-    },
-    {
-     "t": "JLR wants to ban the ‘Chinese Defender’ - what about the ‘Temu Range Rover’?",
-     "u": "https://www.independent.co.uk/cars/electric-vehicles/jlr-eu-ban-chinese-defender-temu-range-rover-b3089828.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T13:01:13Z"
-    },
-    {
-     "t": "BYD: Aktie fällt nach EU-Verkaufsverbot für Ti7-SUV wegen Defender-Ähnlichkeit",
-     "u": "https://www.spiegel.de/wirtschaft/unternehmen/byd-aktie-faellt-nach-eu-verkaufsverbot-fuer-ti7-suv-wegen-defender-aehnlichkeit-a-d3dce60e-82ac-4c8f-b443-41e969718b32",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-23T18:21:00Z"
-    }
-   ],
    "abroad_first": "2026-11-20T18:40:15Z",
    "markets_abroad": 3,
    "subjects": [
@@ -13329,10 +13239,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-22T17:00:00Z",
-    "d": "tekniikkatalous.fi",
-    "u": "https://www.tekniikkatalous.fi/uutiset/a/eeafb732-7007-4604-86fe-a9f928333cd2",
-    "t": "Kiista maasturin kopiosta sai uuden käänteen - Oikeusistuin puuttui peliin",
-    "s": 0.9
+    "d": "tekniikkatalous.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-27T08:01:01Z"
@@ -29467,7 +29374,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-27T02:01:13Z",
+   "checked": "2026-12-27T08:15:50Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32362,7 +32269,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-27T02:01:13Z",
+   "checked": "2026-12-27T08:15:50Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32488,7 +32395,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-27T02:01:13Z",
+   "checked": "2026-12-27T08:15:50Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32547,7 +32454,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-27T02:01:13Z",
+   "checked": "2026-12-27T08:15:50Z",
    "check_how": "url",
    "check_error": null
   },
