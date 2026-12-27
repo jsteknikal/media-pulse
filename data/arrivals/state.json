@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-27T11:31:05Z",
+  "last_run": "2026-12-27T14:45:45Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 32,
+  "similar_left": 41,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -29374,7 +29374,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-27T08:15:50Z",
+   "checked": "2026-12-27T14:45:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32266,7 +32266,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-27T08:15:50Z",
+   "checked": "2026-12-27T14:45:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32392,7 +32392,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-27T08:15:50Z",
+   "checked": "2026-12-27T14:45:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32451,7 +32451,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-27T08:15:50Z",
+   "checked": "2026-12-27T14:45:45Z",
    "check_how": "url",
    "check_error": null
   },
