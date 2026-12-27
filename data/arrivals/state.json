@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-27T02:01:13Z",
+  "last_run": "2026-12-27T05:15:43Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 40,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -26979,7 +26979,7 @@
     "sustainability"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28341,7 +28341,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28930,7 +28930,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -28988,7 +28988,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29649,7 +29649,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30834,16 +30834,16 @@
    "headline": "Porin Ässien kannatusryhmä tyrmistynyt uudesta liigasuunnitelmasta: \"Voisiko faneiltakin kysyä joskus jotain?",
    "headline_en": null,
    "headline_fi": "Porin Ässien kannatusryhmä tyrmistynyt uudesta liigasuunnitelmasta: \"Voisiko faneiltakin kysyä joskus jotain?",
-   "state": "emergence",
-   "last_seen": "2026-12-26T15:30:01Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-27T03:52:35Z",
    "weekly": [
     0,
     0,
-    0,
-    129
+    17,
+    112
    ],
-   "this_week": 129,
-   "velocity": 25.4,
+   "this_week": 112,
+   "velocity": 6.588235294117647,
    "markets": {
     "fi": 10
    },
@@ -31033,7 +31033,7 @@
    "headline_en": "Imperial Brands mulling sweetened $38 billion takeover bid",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:29:39Z",
+   "last_seen": "2026-12-27T03:52:16Z",
    "weekly": [
     0,
     0,
@@ -31081,7 +31081,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31260,7 +31260,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31391,11 +31391,11 @@
    "headline_en": "Peru landslide death toll jumps as rescue efforts continue",
    "headline_fi": "Perussa taas tuhoisa maanvyöry - joulumatkalaisten pelätään jääneen loukkuun",
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:29:51Z",
+   "last_seen": "2026-12-27T03:52:26Z",
    "weekly": [
     0,
-    2,
-    11,
+    3,
+    10,
     28
    ],
    "this_week": 28,
@@ -31445,7 +31445,7 @@
    "headline_en": "Anthropic’s AI caught cheating and lying to its creators",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:39Z",
+   "last_seen": "2026-12-27T03:52:16Z",
    "weekly": [
     0,
     0,
@@ -31514,14 +31514,14 @@
    "headline_en": "(EDITORIAL from The Korea Herald on Dec. 24)",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:29:27Z",
+   "last_seen": "2026-12-27T03:52:06Z",
    "weekly": [
+    12,
     13,
-    13,
-    14,
-    207
+    24,
+    197
    ],
-   "this_week": 207,
+   "this_week": 197,
    "velocity": 13.142857142857142,
    "markets": {
     "de": 5,
@@ -31582,42 +31582,33 @@
    "id": "6396",
    "first_seen": "2026-12-20T11:28:23Z",
    "headline": "‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily",
-   "headline_en": "BBC World Service - Global News Podcast, Interim head chosen to lead United Nations",
-   "headline_fi": "YK on saamassa väliaikaisen pääsihteerin - poikkeuksellinen ratkaisu kertoo turvallisuusneuvoston umpisolmusta",
+   "headline_en": "‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily",
+   "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:29:53Z",
+   "last_seen": "2026-12-27T03:52:28Z",
    "weekly": [
     0,
     0,
-    9,
-    60
+    11,
+    58
    ],
-   "this_week": 60,
-   "velocity": 46,
+   "this_week": 58,
+   "velocity": 5.2727272727272725,
    "markets": {
-    "fi": 2,
+    "us": 1,
+    "de": 7,
     "uk": 1,
-    "de": 4,
-    "intl": 2,
-    "us": 1
+    "intl": 1
    },
-   "outlets": 9,
+   "outlets": 7,
    "samples": [
     {
-     "t": "BBC World Service - Global News Podcast, Interim head chosen to lead United Nations",
-     "u": "https://www.bbc.co.uk/programmes/p0pvjqzw",
-     "d": "bbc.co.uk",
-     "c": "uk",
+     "t": "‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily",
+     "u": "https://time.com/article/2026/12/24/united-nations-appoints-first-female-leader-only-temporarily/",
+     "d": "time.com",
+     "c": "us",
      "l": "en",
-     "p": "2026-12-22T00:00:00Z"
-    },
-    {
-     "t": "Catherine Pollard: Südamerikanerin soll Vereinte Nationen stabilisieren",
-     "u": "https://www.handelsblatt.com/politik/international/catherine-pollard-suedamerikanerin-soll-vereinte-nationen-stabilisieren/100279666.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-22T15:01:12Z"
+     "p": "2026-12-24T14:00:24Z"
     },
     {
      "t": "Catherine Pollard übernimmt: UNO-Sicherheitsrat nominiert vorläufige Generalsekretärin",
@@ -31626,6 +31617,14 @@
      "c": "de",
      "l": "de",
      "p": "2026-12-22T05:21:58Z"
+    },
+    {
+     "t": "Catherine Pollard: Südamerikanerin soll Vereinte Nationen stabilisieren",
+     "u": "https://www.handelsblatt.com/politik/international/catherine-pollard-suedamerikanerin-soll-vereinte-nationen-stabilisieren/100279666.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-22T15:01:12Z"
     }
    ],
    "abroad_first": "2026-12-17T11:38:30Z",
@@ -31705,14 +31704,14 @@
    "headline_en": "Mers outbreak in China a mystery but does not pose wider threat, experts say | The National",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:30:09Z",
+   "last_seen": "2026-12-27T03:52:43Z",
    "weekly": [
     0,
     0,
-    1,
-    25
+    2,
+    24
    ],
-   "this_week": 25,
+   "this_week": 24,
    "velocity": 24,
    "markets": {
     "intl": 4,
@@ -31774,7 +31773,7 @@
    "headline_en": "Former Serbian prime minister and others arrested for alleged corruption",
    "headline_fi": "Serbian ex-pääministeri pidätettiin - taustalla epäilty juoni ja rakentamatta jäänyt tie",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:30:48Z",
+   "last_seen": "2026-12-27T03:53:15Z",
    "weekly": [
     0,
     0,
@@ -32027,7 +32026,7 @@
    "headline_en": "Greenland had prepared for US to seize prime minister like Maduro",
    "headline_fi": "Trump himoitsi Grönlantia - DR: Saarella varauduttiin jo pahimpaan",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:30:39Z",
+   "last_seen": "2026-12-27T03:53:09Z",
    "weekly": [
     0,
     0,
@@ -32095,7 +32094,7 @@
    "headline_en": "Joanne Young’s victim impact statements in full as ex-husband jailed",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:30:27Z",
+   "last_seen": "2026-12-27T03:52:58Z",
    "weekly": [
     0,
     0,
@@ -32148,7 +32147,7 @@
    "headline_en": "Frankie Valli, Four Seasons lead singer, dies at 92",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:30:45Z",
+   "last_seen": "2026-12-27T03:53:13Z",
    "weekly": [
     0,
     0,
@@ -32249,7 +32248,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32259,16 +32258,16 @@
    "headline": "Island: Zwei Eisbären erschossen - Behörden bestätigen Abschuss",
    "headline_en": "Icelandic Police Kill Polar Bears That Came Ashore",
    "headline_fi": "Islannissa lopetettiin maahan harhautunut jääkarhuemo ja sen poikanen",
-   "state": "emergence",
-   "last_seen": "2026-12-26T15:30:40Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-27T03:53:09Z",
    "weekly": [
     0,
     0,
-    0,
-    19
+    1,
+    18
    ],
-   "this_week": 19,
-   "velocity": 3.8,
+   "this_week": 18,
+   "velocity": 18,
    "markets": {
     "de": 3,
     "us": 1,
@@ -32315,14 +32314,14 @@
    "headline_en": "Trump Accounts top Apple's App Store as SpaceX shares are dispersed",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:30:30Z",
+   "last_seen": "2026-12-27T03:53:01Z",
    "weekly": [
-    5,
-    4,
-    7,
-    20
+    3,
+    3,
+    6,
+    19
    ],
-   "this_week": 20,
+   "this_week": 19,
    "velocity": 2.857142857142857,
    "markets": {
     "us": 7,
@@ -32374,7 +32373,7 @@
    "headline_en": "Beirut port blast: Are victims' families closer to justice?",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:30:13Z",
+   "last_seen": "2026-12-27T03:52:46Z",
    "weekly": [
     0,
     0,
@@ -32442,7 +32441,7 @@
    "headline_en": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T15:30:14Z",
+   "last_seen": "2026-12-27T03:52:47Z",
    "weekly": [
     0,
     0,
@@ -32500,7 +32499,7 @@
    "headline_en": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:30Z",
+   "last_seen": "2026-12-27T03:52:09Z",
    "weekly": [
     0,
     0,
@@ -32558,16 +32557,16 @@
    "headline": "Bei Testflug von Musks SpaceX-Rakete: Erstmals beide Module der Riesen-Rakete Starship aufgefangen",
    "headline_en": "SpaceX Successfully Snags Starship in First 'Double Catch' Landing",
    "headline_fi": "Spacex sai kantoraketin talteen ja tavoittelee nyt avaruuslentojen historiaa",
-   "state": "emergence",
-   "last_seen": "2026-12-26T15:30:17Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-27T03:52:50Z",
    "weekly": [
     0,
     0,
-    0,
-    48
+    4,
+    44
    ],
-   "this_week": 48,
-   "velocity": 9.6,
+   "this_week": 44,
+   "velocity": 11,
    "markets": {
     "de": 4,
     "us": 2,
@@ -32614,7 +32613,7 @@
    "headline_en": "Trump Says Administration Agreed to Sell Red Cross HQ to His Library for $25 Million",
    "headline_fi": "Washington Post: Trumpin hallinto hyväksyi Amerikan Punaisen Ristin päämajan myynnin Trumpin kirjaston säätiölle",
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:29:59Z",
+   "last_seen": "2026-12-27T03:52:34Z",
    "weekly": [
     0,
     0,
@@ -32683,7 +32682,7 @@
    "headline_en": "Clint Eastwood dead at 96: Tributes to Oscar-winning Hollywood legend - latest updates",
    "headline_fi": "Clint Eastwood on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:26Z",
+   "last_seen": "2026-12-27T03:52:06Z",
    "weekly": [
     0,
     0,
@@ -32737,7 +32736,7 @@
    "headline_en": "Argentine court convicts six in Diego Maradona homicide trial and gives doctor 10 years | The National",
    "headline_fi": "Kuolleen Diego Maradonan oikeudenkäynti ratkesi - lääkäreille jättimäiset tuomiot",
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:30:14Z",
+   "last_seen": "2026-12-27T03:52:47Z",
    "weekly": [
     0,
     0,
@@ -32792,14 +32791,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:30:05Z",
+   "last_seen": "2026-12-27T03:52:39Z",
    "weekly": [
     0,
     0,
-    2,
-    25
+    4,
+    23
    ],
-   "this_week": 25,
+   "this_week": 23,
    "velocity": 12,
    "markets": {
     "de": 10
@@ -32896,7 +32895,7 @@
    "headline_en": "Kela disruption leaves 2,500 without benefit payments before Christmas",
    "headline_fi": "Joulun tuet vaarassa Kelan häiriön takia - \"Emme me nälkään kuole...",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:30:32Z",
+   "last_seen": "2026-12-27T03:53:03Z",
    "weekly": [
     0,
     0,
@@ -32922,7 +32921,7 @@
    "headline_en": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
    "headline_fi": "Washington Post: Trumpin hallinto hyväksyi Amerikan Punaisen Ristin päämajan myynnin Trumpin kirjaston säätiölle",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:30:10Z",
+   "last_seen": "2026-12-27T03:52:43Z",
    "weekly": [
     0,
     0,
@@ -33059,7 +33058,7 @@
    "headline_en": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
    "headline_fi": "Zelenskyi: Ukraina iski ensimmäistä kertaa onnistuneesti omalla ballistisella FP-7-ohjuksellaan",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:35Z",
+   "last_seen": "2026-12-27T03:52:13Z",
    "weekly": [
     0,
     0,
@@ -33249,7 +33248,7 @@
    "headline_en": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T15:30:18Z",
+   "last_seen": "2026-12-27T03:52:51Z",
    "weekly": [
     0,
     0,
@@ -33316,7 +33315,7 @@
    "headline_en": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:51Z",
+   "last_seen": "2026-12-27T03:52:27Z",
    "weekly": [
     0,
     0,
@@ -33364,7 +33363,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33375,7 +33374,7 @@
    "headline_en": "Finland airforce opens fire on suspected drone entering airspace",
    "headline_fi": "Tällaisella ohjuksella Ilmavoimat tuhosi itärajan yli lentäneen kohteen",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:26Z",
+   "last_seen": "2026-12-27T03:52:05Z",
    "weekly": [
     0,
     0,
@@ -33429,7 +33428,7 @@
    "headline_en": "'Door to Gaza is open': French FM calls on Israel to lift blockade",
    "headline_fi": "Ranskan ulkoministeri vieraili Gazassa",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:30:40Z",
+   "last_seen": "2026-12-27T03:53:10Z",
    "weekly": [
     0,
     0,
@@ -33478,7 +33477,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33489,7 +33488,7 @@
    "headline_en": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
    "headline_fi": "Kymmeniä jumissa kaivoksessa El Niñon voimistamissa tulvissa Boliviassa",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:57Z",
+   "last_seen": "2026-12-27T03:52:32Z",
    "weekly": [
     0,
     0,
@@ -33542,7 +33541,7 @@
    "headline_en": "AI chip curbs await Trump's call as China reportedly weighs retaliation",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:45Z",
+   "last_seen": "2026-12-27T03:52:22Z",
    "weekly": [
     0,
     0,
@@ -33592,7 +33591,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33603,7 +33602,7 @@
    "headline_en": "The Evening: U.S. Plans for Possible Cuba Strikes",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:51Z",
+   "last_seen": "2026-12-27T03:52:27Z",
    "weekly": [
     0,
     0,
@@ -33652,7 +33651,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-26T22:45:50Z",
+   "checked": "2026-12-27T05:15:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33663,7 +33662,7 @@
    "headline_en": "Spain to boycott 2027 Eurovision contest over Israel's participation",
    "headline_fi": "Espanja jättää Euroviisut väliin myös ensi vuonna",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:30:04Z",
+   "last_seen": "2026-12-27T03:52:38Z",
    "weekly": [
     0,
     0,
@@ -33732,7 +33731,7 @@
    "headline_en": "Meta ordered to halt sales of smart glasses in the Netherlands",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:48Z",
+   "last_seen": "2026-12-27T03:52:24Z",
    "weekly": [
     0,
     0,
@@ -33839,7 +33838,7 @@
    "headline_en": "US government sues Roblox for alleged failure to protect children from predators",
    "headline_fi": "Viranomainen haastoi lasten suosiman Roblox-pelialustan oikeuteen",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:30:03Z",
+   "last_seen": "2026-12-27T03:52:37Z",
    "weekly": [
     0,
     0,
@@ -33910,7 +33909,7 @@
    "headline_en": "Serbia's student movement picks new PM in aftermath of deadly factory blast",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T15:30:02Z",
+   "last_seen": "2026-12-27T03:52:36Z",
    "weekly": [
     0,
     0,
@@ -34083,7 +34082,7 @@
    "headline_en": "Man convicted of threatening Andrew Mountbatten-Windsor",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T03:21:47Z",
+   "last_seen": "2026-12-27T03:52:38Z",
    "weekly": [
     0,
     0,
@@ -34132,10 +34131,10 @@
    "id": "6543",
    "first_seen": "2026-12-23T13:35:22Z",
    "headline": "Vampirroman als Anstiftung zum Mord? Verfahren gegen Autor vom Tisch",
-   "headline_en": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+   "headline_en": "Mexican vampire horror author arrested after accusation his book inspired murder",
    "headline_fi": "Epäily: Mies luki vampyyriromaanin ja tappoi naisen - kirjailija pidätettiin",
    "state": "emergence",
-   "last_seen": "2026-12-26T03:21:33Z",
+   "last_seen": "2026-12-27T03:52:30Z",
    "weekly": [
     0,
     0,
@@ -34143,41 +34142,43 @@
     14
    ],
    "this_week": 14,
-   "velocity": 1,
+   "velocity": 2.8,
    "markets": {
-    "fi": 1,
-    "de": 3,
-    "us": 1
+    "de": 4,
+    "uk": 2,
+    "us": 2,
+    "es": 1,
+    "fi": 1
    },
-   "outlets": 5,
+   "outlets": 8,
    "samples": [
     {
-     "t": "Vampirroman soll Mord inspiriert haben - Autor in Gewahrsam genommen",
-     "u": "https://www.spiegel.de/panorama/justiz/mexiko-vampirroman-soll-mord-inspiriert-haben-autor-in-gewahrsam-genommen-a-1a5902b6-6fd9-4d7f-99a4-944140297dd3",
-     "d": "spiegel.de",
+     "t": "Vampirroman als Anstiftung zum Mord? Verfahren gegen Autor vom Tisch",
+     "u": "https://www.diepresse.com/41576604/vampirroman-als-anstiftung-zum-mord-verfahren-gegen-autor-vom-tisch",
+     "d": "diepresse.com",
      "c": "de",
      "l": "de",
-     "p": "2026-12-22T19:46:00Z"
+     "p": "2026-12-23T16:43:16Z"
     },
     {
-     "t": "Vampirroman als Mordanstiftung? Autor Sergio-Jesús Rodríguez in Mexiko festgenommen",
-     "u": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/vampirroman-als-mordanstiftung-autor-sergio-jesus-rodriguez-in-mexiko-festgenommen-201800520.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-22T20:26:36Z"
+     "t": "Mexican vampire horror author arrested after accusation his book inspired murder",
+     "u": "https://www.independent.co.uk/news/world/americas/mexico-sergio-jesus-rodriguez-arrest-b3107899.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-23T23:22:22Z"
     },
     {
-     "t": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
-     "u": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+     "t": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
+     "u": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
      "d": "nytimes.com",
      "c": "us",
      "l": "en",
-     "p": "2026-12-22T17:48:53Z"
+     "p": "2026-12-23T17:30:56Z"
     }
    ],
    "abroad_first": "2026-12-22T16:43:46Z",
-   "markets_abroad": 2,
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   },
@@ -34256,7 +34257,7 @@
    "headline_en": "Finland says it shot down a Russian cruise missile that violated its airspace",
    "headline_fi": "Naton Rutte Suomen ohjusselkkauksesta: Jälleen yksi vaarallinen tapaus",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:29Z",
+   "last_seen": "2026-12-27T03:52:08Z",
    "weekly": [
     0,
     0,
@@ -34324,7 +34325,7 @@
    "headline_en": "Pope Leo XIV decries suffering in Gaza, Sudan and Ukraine in Christmas message | The National",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:38Z",
+   "last_seen": "2026-12-27T03:52:16Z",
    "weekly": [
     0,
     0,
@@ -34393,7 +34394,7 @@
    "headline_en": "King warns against AI eclipsing ‘light of humanity’ in Christmas address",
    "headline_fi": "Kuningas Charlesilta painava varoitus joulupuheessaan",
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:31Z",
+   "last_seen": "2026-12-27T03:52:09Z",
    "weekly": [
     0,
     0,
@@ -34460,7 +34461,7 @@
    "headline_en": "Put people before machines, King Charles and Pope Leo say at Christmas",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T15:29:31Z",
+   "last_seen": "2026-12-27T03:52:10Z",
    "weekly": [
     0,
     0,
@@ -34529,7 +34530,7 @@
    "headline_en": "See The Best Christmas Supermoon In 239 Years: The Christmas Night Sky",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:29:50Z",
+   "last_seen": "2026-12-27T03:52:25Z",
    "weekly": [
     2,
     1,
@@ -34581,10 +34582,10 @@
    "headline_en": "Ecuador flash flood leaves 19 dead in fishing town",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T15:29:28Z",
+   "last_seen": "2026-12-27T03:52:07Z",
    "weekly": [
-    0,
-    4,
+    1,
+    3,
     10,
     16
    ],
@@ -34624,6 +34625,61 @@
    ],
    "abroad_first": "2026-12-21T01:59:25Z",
    "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "6671": {
+   "id": "6671",
+   "first_seen": "2026-12-25T15:00:40Z",
+   "headline": "Überschwemmungen in der DR Kongo: 115 Tote in Kinshasa",
+   "headline_en": "DR Congo floods kill at least 115 in Kinshasa",
+   "headline_fi": "Yli sata ihmistä kuollut Kongon demokraattisen tasavallan tulvissa",
+   "state": "emergence",
+   "last_seen": "2026-12-27T03:52:07Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    14
+   ],
+   "this_week": 14,
+   "velocity": 2.2,
+   "markets": {
+    "de": 2,
+    "se": 1,
+    "uk": 1,
+    "fi": 1,
+    "intl": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Überschwemmungen in der DR Kongo: 115 Tote in Kinshasa",
+     "u": "https://www.faz.net/aktuell/gesellschaft/ungluecke/ueberschwemmungen-in-der-dr-kongo-115-tote-in-kinshasa-accg-201804807.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-25T01:12:52Z"
+    },
+    {
+     "t": "25 december: Nattens nyheter",
+     "u": "https://www.svt.se/nyheter/utrikes/25-december-nattens-nyheter-4erebd",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-25T04:31:46Z"
+    },
+    {
+     "t": "DR Congo floods kill at least 115 in Kinshasa",
+     "u": "https://www.bbc.com/news/articles/cmx22n1ekdz3o",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-24T23:14:26Z"
+    }
+   ],
+   "abroad_first": "2026-12-24T20:03:00Z",
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   }
