@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-26T22:45:50Z",
+  "last_run": "2026-12-27T02:01:13Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 33,
+  "similar_left": 40,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -29467,7 +29467,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-26T19:45:45Z",
+   "checked": "2026-12-27T02:01:13Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31968,7 +31968,7 @@
    "headline_en": "Anthropic's Claude research ban 'hobbles tech development': Chinese expert",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-26T03:21:51Z",
+   "last_seen": "2026-12-26T15:30:07Z",
    "weekly": [
     0,
     0,
@@ -32016,7 +32016,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-26T13:31:00Z",
+   "checked": "2026-12-27T02:01:13Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32363,7 +32363,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-26T19:45:45Z",
+   "checked": "2026-12-27T02:01:13Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32489,7 +32489,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-26T19:45:45Z",
+   "checked": "2026-12-27T02:01:13Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32548,7 +32548,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-26T19:45:45Z",
+   "checked": "2026-12-27T02:01:13Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32991,7 +32991,7 @@
    "headline_en": "IKEA customers' data exposed in 'breach' at third-party provider",
    "headline_fi": "Ikean asiakkaiden tietoja joutunut vääriin käsiin",
    "state": "acceleration",
-   "last_seen": "2026-12-26T03:22:29Z",
+   "last_seen": "2026-12-26T15:30:44Z",
    "weekly": [
     0,
     0,
@@ -34032,7 +34032,7 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-26T03:22:27Z",
+   "last_seen": "2026-12-26T15:30:42Z",
    "weekly": [
     0,
     0,
