@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-27T08:15:50Z",
+  "last_run": "2026-12-27T11:31:05Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 32,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -28895,7 +28895,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-27T05:15:43Z",
+   "checked": "2026-12-27T11:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29556,7 +29556,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-27T05:15:43Z",
+   "checked": "2026-12-27T11:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29745,35 +29745,26 @@
    "id": "6142",
    "first_seen": "2026-12-17T08:45:04Z",
    "headline": "Två lastbilar i trafikolycka",
-   "headline_en": "'Pet' raccoon kills baby girl in US day care",
+   "headline_en": "Infant Dies After Raccoon Attack at Unregistered Day Care Center in Florida",
    "headline_fi": "Pesukarhu tappoi nelikuisen vauvan Floridassa",
-   "state": "emergence",
-   "last_seen": "2026-12-21T12:08:06Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-22T12:52:38Z",
    "weekly": [
     0,
     0,
-    0,
-    17
+    3,
+    14
    ],
-   "this_week": 17,
-   "velocity": 3.4,
+   "this_week": 14,
+   "velocity": 4.666666666666667,
    "markets": {
-    "intl": 1,
     "fi": 1,
-    "de": 1,
+    "de": 2,
     "us": 1,
     "uk": 2
    },
    "outlets": 6,
    "samples": [
-    {
-     "t": "'Pet' raccoon kills baby girl in US day care",
-     "u": "https://www.scmp.com/news/world/united-states-canada/article/3378228/pet-raccoon-kills-baby-girl-us-day-care",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-15T20:47:36Z"
-    },
     {
      "t": "Florida: Wachbär tötet vier Monate altes Baby",
      "u": "https://www.spiegel.de/panorama/justiz/florida-wachbaer-toetet-vier-monate-altes-baby-a-4279d542-51e6-4cee-9364-6c15ce09973e",
@@ -29789,10 +29780,18 @@
      "c": "us",
      "l": "en",
      "p": "2026-12-16T00:00:34Z"
+    },
+    {
+     "t": "Daycare centre owner arrested after pet raccoon killed four-month-old baby",
+     "u": "https://www.independent.co.uk/tv/news/raccoon-infant-death-florida-video-b3105198.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T11:50:07Z"
     }
    ],
    "abroad_first": "2026-12-15T15:26:40Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [],
    "relevant": false
   },
@@ -30254,14 +30253,14 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-21T12:08:19Z",
+   "last_seen": "2026-12-22T12:52:47Z",
    "weekly": [
-    3,
+    2,
     0,
-    1,
-    20
+    7,
+    14
    ],
-   "this_week": 20,
+   "this_week": 14,
    "velocity": 20,
    "markets": {
     "de": 10
@@ -30558,18 +30557,18 @@
   "6266": {
    "id": "6266",
    "first_seen": "2026-12-18T22:08:57Z",
-   "headline": "Opinion | New York City Wants to Crack Down on Amazon. This Could Be Seismic.",
+   "headline": "New York becomes the first US city to regulate Amazon’s delivery network",
    "headline_en": "Opinion | New York City Wants to Crack Down on Amazon. This Could Be Seismic.",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-22T12:52:14Z",
+   "last_seen": "2026-12-23T13:36:25Z",
    "weekly": [
     0,
     0,
-    6,
-    17
+    9,
+    14
    ],
-   "this_week": 17,
+   "this_week": 14,
    "velocity": 2.6666666666666665,
    "markets": {
     "us": 4,
@@ -30612,7 +30611,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-23T00:45:51Z",
+   "checked": "2026-12-27T11:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30988,7 +30987,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-27T05:15:43Z",
+   "checked": "2026-12-27T11:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30998,23 +30997,23 @@
    "headline": "France deploys 70,000 police to prevent repeat of October riots",
    "headline_en": "France deploys 70,000 police to prevent repeat of October riots",
    "headline_fi": "Pelko nousee Ranskassa: Rytiseekö pian?",
-   "state": "emergence",
-   "last_seen": "2026-12-24T14:24:04Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-25T15:02:08Z",
    "weekly": [
     0,
     0,
-    0,
-    15
+    1,
+    14
    ],
-   "this_week": 15,
-   "velocity": 3,
+   "this_week": 14,
+   "velocity": 14,
    "markets": {
-    "intl": 2,
+    "intl": 1,
     "fi": 2,
     "de": 2,
     "se": 1
    },
-   "outlets": 7,
+   "outlets": 6,
    "samples": [
     {
      "t": "France deploys 70,000 police to prevent repeat of October riots",
@@ -31043,10 +31042,8 @@
    ],
    "abroad_first": "2026-12-18T10:38:09Z",
    "markets_abroad": 3,
-   "subjects": [
-    "geopolitics"
-   ],
-   "relevant": true,
+   "subjects": [],
+   "relevant": false,
    "checked": "2026-12-22T03:01:05Z",
    "check_how": "url",
    "check_error": null,
@@ -31167,7 +31164,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-27T05:15:43Z",
+   "checked": "2026-12-27T11:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31744,18 +31741,18 @@
   "6305": {
    "id": "6305",
    "first_seen": "2026-12-19T10:37:38Z",
-   "headline": "Ukraine's 'Iron General' resigns as UK ambassador after topping opinion poll",
+   "headline": "General Zaluzhnyi plays his hand",
    "headline_en": "Ukraine's 'Iron General' resigns as UK ambassador after topping opinion poll",
    "headline_fi": "Zelenskyin kilpailijana pidetty \"Rautakenraali\" Zalužnyi jätti suurlähettilään pestin Lontoossa",
    "state": "acceleration",
-   "last_seen": "2026-12-25T15:01:25Z",
+   "last_seen": "2026-12-26T15:29:45Z",
    "weekly": [
     0,
     0,
-    4,
-    16
+    7,
+    14
    ],
-   "this_week": 16,
+   "this_week": 14,
    "velocity": 4,
    "markets": {
     "uk": 1,
@@ -31922,7 +31919,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-27T02:01:13Z",
+   "checked": "2026-12-27T11:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32155,7 +32152,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-27T05:15:43Z",
+   "checked": "2026-12-27T11:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33270,7 +33267,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-27T05:15:43Z",
+   "checked": "2026-12-27T11:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33384,7 +33381,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-27T05:15:43Z",
+   "checked": "2026-12-27T11:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33498,7 +33495,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-27T05:15:43Z",
+   "checked": "2026-12-27T11:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33558,7 +33555,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-27T05:15:43Z",
+   "checked": "2026-12-27T11:31:05Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34587,6 +34584,212 @@
    ],
    "abroad_first": "2026-12-24T20:03:00Z",
    "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
+  },
+  "6327": {
+   "id": "6327",
+   "first_seen": "2026-12-19T10:37:56Z",
+   "headline": "Start-up-huijari Elizabeth Holmes yrittää jälleen päästä vapaaksi - puolustus vetoaa 28 miljoonan tiedoston aineistoon",
+   "headline_en": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "headline_fi": "Start-up-huijari Elizabeth Holmes yrittää jälleen päästä vapaaksi - puolustus vetoaa 28 miljoonan tiedoston aineistoon",
+   "state": "emergence",
+   "last_seen": "2026-12-24T14:24:06Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    14
+   ],
+   "this_week": 14,
+   "velocity": 2.8,
+   "markets": {
+    "fi": 3,
+    "uk": 2,
+    "us": 3,
+    "de": 2
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+     "u": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T07:48:21Z"
+    },
+    {
+     "t": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+     "u": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T03:04:26Z"
+    },
+    {
+     "t": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+     "u": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-18T09:57:52Z"
+    }
+   ],
+   "abroad_first": "2026-12-18T00:00:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-27T11:31:05Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-18T07:55:42Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20263085",
+    "t": "Start-up-huijari Elizabeth Holmes yrittää jälleen päästä vapaaksi - puolustus vetoaa 28 miljoonan tiedoston aineistoon",
+    "s": null
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-27T11:31:05Z"
+  },
+  "6465": {
+   "id": "6465",
+   "first_seen": "2026-12-22T00:36:18Z",
+   "headline": "How the FCA’s £9bn motor finance compensation scheme unravelled",
+   "headline_en": "How the FCA’s £9bn motor finance compensation scheme unravelled",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-22T00:36:18Z",
+   "weekly": [
+    5,
+    0,
+    3,
+    14
+   ],
+   "this_week": 14,
+   "velocity": 4.666666666666667,
+   "markets": {
+    "uk": 7,
+    "intl": 2,
+    "de": 1
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "How the FCA’s £9bn motor finance compensation scheme unravelled",
+     "u": "https://www.cityam.com/how-the-fcas-9bn-motor-finance-compensation-scheme-unravelled/",
+     "d": "cityam.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-16T03:05:00Z"
+    },
+    {
+     "t": "Car finance fiasco gives banks an unwanted Christmas gift",
+     "u": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea",
+     "d": "ft.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-19T05:00:40Z"
+    },
+    {
+     "t": "FCA boss under pressure after ’embarrassing’ U-turn on £9bn motor finance scheme",
+     "u": "https://www.cityam.com/fca-boss-under-pressure-after-embarrassing-u-turn-on-9bn-motor-finance-scheme/",
+     "d": "cityam.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-15T12:49:37Z"
+    }
+   ],
+   "abroad_first": "2026-12-15T07:26:28Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "business",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-27T11:31:05Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6402": {
+   "id": "6402",
+   "first_seen": "2026-12-20T11:28:28Z",
+   "headline": "Perjantaina kuollut kaupan vartija oli saanut sairauskohtauksen",
+   "headline_en": null,
+   "headline_fi": "Perjantaina kuollut kaupan vartija oli saanut sairauskohtauksen",
+   "state": "emergence",
+   "last_seen": "2026-12-25T15:02:05Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    14
+   ],
+   "this_week": 14,
+   "velocity": 2.8,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-20T11:28:28Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "6387": {
+   "id": "6387",
+   "first_seen": "2026-12-20T11:28:13Z",
+   "headline": "Så rekryterar Ryssland fattiga afrikaner till fronten i Ukraina",
+   "headline_en": "Lithuania: Parked Ryanair jet hit by cigarette smuggling balloon",
+   "headline_fi": "Kuumailmapallot törmäsivät Ryanairin koneeseen lentokentällä",
+   "state": "emergence",
+   "last_seen": "2026-12-25T15:02:05Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    14
+   ],
+   "this_week": 14,
+   "velocity": 2.8,
+   "markets": {
+    "se": 1,
+    "de": 2,
+    "fi": 2
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Ballonger med smuggelcigaretter träffade flygplan",
+     "u": "https://www.dn.se/direkt/2026-12-19/ballonger-med-smuggelcigaretter-traffade-flygplan/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-19T21:08:29Z"
+    },
+    {
+     "t": "Ballons mit Schmuggelzigaretten aus Belarus trafen geparktes Ryanair-Flugzeug in Litauen",
+     "u": "https://www.derstandard.at/story/3000000355156/ballons-mit-schmuggelzigaretten-aus-belarus-trafen-geparktes-ryanair-flugzeug-in-litauen",
+     "d": "derstandard.at",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-19T15:09:40Z"
+    },
+    {
+     "t": "Lithuania: Parked Ryanair jet hit by cigarette smuggling balloon",
+     "u": "https://www.dw.com/en/lithuania-parked-ryanair-jet-hit-by-cigarette-smuggling-balloon/a-80266622",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-19T15:37:51Z"
+    }
+   ],
+   "abroad_first": "2026-12-19T15:09:40Z",
+   "markets_abroad": 2,
    "subjects": [],
    "relevant": false
   }
