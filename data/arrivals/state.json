@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-28T09:31:19Z",
+  "last_run": "2026-12-28T12:45:59Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 26,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -30178,35 +30178,27 @@
   "6224": {
    "id": "6224",
    "first_seen": "2026-12-18T09:40:33Z",
-   "headline": "Congress overrides Trump's Epstein files veto: What happens next?",
-   "headline_en": "Congress overrides Trump's Epstein files veto: What happens next?",
+   "headline": "Epsteindokument kopplade till sexbrott ska släppas helt - vad hände och vad händer nu?",
+   "headline_en": "Release of new Epstein files face uncertain path even with new law, legal experts say",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-23T13:36:32Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-24T14:23:58Z",
    "weekly": [
     0,
     0,
-    0,
-    17
+    4,
+    13
    ],
-   "this_week": 17,
-   "velocity": 3.4,
+   "this_week": 13,
+   "velocity": 3.25,
    "markets": {
-    "intl": 2,
     "fi": 1,
-    "de": 2,
-    "uk": 5
+    "de": 3,
+    "uk": 5,
+    "se": 1
    },
-   "outlets": 8,
+   "outlets": 7,
    "samples": [
-    {
-     "t": "Congress overrides Trump's Epstein files veto: What happens next?",
-     "u": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-17T20:26:51Z"
-    },
     {
      "t": "Todd Blanche und die Epstein-Akten: Trumps treuer Justizminister",
      "u": "https://www.faz.net/aktuell/politik/usa-unter-trump/todd-blanche-und-die-epstein-akten-trumps-treuer-justizminister-201791693.html",
@@ -30222,6 +30214,14 @@
      "c": "uk",
      "l": "en",
      "p": "2026-12-19T03:33:24Z"
+    },
+    {
+     "t": "The fine print in the new Epstein files law that ties Trump’s hands",
+     "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-laken-riley-act-thomas-massie-b3105420.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-18T17:35:03Z"
     }
    ],
    "abroad_first": "2026-12-17T18:00:44Z",
@@ -30300,7 +30300,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T06:30:58Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30676,7 +30676,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T06:30:58Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30853,7 +30853,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-28T06:30:58Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31502,14 +31502,14 @@
    "headline_en": "France's Macron to visit peacekeepers as tension rises in Lebanon",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-23T01:26:40Z",
+   "last_seen": "2026-12-24T14:23:46Z",
    "weekly": [
     1,
     2,
-    2,
-    15
+    4,
+    13
    ],
-   "this_week": 15,
+   "this_week": 13,
    "velocity": 16,
    "markets": {
     "intl": 8,
@@ -31549,7 +31549,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-23T13:30:59Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31608,7 +31608,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-28T06:30:58Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31841,7 +31841,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-28T06:30:58Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32484,19 +32484,19 @@
   "6469": {
    "id": "6469",
    "first_seen": "2026-12-22T12:51:33Z",
-   "headline": "Joulun tuet vaarassa Kelan häiriön takia - \"Emme me nälkään kuole...",
+   "headline": "Yllätyskäänne Kelalta: Suuri osa maksuista saattaakin ehtiä jouluksi",
    "headline_en": "Kela disruption leaves 2,500 without benefit payments before Christmas",
-   "headline_fi": "Joulun tuet vaarassa Kelan häiriön takia - \"Emme me nälkään kuole...",
-   "state": "emergence",
-   "last_seen": "2026-12-27T16:03:24Z",
+   "headline_fi": "Yllätyskäänne Kelalta: Suuri osa maksuista saattaakin ehtiä jouluksi",
+   "state": "acceleration",
+   "last_seen": "2026-12-28T04:24:09Z",
    "weekly": [
     0,
     0,
-    0,
-    18
+    5,
+    13
    ],
-   "this_week": 18,
-   "velocity": 3.6,
+   "this_week": 13,
+   "velocity": 2.6,
    "markets": {
     "fi": 10
    },
@@ -32956,7 +32956,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-28T06:30:58Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33070,7 +33070,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T06:30:58Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33253,7 +33253,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-28T06:30:58Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34424,7 +34424,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T06:30:58Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34701,9 +34701,18 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-28T06:30:58Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
-   "check_error": null
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-27T14:07:16Z",
+    "d": "mtvuutiset.fi",
+    "u": "https://www.mtvuutiset.fi/artikkeli/mtv-libanonissa-israelilaisdroonien-aanet-muistuttavat-kenella-todella-on-lahi-idan-ilmaherruus/9439878",
+    "t": "MTV Libanonissa: Israelilaisdroonien äänet muistuttavat, kenellä todella on Lähi-idän ilmaherruus",
+    "s": 0.866
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-28T12:45:59Z"
   },
   "6696": {
    "id": "6696",
@@ -34928,9 +34937,699 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-28T06:30:58Z",
+   "checked": "2026-12-28T12:45:59Z",
    "check_how": "url",
    "check_error": null
+  },
+  "6374": {
+   "id": "6374",
+   "first_seen": "2026-12-20T11:28:05Z",
+   "headline": "Cyberattack hits online services at Australia's Home Affairs Department",
+   "headline_en": "Cyberattack hits online services at Australia's Home Affairs Department",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-26T15:30:57Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    13
+   ],
+   "this_week": 13,
+   "velocity": 2.6,
+   "markets": {
+    "intl": 4,
+    "se": 1,
+    "uk": 3,
+    "de": 2
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Cyberattack hits online services at Australia's Home Affairs Department",
+     "u": "https://www.channelnewsasia.com/world/cyberattack-online-services-australia-home-affairs-department-6727676",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-20T03:06:20Z"
+    },
+    {
+     "t": "Cyberattack hits Australia's Home Affairs Department",
+     "u": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-20T09:04:55Z"
+    },
+    {
+     "t": "Cyberattack mot Australiens inrikesdepartement",
+     "u": "https://www.svt.se/nyheter/utrikes/cyberattack-mot-australiens-inrikesdepartement",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-20T01:50:58Z"
+    }
+   ],
+   "abroad_first": "2026-12-20T00:29:45Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "tech",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-28T12:45:59Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6131": {
+   "id": "6131",
+   "first_seen": "2026-12-17T08:44:52Z",
+   "headline": "Jimmy Kimmel's Late-Night Show Extended Through May 2028, Report Says",
+   "headline_en": "Jimmy Kimmel's Late-Night Show Extended Through May 2028, Report Says",
+   "headline_fi": "Jimmy Kimmelin tv-ohjelma jatkuu Trumpin painostuksesta huolimatta",
+   "state": "acceleration",
+   "last_seen": "2026-12-22T12:53:04Z",
+   "weekly": [
+    0,
+    0,
+    1,
+    13
+   ],
+   "this_week": 13,
+   "velocity": 13,
+   "markets": {
+    "us": 3,
+    "se": 1,
+    "de": 2,
+    "intl": 1,
+    "uk": 1,
+    "fi": 2
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Jimmy Kimmel's Late-Night Show Extended Through May 2028, Report Says",
+     "u": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/16/jimmy-kimmels-late-night-show-extended-through-may-2028-report-says/",
+     "d": "forbes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-16T00:00:00Z"
+    },
+    {
+     "t": "Jimmy Kimmels tv-program förlängs",
+     "u": "https://www.dn.se/direkt/2026-12-16/jimmy-kimmels-tv-program-forlangs/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-16T20:41:04Z"
+    },
+    {
+     "t": "Late-Night-Show: Trotz Konflikten mit Trump - Disney verlängert Vertrag von Moderator Jimmy Kimmel",
+     "u": "https://www.welt.de/politik/ausland/article6b231dbc2f70ce7336a30ae8/late-night-show-trotz-konflikten-mit-trump-disney-verlaengert-vertrag-von-moderator-jimmy-kimmel.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-17T00:02:49Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T00:00:00Z",
+   "markets_abroad": 5,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-28T12:45:59Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-17T09:26:08Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20262895",
+    "t": "Puolustusvoimat luopuu M23-taisteluasuista - ehtivät olla käytössä vain muutaman vuoden",
+    "s": null
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-28T12:45:59Z"
+  },
+  "6664": {
+   "id": "6664",
+   "first_seen": "2026-12-25T02:50:56Z",
+   "headline": "Jensen Huang unveils an emergency succession plan as S&P cuts Nvidia",
+   "headline_en": "Jensen Huang unveils an emergency succession plan as S&P cuts Nvidia",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-28T04:23:54Z",
+   "weekly": [
+    1,
+    1,
+    1,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 12,
+   "markets": {
+    "intl": 5,
+    "us": 3,
+    "de": 2
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Jensen Huang unveils an emergency succession plan as S&P cuts Nvidia",
+     "u": "https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade",
+     "d": "thenextweb.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-22T18:22:16Z"
+    },
+    {
+     "t": "S&P cuts Nvidia's credit rating after Jensen Huang's message to workers | The National",
+     "u": "https://www.thenationalnews.com/future/technology/2026/12/22/nvidia-sp-credit-rating-report-aa-/",
+     "d": "thenationalnews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-22T18:49:57Z"
+    },
+    {
+     "t": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+     "u": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-22T20:56:26Z"
+    }
+   ],
+   "abroad_first": "2026-12-22T17:12:23Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "tech",
+    "geopolitics",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-28T12:45:59Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6782": {
+   "id": "6782",
+   "first_seen": "2026-12-28T04:23:30Z",
+   "headline": "Kuwait accuses armed groups in Iraq of launching drone attack on Thursday | The National",
+   "headline_en": "Kuwait accuses armed groups in Iraq of launching drone attack on Thursday | The National",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-28T04:23:30Z",
+   "weekly": [
+    0,
+    10,
+    2,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 6,
+   "markets": {
+    "intl": 7,
+    "de": 1,
+    "uk": 1,
+    "us": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Kuwait accuses armed groups in Iraq of launching drone attack on Thursday | The National",
+     "u": "https://www.thenationalnews.com/news/gulf/2026/12/25/kuwait-accuses-armed-groups-in-iraq-of-launching-drone-attack-on-thursday/",
+     "d": "thenationalnews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-25T18:00:15Z"
+    },
+    {
+     "t": "Irak: Bagdad kritisiert angeblichen US-Angriff mit Drohne auf eigenem Boden",
+     "u": "https://www.spiegel.de/ausland/irak-bagdad-kritisiert-angeblichen-us-angriff-mit-drohne-auf-eigenem-boden-a-fec8bbbe-1a7b-403f-8468-5b33cbd44150",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-22T01:50:00Z"
+    },
+    {
+     "t": "Iran's IRGC says it hits US Patriot missile site at Kuwait military base",
+     "u": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-22T08:14:20Z"
+    }
+   ],
+   "abroad_first": "2026-12-22T00:48:45Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-28T12:45:59Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6692": {
+   "id": "6692",
+   "first_seen": "2026-12-25T15:00:54Z",
+   "headline": "Paris: Zwillingsbabys der Ex-Freundin aus Fenster geworfen - 48-Jähriger des Mordes beschuldigt",
+   "headline_en": "Man allegedly throws twin babies from third-storey apartment window in Paris suburb",
+   "headline_fi": "Miehen epäillään heittäneen pienet kaksosvauvat asunnon ikkunasta Pariisissa",
+   "state": "emergence",
+   "last_seen": "2026-12-28T04:23:20Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 1.8,
+   "markets": {
+    "intl": 3,
+    "fi": 1,
+    "se": 2,
+    "de": 3
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Man allegedly throws twin babies from third-storey apartment window in Paris suburb",
+     "u": "https://www.channelnewsasia.com/world/france-man-throws-babies-window-paris-6735206",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-24T01:55:15Z"
+    },
+    {
+     "t": "Man in France allegedly throws twin babies from third-floor window",
+     "u": "https://www.scmp.com/news/world/europe/article/3379184/man-france-allegedly-throws-twin-babies-third-floor-window",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-24T01:54:31Z"
+    },
+    {
+     "t": "Kastade tvillingbebisar från tredje våningen",
+     "u": "https://www.svt.se/nyheter/utrikes/kastade-tvillingbebisar-fran-tredje-vaningen",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-24T15:39:49Z"
+    }
+   ],
+   "abroad_first": "2026-12-24T01:54:31Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-28T12:45:59Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-24T01:50:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/ulkomaat/art-2000012501694.html",
+    "t": "Miehen epäillään heittäneen pienet kaksosvauvat asunnon ikkunasta Pariisissa",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-28T12:45:59Z"
+  },
+  "6308": {
+   "id": "6308",
+   "first_seen": "2026-12-19T10:37:39Z",
+   "headline": "Captain missing after drones strike three merchant ships in Black Sea",
+   "headline_en": "Captain missing after drones strike three merchant ships in Black Sea",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-25T15:01:39Z",
+   "weekly": [
+    0,
+    0,
+    2,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 6,
+   "markets": {
+    "intl": 5,
+    "us": 3,
+    "de": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Captain missing after drones strike three merchant ships in Black Sea",
+     "u": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-19T08:51:02Z"
+    },
+    {
+     "t": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+     "u": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+     "d": "gcaptain.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-19T17:05:06Z"
+    },
+    {
+     "t": "Drones strike 3 ships off Romania's Black Sea coast",
+     "u": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
+     "d": "kyivindependent.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-19T00:18:07Z"
+    }
+   ],
+   "abroad_first": "2026-12-18T18:27:16Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-28T12:45:59Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-19T01:28:57Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20263275",
+    "t": "Venäjä syyttää Ukrainaa jännitteiden kiristymisestä Mustallamerellä",
+    "s": 0.843
+   },
+   "fi_count": 2,
+   "arrived_at": "2026-12-28T12:45:59Z"
+  },
+  "6372": {
+   "id": "6372",
+   "first_seen": "2026-12-20T11:28:04Z",
+   "headline": "Chemical tanker captain missing after Black Sea drone strike as Romania accuses Russia of attacks",
+   "headline_en": "Chemical tanker captain missing after Black Sea drone strike as Romania accuses Russia of attacks",
+   "headline_fi": "Romania syyttää Venäjää drooni-iskuista kauppa-aluksiin",
+   "state": "emergence",
+   "last_seen": "2026-12-25T15:01:39Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 2.4,
+   "markets": {
+    "intl": 3,
+    "uk": 3,
+    "us": 1,
+    "de": 2,
+    "fi": 1
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Chemical tanker captain missing after Black Sea drone strike as Romania accuses Russia of attacks",
+     "u": "https://www.rivieramm.com/news-content-hub/chemical-tanker-captain-missing-after-black-sea-drone-strike-as-romania-accuses-russia-of-attacks-90932",
+     "d": "rivieramm.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-21T10:35:05Z"
+    },
+    {
+     "t": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+     "u": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-20T16:46:28Z"
+    },
+    {
+     "t": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+     "u": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-19T16:26:26Z"
+    }
+   ],
+   "abroad_first": "2026-12-19T13:16:22Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-28T12:45:59Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-20T00:24:00Z",
+    "d": "hs.fi",
+    "u": "https://www.hs.fi/maailma/art-2000012491857.html",
+    "t": "Romania syyttää Venäjää drooni-iskuista kauppa-aluksiin",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-28T12:45:59Z"
+  },
+  "6679": {
+   "id": "6679",
+   "first_seen": "2026-12-25T15:00:46Z",
+   "headline": "Burnham puts homelessness pledge at heart of first Christmas message",
+   "headline_en": "Burnham puts homelessness pledge at heart of first Christmas message",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-25T15:00:46Z",
+   "weekly": [
+    4,
+    6,
+    8,
+    13
+   ],
+   "this_week": 13,
+   "velocity": 1.625,
+   "markets": {
+    "uk": 8,
+    "intl": 2
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Burnham puts homelessness pledge at heart of first Christmas message",
+     "u": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-24T00:01:46Z"
+    },
+    {
+     "t": "A safe place for Christmas: inside Andy Burnham's drive to end rough sleeping",
+     "u": "https://www.ft.com/content/631f7817-301f-4ef1-9022-3be875a38d72",
+     "d": "ft.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-19T05:00:13Z"
+    },
+    {
+     "t": "Inside the race to get rough sleepers a bed by Christmas - podcast",
+     "u": "https://www.theguardian.com/news/audio/2026/dec/23/race-get-rough-sleepers-bed-christmas-podcast",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-23T03:00:20Z"
+    }
+   ],
+   "abroad_first": "2026-12-19T05:00:13Z",
+   "markets_abroad": 2,
+   "subjects": [],
+   "relevant": false
+  },
+  "6584": {
+   "id": "6584",
+   "first_seen": "2026-12-23T13:35:50Z",
+   "headline": "Jokerit-chefen försäkrar att nya hockeyserien blir av - Tapparas bakgrundsbolag tvekar",
+   "headline_en": null,
+   "headline_fi": "Kapinaliigasta kuuluu kummia: Tappara lähetti tiedotteen omistajilleen",
+   "state": "acceleration",
+   "last_seen": "2026-12-28T04:24:03Z",
+   "weekly": [
+    0,
+    0,
+    1,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 12,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-23T13:35:50Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "6674": {
+   "id": "6674",
+   "first_seen": "2026-12-25T15:00:42Z",
+   "headline": "Raumfahrt: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+   "headline_en": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-28T04:23:35Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 1.8,
+   "markets": {
+    "de": 3,
+    "intl": 4,
+    "uk": 2
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Raumfahrt: ISS-Astronauten absolvieren Außeneinsatz an Weihnachten",
+     "u": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-iss-astronauten-absolvieren-ausseneinsatz-an-weihnachten/100280174.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-25T01:08:34Z"
+    },
+    {
+     "t": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+     "u": "https://www.reuters.com/science/astronauts-conduct-6-hour-spacewalk-bid-repair-critical-space-station-cooling-2026-12-25/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-24T20:01:00Z"
+    },
+    {
+     "t": "Astronauts spacewalk to fix International Space Station cooling equipment",
+     "u": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-24T18:51:14Z"
+    }
+   ],
+   "abroad_first": "2026-12-23T06:09:43Z",
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "6665": {
+   "id": "6665",
+   "first_seen": "2026-12-25T02:51:04Z",
+   "headline": "Jouluna tien päälle? Tänne ennustetaan ruuhkahuippua",
+   "headline_en": "No weather surprises in store as drivers hit the road ahead of Christmas",
+   "headline_fi": "Jouluna tien päälle? Tänne ennustetaan ruuhkahuippua",
+   "state": "emergence",
+   "last_seen": "2026-12-27T03:52:52Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 2.4,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-25T02:51:04Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "6336": {
+   "id": "6336",
+   "first_seen": "2026-12-19T10:38:08Z",
+   "headline": "Jokerit stod för målrally som i fornstora dagar - supportrar brände sedan bengaler så att arenan fick utrymmas",
+   "headline_en": null,
+   "headline_fi": "Jokerit-pomo tuomitsee fanien ylilyönnin: \"Kaikki keinot\"",
+   "state": "emergence",
+   "last_seen": "2026-12-24T14:23:37Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 2.2,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-19T10:38:08Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "6285": {
+   "id": "6285",
+   "first_seen": "2026-12-18T22:09:29Z",
+   "headline": "Spanien: Ermittlungen gegen Rechtsaußen-Partei Vox",
+   "headline_en": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-23T13:36:22Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 2.2,
+   "markets": {
+    "de": 3,
+    "uk": 2,
+    "es": 1,
+    "intl": 4
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Spanien: Ermittlungen gegen Rechtsaußen-Partei Vox",
+     "u": "https://www.spiegel.de/ausland/spanien-ermittlungen-gegen-rechtsradikale-vox-partei-wegen-missbrauchs-von-eu-geldern-a-758e6b15-c728-4639-981c-12040c4d0852",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-17T15:02:00Z"
+    },
+    {
+     "t": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+     "u": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-17T22:13:02Z"
+    },
+    {
+     "t": "Betrugsverdacht gegen Spaniens Rechtspopulisten: Polizei stürmt Vox-Zentrale",
+     "u": "https://www.diepresse.com/41559859/betrugsverdacht-gegen-spaniens-rechtspopulisten-polizei-stuermt-vox",
+     "d": "diepresse.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-17T15:16:55Z"
+    }
+   ],
+   "abroad_first": "2026-12-17T04:10:00Z",
+   "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
   }
  }
 }
