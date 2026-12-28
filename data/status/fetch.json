@@ -1,6 +1,6 @@
 {
- "time": "2026-12-28T03:16:04Z",
- "new_articles": 10,
+ "time": "2026-12-28T03:30:56Z",
+ "new_articles": 3,
  "sources": [
   {
    "id": "yle-uutiset",
@@ -87,7 +87,7 @@
    "id": "kauppalehti",
    "state": "ok",
    "fetched": 10,
-   "new": 0,
+   "new": 1,
    "errors": [],
    "feeds_used": [
     "https://feeds.kauppalehti.fi/rss/main"
@@ -117,7 +117,7 @@
    "id": "aamulehti",
    "state": "ok",
    "fetched": 100,
-   "new": 0,
+   "new": 1,
    "errors": [],
    "feeds_used": [
     "https://www.aamulehti.fi/rss/tuoreimmat.xml"
@@ -127,7 +127,7 @@
    "id": "ts",
    "state": "ok",
    "fetched": 50,
-   "new": 9,
+   "new": 0,
    "errors": [],
    "feeds_used": [
     "https://www.ts.fi/rss.xml"
