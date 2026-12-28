@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-28T03:30:56Z",
+  "last_run": "2026-12-28T06:30:58Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 32,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -10387,9 +10387,6 @@
   "4238": {
    "id": "4238",
    "first_seen": "2026-11-22T14:08:03Z",
-   "headline": "Brussels, Charleroi airports to cancel most flights Monday amid Belgian strike",
-   "headline_en": "Brussels, Charleroi airports to cancel most flights Monday amid Belgian strike",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-28T06:21:13Z",
    "weekly": [
@@ -10407,32 +10404,6 @@
     "se": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Brussels, Charleroi airports to cancel most flights Monday amid Belgian strike",
-     "u": "https://www.politico.eu/article/brussels-charleroi-airports-cancel-most-flights-monday-belgian-strike/",
-     "d": "politico.eu",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-22T10:30:54Z"
-    },
-    {
-     "t": "Flugverkehr lahmgelegt: Belgien wappnet sich für landesweiten Streiktag",
-     "u": "https://www.spiegel.de/wirtschaft/service/belgien-streik-tag-legt-flugverkehr-am-montag-lahm-a-6cd7989a-03e5-4c6f-8c81-3d11ba1e05dc",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-23T00:24:00Z"
-    },
-    {
-     "t": "Belgium's airports set to shut down due to anti-austerity strike",
-     "u": "https://www.aljazeera.com/news/2026/11/23/belgiums-airports-set-to-shut-down-due-to-anti-austerity-strike",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T03:15:55Z"
-    }
-   ],
    "abroad_first": "2026-11-21T18:44:06Z",
    "markets_abroad": 4,
    "subjects": [
@@ -10444,10 +10415,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-21T19:39:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012429171.html",
-    "t": "Suurin osa Brysselin lentoaseman lennoista perutaan maanantaina",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-25T18:45:39Z"
@@ -28616,7 +28584,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30332,7 +30300,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30708,7 +30676,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30885,7 +30853,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31016,14 +30984,14 @@
    "headline_en": "Peru landslide death toll jumps as rescue efforts continue",
    "headline_fi": "Perussa taas tuhoisa maanvyöry - joulumatkalaisten pelätään jääneen loukkuun",
    "state": "acceleration",
-   "last_seen": "2026-12-27T16:02:37Z",
+   "last_seen": "2026-12-28T04:23:29Z",
    "weekly": [
     0,
-    3,
-    10,
-    32
+    7,
+    7,
+    31
    ],
-   "this_week": 32,
+   "this_week": 31,
    "velocity": 2.5454545454545454,
    "markets": {
     "de": 3,
@@ -31139,14 +31107,14 @@
    "headline_en": "(EDITORIAL from The Korea Herald on Dec. 24)",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-27T16:02:21Z",
+   "last_seen": "2026-12-28T04:23:15Z",
    "weekly": [
-    12,
-    13,
-    24,
-    201
+    10,
+    18,
+    54,
+    164
    ],
-   "this_week": 201,
+   "this_week": 164,
    "velocity": 13.142857142857142,
    "markets": {
     "de": 5,
@@ -31210,14 +31178,14 @@
    "headline_en": "‘We Have Made History’: The United Nations Finally Appoints Its First Female Leader, But Only Temporarily",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-27T16:02:53Z",
+   "last_seen": "2026-12-28T04:23:43Z",
    "weekly": [
     0,
     0,
-    11,
-    58
+    25,
+    44
    ],
-   "this_week": 58,
+   "this_week": 44,
    "velocity": 5.2727272727272725,
    "markets": {
     "us": 1,
@@ -31640,7 +31608,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31873,7 +31841,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32065,22 +32033,22 @@
    "headline": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
    "headline_en": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-27T16:03:09Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-28T04:23:56Z",
    "weekly": [
     0,
     0,
-    0,
-    20
+    3,
+    17
    ],
-   "this_week": 20,
-   "velocity": 4,
+   "this_week": 17,
+   "velocity": 5.666666666666667,
    "markets": {
     "intl": 4,
     "uk": 2,
     "de": 4
    },
-   "outlets": 8,
+   "outlets": 9,
    "samples": [
     {
      "t": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
@@ -32091,20 +32059,20 @@
      "p": "2026-12-22T16:35:18Z"
     },
     {
-     "t": "Iraq orders probe after 'flagrant violation' drone strike kills four",
-     "u": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-21T23:35:31Z"
-    },
-    {
      "t": "Iran targets Kuwait military base as US drone strike in Iraq kills three Iranians",
      "u": "https://www.independent.co.uk/news/world/middle-east/iran-kuwait-air-base-attack-us-strike-iraq-middle-east-latest-b3106826.html",
      "d": "independent.co.uk",
      "c": "uk",
      "l": "en",
      "p": "2026-12-22T08:35:09Z"
+    },
+    {
+     "t": "Nahost-Konflikt: USA greifen iranische Ziele im Irak an - Irakischer Regierungschef verurteilt Angriff",
+     "u": "https://www.handelsblatt.com/politik/international/nahost-konflikt-usa-greifen-iranische-ziele-im-irak-an-irakischer-regierungschef-verurteilt-angriff/100136895.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-21T16:58:00Z"
     }
    ],
    "abroad_first": "2026-12-21T16:58:00Z",
@@ -32120,34 +32088,25 @@
   "6425": {
    "id": "6425",
    "first_seen": "2026-12-21T12:07:23Z",
-   "headline": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
-   "headline_en": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
+   "headline": "Malaysia's Anwar survives key ally's exit, but tougher tests lie ahead",
+   "headline_en": "Malaysia's Anwar survives key ally's exit, but tougher tests lie ahead",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-27T16:02:23Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-28T04:23:16Z",
    "weekly": [
     0,
     0,
-    0,
-    26
+    10,
+    16
    ],
-   "this_week": 26,
-   "velocity": 5.2,
+   "this_week": 16,
+   "velocity": 1.6,
    "markets": {
-    "us": 1,
-    "intl": 7,
-    "uk": 2
+    "intl": 9,
+    "uk": 1
    },
-   "outlets": 6,
+   "outlets": 4,
    "samples": [
-    {
-     "t": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
-     "u": "https://www.cnbc.com/2026/12/21/malaysia-barisan-nasional-coalition-withdraws-support.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-21T02:45:34Z"
-    },
     {
      "t": "Malaysia's Anwar survives key ally's exit, but tougher tests lie ahead",
      "u": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead",
@@ -32163,10 +32122,18 @@
      "c": "intl",
      "l": "en",
      "p": "2026-12-23T08:54:00Z"
+    },
+    {
+     "t": "Malaysia Defence Minister Khaled Nordin confirms he will resign on Thursday",
+     "u": "https://www.channelnewsasia.com/asia/malaysia-khaled-nordin-resigns-deputy-minister-6733856",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-23T08:54:00Z"
     }
    ],
    "abroad_first": "2026-12-21T00:00:00Z",
-   "markets_abroad": 3,
+   "markets_abroad": 2,
    "subjects": [
     "geopolitics",
     "policy"
@@ -32183,14 +32150,14 @@
    "headline_en": "SpaceX Successfully Snags Starship in First 'Double Catch' Landing",
    "headline_fi": "Spacex sai kantoraketin talteen ja tavoittelee nyt avaruuslentojen historiaa",
    "state": "acceleration",
-   "last_seen": "2026-12-27T16:03:13Z",
+   "last_seen": "2026-12-28T04:24:00Z",
    "weekly": [
     0,
     0,
-    4,
-    44
+    10,
+    38
    ],
-   "this_week": 44,
+   "this_week": 38,
    "velocity": 11,
    "markets": {
     "de": 4,
@@ -32238,7 +32205,7 @@
    "headline_en": "PODCAST: Red Cross HQ, Anthropic's AI agents, UN caretaker and Clint Eastwood",
    "headline_fi": "Trump myymässä arvokorttelin itselleen - ilmiriita",
    "state": "acceleration",
-   "last_seen": "2026-12-27T16:02:59Z",
+   "last_seen": "2026-12-28T04:23:49Z",
    "weekly": [
     0,
     0,
@@ -32308,7 +32275,7 @@
    "headline_en": "Clint Eastwood dead at 96: Tributes to Oscar-winning Hollywood legend - latest updates",
    "headline_fi": "Clint Eastwood on kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:19Z",
+   "last_seen": "2026-12-28T04:23:14Z",
    "weekly": [
     0,
     0,
@@ -32362,7 +32329,7 @@
    "headline_en": "Argentine court convicts six in Diego Maradona homicide trial and gives doctor 10 years | The National",
    "headline_fi": "Kuolleen Diego Maradonan oikeudenkäynti ratkesi - lääkäreille jättimäiset tuomiot",
    "state": "acceleration",
-   "last_seen": "2026-12-27T16:03:10Z",
+   "last_seen": "2026-12-28T04:23:57Z",
    "weekly": [
     0,
     0,
@@ -32417,15 +32384,15 @@
    "headline_en": null,
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-27T16:02:37Z",
+   "last_seen": "2026-12-28T04:23:29Z",
    "weekly": [
     0,
     0,
-    4,
-    24
+    10,
+    18
    ],
-   "this_week": 24,
-   "velocity": 12,
+   "this_week": 18,
+   "velocity": 1.8,
    "markets": {
     "de": 10
    },
@@ -32440,20 +32407,20 @@
      "p": "2026-12-22T13:53:24Z"
     },
     {
-     "t": "Sobotka-Porträt von Erwin Wurm: Wie die ÖVP die Debatte verlor",
-     "u": "https://www.faz.net/aktuell/politik/ausland/sobotka-portraet-von-erwin-wurm-wie-die-oevp-die-debatte-verlor-201798787.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-22T16:46:39Z"
-    },
-    {
      "t": "Trotz Kanzler-Ansage: Sobotka-Bild bleibt, wo es ist",
      "u": "https://www.diepresse.com/41571493/trotz-kanzler-ansage-sobotka-bild-bleibt-wo-es-ist",
      "d": "diepresse.com",
      "c": "de",
      "l": "de",
      "p": "2026-12-22T09:45:36Z"
+    },
+    {
+     "t": "Sobotka-Porträt von Erwin Wurm: Wie die ÖVP die Debatte verlor",
+     "u": "https://www.faz.net/aktuell/politik/ausland/sobotka-portraet-von-erwin-wurm-wie-die-oevp-die-debatte-verlor-201798787.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-22T16:46:39Z"
     }
    ],
    "abroad_first": "2026-12-20T12:19:51Z",
@@ -32547,7 +32514,7 @@
    "headline_en": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
    "headline_fi": "Washington Post: Trumpin hallinto hyväksyi Amerikan Punaisen Ristin päämajan myynnin Trumpin kirjaston säätiölle",
    "state": "emergence",
-   "last_seen": "2026-12-27T16:03:06Z",
+   "last_seen": "2026-12-28T04:23:54Z",
    "weekly": [
     0,
     0,
@@ -32683,16 +32650,16 @@
    "headline": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
    "headline_en": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
    "headline_fi": "Zelenskyi: Ukraina iski ensimmäistä kertaa onnistuneesti omalla ballistisella FP-7-ohjuksellaan",
-   "state": "emergence",
-   "last_seen": "2026-12-27T16:02:42Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-28T04:23:34Z",
    "weekly": [
     0,
     0,
-    0,
-    22
+    1,
+    21
    ],
-   "this_week": 22,
-   "velocity": 4.4,
+   "this_week": 21,
+   "velocity": 21,
    "markets": {
     "intl": 3,
     "fi": 2,
@@ -32874,7 +32841,7 @@
    "headline_en": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-27T16:03:14Z",
+   "last_seen": "2026-12-28T04:24:01Z",
    "weekly": [
     0,
     0,
@@ -32941,7 +32908,7 @@
    "headline_en": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:52Z",
+   "last_seen": "2026-12-28T04:23:42Z",
    "weekly": [
     0,
     0,
@@ -32989,7 +32956,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33103,7 +33070,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33114,7 +33081,7 @@
    "headline_en": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
    "headline_fi": "Kymmeniä jumissa kaivoksessa El Niñon voimistamissa tulvissa Boliviassa",
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:57Z",
+   "last_seen": "2026-12-28T04:23:47Z",
    "weekly": [
     0,
     0,
@@ -33167,7 +33134,7 @@
    "headline_en": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:48Z",
+   "last_seen": "2026-12-28T04:23:39Z",
    "weekly": [
     0,
     0,
@@ -33237,7 +33204,7 @@
    "headline_en": "The Evening: U.S. Plans for Possible Cuba Strikes",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:52Z",
+   "last_seen": "2026-12-28T04:23:42Z",
    "weekly": [
     0,
     0,
@@ -33286,7 +33253,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33297,7 +33264,7 @@
    "headline_en": "Spain to boycott 2027 Eurovision contest over Israel's participation",
    "headline_fi": "Espanja jättää Euroviisut väliin myös ensi vuonna",
    "state": "emergence",
-   "last_seen": "2026-12-27T16:03:01Z",
+   "last_seen": "2026-12-28T04:23:51Z",
    "weekly": [
     0,
     0,
@@ -33366,7 +33333,7 @@
    "headline_en": "Meta ordered to halt sales of smart glasses in the Netherlands",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:38Z",
+   "last_seen": "2026-12-28T04:23:31Z",
    "weekly": [
     0,
     0,
@@ -33419,14 +33386,14 @@
    "headline_en": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-27T16:02:17Z",
+   "last_seen": "2026-12-28T04:23:11Z",
    "weekly": [
-    12,
+    8,
     7,
-    7,
-    26
+    8,
+    25
    ],
-   "this_week": 26,
+   "this_week": 25,
    "velocity": 4.25,
    "markets": {
     "uk": 2,
@@ -33473,7 +33440,7 @@
    "headline_en": "US government sues Roblox for alleged failure to protect children from predators",
    "headline_fi": "Viranomainen haastoi lasten suosiman Roblox-pelialustan oikeuteen",
    "state": "emergence",
-   "last_seen": "2026-12-27T16:03:01Z",
+   "last_seen": "2026-12-28T04:23:50Z",
    "weekly": [
     0,
     0,
@@ -33544,7 +33511,7 @@
    "headline_en": "Serbia's ex-central bank chief Dejan Soskic asked to form next government",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-27T16:03:00Z",
+   "last_seen": "2026-12-28T04:23:50Z",
    "weekly": [
     0,
     0,
@@ -33785,7 +33752,7 @@
    "headline_en": "Mexican vampire horror author arrested after accusation his book inspired murder",
    "headline_fi": "Epäily: Mies luki vampyyriromaanin ja tappoi naisen - kirjailija pidätettiin",
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:55Z",
+   "last_seen": "2026-12-28T04:23:45Z",
    "weekly": [
     0,
     0,
@@ -33840,14 +33807,14 @@
    "headline_en": "US warship spotted off Cuban coast as fears of strike grow",
    "headline_fi": "Trinidad ja Tobago vetää diplomaattinsa Kuubasta",
    "state": "acceleration",
-   "last_seen": "2026-12-27T16:02:19Z",
+   "last_seen": "2026-12-28T04:23:13Z",
    "weekly": [
     0,
-    13,
+    18,
     25,
-    45
+    40
    ],
-   "this_week": 45,
+   "this_week": 40,
    "velocity": 1.6818181818181819,
    "markets": {
     "de": 5,
@@ -33908,14 +33875,14 @@
    "headline_en": "Finland says it shot down a Russian cruise missile that violated its airspace",
    "headline_fi": "Naton Rutte Suomen ohjusselkkauksesta: Jälleen yksi vaarallinen tapaus",
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:16Z",
+   "last_seen": "2026-12-28T04:23:10Z",
    "weekly": [
     0,
     0,
     0,
-    338
+    339
    ],
-   "this_week": 338,
+   "this_week": 339,
    "velocity": 5,
    "markets": {
     "de": 3,
@@ -33976,7 +33943,7 @@
    "headline_en": "Pope Leo XIV decries suffering in Gaza, Sudan and Ukraine in Christmas message | The National",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:38Z",
+   "last_seen": "2026-12-28T04:23:31Z",
    "weekly": [
     0,
     0,
@@ -34045,7 +34012,7 @@
    "headline_en": "King warns against AI eclipsing ‘light of humanity’ in Christmas address",
    "headline_fi": "Kuningas Charlesilta painava varoitus joulupuheessaan",
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:31Z",
+   "last_seen": "2026-12-28T04:23:23Z",
    "weekly": [
     0,
     0,
@@ -34112,7 +34079,7 @@
    "headline_en": "Put people before machines, King Charles and Pope Leo say at Christmas",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:30Z",
+   "last_seen": "2026-12-28T04:23:23Z",
    "weekly": [
     0,
     0,
@@ -34181,14 +34148,14 @@
    "headline_en": "See The Best Christmas Supermoon In 239 Years: The Christmas Night Sky",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-27T16:02:51Z",
+   "last_seen": "2026-12-28T04:23:41Z",
    "weekly": [
     2,
-    1,
+    2,
     4,
-    17
+    16
    ],
-   "this_week": 17,
+   "this_week": 16,
    "velocity": 4.25,
    "markets": {
     "us": 5,
@@ -34286,7 +34253,7 @@
    "headline_en": "DR Congo floods kill at least 115 in Kinshasa",
    "headline_fi": "Yli sata ihmistä kuollut Kongon demokraattisen tasavallan tulvissa",
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:22Z",
+   "last_seen": "2026-12-28T04:23:15Z",
    "weekly": [
     0,
     0,
@@ -34457,7 +34424,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34546,25 +34513,42 @@
    "headline": "Kryssningspassagerare filmade amerikanskt krigsfartyg utanför Kuba",
    "headline_en": "Fears grow US will launch strikes on Cuba after Communist leader vows ‘hell on Earth for any invader’",
    "headline_fi": "Yhdysvallat harjoittelee Kuuban lähellä kireässä tilanteessa",
-   "state": "emergence",
-   "last_seen": "2026-12-27T16:02:19Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-28T04:23:14Z",
    "weekly": [
     0,
     0,
-    0,
-    20
+    1,
+    19
    ],
-   "this_week": 20,
-   "velocity": 2.2,
+   "this_week": 19,
+   "velocity": 19,
    "markets": {
-    "se": 1,
-    "de": 4,
-    "uk": 2,
+    "se": 2,
+    "uk": 3,
     "fi": 1,
-    "intl": 2
+    "de": 1,
+    "intl": 2,
+    "us": 1
    },
-   "outlets": 9,
+   "outlets": 8,
    "samples": [
+    {
+     "t": "Kryssningspassagerare filmade amerikanskt krigsfartyg utanför Kuba",
+     "u": "https://www.svt.se/nyheter/utrikes/krigsfartyg-siktat-utanfor-kubas-kust-trump-vi-far-se-vad-som-hander",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-26T09:19:44Z"
+    },
+    {
+     "t": "Fears grow US will launch strikes on Cuba after Communist leader vows ‘hell on Earth for any invader’",
+     "u": "https://www.independent.co.uk/news/world/americas/cuba-us-guantanamo-trump-attacks-b3107037.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-22T14:10:00Z"
+    },
     {
      "t": "USA genomför militärövning nära Kuba",
      "u": "https://www.dn.se/direkt/2026-12-22/usa-genomfor-militarovning-nara-kuba/",
@@ -34572,26 +34556,10 @@
      "c": "se",
      "l": "sv",
      "p": "2026-12-22T08:15:11Z"
-    },
-    {
-     "t": "US-Militär hält Manöver nahe Kuba ab: Die Spannungen nehmen zu",
-     "u": "https://www.diepresse.com/41571102/us-militaer-haelt-manoever-nahe-kuba-ab-die-spannungen-nehmen-zu",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-22T07:00:30Z"
-    },
-    {
-     "t": "US-Militär führt Übungen bei Kuba durch",
-     "u": "https://www.faz.net/aktuell/politik/ausland/us-militaer-fuehrt-uebungen-bei-kuba-durch-accg-201800980.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-23T05:45:21Z"
     }
    ],
    "abroad_first": "2026-12-22T07:00:30Z",
-   "markets_abroad": 4,
+   "markets_abroad": 5,
    "subjects": [
     "geopolitics"
    ],
@@ -34616,7 +34584,7 @@
    "headline_en": "US warship spotted off Cuba coast sparks military strike fears",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:17Z",
+   "last_seen": "2026-12-28T04:23:12Z",
    "weekly": [
     0,
     0,
@@ -34685,7 +34653,7 @@
    "headline_en": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:16Z",
+   "last_seen": "2026-12-28T04:23:11Z",
    "weekly": [
     0,
     0,
@@ -34733,7 +34701,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34743,18 +34711,18 @@
    "headline": "Syrian mother, daughter stuck at Munich Airport amid asylum dispute",
    "headline_en": "Syrian mother, daughter stuck at Munich Airport amid asylum dispute",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-27T16:02:22Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-28T04:23:16Z",
    "weekly": [
     0,
     0,
-    0,
-    23
+    2,
+    21
    ],
-   "this_week": 23,
-   "velocity": 1.4,
+   "this_week": 21,
+   "velocity": 10.5,
    "markets": {
-    "de": 7
+    "de": 10
    },
    "outlets": 5,
    "samples": [
@@ -34767,20 +34735,20 @@
      "p": "2026-12-22T15:24:14Z"
     },
     {
-     "t": "München: Einreise verweigert, Abschiebung gescheitert - Syrerin und Tochter sitzen am Flughafen fest",
-     "u": "https://www.welt.de/politik/deutschland/article6b2927519418357c2b2fb450/muenchen-einreise-verweigert-abschiebung-gescheitert-syrerin-und-tochter-sitzen-am-flughafen-fest.html",
+     "t": "Nach Wochen im Transit: Mutter und Tochter nach Syrien abgeschoben - Pro Asyl fordert Rückholung",
+     "u": "https://www.welt.de/vermischtes/article6b2f8e595a25007e0a36bc43/nach-wochen-im-transit-mutter-und-tochter-nach-syrien-abgeschoben-pro-asyl-fordert-rueckholung.html",
      "d": "welt.de",
      "c": "de",
      "l": "de",
-     "p": "2026-12-21T13:44:32Z"
+     "p": "2026-12-26T10:30:23Z"
     },
     {
-     "t": "München: Syrerin und Tochter harren seit Wochen im Flughafen aus - UN fordert sofortige Einreise",
-     "u": "https://www.welt.de/politik/deutschland/article6b2d40b85a25007e0a36a793/muenchen-syrerin-und-tochter-harren-seit-wochen-im-flughafen-aus-un-fordert-sofortige-einreise.html",
+     "t": "Entgegen UN-Forderung: Bundespolizei scheitert, Syrerin und Tochter abzuschieben - Linken-Politikerin fordert Blockade",
+     "u": "https://www.welt.de/politik/deutschland/article6b2ea8175a25007e0a36b522/entgegen-un-forderung-bundespolizei-scheitert-syrerin-und-tochter-abzuschieben-linken-politikerin-fordert-blockade.html",
      "d": "welt.de",
      "c": "de",
      "l": "de",
-     "p": "2026-12-24T16:54:17Z"
+     "p": "2026-12-25T17:56:47Z"
     }
    ],
    "abroad_first": "2026-12-21T13:44:32Z",
@@ -34795,7 +34763,7 @@
    "headline_en": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
    "headline_fi": "Nigeriassa lähes 20 ihmistä tallautui kuoliaaksi jonottaessaan ruoka-apua",
    "state": "emergence",
-   "last_seen": "2026-12-27T16:02:23Z",
+   "last_seen": "2026-12-28T04:23:16Z",
    "weekly": [
     0,
     0,
@@ -34898,7 +34866,69 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-28T00:30:56Z",
+   "checked": "2026-12-28T06:30:58Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6783": {
+   "id": "6783",
+   "first_seen": "2026-12-28T04:23:48Z",
+   "headline": "Oil falls on Trump comments ruling out immediate Iran action",
+   "headline_en": "Oil falls on Trump comments ruling out immediate Iran action",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-28T04:23:48Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    14
+   ],
+   "this_week": 14,
+   "velocity": 2.8,
+   "markets": {
+    "intl": 6,
+    "us": 1,
+    "de": 2,
+    "uk": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Oil falls on Trump comments ruling out immediate Iran action",
+     "u": "https://www.channelnewsasia.com/business/oil-falls-trump-comments-ruling-out-immediate-iran-action-6735236",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-24T01:52:25Z"
+    },
+    {
+     "t": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+     "u": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-24T04:29:25Z"
+    },
+    {
+     "t": "Oil falls as Trump rules out immediate Iran action",
+     "u": "https://www.channelnewsasia.com/business/oil-falls-trump-rules-out-immediate-iran-action-6735236",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-24T01:52:25Z"
+    }
+   ],
+   "abroad_first": "2026-12-23T01:57:59Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics",
+    "sustainability",
+    "business",
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-12-28T06:30:58Z",
    "check_how": "url",
    "check_error": null
   }
