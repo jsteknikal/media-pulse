@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-27T21:15:57Z",
+  "last_run": "2026-12-28T00:30:56Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -28616,7 +28616,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-27T18:01:21Z",
+   "checked": "2026-12-28T00:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30332,7 +30332,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-27T11:31:05Z",
+   "checked": "2026-12-28T00:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30708,7 +30708,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-27T18:01:21Z",
+   "checked": "2026-12-28T00:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30885,7 +30885,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-27T18:01:21Z",
+   "checked": "2026-12-28T00:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31640,7 +31640,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-27T18:01:21Z",
+   "checked": "2026-12-28T00:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31873,7 +31873,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-27T18:01:21Z",
+   "checked": "2026-12-28T00:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32989,7 +32989,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-27T18:01:21Z",
+   "checked": "2026-12-28T00:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33103,7 +33103,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-27T18:01:21Z",
+   "checked": "2026-12-28T00:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33286,7 +33286,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-27T18:01:21Z",
+   "checked": "2026-12-28T00:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34457,7 +34457,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-27T11:31:05Z",
+   "checked": "2026-12-28T00:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34733,7 +34733,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-27T18:01:21Z",
+   "checked": "2026-12-28T00:30:56Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34841,6 +34841,66 @@
    "markets_abroad": 3,
    "subjects": [],
    "relevant": false
+  },
+  "6453": {
+   "id": "6453",
+   "first_seen": "2026-12-21T12:08:11Z",
+   "headline": "Venezuela verkündet \"größte Amnestie-Aktion\" der Geschichte",
+   "headline_en": "Venezuela grants amnesty to more than 1,000 detainees",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-21T12:08:11Z",
+   "weekly": [
+    0,
+    1,
+    1,
+    14
+   ],
+   "this_week": 14,
+   "velocity": 14,
+   "markets": {
+    "de": 4,
+    "uk": 2,
+    "es": 1,
+    "intl": 2
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Venezuela verkündet \"größte Amnestie-Aktion\" der Geschichte",
+     "u": "https://www.dw.com/de/venezuela-verk%C3%BCndet-gr%C3%B6%C3%9Fte-amnestie-aktion-der-geschichte/a-80229040",
+     "d": "dw.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T12:06:09Z"
+    },
+    {
+     "t": "Venezuela grants amnesty to more than 1,000 detainees",
+     "u": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1000-detainees/a-80225744",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-15T04:16:28Z"
+    },
+    {
+     "t": "Venezuela: Übergangspräsidentin Delcy Rodríguez begnadigt über 1000 Gefangene",
+     "u": "https://www.spiegel.de/ausland/venezuela-uebergangspraesidentin-delcy-rodriguez-begnadigt-ueber-1000-gefangene-a-4932ff2a-b38f-456b-87db-1990b1a84bde",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-15T06:18:00Z"
+    }
+   ],
+   "abroad_first": "2026-12-15T00:41:35Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "policy",
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-28T00:30:56Z",
+   "check_how": "url",
+   "check_error": null
   }
  }
 }
