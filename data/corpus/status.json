@@ -1,17 +1,13 @@
 {
- "last_run": "2026-12-28T00:01:11Z",
+ "last_run": "2026-12-28T00:15:00Z",
  "source": "corpus-api",
- "high_water": "2026-12-27T21:39:54Z",
+ "high_water": "2026-12-28T00:13:05Z",
  "recent": {
-  "c1b88cbb8c6a": "2026-12-27T21:39:53Z",
-  "6fe080accc26": "2026-12-27T21:39:53Z",
-  "2b974fff624d": "2026-12-27T21:39:54Z",
-  "5d260e97f5ea": "2026-12-27T21:39:54Z",
-  "b8ac93195de2": "2026-12-27T21:39:54Z"
+  "c46a8c6cf153": "2026-12-28T00:13:05Z"
  },
  "pages": 1,
- "received": 5,
- "tagged": 0,
+ "received": 6,
+ "tagged": 1,
  "rebuilt": false,
  "markets": [
   "de",
