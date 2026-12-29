@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-29T16:45:48Z",
+  "last_run": "2026-12-29T20:01:20Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 42,
+  "similar_left": 28,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -7934,9 +7934,6 @@
   "3924": {
    "id": "3924",
    "first_seen": "2026-11-16T10:00:32Z",
-   "headline": "Helmareiden sunnuntain ja maanantain mediatilaisuuksien haastateltavat",
-   "headline_en": null,
-   "headline_fi": "Palloliiton päätös osoitti: Mika Lehkosuo sai määrätä ehdot",
    "state": "acceleration",
    "last_seen": "2026-11-29T19:19:13Z",
    "weekly": [
@@ -7951,7 +7948,6 @@
     "fi": 10
    },
    "outlets": 5,
-   "samples": [],
    "abroad_first": "2026-11-16T10:00:32Z",
    "markets_abroad": 0,
    "subjects": [
@@ -8240,9 +8236,6 @@
   "4063": {
    "id": "4063",
    "first_seen": "2026-11-18T11:05:29Z",
-   "headline": "Näin vaaratiedotetesti eteni radiossa - taustalta kuului rummutusta",
-   "headline_en": "Finland to sound emergency alert on every phone at noon",
-   "headline_fi": "Näin vaaratiedotetesti eteni radiossa - taustalta kuului rummutusta",
    "state": "acceleration",
    "last_seen": "2026-11-29T19:19:38Z",
    "weekly": [
@@ -8257,7 +8250,6 @@
     "fi": 10
    },
    "outlets": 4,
-   "samples": [],
    "abroad_first": "2026-11-18T11:05:29Z",
    "markets_abroad": 0,
    "subjects": [],
@@ -9766,9 +9758,6 @@
   "4280": {
    "id": "4280",
    "first_seen": "2026-11-23T14:36:29Z",
-   "headline": "Ukraine versenkt russische Korvette in Libyen",
-   "headline_en": "What do we know about the strike on Libya's Benghazi port? | The National",
-   "headline_fi": "Ukrainan epäillään iskeneen Venäjän sotalaivaan Libyassa sunnuntaina",
    "state": "acceleration",
    "last_seen": "2026-11-29T19:19:17Z",
    "weekly": [
@@ -9785,32 +9774,6 @@
     "fi": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Ukraine versenkt russische Korvette in Libyen",
-     "u": "https://www.faz.net/aktuell/politik/ukraine/ukraine-versenkt-russische-korvette-in-libyen-201708575.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T14:34:57Z"
-    },
-    {
-     "t": "Russisches Kriegsschiff im Mittelmeer \"versenkt\" - Ukraine reklamiert Wasserdrohnen-Angriff für sich",
-     "u": "https://www.welt.de/politik/ausland/article6b03c6c25842ff528b9e46ed/russisches-kriegsschiff-im-mittelmeer-versenkt-ukraine-reklamiert-wasserdrohnen-angriff-fuer-sich.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-23T05:05:21Z"
-    },
-    {
-     "t": "Russland kündigt \"schmerzvolle Folgen\" für Ukraine an - Selenskyj veröffentlicht dramatisches Video",
-     "u": "https://www.welt.de/politik/ausland/article6b04274f172877701c06fcb0/russland-kuendigt-schmerzvolle-folgen-fuer-ukraine-an-selenskyj-veroeffentlicht-dramatisches-video.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-23T12:13:39Z"
-    }
-   ],
    "abroad_first": "2026-11-22T11:23:00Z",
    "markets_abroad": 2,
    "subjects": [
@@ -9822,10 +9785,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-22T16:44:23Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/7-10109177",
-    "t": "Ryskt krigsfartyg angripet i hamn i Libyen",
-    "s": 0.85
+    "d": "yle.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-23T16:30:54Z"
@@ -10325,9 +10285,6 @@
   "4364": {
    "id": "4364",
    "first_seen": "2026-11-24T15:12:01Z",
-   "headline": "Russia 'plan to launch satellite with nuclear weapon into space by end of the year'",
-   "headline_en": "Russia 'plan to launch satellite with nuclear weapon into space by end of the year'",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-29T19:19:22Z",
    "weekly": [
@@ -10344,32 +10301,6 @@
     "intl": 2
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Russia 'plan to launch satellite with nuclear weapon into space by end of the year'",
-     "u": "https://www.independent.co.uk/news/world/europe/russia-satellite-nuclear-weapon-space-b3089665.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T10:42:36Z"
-    },
-    {
-     "t": "Will Russland eine Atombombe im All stationieren?",
-     "u": "https://www.dw.com/de/atombombe-im-all-was-russland-vorhaben-soll-und-was-das-f%C3%BCr-den-westen-bedeutet/a-80026072",
-     "d": "dw.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-23T19:43:31Z"
-    },
-    {
-     "t": "Russland soll Atomwaffe im Weltraum vorbereiten",
-     "u": "https://www.diepresse.com/41480946/russland-soll-atomwaffe-im-weltraum-vorbereiten",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-23T06:31:18Z"
-    }
-   ],
    "abroad_first": "2026-11-23T06:31:18Z",
    "markets_abroad": 3,
    "subjects": [
@@ -10382,10 +10313,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-23T12:33:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012431183.html",
-    "t": "Naton tiedustelupalvelut uskovat, että Venäjä aikoo laukaista avaruuteen ydinaseella varustetun satelliitin",
-    "s": 0.877
+    "d": "is.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-24T17:45:45Z"
@@ -10393,9 +10321,6 @@
   "4344": {
    "id": "4344",
    "first_seen": "2026-11-24T15:11:49Z",
-   "headline": "From Symantec to Zscaler, the biggest cybersecurity acquisitions",
-   "headline_en": "From Symantec to Zscaler, the biggest cybersecurity acquisitions",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-29T19:21:11Z",
    "weekly": [
@@ -10412,32 +10337,6 @@
     "de": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "From Symantec to Zscaler, the biggest cybersecurity acquisitions",
-     "u": "https://www.reuters.com/legal/litigation/symantec-zscaler-biggest-cybersecurity-acquisitions-2026-11-23/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T16:57:15Z"
-    },
-    {
-     "t": "Two Major Cybersecurity Firms to Combine in $44 Billion Deal",
-     "u": "https://www.nytimes.com/2026/11/23/business/crowdstrike-zscaler-cybersecurity.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-23T13:08:05Z"
-    },
-    {
-     "t": "CrowdStrike buys Zscaler in €40 billion cybersecurity deal",
-     "u": "https://www.euronews.com/2026/11/23/crowdstrike-buys-zscaler-in-40-billion-cybersecurity-deal",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T12:52:23Z"
-    }
-   ],
    "abroad_first": "2026-11-23T00:00:00Z",
    "markets_abroad": 3,
    "subjects": [
@@ -10450,10 +10349,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-23T14:35:00Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/e725c0c3-f687-41d9-8f2c-48b5502247e8",
-    "t": "PÖRSSIT: Jensen Huang villitsi Wall Streetin",
-    "s": 0.901
+    "d": "kauppalehti.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-24T17:45:45Z"
@@ -10461,9 +10357,6 @@
   "4359": {
    "id": "4359",
    "first_seen": "2026-11-24T15:11:58Z",
-   "headline": "Russland-Flagge soll bei Sportevents in EU verboten werden",
-   "headline_en": "EU proposes package of Russian sports sanctions, visa bans, and a Krygyzstan crypto blockade",
-   "headline_fi": "EU: Raju isku Venäjälle",
    "state": "acceleration",
    "last_seen": "2026-11-29T19:19:52Z",
    "weekly": [
@@ -10481,32 +10374,6 @@
     "fi": 2
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Russland-Flagge soll bei Sportevents in EU verboten werden",
-     "u": "https://www.nzz.ch/international/eu-kommission-will-russland-flagge-an-sportveranstaltungen-verbieten-ld.10072625",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-23T16:10:55Z"
-    },
-    {
-     "t": "EU proposes package of Russian sports sanctions, visa bans, and a Krygyzstan crypto blockade",
-     "u": "https://kyivindependent.com/eu-proposes-package-of-russian-sports-sanctions-visa-bans-and-a-krygyzstan-crypto-blockade/",
-     "d": "kyivindependent.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T15:12:37Z"
-    },
-    {
-     "t": "EU moves to ban Russian flags at sports events under new sanctions",
-     "u": "https://www.scmp.com/news/world/europe/article/3375530/eu-moves-ban-russian-flags-sports-events-under-new-sanctions",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T21:15:30Z"
-    }
-   ],
    "abroad_first": "2026-11-23T15:12:37Z",
    "markets_abroad": 3,
    "subjects": [
@@ -10520,10 +10387,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-23T16:42:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/urheilu/art-2000012432516.html",
-    "t": "EU: Raju isku Venäjälle",
-    "s": 0.876
+    "d": "is.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-24T17:45:45Z"
@@ -10531,9 +10395,6 @@
   "4342": {
    "id": "4342",
    "first_seen": "2026-11-24T15:11:47Z",
-   "headline": "Zelenskyy praises 'exemplary' drone operation that sank Russian warship in a Libyan port",
-   "headline_en": "Zelenskyy praises 'exemplary' drone operation that sank Russian warship in a Libyan port",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-29T19:19:21Z",
    "weekly": [
@@ -10551,32 +10412,6 @@
     "us": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Russisches Kriegsschiff im Mittelmeer \"versenkt\" - Ukraine reklamiert Wasserdrohnen-Angriff für sich",
-     "u": "https://www.welt.de/politik/ausland/article6b03c6c25842ff528b9e46ed/russisches-kriegsschiff-im-mittelmeer-versenkt-ukraine-reklamiert-wasserdrohnen-angriff-fuer-sich.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-23T05:05:21Z"
-    },
-    {
-     "t": "Zelenskyy praises 'exemplary' drone operation that sank Russian warship in a Libyan port",
-     "u": "https://www.hellenicshippingnews.com/zelenskyy-praises-exemplary-drone-operation-that-sank-russian-warship-in-a-libyan-port/",
-     "d": "hellenicshippingnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T22:00:23Z"
-    },
-    {
-     "t": "Ukraine confirms it used naval drones to strike two Russian ships off Libya",
-     "u": "https://www.theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T11:42:51Z"
-    }
-   ],
    "abroad_first": "2026-11-23T04:00:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -10588,10 +10423,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-23T01:57:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/maailma/art-2000012430302.html",
-    "t": "Ukrainan epäillään iskeneen Venäjän sotalaivaan Libyassa sunnuntaina",
-    "s": 0.863
+    "d": "hs.fi"
    },
    "fi_count": 4,
    "arrived_at": "2026-11-24T17:45:45Z"
@@ -10700,9 +10532,6 @@
   "4336": {
    "id": "4336",
    "first_seen": "2026-11-24T15:11:43Z",
-   "headline": "Manchester's Co-op Live arena evacuated after apparent tear gas incident at Don Toliver concert",
-   "headline_en": "Manchester's Co-op Live arena evacuated after apparent tear gas incident at Don Toliver concert",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-29T19:19:55Z",
    "weekly": [
@@ -10718,32 +10547,6 @@
     "us": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Manchester's Co-op Live arena evacuated after apparent tear gas incident at Don Toliver concert",
-     "u": "https://www.theguardian.com/uk-news/2026/nov/23/manchester-co-op-live-arena-evacuated-tear-gas-don-toliver-concert",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T03:27:53Z"
-    },
-    {
-     "t": "‘Unknown substance’ released at US rapper’s Manchester gig could be linked to robberies, police say",
-     "u": "https://www.independent.co.uk/news/uk/home-news/don-toliver-unknown-substance-manchester-police-b3090941.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T19:01:36Z"
-    },
-    {
-     "t": "Substance released at Don Toliver concert could be linked to robberies, police say",
-     "u": "https://www.bbc.com/news/articles/cqrmgvnzwrm3o",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T19:15:46Z"
-    }
-   ],
    "abroad_first": "2026-11-23T00:07:19Z",
    "markets_abroad": 2,
    "subjects": [],
@@ -10752,9 +10555,6 @@
   "4375": {
    "id": "4375",
    "first_seen": "2026-11-24T15:12:08Z",
-   "headline": "Liedon romahtanut silta puretaan - näin paljon se maksaa",
-   "headline_en": "Six fall into Aura River after suspension bridge collapses",
-   "headline_fi": "Liedon romahtanut silta puretaan - näin paljon se maksaa",
    "state": "acceleration",
    "last_seen": "2026-11-29T19:20:32Z",
    "weekly": [
@@ -10769,7 +10569,6 @@
     "fi": 10
    },
    "outlets": 4,
-   "samples": [],
    "abroad_first": "2026-11-24T15:12:08Z",
    "markets_abroad": 0,
    "subjects": [],
@@ -10825,9 +10624,6 @@
   "4393": {
    "id": "4393",
    "first_seen": "2026-11-25T03:48:26Z",
-   "headline": "Police investigating bomb threats against schools in Germany and Denmark",
-   "headline_en": "Police investigating bomb threats against schools in Germany and Denmark",
-   "headline_fi": "Satoja pommiuhkauksia kouluihin Saksassa ja Tanskassa",
    "state": "acceleration",
    "last_seen": "2026-11-29T19:21:11Z",
    "weekly": [
@@ -10846,32 +10642,6 @@
     "de": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Police investigating bomb threats against schools in Germany and Denmark",
-     "u": "https://www.aljazeera.com/news/2026/11/23/police-investigating-bomb-threats-against-schools-in-germany-and-denmark",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T15:07:59Z"
-    },
-    {
-     "t": "European schools targeted in latest wave of bomb threats",
-     "u": "https://www.independent.co.uk/news/world/europe/school-bomb-threats-germany-denmark-b3089758.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T10:57:54Z"
-    },
-    {
-     "t": "Police investigate 'death awaits you' bomb threats in Denmark and Germany | The National",
-     "u": "https://www.thenationalnews.com/news/europe/2026/11/23/police-investigate-death-awaits-you-bomb-threats-in-denmark-and-germany/",
-     "d": "thenationalnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T11:33:36Z"
-    }
-   ],
    "abroad_first": "2026-11-23T10:39:42Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -11360,9 +11130,6 @@
   "4328": {
    "id": "4328",
    "first_seen": "2026-11-24T15:11:38Z",
-   "headline": "Iran carries out flogging of singer who performed without hijab",
-   "headline_en": "Iran carries out flogging of singer who performed without hijab",
-   "headline_fi": "Iran ruoski ilman hijabia esiintyneen 29-vuotiaan laulajan",
    "state": "emergence",
    "last_seen": "2026-11-29T19:19:09Z",
    "weekly": [
@@ -11382,32 +11149,6 @@
     "de": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Iran carries out flogging of singer who performed without hijab",
-     "u": "https://www.euronews.com/2026/11/23/iran-carries-out-flogging-of-singer-who-performed-without-hijab",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T18:29:34Z"
-    },
-    {
-     "t": "Iran flogs singer Parastoo Ahmadi for performing without headscarf",
-     "u": "https://www.aljazeera.com/news/2026/11/23/iran-flogs-singer-parastoo-ahmadi-for-performing-without-headscarf",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T20:41:56Z"
-    },
-    {
-     "t": "Iranian Singer Receives 74 Lashes for Performing With No Hijab",
-     "u": "https://www.nytimes.com/2026/11/24/world/middleeast/iran-singer-parastoo-ahmadi-flogging-lashes.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-24T12:34:52Z"
-    }
-   ],
    "abroad_first": "2026-11-23T13:04:00Z",
    "markets_abroad": 5,
    "subjects": [
@@ -11418,9 +11159,6 @@
   "4343": {
    "id": "4343",
    "first_seen": "2026-11-24T15:11:48Z",
-   "headline": "Turkey: Istanbul 'lion hunt' ends with no big cat found after all",
-   "headline_en": "Turkey: Istanbul 'lion hunt' ends with no big cat found after all",
-   "headline_fi": "Leijonaoperaatio Istanbulissa päättyi yllätykseen",
    "state": "emergence",
    "last_seen": "2026-11-29T19:21:03Z",
    "weekly": [
@@ -11438,32 +11176,6 @@
     "us": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Turkey: Istanbul 'lion hunt' ends with no big cat found after all",
-     "u": "https://www.dw.com/en/turkey-istanbul-lion-hunt-ends-with-no-big-cat-found-after-all/a-80020913",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-23T16:05:51Z"
-    },
-    {
-     "t": "Istanbul 'lion hunt' ends after no big cat found after all",
-     "u": "https://www.dw.com/en/istanbul-lion-hunt-ends-with-no-big-cat-found-after-all/a-80020913",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-23T16:05:51Z"
-    },
-    {
-     "t": "Turkish officials say animal spotted in Istanbul woods was not a lion",
-     "u": "https://www.independent.co.uk/news/world/europe/istanbul-lion-sighting-island-turkey-b3090387.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T07:48:30Z"
-    }
-   ],
    "abroad_first": "2026-11-23T09:35:15Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -12343,9 +12055,6 @@
   "4426": {
    "id": "4426",
    "first_seen": "2026-11-25T15:57:19Z",
-   "headline": "At least 490,000 Russian soldiers killed in Ukraine, data leak reveals",
-   "headline_en": "At least 490,000 Russian soldiers killed in Ukraine, data leak reveals",
-   "headline_fi": "Venäläismediat: Jopa 720 000 Venäjän sotilasta kuollut sodassa",
    "state": "acceleration",
    "last_seen": "2026-11-29T19:19:19Z",
    "weekly": [
@@ -12364,32 +12073,6 @@
     "fi": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "At least 490,000 Russian soldiers killed in Ukraine, data leak reveals",
-     "u": "https://www.euronews.com/2026/11/24/at-least-490000-russian-soldiers-killed-in-ukraine-rosstat-data-leak-reveals",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T14:25:03Z"
-    },
-    {
-     "t": "Russian war death toll likely near 700,000, media reports after studying leaked government data",
-     "u": "https://kyivindependent.com/russian-war-death-toll-likely-near-700-000-media-reports-after-studying-leaked-government-data/",
-     "d": "kyivindependent.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T17:55:17Z"
-    },
-    {
-     "t": "Russia breaks yearly troop losses record in Ukraine at 432,519 casualties, General Staff says",
-     "u": "https://kyivindependent.com/russia-breaks-yearly-troop-losses-record-in-ukraine-at-432-519-casualties-general-staff-says/",
-     "d": "kyivindependent.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T15:37:52Z"
-    }
-   ],
    "abroad_first": "2026-11-23T17:55:17Z",
    "markets_abroad": 4,
    "subjects": [
@@ -12403,10 +12086,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-23T19:52:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012432668.html",
-    "t": "Tuore arvio: Yli 700 000 venäläistä kuollut sodassa",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-26T19:30:54Z"
@@ -12505,9 +12185,6 @@
   "4518": {
    "id": "4518",
    "first_seen": "2026-11-26T16:46:36Z",
-   "headline": "Mariella Frostrup’s Loose Women colleague ‘triggered’ by I’m A Celeb bust-up with AJ Odudu",
-   "headline_en": "Mariella Frostrup’s Loose Women colleague ‘triggered’ by I’m A Celeb bust-up with AJ Odudu",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-29T19:19:44Z",
    "weekly": [
@@ -12522,32 +12199,6 @@
     "uk": 10
    },
    "outlets": 2,
-   "samples": [
-    {
-     "t": "Mariella Frostrup’s Loose Women colleague ‘triggered’ by I’m A Celeb bust-up with AJ Odudu",
-     "u": "https://www.independent.co.uk/arts-entertainment/tv/news/mariella-frostrup-aj-odudu-im-a-celeb-judi-love-b3090152.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T18:00:51Z"
-    },
-    {
-     "t": "I'm a psychologist and Mariella Frostrup's jungle row shows us something important",
-     "u": "https://www.independent.co.uk/life-style/mariella-frostrup-aj-odudu-aggressive-older-women-b3090701.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T15:51:55Z"
-    },
-    {
-     "t": "'The brains of a pea and the mouth of diarrhoea!' It's the wildest I'm a Celebrity spats",
-     "u": "https://www.theguardian.com/tv-and-radio/2026/nov/23/wildest-im-a-celebrity-spats-mariella-frostrup-john-fashanu-lady-colin-campbell",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-23T16:29:02Z"
-    }
-   ],
    "abroad_first": "2026-11-23T10:03:09Z",
    "markets_abroad": 1,
    "subjects": [],
@@ -13329,9 +12980,6 @@
   "4360": {
    "id": "4360",
    "first_seen": "2026-11-24T15:11:59Z",
-   "headline": "U.S. reaffirms alliance cooperation after S. Korea's Lee picks new foreign, unification ministers, spy chief",
-   "headline_en": "U.S. reaffirms alliance cooperation after S. Korea's Lee picks new foreign, unification ministers, spy chief",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-29T19:20:26Z",
    "weekly": [
@@ -13346,32 +12994,6 @@
     "intl": 10
    },
    "outlets": 3,
-   "samples": [
-    {
-     "t": "U.S. reaffirms alliance cooperation after S. Korea's Lee picks new foreign, unification ministers, spy chief",
-     "u": "https://en.yna.co.kr/view/AEN20261125000200315",
-     "d": "en.yna.co.kr",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T15:51:57Z"
-    },
-    {
-     "t": "(EDITORIAL from Korea JoongAng Daily on Nov. 24)",
-     "u": "https://en.yna.co.kr/view/AEN20261124000900315",
-     "d": "en.yna.co.kr",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T22:08:06Z"
-    },
-    {
-     "t": "South Korean president nominates 5 people for top government posts",
-     "u": "https://www.channelnewsasia.com/watch/south-korean-president-nominates-5-people-top-government-posts-6574911",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T12:39:54Z"
-    }
-   ],
    "abroad_first": "2026-11-23T06:23:23Z",
    "markets_abroad": 1,
    "subjects": [
@@ -13675,9 +13297,6 @@
   "4687": {
    "id": "4687",
    "first_seen": "2026-11-28T06:19:59Z",
-   "headline": "Nyt kuohuu: Ulos jätetty Ari Luusua valittaa",
-   "headline_en": null,
-   "headline_fi": "Nyt kuohuu: Ulos jätetty Ari Luusua valittaa",
    "state": "acceleration",
    "last_seen": "2026-11-29T19:19:09Z",
    "weekly": [
@@ -13693,16 +13312,6 @@
     "se": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Längdskidor: Ari Luusua gjorde succé efter dopningsavstängning - blev inte uttagen till världscupen",
-     "u": "https://www.svt.se/sport/langdskidor/ari-luusua-gjorde-succe-efter-dopningsavstangning-blev-inte-uttagen-till-varldscupen",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-24T21:22:53Z"
-    }
-   ],
    "abroad_first": "2026-11-24T21:22:53Z",
    "markets_abroad": 1,
    "subjects": [],
@@ -13711,9 +13320,6 @@
   "4688": {
    "id": "4688",
    "first_seen": "2026-11-28T06:20:03Z",
-   "headline": "The network of greed behind Hong Kong's deadliest fire in decades | South China Morning Post",
-   "headline_en": "The network of greed behind Hong Kong's deadliest fire in decades | South China Morning Post",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-29T19:20:24Z",
    "weekly": [
@@ -13730,32 +13336,6 @@
     "us": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "The network of greed behind Hong Kong's deadliest fire in decades | South China Morning Post",
-     "u": "https://www.scmp.com/video/scmp-explains/3375765/network-greed-behind-hong-kongs-deadliest-fire-decades",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T01:54:51Z"
-    },
-    {
-     "t": "One year on from Hong Kong’s devastating Tai Po high-rise inferno, families still wait for justice",
-     "u": "https://www.independent.co.uk/asia/china/hong-kong-tai-po-fire-deaths-anniversary-b3090323.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T04:25:42Z"
-    },
-    {
-     "t": "A year of grief: Tai Po fire residents on coping with loss and trying to move on",
-     "u": "https://www.scmp.com/news/hong-kong/society/article/3375345/year-grief-tai-po-fire-residents-coping-loss-and-trying-move",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-22T02:30:06Z"
-    }
-   ],
    "abroad_first": "2026-11-22T02:30:06Z",
    "markets_abroad": 3,
    "subjects": [
@@ -30470,7 +30050,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30647,7 +30227,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30776,22 +30356,21 @@
    "first_seen": "2026-12-15T07:09:34Z",
    "headline": "Erdrutsch in San Gabán: \"Die Lage ist sehr kritisch\" - Mehr als 60 Menschen sterben bei Schlammlawine in Peru",
    "headline_en": "Peru landslide death toll jumps as rescue efforts continue",
-   "headline_fi": "Perussa taas tuhoisa maanvyöry - joulumatkalaisten pelätään jääneen loukkuun",
+   "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:57:01Z",
+   "last_seen": "2026-12-29T17:06:52Z",
    "weekly": [
     0,
     8,
     11,
-    26
+    28
    ],
-   "this_week": 26,
+   "this_week": 28,
    "velocity": 2.5454545454545454,
    "markets": {
     "de": 3,
     "uk": 2,
-    "intl": 3,
-    "fi": 1
+    "intl": 4
    },
    "outlets": 9,
    "samples": [
@@ -31402,7 +30981,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31635,7 +31214,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32066,25 +31645,25 @@
    "id": "6534",
    "first_seen": "2026-12-23T13:35:17Z",
    "headline": "News kompakt: Hollywood trauert um Clint Eastwood",
-   "headline_en": "Clint Eastwood dead at 96: Tributes to Oscar-winning Hollywood legend - latest updates",
-   "headline_fi": "Clint Eastwood on kuollut",
+   "headline_en": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+   "headline_fi": "Hollywood suree Clint Eastwoodia - Arnold Schwarzeneggerilta liikuttava kirjoitus: \"Idolistani tuli kaverini\"",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:52Z",
+   "last_seen": "2026-12-29T17:06:33Z",
    "weekly": [
     0,
     0,
     0,
-    87
+    88
    ],
-   "this_week": 87,
-   "velocity": 16.8,
+   "this_week": 88,
+   "velocity": 17.6,
    "markets": {
     "de": 3,
-    "uk": 2,
-    "intl": 3,
+    "intl": 2,
+    "uk": 3,
     "fi": 2
    },
-   "outlets": 10,
+   "outlets": 9,
    "samples": [
     {
      "t": "News kompakt: Hollywood trauert um Clint Eastwood",
@@ -32095,20 +31674,20 @@
      "p": "2026-12-23T08:00:36Z"
     },
     {
-     "t": "Clint Eastwood dead at 96: Tributes to Oscar-winning Hollywood legend - latest updates",
-     "u": "https://www.independent.co.uk/arts-entertainment/films/news/clint-eastwood-death-tributes-age-cause-latest-b3107408.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-12-23T06:22:16Z"
-    },
-    {
      "t": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
      "u": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
      "d": "aljazeera.com",
      "c": "intl",
      "l": "en",
      "p": "2026-12-23T05:32:08Z"
+    },
+    {
+     "t": "Clint Eastwood dead at 96: Tributes to Oscar-winning Hollywood legend - latest updates",
+     "u": "https://www.independent.co.uk/arts-entertainment/films/news/clint-eastwood-death-tributes-age-cause-latest-b3107408.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-23T06:22:16Z"
     }
    ],
    "abroad_first": "2026-12-23T01:47:08Z",
@@ -32441,18 +32020,18 @@
   "6539": {
    "id": "6539",
    "first_seen": "2026-12-23T13:35:20Z",
-   "headline": "Ukrainekrieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland",
+   "headline": "Försvarsexpert om Ukrainas missil: \"Skapar rysk osäkerhet",
    "headline_en": "Ukraine hit first Russian target with homegrown ballistic missile, Zelenskyy says",
    "headline_fi": "Zelenskyi: Ukraina iski ensimmäistä kertaa onnistuneesti omalla ballistisella FP-7-ohjuksellaan",
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:56:32Z",
+   "last_seen": "2026-12-29T17:06:27Z",
    "weekly": [
     0,
     0,
     14,
-    23
+    25
    ],
-   "this_week": 23,
+   "this_week": 25,
    "velocity": 21,
    "markets": {
     "intl": 3,
@@ -32702,7 +32281,7 @@
    "headline_en": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:57:10Z",
+   "last_seen": "2026-12-29T17:07:18Z",
    "weekly": [
     0,
     0,
@@ -32750,25 +32329,25 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
   "6603": {
    "id": "6603",
    "first_seen": "2026-12-24T14:22:34Z",
-   "headline": "Tältä näyttää ohjuksen putoamispaikalla",
+   "headline": "Wladimir Putin räumt gegenüber Finnlands Präsident Stubb Luftraumverletzung ein",
    "headline_en": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
    "headline_fi": "Tältä näyttää ohjuksen putoamispaikalla",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:32Z",
+   "last_seen": "2026-12-29T17:06:26Z",
    "weekly": [
     0,
     0,
     0,
-    391
+    470
    ],
-   "this_week": 391,
+   "this_week": 470,
    "velocity": 78.2,
    "markets": {
     "fi": 4,
@@ -32880,7 +32459,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32891,7 +32470,7 @@
    "headline_en": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
    "headline_fi": "Kymmeniä jumissa kaivoksessa El Niñon voimistamissa tulvissa Boliviassa",
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:57:13Z",
+   "last_seen": "2026-12-29T17:07:22Z",
    "weekly": [
     0,
     0,
@@ -32940,18 +32519,18 @@
   "6618": {
    "id": "6618",
    "first_seen": "2026-12-24T14:22:42Z",
-   "headline": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen - China droht mit Gegenmaßnahmen",
+   "headline": "News kompakt: Trump meldet US-Angriff auf Ziele in Kuba",
    "headline_en": "Stocks hesitant as US bill to curb China's chip access casts shadow",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-28T16:33:15Z",
+   "last_seen": "2026-12-29T17:06:27Z",
    "weekly": [
-    10,
-    18,
-    57,
-    201
+    13,
+    16,
+    123,
+    188
    ],
-   "this_week": 201,
+   "this_week": 188,
    "velocity": 3.526315789473684,
    "markets": {
     "de": 2,
@@ -33013,7 +32592,7 @@
    "headline_en": "Sales Report",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:57:09Z",
+   "last_seen": "2026-12-29T17:07:18Z",
    "weekly": [
     0,
     0,
@@ -33062,7 +32641,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33073,7 +32652,7 @@
    "headline_en": "Spain to boycott 2027 Eurovision contest over Israel's participation",
    "headline_fi": "Espanja jättää Euroviisut väliin myös ensi vuonna",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:49Z",
+   "last_seen": "2026-12-29T17:07:00Z",
    "weekly": [
     0,
     0,
@@ -33142,7 +32721,7 @@
    "headline_en": "Meta ordered to halt sales of smart glasses in the Netherlands",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T04:57:02Z",
+   "last_seen": "2026-12-29T17:07:11Z",
    "weekly": [
     0,
     0,
@@ -33205,18 +32784,18 @@
   "6673": {
    "id": "6673",
    "first_seen": "2026-12-25T15:00:42Z",
-   "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "headline": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
    "headline_en": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:56:35Z",
+   "last_seen": "2026-12-29T17:06:29Z",
    "weekly": [
-    8,
+    7,
     5,
     8,
-    34
+    60
    ],
-   "this_week": 34,
+   "this_week": 60,
    "velocity": 4.375,
    "markets": {
     "uk": 3,
@@ -33347,14 +32926,14 @@
    "headline_en": "Serbia's ex-central bank chief Dejan Soskic asked to form next government",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:37Z",
+   "last_seen": "2026-12-29T17:06:38Z",
    "weekly": [
     0,
     0,
     0,
-    20
+    21
    ],
-   "this_week": 20,
+   "this_week": 21,
    "velocity": 3,
    "markets": {
     "de": 6,
@@ -33639,58 +33218,56 @@
   "5848": {
    "id": "5848",
    "first_seen": "2026-12-13T05:33:07Z",
-   "headline": "US-Kriegsschiff vor Kubas Küste gesichtet",
-   "headline_en": "US warship spotted off Cuban coast as fears of strike grow",
-   "headline_fi": "Trinidad ja Tobago vetää diplomaattinsa Kuubasta",
+   "headline": "USA:s grannar manar till lugn efter Kuba-attack",
+   "headline_en": "Donald Trump orders strike on Cuba",
+   "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:56:31Z",
+   "last_seen": "2026-12-29T17:06:25Z",
    "weekly": [
-    0,
-    19,
-    29,
-    58
+    1,
+    21,
+    51,
+    579
    ],
-   "this_week": 58,
-   "velocity": 1.6818181818181819,
+   "this_week": 579,
+   "velocity": 11.352941176470589,
    "markets": {
-    "de": 5,
-    "fi": 1,
-    "se": 2,
-    "intl": 1
+    "se": 1,
+    "uk": 5,
+    "de": 2,
+    "intl": 2
    },
-   "outlets": 9,
+   "outlets": 7,
    "samples": [
     {
-     "t": "USA: Droht Kuba an Weihnachten eine US-Invasion?",
-     "u": "https://www.handelsblatt.com/politik/international/usa-droht-kuba-an-weihnachten-eine-us-invasion/100279460.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-21T17:11:57Z"
+     "t": "USA:s grannar manar till lugn efter Kuba-attack",
+     "u": "https://www.di.se/nyheter/usa-s-grannar-manar-till-lugn-efter-kuba-attack/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-29T04:37:18Z"
     },
     {
-     "t": "Regimekonflikt: USA wollen binnen Wochen über Militäreinsatz in Kuba entscheiden",
-     "u": "https://www.zeit.de/politik/ausland/2026-12/militaereinsatz-kuba-usa-donald-trump-marco-rubio",
-     "d": "zeit.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-25T02:21:36Z"
+     "t": "Donald Trump orders strike on Cuba",
+     "u": "https://www.bbc.co.uk/newsround/articles/c8vgg9z00dy2o",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-28T10:26:42Z"
     },
     {
-     "t": "Ein Staatsstreich über die Feiertage? Trump soll vor einer militärischen Intervention in Kuba stehen",
-     "u": "https://www.nzz.ch/international/ein-staatsstreich-ueber-die-feiertage-trump-soll-vor-einer-militaerischen-intervention-in-kuba-stehen-ld.10098757",
-     "d": "nzz.ch",
+     "t": "Kuba: Trump meldet \"Präzisionsangriff\" auf Inselstaat - Waffen und Marinewerft zerstört",
+     "u": "https://www.welt.de/politik/ausland/article6b320c6bd4ca574e749cbab4/kuba-trump-meldet-praezisionsangriff-auf-inselstaat-waffen-und-marinewerft-zerstoert.html",
+     "d": "welt.de",
      "c": "de",
      "l": "de",
-     "p": "2026-12-22T04:30:00Z"
+     "p": "2026-12-28T12:12:33Z"
     }
    ],
    "abroad_first": "2026-12-13T05:33:07Z",
-   "markets_abroad": 3,
-   "subjects": [
-    "geopolitics"
-   ],
-   "relevant": true,
+   "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false,
    "checked": "2026-12-26T16:38:29Z",
    "check_how": "url",
    "check_error": null,
@@ -33776,10 +33353,10 @@
    "id": "6728",
    "first_seen": "2026-12-26T15:29:38Z",
    "headline": "Pope Leo urges awakening of the world's conscience in Christmas message",
-   "headline_en": "Pope Leo XIV decries suffering in Gaza, Sudan and Ukraine in Christmas message | The National",
+   "headline_en": "Pope Leo urges awakening of the world's conscience in Christmas message",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:47Z",
+   "last_seen": "2026-12-29T17:06:58Z",
    "weekly": [
     0,
     0,
@@ -33787,15 +33364,23 @@
     23
    ],
    "this_week": 23,
-   "velocity": 4.2,
+   "velocity": 4.6,
    "markets": {
-    "de": 4,
     "intl": 4,
+    "de": 4,
     "uk": 1,
     "se": 1
    },
    "outlets": 10,
    "samples": [
+    {
+     "t": "Pope Leo urges awakening of the world's conscience in Christmas message",
+     "u": "https://www.scmp.com/news/world/europe/article/3379382/pope-leo-urges-awakening-worlds-conscience-christmas-message",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-26T06:00:07Z"
+    },
     {
      "t": "Weihnachten: Papst Leo XIV. mahnt in Weihnachtsbotschaft mehr Menschlichkeit an",
      "u": "https://www.spiegel.de/panorama/weihnachten-papst-leo-xiv-mahnt-in-weihnachtsbotschaft-mehr-menschlichkeit-an-a-35b0d384-c551-4346-a337-a0572729edc5",
@@ -33811,14 +33396,6 @@
      "c": "intl",
      "l": "en",
      "p": "2026-12-25T13:10:07Z"
-    },
-    {
-     "t": "Pope Leo XIV prays for Gaza, Sudan, Ukraine in Christmas blessing",
-     "u": "https://www.euronews.com/2026/12/25/pope-leo-xiv-prays-for-gaza-sudan-ukraine-in-traditional-christmas-blessing",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-25T12:35:01Z"
     }
    ],
    "abroad_first": "2026-12-25T11:32:42Z",
@@ -33848,7 +33425,7 @@
    "headline_en": "King warns against AI eclipsing ‘light of humanity’ in Christmas address",
    "headline_fi": "Kuningas Charlesilta painava varoitus joulupuheessaan",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:58Z",
+   "last_seen": "2026-12-29T17:07:08Z",
    "weekly": [
     0,
     0,
@@ -33856,7 +33433,7 @@
     20
    ],
    "this_week": 20,
-   "velocity": 3.8,
+   "velocity": 4,
    "markets": {
     "uk": 3,
     "us": 1,
@@ -33915,7 +33492,7 @@
    "headline_en": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:56:47Z",
+   "last_seen": "2026-12-29T17:06:59Z",
    "weekly": [
     0,
     0,
@@ -33981,10 +33558,10 @@
    "id": "6595",
    "first_seen": "2026-12-23T13:35:58Z",
    "headline": "A Christmas Supermoon Rises Tonight - Here's Exactly When To See It",
-   "headline_en": "See The Best Christmas Supermoon In 239 Years: The Christmas Night Sky",
+   "headline_en": "A Christmas Supermoon Rises Tonight - Here's Exactly When To See It",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:57:08Z",
+   "last_seen": "2026-12-29T17:07:17Z",
    "weekly": [
     2,
     2,
@@ -33992,29 +33569,14 @@
     13
    ],
    "this_week": 13,
-   "velocity": 4.25,
+   "velocity": 1.8571428571428572,
    "markets": {
-    "us": 5,
-    "uk": 5
+    "us": 2,
+    "uk": 7,
+    "intl": 1
    },
-   "outlets": 5,
+   "outlets": 6,
    "samples": [
-    {
-     "t": "See The Best Christmas Supermoon In 239 Years: The Christmas Night Sky",
-     "u": "https://www.forbes.com/sites/jamiecartereurope/2026/12/22/see-the-best-christmas-supermoon-in-239-years-the-christmas-night-sky/",
-     "d": "forbes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-22T00:00:00Z"
-    },
-    {
-     "t": "Closest Full Moon In 8 Years Arrives On Christmas Eve: This Week's Sky",
-     "u": "https://www.forbes.com/sites/jamiecartereurope/2026/12/21/closest-full-moon-in-8-years-arrives-on-christmas-eve-this-weeks-sky/",
-     "d": "forbes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-21T00:00:00Z"
-    },
     {
      "t": "A Christmas Supermoon Rises Tonight - Here's Exactly When To See It",
      "u": "https://www.forbes.com/sites/jamiecartereurope/2026/12/23/a-christmas-supermoon-rises-tonight--heres-exactly-when-to-see-it/",
@@ -34022,10 +33584,26 @@
      "c": "us",
      "l": "en",
      "p": "2026-12-23T00:00:00Z"
+    },
+    {
+     "t": "Final and biggest supermoon of 2026 brightens night sky around the world",
+     "u": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo",
+     "d": "bbc.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-24T02:24:17Z"
+    },
+    {
+     "t": "In Photos: 2026's Biggest, Best And Final Supermoon -- A 239-Year Event",
+     "u": "https://www.forbes.com/sites/jamiecartereurope/2026/12/24/in-photos-2026s-biggest-best-and-final-supermoon---a-239-year-event/",
+     "d": "forbes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-24T00:00:00Z"
     }
    ],
    "abroad_first": "2026-12-21T00:00:00Z",
-   "markets_abroad": 2,
+   "markets_abroad": 3,
    "subjects": [],
    "relevant": false
   },
@@ -34089,7 +33667,7 @@
    "headline_en": "DR Congo floods kill at least 115 in Kinshasa",
    "headline_fi": "Yli sata ihmistä kuollut Kongon demokraattisen tasavallan tulvissa",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:55Z",
+   "last_seen": "2026-12-29T17:07:04Z",
    "weekly": [
     0,
     0,
@@ -34419,7 +33997,7 @@
    "headline_en": "US warship spotted off Cuba coast sparks military strike fears",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:43Z",
+   "last_seen": "2026-12-29T17:06:56Z",
    "weekly": [
     0,
     0,
@@ -34552,18 +34130,18 @@
   "6696": {
    "id": "6696",
    "first_seen": "2026-12-25T15:00:59Z",
-   "headline": "Nach Wochen im Transit: Mutter und Tochter nach Syrien abgeschoben - Pro Asyl fordert Rückholung",
+   "headline": "Abschiebung nach Syrien: Mutter und vierjährige Tochter zurückgebracht - Pro Asyl fordert Rückholung",
    "headline_en": "Syrian mother, daughter stuck at Munich Airport amid asylum dispute",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:56:49Z",
+   "last_seen": "2026-12-29T17:06:42Z",
    "weekly": [
     0,
     0,
     3,
-    26
+    27
    ],
-   "this_week": 26,
+   "this_week": 27,
    "velocity": 10.5,
    "markets": {
     "de": 10
@@ -34604,10 +34182,10 @@
    "id": "6719",
    "first_seen": "2026-12-26T15:29:30Z",
    "headline": "De vinner årets \"På spåret",
-   "headline_en": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+   "headline_en": "Nigeria: Christmas Day stampede leaves many dead",
    "headline_fi": "Nigeriassa lähes 20 ihmistä tallautui kuoliaaksi jonottaessaan ruoka-apua",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:37Z",
+   "last_seen": "2026-12-29T17:06:38Z",
    "weekly": [
     0,
     0,
@@ -34615,38 +34193,38 @@
     22
    ],
    "this_week": 22,
-   "velocity": 2,
+   "velocity": 4.4,
    "markets": {
+    "de": 6,
     "us": 1,
-    "intl": 2,
-    "de": 3,
+    "intl": 1,
     "fi": 1
    },
    "outlets": 7,
    "samples": [
     {
-     "t": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-     "u": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-12-25T22:45:40Z"
-    },
-    {
-     "t": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-     "u": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-25T23:26:01Z"
-    },
-    {
-     "t": "Nigeria: Christmas Day stampede leaves many dead",
-     "u": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330",
-     "d": "dw.com",
+     "t": "Nigeria: Etwa 40 Menschen sterben bei Gedränge um Spendenausgabe",
+     "u": "https://www.spiegel.de/ausland/nigeria-etwa-40-menschen-sterben-bei-gedraenge-um-spendenausgabe-a-45371ed9-07e2-47ce-8bd5-b64463a18aff",
+     "d": "spiegel.de",
      "c": "de",
-     "l": "en",
-     "p": "2026-12-25T18:50:19Z"
+     "l": "de",
+     "p": "2026-12-26T17:44:00Z"
+    },
+    {
+     "t": "Tragödie beim traditionellen Weihnachtsbesuch: Etwa 40 Tote bei Gedränge um Essensspenden in Nigeria",
+     "u": "https://www.tagesspiegel.de/internationales/dpa-tragodie-beim-traditionellen-weihnachtsbesuch-etwa-40-tote-bei-gedrange-um-essensspenden-in-nigeria-16453727.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-26T17:24:00Z"
+    },
+    {
+     "t": "Nigeria: Dutzende Menschen sterben bei Massenpaniken während weihnachtlicher Essensausgabe",
+     "u": "https://www.welt.de/vermischtes/article6b2fed0763317b0431e5b1cd/nigeria-dutzende-menschen-sterben-bei-massenpaniken-waehrend-weihnachtlicher-essensausgabe.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-26T17:26:49Z"
     }
    ],
    "abroad_first": "2026-12-25T14:50:16Z",
@@ -34721,7 +34299,7 @@
    "headline_en": "Oil falls on Trump comments ruling out immediate Iran action",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T04:57:14Z",
+   "last_seen": "2026-12-29T17:07:23Z",
    "weekly": [
     0,
     0,
@@ -34772,7 +34350,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34832,7 +34410,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34962,7 +34540,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35021,7 +34599,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35032,7 +34610,7 @@
    "headline_en": "Man in France allegedly throws twin babies from third-floor window",
    "headline_fi": "Miehen epäillään heittäneen pienet kaksosvauvat asunnon ikkunasta Pariisissa",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:51Z",
+   "last_seen": "2026-12-29T17:07:02Z",
    "weekly": [
     0,
     0,
@@ -35314,7 +34892,7 @@
    "headline_en": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:40Z",
+   "last_seen": "2026-12-29T17:06:54Z",
    "weekly": [
     0,
     0,
@@ -35473,7 +35051,7 @@
    "headline_en": "Poland and Finland report new Russian military airspace violations",
    "headline_fi": "Venäläinen drooni loukkasi Puolan ilmatilaa",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:40Z",
+   "last_seen": "2026-12-29T17:06:54Z",
    "weekly": [
     0,
     0,
@@ -35541,7 +35119,7 @@
    "headline_en": "'This is an urgent moment': OpenAI chief Sam Altman calls for greater AI oversight",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:33Z",
+   "last_seen": "2026-12-29T17:06:33Z",
    "weekly": [
     0,
     0,
@@ -35590,7 +35168,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35601,14 +35179,14 @@
    "headline_en": "Serbia's student-backed Saicic projected to win presidential election",
    "headline_fi": "Opiskelijaliikkeen ehdokas saamassa murskavoiton presidentinvaaleissa",
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:56:34Z",
+   "last_seen": "2026-12-29T17:06:35Z",
    "weekly": [
-    6,
-    1,
+    8,
     2,
-    40
+    6,
+    60
    ],
-   "this_week": 40,
+   "this_week": 60,
    "velocity": 20.5,
    "markets": {
     "de": 5,
@@ -35655,14 +35233,14 @@
    "headline_en": null,
    "headline_fi": "Asiantuntija täpinöissään Nuorten Leijonien MM-avauksesta: \"Näytti paremmalta kuin osasin edes ajatella",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:34Z",
+   "last_seen": "2026-12-29T17:06:30Z",
    "weekly": [
     0,
     0,
     0,
-    22
+    34
    ],
-   "this_week": 22,
+   "this_week": 34,
    "velocity": 4.4,
    "markets": {
     "fi": 9,
@@ -35691,14 +35269,14 @@
    "headline_en": null,
    "headline_fi": "Äiti ja poika ammuttiin Tukholmassa",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:45Z",
+   "last_seen": "2026-12-29T17:06:44Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    20
    ],
-   "this_week": 18,
+   "this_week": 20,
    "velocity": 3.6,
    "markets": {
     "se": 3,
@@ -35739,18 +35317,18 @@
   "6792": {
    "id": "6792",
    "first_seen": "2026-12-28T16:33:18Z",
-   "headline": "Cameroon: Many killed in Tiakola concert crush",
+   "headline": "Mindestens 21 Tote bei Gedränge vor Rap-Konzert in Kamerun",
    "headline_en": "Cameroon: Many killed in Tiakola concert crush",
    "headline_fi": "Suositun räppärin keikka sai järkyttävän käänteen - 21 kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:36Z",
+   "last_seen": "2026-12-29T17:06:37Z",
    "weekly": [
     0,
     0,
     0,
-    17
+    22
    ],
-   "this_week": 17,
+   "this_week": 22,
    "velocity": 3.4,
    "markets": {
     "de": 4,
@@ -35796,21 +35374,21 @@
    "first_seen": "2026-12-23T13:35:55Z",
    "headline": "BB-taloon astuu 14 asukasta - mukana manipuloija ja entinen liigatason salibandypelaaja",
    "headline_en": null,
-   "headline_fi": "Ensimmäiset vinkit BB-asukkaista - mukana manipuloija ja ex-liigatason salibandyn pelaaja",
+   "headline_fi": "BB-taloon astuu 14 asukasta - mukana manipuloija ja entinen liigatason salibandypelaaja",
    "state": "acceleration",
-   "last_seen": "2026-12-28T16:33:20Z",
+   "last_seen": "2026-12-29T17:06:41Z",
    "weekly": [
     0,
     1,
-    5,
-    14
+    8,
+    17
    ],
-   "this_week": 14,
-   "velocity": 2.6666666666666665,
+   "this_week": 17,
+   "velocity": 2.125,
    "markets": {
-    "fi": 8
+    "fi": 10
    },
-   "outlets": 3,
+   "outlets": 2,
    "samples": [],
    "abroad_first": "2026-12-23T13:35:55Z",
    "markets_abroad": 0,
@@ -35871,7 +35449,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-29T13:45:48Z",
+   "checked": "2026-12-29T20:01:20Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35882,7 +35460,7 @@
    "headline_en": "US judge halts Trump administration's bid to expel Somali refugees",
    "headline_fi": "Yhdysvaltain liittovaltion tuomari esti Trumpin hallinnon karkotussuunnitelmat",
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:38Z",
+   "last_seen": "2026-12-29T17:06:53Z",
    "weekly": [
     0,
     0,
@@ -35937,14 +35515,14 @@
    "headline_en": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T04:56:41Z",
+   "last_seen": "2026-12-29T17:06:41Z",
    "weekly": [
     0,
     0,
     0,
-    13
+    18
    ],
-   "this_week": 13,
+   "this_week": 18,
    "velocity": 1,
    "markets": {
     "intl": 3,
@@ -36003,7 +35581,7 @@
    "headline_en": "Serbia's student-backed Saicic projected to win presidential election",
    "headline_fi": "Korruptiota vastustava noviisi nousemassa valtaan: Serbiassa äänestetään presidentistä",
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:56:44Z",
+   "last_seen": "2026-12-29T17:06:57Z",
    "weekly": [
     8,
     1,
@@ -36170,14 +35748,14 @@
    "headline_en": "Major winter storm disrupts US Christmas travel",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T04:57:09Z",
+   "last_seen": "2026-12-29T17:06:30Z",
    "weekly": [
     0,
     0,
     0,
-    11
+    12
    ],
-   "this_week": 11,
+   "this_week": 12,
    "velocity": 2.2,
    "markets": {
     "intl": 3,
@@ -36269,6 +35847,423 @@
    ],
    "abroad_first": "2026-12-24T09:36:22Z",
    "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
+  },
+  "6531": {
+   "id": "6531",
+   "first_seen": "2026-12-23T01:26:53Z",
+   "headline": "Spannungen USA-Kuba: US-Kriegsschiff vor Kuba: US-Militär hält sich bedeckt",
+   "headline_en": "Cuba Strikes",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-29T17:06:29Z",
+   "weekly": [
+    5,
+    14,
+    34,
+    52
+   ],
+   "this_week": 52,
+   "velocity": 1.5294117647058822,
+   "markets": {
+    "de": 6,
+    "us": 3,
+    "uk": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Spannungen USA-Kuba: US-Kriegsschiff vor Kuba: US-Militär hält sich bedeckt",
+     "u": "https://www.handelsblatt.com/politik/international/spannungen-usa-kuba-us-kriegsschiff-vor-kuba-us-militaer-haelt-sich-bedeckt/100280314.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-26T10:52:36Z"
+    },
+    {
+     "t": "US-Militär führt Übungen bei Kuba durch",
+     "u": "https://www.faz.net/aktuell/politik/ausland/us-militaer-fuehrt-uebungen-bei-kuba-durch-accg-201800980.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-23T05:45:21Z"
+    },
+    {
+     "t": "Cuba Strikes",
+     "u": "https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-28T11:48:01Z"
+    }
+   ],
+   "abroad_first": "2026-12-23T00:52:16Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-29T20:01:20Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-21T21:59:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/ulkomaat/art-2000012495977.html",
+    "t": "Kiina jyrähtää Yhdysvalloille - lupaa tukea Kuubaa",
+    "s": 0.846
+   },
+   "fi_count": 6,
+   "arrived_at": "2026-12-29T20:01:20Z"
+  },
+  "6824": {
+   "id": "6824",
+   "first_seen": "2026-12-29T17:06:28Z",
+   "headline": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
+   "headline_en": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
+   "headline_fi": "Venäjän ulkomaantiedustelu kommentoi ohjuksia: \"Jos Nato hyökkää, iskemme ensin tutka-asemiin Puolassa ja Romaniassa",
+   "state": "emergence",
+   "last_seen": "2026-12-29T17:06:28Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 3,
+   "markets": {
+    "intl": 2,
+    "uk": 2,
+    "de": 4,
+    "us": 1,
+    "fi": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
+     "u": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-28T13:31:22Z"
+    },
+    {
+     "t": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+     "u": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-28T02:12:43Z"
+    },
+    {
+     "t": "Putin 'apologizes' to Finland for Russian missile incursion",
+     "u": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-28T19:26:29Z"
+    }
+   ],
+   "abroad_first": "2026-12-27T19:59:08Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-29T20:01:20Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-28T15:20:46Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20264237",
+    "t": "Venäjän ulkomaantiedustelu kommentoi ohjuksia: \"Jos Nato hyökkää, iskemme ensin tutka-asemiin Puolassa ja Romaniassa",
+    "s": null
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-29T20:01:20Z"
+  },
+  "6804": {
+   "id": "6804",
+   "first_seen": "2026-12-28T16:33:28Z",
+   "headline": "Travel chaos grips Beirut as Hezbollah renews blockades | The National",
+   "headline_en": "Travel chaos grips Beirut as Hezbollah renews blockades | The National",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-29T17:06:35Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    13
+   ],
+   "this_week": 13,
+   "velocity": 2.2,
+   "markets": {
+    "intl": 5,
+    "de": 3,
+    "se": 1,
+    "uk": 1
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Travel chaos grips Beirut as Hezbollah renews blockades | The National",
+     "u": "https://www.thenationalnews.com/news/mena/2026/12/27/travel-chaos-grips-beirut-as-hezbollah-renews-blockades/",
+     "d": "thenationalnews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-27T19:11:12Z"
+    },
+    {
+     "t": "Hezbollah warns commander's killing will have 'dangerous consequences'",
+     "u": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-27T18:26:19Z"
+    },
+    {
+     "t": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "u": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-27T10:53:16Z"
+    }
+   ],
+   "abroad_first": "2026-12-27T04:04:00Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-29T20:01:20Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6829": {
+   "id": "6829",
+   "first_seen": "2026-12-29T17:06:32Z",
+   "headline": "Iran hat Botschaft aus Washington erhalten, hält sie aber für irrelevant",
+   "headline_en": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-29T17:06:32Z",
+   "weekly": [
+    0,
+    0,
+    1,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 12,
+   "markets": {
+    "de": 3,
+    "intl": 3,
+    "us": 3,
+    "uk": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Iran hat Botschaft aus Washington erhalten, hält sie aber für irrelevant",
+     "u": "https://www.spiegel.de/ausland/iran-hat-botschaft-aus-washington-erhalten-haelt-sie-aber-fuer-irrelevant-a-7af58468-4615-40a3-96d4-f3f9e93f34d0",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-28T17:43:00Z"
+    },
+    {
+     "t": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+     "u": "https://www.channelnewsasia.com/business/brent-futures-edge-lower-hopes-us-iran-talks-offset-tanker-attacks-6738951",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-28T02:23:48Z"
+    },
+    {
+     "t": "Iran Says No Talks With Washington Until Naval Blockade Ends",
+     "u": "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/",
+     "d": "gcaptain.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-28T15:23:51Z"
+    }
+   ],
+   "abroad_first": "2026-12-27T20:02:27Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-29T20:01:20Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6823": {
+   "id": "6823",
+   "first_seen": "2026-12-29T17:06:28Z",
+   "headline": "At least two dead, several missing in western Germany building collapse",
+   "headline_en": "At least two dead, several missing in western Germany building collapse",
+   "headline_fi": "Asuintalo romahti Saksassa - 11 kateissa, videolla lohduton näky raunioilta",
+   "state": "emergence",
+   "last_seen": "2026-12-29T17:06:28Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    52
+   ],
+   "this_week": 52,
+   "velocity": 10.4,
+   "markets": {
+    "intl": 1,
+    "de": 5,
+    "fi": 1,
+    "se": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "At least two dead, several missing in western Germany building collapse",
+     "u": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-29T03:20:50Z"
+    },
+    {
+     "t": "Meinung: News des Tages: Angriff der USA auf Kuba, Hauseinsturz in Leverkusen, WWF-Artenliste zu Gewinnern und Verlierern 2026",
+     "u": "https://www.spiegel.de/politik/deutschland/news-des-tages-angriff-der-usa-auf-kuba-hauseinsturz-in-leverkusen-wwf-artenliste-zu-gewinnern-und-verlierern-2026-a-717f3b3d-1170-49dc-aca8-a33c8fb63472",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-28T17:11:00Z"
+    },
+    {
+     "t": "Germany: One dead, several missing after apartment building collapses",
+     "u": "https://www.dw.com/en/germany-one-dead-several-missing-after-apartment-building-collapses/a-80303577",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-28T08:53:29Z"
+    }
+   ],
+   "abroad_first": "2026-12-28T05:52:00Z",
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "6825": {
+   "id": "6825",
+   "first_seen": "2026-12-29T17:06:29Z",
+   "headline": "US strikes Cuba and warns it against retaliation | The National",
+   "headline_en": "US strikes Cuba and warns it against retaliation | The National",
+   "headline_fi": "Kohteina droonivarastot",
+   "state": "emergence",
+   "last_seen": "2026-12-29T17:06:29Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    24
+   ],
+   "this_week": 24,
+   "velocity": 4.8,
+   "markets": {
+    "intl": 1,
+    "de": 4,
+    "uk": 2,
+    "fi": 2,
+    "se": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "US strikes Cuba and warns it against retaliation | The National",
+     "u": "https://www.thenationalnews.com/news/us/2026/12/28/us-destroys-cuban-military-facility-and-naval-shipyard/",
+     "d": "thenationalnews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-28T11:26:08Z"
+    },
+    {
+     "t": "USA greifen Kuba an: Trump meldet \"Präzisionsschlag\" - ein Kuba-Botschafter sieht \"kriminellen Akt",
+     "u": "https://www.tagesspiegel.de/internationales/liveblog/usa-greifen-kuba-an-trump-meldet-prazisionsschlag--ein-kuba-botschafter-sieht-kriminellen-akt-16456344.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-28T08:58:00Z"
+    },
+    {
+     "t": "Now Trump's gangsters have come for Cuba. But this new shakedown is far riskier than he thinks | Simon Tisdall",
+     "u": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-28T13:05:23Z"
+    }
+   ],
+   "abroad_first": "2026-12-28T08:56:46Z",
+   "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
+  },
+  "6774": {
+   "id": "6774",
+   "first_seen": "2026-12-27T16:02:34Z",
+   "headline": "Ermittler prüfen nach Schüssen in Therme Verbindung zu Organisierter Kriminalität",
+   "headline_en": "Shots fired at German luxury spa: Man seriously injured",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-29T17:06:43Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 1.8,
+   "markets": {
+    "de": 8,
+    "intl": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Bad Saarow: Mann durch Schüsse in Therme schwer verletzt",
+     "u": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/bad-saarow-mann-durch-schuesse-in-therme-schwer-verletzt-accg-201806086.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-26T10:04:06Z"
+    },
+    {
+     "t": "Bad Saarow: Schüsse in Therme - Unbekannte flüchten in Bademänteln",
+     "u": "https://www.spiegel.de/panorama/justiz/bad-saarow-schuesse-in-therme-unbekannte-fluechten-in-bademaenteln-a-c85ac604-2344-42f1-b5d9-c1d28b51d04a",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-26T09:15:00Z"
+    },
+    {
+     "t": "Bad Saarow: Unbekannte schießen in Wellnessanlage auf Gast - mögliche Täter flüchten in Bademänteln",
+     "u": "https://www.welt.de/vermischtes/kriminalitaet/article6b2f82a1a11b8fcd3184950a/bad-saarow-unbekannte-schiessen-in-wellnessanlage-auf-gast-moegliche-taeter-fluechten-in-bademaenteln.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-26T09:14:49Z"
+    }
+   ],
+   "abroad_first": "2026-12-26T09:14:49Z",
+   "markets_abroad": 2,
    "subjects": [],
    "relevant": false
   }
