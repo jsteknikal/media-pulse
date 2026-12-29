@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-29T10:45:46Z",
+  "last_run": "2026-12-29T13:45:48Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -30470,7 +30470,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30647,7 +30647,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31402,7 +31402,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31635,7 +31635,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32750,7 +32750,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32880,7 +32880,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33062,7 +33062,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34772,7 +34772,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34832,7 +34832,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34962,7 +34962,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35021,7 +35021,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35590,7 +35590,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35871,7 +35871,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-29T07:45:45Z",
+   "checked": "2026-12-29T13:45:48Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36047,6 +36047,228 @@
    ],
    "abroad_first": "2026-12-26T18:06:00Z",
    "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "6613": {
+   "id": "6613",
+   "first_seen": "2026-12-24T14:22:38Z",
+   "headline": "Mobilität: Toyota ist auf Wachstumskurs - Möglicher Einstieg bei Nissan",
+   "headline_en": "Toyota and Nissan in talks on tie-up, Nikkei says",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-29T04:57:14Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    11
+   ],
+   "this_week": 11,
+   "velocity": 2.2,
+   "markets": {
+    "de": 3,
+    "intl": 6,
+    "us": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Mobilität: Toyota ist auf Wachstumskurs - Möglicher Einstieg bei Nissan",
+     "u": "https://www.handelsblatt.com/unternehmen/industrie/mobilitaet-toyota-ist-auf-wachstumskurs-moeglicher-einstieg-bei-nissan/100279943.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-23T10:07:55Z"
+    },
+    {
+     "t": "Business-Liveticker: Quantum Systems bekommt neuen Chef",
+     "u": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-quantum-systems-bekommt-neuen-chef-faz-200452404.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-23T17:50:21Z"
+    },
+    {
+     "t": "Toyota and Nissan in talks on tie-up, Nikkei says",
+     "u": "https://www.channelnewsasia.com/business/toyota-and-nissan-in-talks-tie-up-nikkei-says-6733901",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-23T08:43:01Z"
+    }
+   ],
+   "abroad_first": "2026-12-23T08:43:00Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "tech",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-29T13:45:48Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6116": {
+   "id": "6116",
+   "first_seen": "2026-12-16T20:08:37Z",
+   "headline": "Es wird wohl weder Vance noch Rubio - aber vielleicht John McEntee",
+   "headline_en": "Rubio is wary of jumping in 2028 race — but Trump may change his mind: report",
+   "headline_fi": "Trump paljasti suosikkinsa seuraajakseen",
+   "state": "acceleration",
+   "last_seen": "2026-12-23T13:36:02Z",
+   "weekly": [
+    0,
+    2,
+    4,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 2.75,
+   "markets": {
+    "de": 4,
+    "fi": 1,
+    "uk": 1,
+    "se": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Trump: Gemeinsame Kandidatur von Rubio und Vance wäre \"großartig\"",
+     "u": "https://www.derstandard.at/story/3000000354909/trump-gemeinsame-kandidatur-von-rubio-und-vance-w228re-gro223artig",
+     "d": "derstandard.at",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-17T21:05:10Z"
+    },
+    {
+     "t": "US-Wahlen 2028: \"Wer könnte dieses Team schlagen?\" - Trump befürwortet gemeinsame Kandidatur von Vance und Rubio",
+     "u": "https://www.welt.de/politik/ausland/article6b24ccf3c07b4235d01651c0/us-wahlen-2028-wer-koennte-dieses-team-schlagen-trump-befuerwortet-gemeinsame-kandidatur-von-vance-und-rubio.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-18T06:33:03Z"
+    },
+    {
+     "t": "Trump: Gemeinsame Kandidatur von Rubio und Vance wäre \"großartig",
+     "u": "https://www.diepresse.com/41560988/trump-gemeinsame-kandidatur-von-rubio-und-vance-waere-grossartig",
+     "d": "diepresse.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-17T20:33:02Z"
+    }
+   ],
+   "abroad_first": "2026-12-16T20:08:37Z",
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "6680": {
+   "id": "6680",
+   "first_seen": "2026-12-25T15:00:46Z",
+   "headline": "Major winter storm disrupts US Christmas travel",
+   "headline_en": "Major winter storm disrupts US Christmas travel",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-29T04:57:09Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    11
+   ],
+   "this_week": 11,
+   "velocity": 2.2,
+   "markets": {
+    "intl": 3,
+    "de": 3,
+    "us": 1,
+    "uk": 2,
+    "es": 1
+   },
+   "outlets": 10,
+   "samples": [
+    {
+     "t": "Major winter storm disrupts US Christmas travel",
+     "u": "https://www.euronews.com/2026/12/25/major-winter-storm-disrupts-us-christmas-travel-as-hundereds-of-flights-cancelled",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-25T07:28:53Z"
+    },
+    {
+     "t": "Wretched weather in US prompts holiday travel chaos",
+     "u": "https://www.scmp.com/news/world/united-states-canada/article/3379292/wretched-weather-us-prompts-holiday-travel-chaos",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-24T19:33:27Z"
+    },
+    {
+     "t": "Schneestürme in den USA: Tausende Flüge zu Weihnachten verspätet oder gestrichen",
+     "u": "https://www.faz.net/aktuell/gesellschaft/ungluecke/schneestuerme-in-den-usa-tausende-fluege-zu-weihnachten-verspaetet-oder-gestrichen-accg-201804177.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-24T09:33:17Z"
+    }
+   ],
+   "abroad_first": "2026-12-23T19:32:43Z",
+   "markets_abroad": 5,
+   "subjects": [],
+   "relevant": false
+  },
+  "6698": {
+   "id": "6698",
+   "first_seen": "2026-12-25T15:01:01Z",
+   "headline": "Suicide bombing kills 27 at Pakistan funeral as tensions escalate with Afghanistan",
+   "headline_en": "Suicide bombing kills 27 at Pakistan funeral as tensions escalate with Afghanistan",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-29T04:57:04Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    11
+   ],
+   "this_week": 11,
+   "velocity": 2.2,
+   "markets": {
+    "uk": 1,
+    "us": 1,
+    "intl": 2,
+    "de": 4
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Suicide bombing kills 27 at Pakistan funeral as tensions escalate with Afghanistan",
+     "u": "https://www.independent.co.uk/asia/south-asia/pakistan-suicide-bombing-funeral-taliban-b3108331.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-25T05:23:13Z"
+    },
+    {
+     "t": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+     "u": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-24T15:05:28Z"
+    },
+    {
+     "t": "Suicide bomber kills at least 27 at funeral in northwest Pakistan",
+     "u": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-24T14:02:08Z"
+    }
+   ],
+   "abroad_first": "2026-12-24T09:36:22Z",
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   }
