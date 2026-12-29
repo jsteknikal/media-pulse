@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-28T22:30:58Z",
+  "last_run": "2026-12-29T01:45:40Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 41,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -30499,7 +30499,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30676,7 +30676,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31372,7 +31372,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31431,7 +31431,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31664,7 +31664,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32779,7 +32779,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32893,7 +32893,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33075,7 +33075,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34785,7 +34785,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34845,7 +34845,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34975,7 +34975,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34986,7 +34986,7 @@
    "headline_en": "Kuwait accuses armed groups in Iraq of launching drone attack on Thursday | The National",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-28T04:23:30Z",
+   "last_seen": "2026-12-28T16:33:49Z",
    "weekly": [
     0,
     10,
@@ -35034,7 +35034,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-28T12:45:59Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35603,7 +35603,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-28T19:15:48Z",
+   "checked": "2026-12-29T01:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35827,6 +35827,119 @@
    "samples": [],
    "abroad_first": "2026-12-23T13:35:55Z",
    "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
+  },
+  "6749": {
+   "id": "6749",
+   "first_seen": "2026-12-27T16:02:18Z",
+   "headline": "Höchste Alarmbereitschaft im Irak nach Drohung von Schiitenmiliz",
+   "headline_en": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-28T16:33:26Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 2,
+   "markets": {
+    "de": 5,
+    "us": 1,
+    "intl": 2
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Höchste Alarmbereitschaft im Irak nach Drohung von Schiitenmiliz",
+     "u": "https://www.derstandard.at/story/3000000355938/h246chste-alarmbereitschaft-im-irak-nach-drohung-von-schiitenmiliz",
+     "d": "derstandard.at",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-26T16:45:04Z"
+    },
+    {
+     "t": "Höchste Alarmbereitschaft im Irak nach Drohung von Schiitenmiliz",
+     "u": "https://www.diepresse.com/41578048/hoechste-alarmbereitschaft-im-irak-nach-drohung-von-schiitenmiliz",
+     "d": "diepresse.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-26T14:19:54Z"
+    },
+    {
+     "t": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+     "u": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-26T16:53:01Z"
+    }
+   ],
+   "abroad_first": "2026-12-26T13:35:51Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-29T01:45:40Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6615": {
+   "id": "6615",
+   "first_seen": "2026-12-24T14:22:40Z",
+   "headline": "US judge halts Trump administration's bid to expel Somali refugees",
+   "headline_en": "US judge halts Trump administration's bid to expel Somali refugees",
+   "headline_fi": "Yhdysvaltain liittovaltion tuomari esti Trumpin hallinnon karkotussuunnitelmat",
+   "state": "emergence",
+   "last_seen": "2026-12-28T16:33:21Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 1.8,
+   "markets": {
+    "intl": 2,
+    "de": 3,
+    "uk": 2,
+    "us": 1,
+    "fi": 1
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "US judge halts Trump administration's bid to expel Somali refugees",
+     "u": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-24T01:12:41Z"
+    },
+    {
+     "t": "Pläne von US-Außenminister Rubio: Bundesrichter stoppt Abschiebung somalischer Flüchtlinge - UN‑Menschenrechtsbüro von Plänen \"empört\"",
+     "u": "https://www.welt.de/politik/article6b2cd54cdd3738c3fa8d1764/plaene-von-us-aussenminister-rubio-bundesrichter-stoppt-abschiebung-somalischer-fluechtlinge-unmenschenrechtsbuero-von-plaenen-empoert.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-24T13:34:00Z"
+    },
+    {
+     "t": "Pläne von US-Außenminister Rubio: US-Bundesrichter stoppt vorerst Abschiebung somalischer Flüchtlinge",
+     "u": "https://www.welt.de/politik/article6b2cd54cdd3738c3fa8d1764/plaene-von-us-aussenminister-rubio-us-bundesrichter-stoppt-vorerst-abschiebung-somalischer-fluechtlinge.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-24T09:06:46Z"
+    }
+   ],
+   "abroad_first": "2026-12-23T17:43:48Z",
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   }
