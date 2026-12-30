@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-30T11:45:45Z",
+  "last_run": "2026-12-30T14:45:46Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 42,
+  "similar_left": 28,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -30017,7 +30017,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30194,7 +30194,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30948,7 +30948,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31181,7 +31181,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32296,7 +32296,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32426,7 +32426,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32608,7 +32608,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34378,7 +34378,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34508,7 +34508,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34567,7 +34567,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35135,7 +35135,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35415,7 +35415,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35769,7 +35769,7 @@
    "headline_en": "Suicide bombing kills 27 at Pakistan funeral as tensions escalate with Afghanistan",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T04:57:04Z",
+   "last_seen": "2026-12-30T05:37:34Z",
    "weekly": [
     0,
     0,
@@ -36008,7 +36008,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36068,7 +36068,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36356,9 +36356,279 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T08:45:43Z",
+   "checked": "2026-12-30T14:45:46Z",
    "check_how": "url",
    "check_error": null
+  },
+  "6778": {
+   "id": "6778",
+   "first_seen": "2026-12-27T16:02:36Z",
+   "headline": "Ishockey: Slovaken Lukas Tomka stängs av fem matcher i JVM: \"En återfallsförbrytare",
+   "headline_en": null,
+   "headline_fi": "Järkyttävä tilanne juuri ennen nuorten MM-kisojen alkua - pelaajan perhe matkusti välittömästi paikalle, tämä tiedetään nyt",
+   "state": "emergence",
+   "last_seen": "2026-12-30T05:37:24Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    11
+   ],
+   "this_week": 11,
+   "velocity": 1.2,
+   "markets": {
+    "se": 1,
+    "fi": 5
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "Ishockey: Slovaken Lukas Tomka stängs av fem matcher i JVM: \"En återfallsförbrytare",
+     "u": "https://www.svt.se/sport/ishockey/slovaken-lukas-tomka-stangs-av-fem-matcher-i-jvm-en-aterfallsforbrytare",
+     "d": "svt.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-26T07:28:44Z"
+    }
+   ],
+   "abroad_first": "2026-12-26T07:28:44Z",
+   "markets_abroad": 1,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true
+  },
+  "6795": {
+   "id": "6795",
+   "first_seen": "2026-12-28T16:33:21Z",
+   "headline": "Trump rages against Somali ‘SCAMMERS’ but stays silent on the topic people actually want an update on",
+   "headline_en": "Trump rages against Somali ‘SCAMMERS’ but stays silent on the topic people actually want an update on",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-30T05:37:09Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    11
+   ],
+   "this_week": 11,
+   "velocity": 2,
+   "markets": {
+    "uk": 2,
+    "intl": 3,
+    "de": 1,
+    "se": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Trump rages against Somali ‘SCAMMERS’ but stays silent on the topic people actually want an update on",
+     "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-somalia-immigrants-cuba-conflict-b3108893.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-27T19:43:39Z"
+    },
+    {
+     "t": "Trump says he plans to ban US cash transfers to Somalia",
+     "u": "https://www.bbc.com/news/articles/cqm223kp3py8o",
+     "d": "bbc.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-27T21:44:15Z"
+    },
+    {
+     "t": "Trump targets Somali-Americans with remittance ban",
+     "u": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-27T21:17:24Z"
+    }
+   ],
+   "abroad_first": "2026-12-27T17:14:20Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-30T14:45:46Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6722": {
+   "id": "6722",
+   "first_seen": "2026-12-26T15:29:32Z",
+   "headline": "Riksdagens sajt ligger nere",
+   "headline_en": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-30T05:36:58Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    11
+   ],
+   "this_week": 11,
+   "velocity": 2.2,
+   "markets": {
+    "intl": 5,
+    "uk": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "South Korea flags suspected AI hack that exposed data of 860,000 travellers",
+     "u": "https://www.scmp.com/news/asia/east-asia/article/3379330/south-korea-flags-suspected-ai-hack-exposed-data-860000-travellers",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-25T07:14:47Z"
+    },
+    {
+     "t": "Suspected AI hack of South Korea customs site may expose 860,000 travellers",
+     "u": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
+     "d": "thenextweb.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-25T13:01:45Z"
+    },
+    {
+     "t": "AI hack exposes data of 860,000 travellers in South Korea",
+     "u": "https://www.independent.co.uk/asia/east-asia/south-korea-cyber-hack-data-breach-b3108380.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-25T11:36:51Z"
+    }
+   ],
+   "abroad_first": "2026-12-25T07:14:47Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2026-12-30T14:45:46Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-25T07:05:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/digitoday/art-2000012502355.html",
+    "t": "Tullin järjestelmä hakkeroitiin Etelä-Koreassa - jopa 860 000 matkustajan tiedot vaarassa",
+    "s": 0.901
+   },
+   "fi_count": 1,
+   "arrived_at": "2026-12-30T14:45:46Z"
+  },
+  "6770": {
+   "id": "6770",
+   "first_seen": "2026-12-27T16:02:32Z",
+   "headline": "Boko Haram attack killed 56 Chadian soldiers, 145 wounded",
+   "headline_en": "Boko Haram attack killed 56 Chadian soldiers, 145 wounded",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-30T05:37:31Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    11
+   ],
+   "this_week": 11,
+   "velocity": 2.2,
+   "markets": {
+    "intl": 3,
+    "de": 4,
+    "uk": 2,
+    "se": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Boko Haram attack killed 56 Chadian soldiers, 145 wounded",
+     "u": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
+     "d": "euronews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-26T13:09:31Z"
+    },
+    {
+     "t": "Boko Haram: Terrormiliz tötet im Tschad Dutzende Soldaten",
+     "u": "https://www.spiegel.de/ausland/boko-haram-terrormiliz-toetet-im-tschad-dutzende-soldaten-a-72c45050-d9e4-4373-b83e-1bae15e69360",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-26T07:47:00Z"
+    },
+    {
+     "t": "Boko Haram attack kills 56 Chadian soldiers, army says",
+     "u": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-26T09:45:02Z"
+    }
+   ],
+   "abroad_first": "2026-12-26T01:14:00Z",
+   "markets_abroad": 4,
+   "subjects": [],
+   "relevant": false
+  },
+  "6831": {
+   "id": "6831",
+   "first_seen": "2026-12-29T17:06:35Z",
+   "headline": "Six people transported to hospital after shooting at a Sikh temple in California, authorities say",
+   "headline_en": "Six people transported to hospital after shooting at a Sikh temple in California, authorities say",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2026-12-30T05:37:03Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    11
+   ],
+   "this_week": 11,
+   "velocity": 2,
+   "markets": {
+    "us": 3,
+    "se": 1,
+    "intl": 2
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Six people transported to hospital after shooting at a Sikh temple in California, authorities say",
+     "u": "https://www.cnn.com/2026/12/27/us/california-sikh-temple-shooting-hnk",
+     "d": "cnn.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-28T03:46:43Z"
+    },
+    {
+     "t": "6 Injured After Shooting at California Sikh Temple",
+     "u": "https://www.nytimes.com/2026/12/27/us/california-sikh-temple-shooting-french-camp.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-28T04:50:09Z"
+    },
+    {
+     "t": "Skjutning vid tempel i Kalifornien - en död",
+     "u": "https://www.dn.se/direkt/2026-12-28/skjutning-vid-tempel-i-kalifornien-en-dod/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-28T22:53:07Z"
+    }
+   ],
+   "abroad_first": "2026-12-28T03:46:43Z",
+   "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
   }
  }
 }
