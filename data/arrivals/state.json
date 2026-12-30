@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-30T05:30:58Z",
+  "last_run": "2026-12-30T08:45:43Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 42,
+  "similar_left": 29,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -10650,9 +10650,6 @@
   "4397": {
    "id": "4397",
    "first_seen": "2026-11-25T15:57:01Z",
-   "headline": "Sdp säästäisi sotesta 1,2 miljardia - näin Antti Lindtman selitti yllättävää käännettä",
-   "headline_en": null,
-   "headline_fi": "Sdp säästäisi sotesta 1,2 miljardia - näin Antti Lindtman selitti yllättävää käännettä",
    "state": "acceleration",
    "last_seen": "2026-11-30T07:46:18Z",
    "weekly": [
@@ -10667,7 +10664,6 @@
     "fi": 10
    },
    "outlets": 4,
-   "samples": [],
    "abroad_first": "2026-11-25T15:57:01Z",
    "markets_abroad": 0,
    "subjects": [
@@ -11452,9 +11448,6 @@
   "4412": {
    "id": "4412",
    "first_seen": "2026-11-25T15:57:11Z",
-   "headline": "M&G boss urges UK to stem flood of firms leaving London Stock Exchange after Compass exit",
-   "headline_en": "M&G boss urges UK to stem flood of firms leaving London Stock Exchange after Compass exit",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-30T07:46:43Z",
    "weekly": [
@@ -11471,32 +11464,6 @@
     "de": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "M&G boss urges UK to stem flood of firms leaving London Stock Exchange after Compass exit",
-     "u": "https://www.theguardian.com/business/2026/nov/25/m-and-g-boss-urges-uk-stem-firms-leaving-lse-compass-exit",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-25T09:25:12Z"
-    },
-    {
-     "t": "Compass exit should spur London to beef up its bench",
-     "u": "https://www.ft.com/content/d23b5a83-0ada-4d94-adb1-de826a896174",
-     "d": "ft.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T05:00:24Z"
-    },
-    {
-     "t": "NHS caterer Compass confirms plan to ditch main London listing for New York",
-     "u": "https://www.theguardian.com/business/2026/nov/24/nhs-caterer-compass-london-listing-new-york-us-ftse-100",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T13:30:22Z"
-    }
-   ],
    "abroad_first": "2026-11-23T07:49:19Z",
    "markets_abroad": 3,
    "subjects": [
@@ -30050,7 +30017,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30227,7 +30194,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30981,7 +30948,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31214,7 +31181,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32329,7 +32296,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32459,7 +32426,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32641,7 +32608,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32721,7 +32688,7 @@
    "headline_en": "Meta ordered to halt sales of smart glasses in the Netherlands",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T17:07:11Z",
+   "last_seen": "2026-12-30T05:37:33Z",
    "weekly": [
     0,
     0,
@@ -32788,14 +32755,14 @@
    "headline_en": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T17:06:29Z",
+   "last_seen": "2026-12-30T05:36:58Z",
    "weekly": [
-    7,
-    5,
     8,
-    60
+    5,
+    12,
+    56
    ],
-   "this_week": 60,
+   "this_week": 56,
    "velocity": 4.375,
    "markets": {
     "uk": 3,
@@ -33284,56 +33251,57 @@
   "6718": {
    "id": "6718",
    "first_seen": "2026-12-26T15:29:29Z",
-   "headline": "Tältä näyttää ohjuksen putoamispaikalla",
-   "headline_en": "Finland says it shot down a Russian cruise missile that violated its airspace",
-   "headline_fi": "Naton Rutte Suomen ohjusselkkauksesta: Jälleen yksi vaarallinen tapaus",
-   "state": "emergence",
-   "last_seen": "2026-12-28T16:33:13Z",
+   "headline": "Wladimir Putin räumt gegenüber Finnlands Präsident Stubb Luftraumverletzung ein",
+   "headline_en": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "headline_fi": "Tältä näyttää ohjuksen putoamispaikalla",
+   "state": "acceleration",
+   "last_seen": "2026-12-30T05:36:57Z",
    "weekly": [
     0,
     0,
-    0,
-    390
+    81,
+    391
    ],
-   "this_week": 390,
-   "velocity": 5,
+   "this_week": 391,
+   "velocity": 4.827160493827161,
    "markets": {
-    "de": 3,
-    "us": 4,
-    "fi": 3
+    "de": 2,
+    "fi": 5,
+    "intl": 2,
+    "se": 1
    },
    "outlets": 9,
    "samples": [
     {
-     "t": "\"Mit Sprengstoff bestückt\": Abgeschossenes Objekt über Finnland war offenbar russischer Marschflugkörper vom Typ H-101",
-     "u": "https://www.tagesspiegel.de/internationales/mit-sprengstoff-bestucktabgeschossenes-objekt-uber-finnland-war-offenbar-russischer-marschflugkorper-vom-typ-h-101-16452565.html",
-     "d": "tagesspiegel.de",
+     "t": "Wladimir Putin räumt gegenüber Finnlands Präsident Stubb Luftraumverletzung ein",
+     "u": "https://www.spiegel.de/ausland/wladimir-putin-raeumt-gegenueber-finnlands-praesident-stubb-luftraumverletzung-ein-a-29a4733f-e83d-40bd-a8f3-9ba1c4ee7c94",
+     "d": "spiegel.de",
      "c": "de",
      "l": "de",
-     "p": "2026-12-25T14:30:00Z"
+     "p": "2026-12-28T15:55:00Z"
     },
     {
-     "t": "Finland says it shot down a Russian cruise missile that violated its airspace",
-     "u": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl",
-     "d": "cnn.com",
-     "c": "us",
+     "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+     "u": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+     "d": "channelnewsasia.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-12-25T12:53:34Z"
+     "p": "2026-12-25T21:36:00Z"
     },
     {
-     "t": "Finland downed suspected Russian cruise missile, Stubb says",
-     "u": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962",
-     "d": "dw.com",
-     "c": "de",
+     "t": "Finland says downed unmanned object likely Russian missile",
+     "u": "https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile",
+     "d": "euronews.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-12-25T13:45:06Z"
+     "p": "2026-12-25T11:35:40Z"
     }
    ],
-   "abroad_first": "2026-12-25T12:53:34Z",
-   "markets_abroad": 2,
+   "abroad_first": "2026-12-25T10:49:35Z",
+   "markets_abroad": 3,
    "subjects": [
     "geopolitics",
-    "policy"
+    "tech"
    ],
    "relevant": true,
    "checked": "2026-12-26T16:38:29Z",
@@ -33356,7 +33324,7 @@
    "headline_en": "Pope Leo urges awakening of the world's conscience in Christmas message",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:58Z",
+   "last_seen": "2026-12-30T05:37:23Z",
    "weekly": [
     0,
     0,
@@ -33425,7 +33393,7 @@
    "headline_en": "King warns against AI eclipsing ‘light of humanity’ in Christmas address",
    "headline_fi": "Kuningas Charlesilta painava varoitus joulupuheessaan",
    "state": "emergence",
-   "last_seen": "2026-12-29T17:07:08Z",
+   "last_seen": "2026-12-30T05:37:30Z",
    "weekly": [
     0,
     0,
@@ -33492,7 +33460,7 @@
    "headline_en": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T17:06:59Z",
+   "last_seen": "2026-12-30T05:37:23Z",
    "weekly": [
     0,
     0,
@@ -33667,7 +33635,7 @@
    "headline_en": "DR Congo floods kill at least 115 in Kinshasa",
    "headline_fi": "Yli sata ihmistä kuollut Kongon demokraattisen tasavallan tulvissa",
    "state": "emergence",
-   "last_seen": "2026-12-29T17:07:04Z",
+   "last_seen": "2026-12-30T05:37:27Z",
    "weekly": [
     0,
     0,
@@ -33923,18 +33891,18 @@
   "6545": {
    "id": "6545",
    "first_seen": "2026-12-23T13:35:23Z",
-   "headline": "Kryssningspassagerare filmade amerikanskt krigsfartyg utanför Kuba",
+   "headline": "Donald Trump orders strike on Cuba",
    "headline_en": "Fears grow US will launch strikes on Cuba after Communist leader vows ‘hell on Earth for any invader’",
    "headline_fi": "Yhdysvallat harjoittelee Kuuban lähellä kireässä tilanteessa",
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:56:44Z",
+   "last_seen": "2026-12-30T05:36:54Z",
    "weekly": [
-    0,
-    0,
-    7,
-    19
+    1,
+    25,
+    53,
+    611
    ],
-   "this_week": 19,
+   "this_week": 611,
    "velocity": 19,
    "markets": {
     "se": 2,
@@ -33997,7 +33965,7 @@
    "headline_en": "US warship spotted off Cuba coast sparks military strike fears",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:56Z",
+   "last_seen": "2026-12-30T05:37:20Z",
    "weekly": [
     0,
     0,
@@ -34134,14 +34102,14 @@
    "headline_en": "Syrian mother, daughter stuck at Munich Airport amid asylum dispute",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T17:06:42Z",
+   "last_seen": "2026-12-30T05:37:09Z",
    "weekly": [
     0,
     0,
-    3,
-    27
+    4,
+    26
    ],
-   "this_week": 27,
+   "this_week": 26,
    "velocity": 10.5,
    "markets": {
     "de": 10
@@ -34185,7 +34153,7 @@
    "headline_en": "Nigeria: Christmas Day stampede leaves many dead",
    "headline_fi": "Nigeriassa lähes 20 ihmistä tallautui kuoliaaksi jonottaessaan ruoka-apua",
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:38Z",
+   "last_seen": "2026-12-30T05:37:07Z",
    "weekly": [
     0,
     0,
@@ -34410,7 +34378,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34540,7 +34508,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34599,7 +34567,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34610,7 +34578,7 @@
    "headline_en": "Man in France allegedly throws twin babies from third-floor window",
    "headline_fi": "Miehen epäillään heittäneen pienet kaksosvauvat asunnon ikkunasta Pariisissa",
    "state": "emergence",
-   "last_seen": "2026-12-29T17:07:02Z",
+   "last_seen": "2026-12-30T05:37:26Z",
    "weekly": [
     0,
     0,
@@ -34891,16 +34859,16 @@
    "headline": "Heiligabend im Weltraum: ISS-Crew muss Kühlsystem reparieren",
    "headline_en": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-29T17:06:54Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-30T05:37:18Z",
    "weekly": [
     0,
     0,
-    0,
-    17
+    2,
+    15
    ],
-   "this_week": 17,
-   "velocity": 3.4,
+   "this_week": 15,
+   "velocity": 7.5,
    "markets": {
     "de": 2,
     "intl": 6,
@@ -35051,7 +35019,7 @@
    "headline_en": "Poland and Finland report new Russian military airspace violations",
    "headline_fi": "Venäläinen drooni loukkasi Puolan ilmatilaa",
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:54Z",
+   "last_seen": "2026-12-30T05:37:19Z",
    "weekly": [
     0,
     0,
@@ -35118,23 +35086,22 @@
    "headline": "'This is an urgent moment': OpenAI chief Sam Altman calls for greater AI oversight",
    "headline_en": "'This is an urgent moment': OpenAI chief Sam Altman calls for greater AI oversight",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-29T17:06:33Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-30T05:36:56Z",
    "weekly": [
     0,
-    0,
-    0,
+    5,
+    3,
     14
    ],
    "this_week": 14,
-   "velocity": 2.8,
+   "velocity": 4.666666666666667,
    "markets": {
-    "uk": 2,
+    "uk": 3,
     "intl": 3,
-    "de": 3,
-    "us": 1
+    "de": 3
    },
-   "outlets": 7,
+   "outlets": 6,
    "samples": [
     {
      "t": "'This is an urgent moment': OpenAI chief Sam Altman calls for greater AI oversight",
@@ -35162,13 +35129,13 @@
     }
    ],
    "abroad_first": "2026-12-23T22:19:38Z",
-   "markets_abroad": 4,
+   "markets_abroad": 3,
    "subjects": [
     "tech",
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35179,14 +35146,14 @@
    "headline_en": "Serbia's student-backed Saicic projected to win presidential election",
    "headline_fi": "Opiskelijaliikkeen ehdokas saamassa murskavoiton presidentinvaaleissa",
    "state": "acceleration",
-   "last_seen": "2026-12-29T17:06:35Z",
+   "last_seen": "2026-12-30T05:37:05Z",
    "weekly": [
-    8,
-    2,
-    6,
-    60
+    10,
+    0,
+    9,
+    57
    ],
-   "this_week": 60,
+   "this_week": 57,
    "velocity": 20.5,
    "markets": {
     "de": 5,
@@ -35233,7 +35200,7 @@
    "headline_en": null,
    "headline_fi": "Asiantuntija täpinöissään Nuorten Leijonien MM-avauksesta: \"Näytti paremmalta kuin osasin edes ajatella",
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:30Z",
+   "last_seen": "2026-12-30T05:37:02Z",
    "weekly": [
     0,
     0,
@@ -35269,7 +35236,7 @@
    "headline_en": null,
    "headline_fi": "Äiti ja poika ammuttiin Tukholmassa",
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:44Z",
+   "last_seen": "2026-12-30T05:37:11Z",
    "weekly": [
     0,
     0,
@@ -35321,7 +35288,7 @@
    "headline_en": "Cameroon: Many killed in Tiakola concert crush",
    "headline_fi": "Suositun räppärin keikka sai järkyttävän käänteen - 21 kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:37Z",
+   "last_seen": "2026-12-30T05:37:06Z",
    "weekly": [
     0,
     0,
@@ -35376,7 +35343,7 @@
    "headline_en": null,
    "headline_fi": "BB-taloon astuu 14 asukasta - mukana manipuloija ja entinen liigatason salibandypelaaja",
    "state": "acceleration",
-   "last_seen": "2026-12-29T17:06:41Z",
+   "last_seen": "2026-12-30T05:37:09Z",
    "weekly": [
     0,
     1,
@@ -35398,33 +35365,32 @@
   "6749": {
    "id": "6749",
    "first_seen": "2026-12-27T16:02:18Z",
-   "headline": "Höchste Alarmbereitschaft im Irak nach Drohung von Schiitenmiliz",
-   "headline_en": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+   "headline": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
+   "headline_en": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-29T04:56:43Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-30T05:37:10Z",
    "weekly": [
-    0,
-    0,
-    0,
-    12
+    3,
+    5,
+    14,
+    23
    ],
-   "this_week": 12,
-   "velocity": 2,
+   "this_week": 23,
+   "velocity": 1.6428571428571428,
    "markets": {
-    "de": 5,
-    "us": 1,
-    "intl": 2
+    "intl": 7,
+    "de": 3
    },
-   "outlets": 8,
+   "outlets": 6,
    "samples": [
     {
-     "t": "Höchste Alarmbereitschaft im Irak nach Drohung von Schiitenmiliz",
-     "u": "https://www.derstandard.at/story/3000000355938/h246chste-alarmbereitschaft-im-irak-nach-drohung-von-schiitenmiliz",
-     "d": "derstandard.at",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-26T16:45:04Z"
+     "t": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
+     "u": "https://www.reuters.com/world/middle-east/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-move-away-2026-12-26/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-26T07:15:00Z"
     },
     {
      "t": "Höchste Alarmbereitschaft im Irak nach Drohung von Schiitenmiliz",
@@ -35435,21 +35401,21 @@
      "p": "2026-12-26T14:19:54Z"
     },
     {
-     "t": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-     "u": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-     "d": "nytimes.com",
-     "c": "us",
+     "t": "Iran-backed Kataib Hezbollah threatens to attack US embassy in Baghdad as commanders arrested | The National",
+     "u": "https://www.thenationalnews.com/news/mena/2026/12/26/iran-backed-kataib-hezbollah-threatens-to-attack-us-embassy-in-baghdad-as-commanders-arrested/",
+     "d": "thenationalnews.com",
+     "c": "intl",
      "l": "en",
-     "p": "2026-12-26T16:53:01Z"
+     "p": "2026-12-26T12:57:40Z"
     }
    ],
-   "abroad_first": "2026-12-26T13:35:51Z",
-   "markets_abroad": 3,
+   "abroad_first": "2026-12-24T17:23:00Z",
+   "markets_abroad": 2,
    "subjects": [
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35511,18 +35477,18 @@
   "6754": {
    "id": "6754",
    "first_seen": "2026-12-27T16:02:24Z",
-   "headline": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+   "headline": "Zelensky blasts Putin’s ‘absurd’ declaration of solidarity with Cuba as strikes loom",
    "headline_en": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:41Z",
+   "last_seen": "2026-12-30T05:36:55Z",
    "weekly": [
     0,
     0,
     0,
-    18
+    21
    ],
-   "this_week": 18,
+   "this_week": 21,
    "velocity": 1,
    "markets": {
     "intl": 3,
@@ -35581,10 +35547,10 @@
    "headline_en": "Serbia's student-backed Saicic projected to win presidential election",
    "headline_fi": "Korruptiota vastustava noviisi nousemassa valtaan: Serbiassa äänestetään presidentistä",
    "state": "acceleration",
-   "last_seen": "2026-12-29T17:06:57Z",
+   "last_seen": "2026-12-30T05:37:21Z",
    "weekly": [
-    8,
-    1,
+    9,
+    0,
     1,
     14
    ],
@@ -35924,7 +35890,7 @@
    "headline_en": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
    "headline_fi": "Venäjän ulkomaantiedustelu kommentoi ohjuksia: \"Jos Nato hyökkää, iskemme ensin tutka-asemiin Puolassa ja Romaniassa",
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:28Z",
+   "last_seen": "2026-12-30T05:37:00Z",
    "weekly": [
     0,
     0,
@@ -35994,7 +35960,7 @@
    "headline_en": "Travel chaos grips Beirut as Hezbollah renews blockades | The National",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:35Z",
+   "last_seen": "2026-12-30T05:37:05Z",
    "weekly": [
     0,
     0,
@@ -36042,7 +36008,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36053,7 +36019,7 @@
    "headline_en": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-29T17:06:32Z",
+   "last_seen": "2026-12-30T05:37:03Z",
    "weekly": [
     0,
     0,
@@ -36102,7 +36068,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T02:16:04Z",
+   "checked": "2026-12-30T08:45:43Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36113,14 +36079,14 @@
    "headline_en": "At least two dead, several missing in western Germany building collapse",
    "headline_fi": "Asuintalo romahti Saksassa - 11 kateissa, videolla lohduton näky raunioilta",
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:28Z",
+   "last_seen": "2026-12-30T05:36:54Z",
    "weekly": [
     0,
     0,
     0,
-    52
+    54
    ],
-   "this_week": 52,
+   "this_week": 54,
    "velocity": 10.4,
    "markets": {
     "intl": 1,
@@ -36167,7 +36133,7 @@
    "headline_en": "US strikes Cuba and warns it against retaliation | The National",
    "headline_fi": "Kohteina droonivarastot",
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:29Z",
+   "last_seen": "2026-12-30T05:37:01Z",
    "weekly": [
     0,
     0,
@@ -36222,7 +36188,7 @@
    "headline_en": "Shots fired at German luxury spa: Man seriously injured",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-29T17:06:43Z",
+   "last_seen": "2026-12-30T05:37:11Z",
    "weekly": [
     0,
     0,
@@ -36266,6 +36232,133 @@
    "markets_abroad": 2,
    "subjects": [],
    "relevant": false
+  },
+  "6859": {
+   "id": "6859",
+   "first_seen": "2026-12-30T05:37:12Z",
+   "headline": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce - Europe live",
+   "headline_en": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce - Europe live",
+   "headline_fi": "Nyt se varmistui: SpaceX oli Starlink-hidastusten takana",
+   "state": "acceleration",
+   "last_seen": "2026-12-30T05:37:12Z",
+   "weekly": [
+    0,
+    2,
+    12,
+    24
+   ],
+   "this_week": 24,
+   "velocity": 2,
+   "markets": {
+    "uk": 3,
+    "intl": 4,
+    "fi": 2,
+    "de": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce - Europe live",
+     "u": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-24T09:45:36Z"
+    },
+    {
+     "t": "SpaceX says unauthorized drone use led to Starlink slowdown in Ukraine",
+     "u": "https://www.independent.co.uk/news/world/europe/spacex-starlink-russia-ukraine-war-drones-b3107942.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-24T04:45:37Z"
+    },
+    {
+     "t": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+     "u": "https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-23T16:06:01Z"
+    }
+   ],
+   "abroad_first": "2026-12-23T16:06:01Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics",
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-30T08:45:43Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-28T14:24:00Z",
+    "d": "is.fi",
+    "u": "https://www.is.fi/digitoday/art-2000012505091.html",
+    "t": "Nyt se varmistui: SpaceX oli Starlink-hidastusten takana",
+    "s": null
+   },
+   "fi_count": 3,
+   "arrived_at": "2026-12-30T08:45:43Z"
+  },
+  "6860": {
+   "id": "6860",
+   "first_seen": "2026-12-30T05:37:21Z",
+   "headline": "Hezbollah blocks roads to Beirut airport, flights canceled",
+   "headline_en": "Hezbollah blocks roads to Beirut airport, flights canceled",
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2026-12-30T05:37:21Z",
+   "weekly": [
+    2,
+    1,
+    5,
+    17
+   ],
+   "this_week": 17,
+   "velocity": 3.4,
+   "markets": {
+    "de": 4,
+    "intl": 5,
+    "uk": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "Hezbollah blocks roads to Beirut airport, flights canceled",
+     "u": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510",
+     "d": "dw.com",
+     "c": "de",
+     "l": "en",
+     "p": "2026-12-26T23:28:59Z"
+    },
+    {
+     "t": "Travel chaos grips Beirut as Hezbollah renews blockades | The National",
+     "u": "https://www.thenationalnews.com/news/mena/2026/12/27/travel-chaos-grips-beirut-as-hezbollah-renews-blockades/",
+     "d": "thenationalnews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-27T19:11:12Z"
+    },
+    {
+     "t": "Beirut airport protests: At least 53 flights cancelled amid six-hour shutdown | The National",
+     "u": "https://www.thenationalnews.com/travel/2026/12/27/beirut-airport-protests-at-least-53-flights-cancelled-amid-six-hour-shutdown/",
+     "d": "thenationalnews.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-27T05:35:54Z"
+    }
+   ],
+   "abroad_first": "2026-12-26T15:16:57Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2026-12-30T08:45:43Z",
+   "check_how": "url",
+   "check_error": null
   }
  }
 }
