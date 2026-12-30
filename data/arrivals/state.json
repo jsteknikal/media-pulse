@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-30T18:01:07Z",
+  "last_run": "2026-12-30T21:01:17Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 37,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -8408,9 +8408,6 @@
   "3991": {
    "id": "3991",
    "first_seen": "2026-11-17T10:27:46Z",
-   "headline": "How an oil feud is deepening rift between Baghdad and Iraq's Kurdish region",
-   "headline_en": "How an oil feud is deepening rift between Baghdad and Iraq's Kurdish region",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-30T20:04:01Z",
    "weekly": [
@@ -8426,32 +8423,6 @@
     "us": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "How an oil feud is deepening rift between Baghdad and Iraq's Kurdish region",
-     "u": "https://www.aljazeera.com/news/2026/11/26/how-an-oil-feud-is-deepening-rift-between-baghdad-and-iraqs-kurdish-region",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T14:10:00Z"
-    },
-    {
-     "t": "Iraq's National Security Service reports two more oil smuggling operations | The National",
-     "u": "https://www.thenationalnews.com/news/mena/2026/11/25/iraqs-national-security-service-reports-two-more-oil-smuggling-operations/",
-     "d": "thenationalnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T16:03:01Z"
-    },
-    {
-     "t": "Iraq's Prime Minister Aims to Wrest More Power from Kurdistan Region",
-     "u": "https://www.nytimes.com/2026/11/24/world/middleeast/iraq-prime-minister-kurdistan-control.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-24T19:33:40Z"
-    }
-   ],
    "abroad_first": "2026-11-12T07:51:49Z",
    "markets_abroad": 2,
    "subjects": [
@@ -9891,9 +9862,6 @@
   "4180": {
    "id": "4180",
    "first_seen": "2026-11-22T01:42:56Z",
-   "headline": "NEWSLETTER: Iowa's Thanksgiving week blast",
-   "headline_en": "NEWSLETTER: Iowa's Thanksgiving week blast",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-30T20:04:13Z",
    "weekly": [
@@ -9911,32 +9879,6 @@
     "de": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "NEWSLETTER: Iowa's Thanksgiving week blast",
-     "u": "https://www.reuters.com/sustainability/iowas-thanksgiving-week-blast-2026-11-26/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T12:56:00Z"
-    },
-    {
-     "t": "See How the Army Plans to Blow Up Five Tons of Toxic Lead Compounds in Iowa",
-     "u": "https://www.nytimes.com/interactive/2026/11/24/climate/iowa-lead-detonation-explained.html",
-     "d": "nytimes.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-25T00:40:43Z"
-    },
-    {
-     "t": "'This could be apocalyptic' - Iowans hunker down for controlled blast of explosives stockpile",
-     "u": "https://www.bbc.com/news/articles/cqg7l5zx4edeo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-25T02:17:18Z"
-    }
-   ],
    "abroad_first": "2026-11-19T12:48:38Z",
    "markets_abroad": 4,
    "subjects": [
@@ -9948,10 +9890,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-24T11:36:00Z",
-    "d": "tekniikkatalous.fi",
-    "u": "https://www.tekniikkatalous.fi/uutiset/a/e2479cc6-7258-4c16-bf7c-c3533a88f94b",
-    "t": "USA:n armeija aikoo räjäyttää valtavan kasan myrkkyräjähdettä, josta syntyy tappavaa saastetta - Iso raivo repesi, jopa Trump uhkasi, mutta vaihtoehtoja ei ole",
-    "s": 0.867
+    "d": "tekniikkatalous.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-26T07:15:41Z"
@@ -10675,9 +10614,6 @@
   "4319": {
    "id": "4319",
    "first_seen": "2026-11-24T15:11:32Z",
-   "headline": "(3rd LD) S. Korea briefly issues alert on eastern island after Russian warplanes near airspace",
-   "headline_en": "(3rd LD) S. Korea briefly issues alert on eastern island after Russian warplanes near airspace",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-30T20:05:01Z",
    "weekly": [
@@ -10693,32 +10629,6 @@
     "de": 2
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "(3rd LD) S. Korea briefly issues alert on eastern island after Russian warplanes near airspace",
-     "u": "https://en.yna.co.kr/view/AEN20261124002253315",
-     "d": "en.yna.co.kr",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T06:36:23Z"
-    },
-    {
-     "t": "(LEAD) S. Korea briefly issues alert on eastern island after Russian airplanes enter air defense zone",
-     "u": "https://en.yna.co.kr/view/AEN20261124002251315",
-     "d": "en.yna.co.kr",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T01:56:15Z"
-    },
-    {
-     "t": "Russian warplanes entered air defense zone: S. Korean military",
-     "u": "https://en.yna.co.kr/view/AEN20261124002200315",
-     "d": "en.yna.co.kr",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T00:24:09Z"
-    }
-   ],
    "abroad_first": "2026-11-23T23:31:55Z",
    "markets_abroad": 2,
    "subjects": [
@@ -10730,10 +10640,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-24T01:25:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012432792.html",
-    "t": "Etelä-Korea lähetti hävittäjiä ilmaan venäläisten sotilaskoneiden vuoksi",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-25T18:45:39Z"
@@ -10881,9 +10788,6 @@
   "4318": {
    "id": "4318",
    "first_seen": "2026-11-24T15:11:31Z",
-   "headline": "Asian stocks roar back as Jensen Huang's Nvidia return reignites the AI trade",
-   "headline_en": "Asian stocks roar back as Jensen Huang's Nvidia return reignites the AI trade",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-30T20:05:27Z",
    "weekly": [
@@ -10900,32 +10804,6 @@
     "intl": 6
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Asian stocks roar back as Jensen Huang's Nvidia return reignites the AI trade",
-     "u": "https://www.businessinsider.com/nvidia-jensen-huang-ceo-return-kospi-tsmc-nikkei-ai-stocks-2026-11",
-     "d": "businessinsider.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-24T00:00:00Z"
-    },
-    {
-     "t": "Asian stocks react to Huang reinstatement at Nvidia",
-     "u": "https://www.independent.co.uk/news/world/asia/asian-stock-huang-nvidia-b3090338.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T05:12:17Z"
-    },
-    {
-     "t": "Asian tech stocks surge on Jensen Huang’s return to Nvidia",
-     "u": "https://www.cityam.com/asian-tech-stocks-surge-on-jensen-huangs-return-to-nvidia/",
-     "d": "cityam.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T07:26:53Z"
-    }
-   ],
    "abroad_first": "2026-11-24T00:00:00Z",
    "markets_abroad": 3,
    "subjects": [
@@ -10938,10 +10816,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-23T14:03:40Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20258540",
-    "t": "Jensen Huang palaa Nvidian johtajaksi",
-    "s": 0.865
+    "d": "yle.fi"
    },
    "fi_count": 10,
    "arrived_at": "2026-11-25T18:45:39Z"
@@ -10949,9 +10824,6 @@
   "4409": {
    "id": "4409",
    "first_seen": "2026-11-25T15:57:09Z",
-   "headline": "UK warns companies of potential Russian sabotage threat",
-   "headline_en": "UK warns companies of potential Russian sabotage threat",
-   "headline_fi": "Britannialta erittäin poikkeuksellinen varoitus Venäjästä",
    "state": "emergence",
    "last_seen": "2026-11-30T20:04:19Z",
    "weekly": [
@@ -10970,32 +10842,6 @@
     "uk": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "UK warns companies of potential Russian sabotage threat",
-     "u": "https://www.aljazeera.com/news/2026/11/25/uk-warns-companies-of-potential-russian-sabotage-threat",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T04:48:57Z"
-    },
-    {
-     "t": "MI5 warns UK companies supplying Ukraine military about Russian sabotage risk",
-     "u": "https://www.ft.com/content/d9f17145-cdc0-424a-bace-7147a971d0ab",
-     "d": "ft.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T14:30:21Z"
-    },
-    {
-     "t": "UK warns of Russian sabotage threat to companies that supply Ukraine",
-     "u": "https://www.reuters.com/world/uk-warns-russian-sabotage-threat-companies-that-supply-ukraine-2026-11-24/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T07:35:00Z"
-    }
-   ],
    "abroad_first": "2026-11-24T00:00:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -11009,10 +10855,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-24T15:11:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012434741.html",
-    "t": "Britannialta erittäin poikkeuksellinen varoitus Venäjästä",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-25T18:45:39Z"
@@ -11049,9 +10892,6 @@
   "4174": {
    "id": "4174",
    "first_seen": "2026-11-21T00:37:35Z",
-   "headline": "Tappara teki tylyn ratkaisun - asiantuntija: \"Tuhottiin ura",
-   "headline_en": null,
-   "headline_fi": "Tappara teki tylyn ratkaisun - asiantuntija: \"Tuhottiin ura",
    "state": "acceleration",
    "last_seen": "2026-11-30T20:03:51Z",
    "weekly": [
@@ -11066,7 +10906,6 @@
     "fi": 10
    },
    "outlets": 3,
-   "samples": [],
    "abroad_first": "2026-11-21T00:37:35Z",
    "markets_abroad": 0,
    "subjects": [],
@@ -11075,9 +10914,6 @@
   "4431": {
    "id": "4431",
    "first_seen": "2026-11-25T15:57:21Z",
-   "headline": "Tuesday briefing: The fight over Pip - what happens when two reviews want different things?",
-   "headline_en": "Tuesday briefing: The fight over Pip - what happens when two reviews want different things?",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-30T20:04:03Z",
    "weekly": [
@@ -11092,32 +10928,6 @@
     "uk": 10
    },
    "outlets": 3,
-   "samples": [
-    {
-     "t": "Tuesday briefing: The fight over Pip - what happens when two reviews want different things?",
-     "u": "https://www.theguardian.com/world/2026/nov/24/tuesday-briefing-the-fight-over-pip-what-happens-when-two-reviews-want-different-things",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T06:46:07Z"
-    },
-    {
-     "t": "Timms Review: Key takeaways and what report means for future of disability benefits",
-     "u": "https://www.independent.co.uk/news/uk/home-news/pip-changes-timms-review-key-points-takeaways-dwp-b3090514.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T13:52:30Z"
-    },
-    {
-     "t": "On welfare cuts, Stephen Timms didn't get the memo",
-     "u": "https://www.independent.co.uk/voices/welfare-benefit-pip-timms-review-cuts-b3090739.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T15:32:57Z"
-    }
-   ],
    "abroad_first": "2026-11-23T04:01:13Z",
    "markets_abroad": 1,
    "subjects": [],
@@ -11180,9 +10990,6 @@
   "4433": {
    "id": "4433",
    "first_seen": "2026-11-25T15:57:22Z",
-   "headline": "Welcher Teufel hat Franziskus geritten? Das verstörende Tagebuch...",
-   "headline_en": "Pope Francis diaries recount spiritual crisis, him seeing the 'Devil'",
-   "headline_fi": "Paavi Franciscus kirjoitti päiväkirjaansa nähneensä paholaisen ja helvetin portit",
    "state": "emergence",
    "last_seen": "2026-11-30T20:04:26Z",
    "weekly": [
@@ -11200,32 +11007,6 @@
     "fi": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Welcher Teufel hat Franziskus geritten? Das verstörende Tagebuch...",
-     "u": "https://www.diepresse.com/41486464/welcher-teufel-hat-franziskus-geritten-das-verstoerende-tagebuch-des",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T16:15:55Z"
-    },
-    {
-     "t": "Pope Francis diaries recount spiritual crisis, him seeing the 'Devil'",
-     "u": "https://www.dw.com/en/pope-francis-diaries-recount-spiritual-crisis-him-seeing-the-devil/a-80033224",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-24T15:21:47Z"
-    },
-    {
-     "t": "Pope Francis' diary claims he saw the devil three times",
-     "u": "https://www.bbc.com/news/articles/cm78270l4z7no",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-24T11:10:57Z"
-    }
-   ],
    "abroad_first": "2026-11-24T01:02:00Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -11256,9 +11037,6 @@
   "4424": {
    "id": "4424",
    "first_seen": "2026-11-25T15:57:17Z",
-   "headline": "Einbruch im Landhaus von William und Kate? Zwei Männer festgenommen",
-   "headline_en": "Two men arrested over suspected burglary at Prince and Princess of Wales's home | The National",
-   "headline_fi": "Williamin ja Catherinen kotiin murtautuneille syytteet",
    "state": "emergence",
    "last_seen": "2026-11-30T20:05:00Z",
    "weekly": [
@@ -11276,32 +11054,6 @@
     "uk": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Einbruch im Landhaus von William und Kate? Zwei Männer festgenommen",
-     "u": "https://www.diepresse.com/41488320/einbruch-im-landhaus-von-william-und-kate-zwei-maenner-festgenommen",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T14:22:16Z"
-    },
-    {
-     "t": "Zwei Festnahmen nach Einbruch auf dem Anwesen von William und Kate",
-     "u": "https://www.nzz.ch/panorama/verdacht-auf-einbruch-zwei-festnahmen-auf-anwesen-von-william-und-kate-ld.10073472",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T13:58:16Z"
-    },
-    {
-     "t": "Two men arrested over suspected burglary at Prince and Princess of Wales's home | The National",
-     "u": "https://www.thenationalnews.com/news/uk/2026/11/24/two-men-arrested-over-suspected-burglary-at-prince-and-princess-of-waless-home/",
-     "d": "thenationalnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T13:27:13Z"
-    }
-   ],
    "abroad_first": "2026-11-24T06:47:00Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -11394,9 +11146,6 @@
   "4432": {
    "id": "4432",
    "first_seen": "2026-11-25T15:57:22Z",
-   "headline": "Kommentti: Professori, joka ei ymmärrä turvallisuuden merkitystä",
-   "headline_en": null,
-   "headline_fi": "Kommentti: Professori, joka ei ymmärrä turvallisuuden merkitystä",
    "state": "emergence",
    "last_seen": "2026-11-30T20:04:18Z",
    "weekly": [
@@ -11412,32 +11161,6 @@
     "de": 3
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Instrumentalisierte Migration: Menschenrechtsgerichtshof grenzt Schutz bei Pushbacks ein",
-     "u": "https://www.handelsblatt.com/politik/international/instrumentalisierte-migration-menschenrechtsgerichtshof-grenzt-schutz-bei-pushbacks-ein/100272440.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T13:57:53Z"
-    },
-    {
-     "t": "EGMR erlaubt teilweise Pushbacks an EU-Außengrenzen",
-     "u": "https://www.dw.com/de/europ%C3%A4ischer-menschenrechtsgerichtshof-erlaubt-teilweise-pushbacks-an-eu-au%C3%9Fengrenzen/a-80041604",
-     "d": "dw.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T20:58:40Z"
-    },
-    {
-     "t": "Migration: Pushbacks können laut Urteil bei Instrumentalisierung legal sein",
-     "u": "https://www.nzz.ch/international/migration-pushbacks-koennen-laut-einem-urteil-bei-instrumentalisierung-legal-sein-ld.10073419",
-     "d": "nzz.ch",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T12:59:01Z"
-    }
-   ],
    "abroad_first": "2026-11-24T12:59:01Z",
    "markets_abroad": 1,
    "subjects": [
@@ -11604,9 +11327,6 @@
   "4531": {
    "id": "4531",
    "first_seen": "2026-11-26T16:46:45Z",
-   "headline": "Vanessa Emde: SPD und Grüne begrüßen Fraktionsausschluss der Berliner Linkenpolitikerin",
-   "headline_en": null,
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-30T20:05:05Z",
    "weekly": [
@@ -11621,32 +11341,6 @@
     "de": 10
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Vanessa Emde: SPD und Grüne begrüßen Fraktionsausschluss der Berliner Linkenpolitikerin",
-     "u": "https://www.spiegel.de/politik/vanessa-emde-spd-und-gruene-begruessen-fraktionsausschluss-der-berliner-linkenpolitikerin-a-bf3b262f-81df-4b90-b0aa-0996deecfa24",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T19:19:00Z"
-    },
-    {
-     "t": "Interne Abstimmung: Vanessa Emde aus Berliner Linke-Fraktion ausgeschlossen",
-     "u": "https://www.welt.de/politik/deutschland/article6b05bc84460ead0fdbd80e7e/interne-abstimmung-vanessa-emde-aus-berliner-linke-fraktion-ausgeschlossen.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T16:35:46Z"
-    },
-    {
-     "t": "Berlin: Brantner sieht Kenia-Koalition skeptisch und fordert Ausschluss von Emde aus Linke-Fraktion",
-     "u": "https://www.welt.de/politik/deutschland/article6b04d3d339a3e8110f0e96b0/berlin-brantner-sieht-kenia-koalition-skeptisch-und-fordert-ausschluss-von-emde-aus-linke-fraktion.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-24T00:19:08Z"
-    }
-   ],
    "abroad_first": "2026-11-24T00:19:08Z",
    "markets_abroad": 1,
    "subjects": [
@@ -11657,9 +11351,6 @@
   "4421": {
    "id": "4421",
    "first_seen": "2026-11-25T15:57:16Z",
-   "headline": "Ryöstöyritys pahasti pieleen: 25 ihmistä pidetään panttivankina ruokakaupassa Kolumbiassa",
-   "headline_en": "Hostage situation reported in Colombia as armed men flee into supermarket",
-   "headline_fi": "Ryöstöyritys pahasti pieleen: 25 ihmistä pidetään panttivankina ruokakaupassa Kolumbiassa",
    "state": "emergence",
    "last_seen": "2026-11-30T20:05:06Z",
    "weekly": [
@@ -11676,32 +11367,6 @@
     "intl": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Pågående gisslandrama i Colombia",
-     "u": "https://www.svt.se/nyheter/utrikes/pagaende-gisslandrama-i-colombia",
-     "d": "svt.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-24T18:35:58Z"
-    },
-    {
-     "t": "Hostage situation reported in Colombia as armed men flee into supermarket",
-     "u": "https://www.aljazeera.com/news/2026/11/24/hostage-situation-reported-in-colombia-as-armed-men-flee-into-supermarket",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T21:04:46Z"
-    },
-    {
-     "t": "Gisslandramat i Colombia över",
-     "u": "https://www.dn.se/direkt/2026-11-25/gisslandramat-i-colombia-over/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-25T05:31:46Z"
-    }
-   ],
    "abroad_first": "2026-11-24T16:59:48Z",
    "markets_abroad": 2,
    "subjects": [
@@ -11713,10 +11378,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-24T18:29:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012435054.html",
-    "t": "25 ihmistä panttivankeina ruokakaupassa Kolumbiassa",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-26T19:30:54Z"
@@ -11724,9 +11386,6 @@
   "4414": {
    "id": "4414",
    "first_seen": "2026-11-25T15:57:12Z",
-   "headline": "Péter Magyar in der Ukraine: Ein Neustart mit Selenskyj",
-   "headline_en": "Magyar and Zelenskyy open new chapter in Ukraine-Hungary relations",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-11-30T20:05:17Z",
    "weekly": [
@@ -11743,32 +11402,6 @@
     "uk": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Péter Magyar in der Ukraine: Ein Neustart mit Selenskyj",
-     "u": "https://www.faz.net/aktuell/politik/ausland/peter-magyar-in-der-ukraine-ein-neustart-mit-selenskyj-201716621.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-25T20:13:39Z"
-    },
-    {
-     "t": "Magyar and Zelenskyy open new chapter in Ukraine-Hungary relations",
-     "u": "https://www.euronews.com/2026/11/25/peter-magyar-and-volodymyr-zelenskyy-open-new-chapter-in-ukraine-hungary-relations",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T09:35:40Z"
-    },
-    {
-     "t": "Hungary's Magyar meets Zelenskyy in Ukraine",
-     "u": "https://www.euronews.com/2026/11/24/hungarys-magyar-meets-zelenskyy-in-ukraine-in-sharp-break-with-orban-era",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T09:57:14Z"
-    }
-   ],
    "abroad_first": "2026-11-23T13:09:29Z",
    "markets_abroad": 3,
    "subjects": [
@@ -12244,9 +11877,6 @@
   "4404": {
    "id": "4404",
    "first_seen": "2026-11-25T15:57:07Z",
-   "headline": "Kilmar Abrego Garcia, wrongfully deported from US, arrives in Spain",
-   "headline_en": "Kilmar Abrego Garcia, wrongfully deported from US, arrives in Spain",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-30T20:05:05Z",
    "weekly": [
@@ -12264,32 +11894,6 @@
     "us": 2
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Kilmar Abrego Garcia, wrongfully deported from US, arrives in Spain",
-     "u": "https://www.aljazeera.com/news/2026/11/25/kilmar-abrego-garcia-wrongfully-deported-from-us-arrives-in-spain",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T15:34:59Z"
-    },
-    {
-     "t": "Kilmar Ábrego García verlässt die USA - und das Heimatschutzministerium tritt nach",
-     "u": "https://www.spiegel.de/ausland/kilmar-abrego-garcia-verlaesst-die-usa-und-das-heimatschutzministerium-tritt-nach-a-01c108d7-5a9f-43f5-b571-5d8f4d311d49",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-25T06:18:00Z"
-    },
-    {
-     "t": "Democrats say Trump risked US security over Nvidia as Huang apologises | First Thing",
-     "u": "https://www.theguardian.com/us-news/2026/nov/25/first-thing-democrats-trump-risked-us-security-nvidia-huang-apologises",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-25T12:14:52Z"
-    }
-   ],
    "abroad_first": "2026-11-24T18:08:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -12302,10 +11906,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-25T00:33:34Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20258803",
-    "t": "Salvadorilainen Kilmar Ábrego García lähtee Yhdysvalloista Espanjaan",
-    "s": 0.876
+    "d": "yle.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-28T21:45:40Z"
@@ -12434,9 +12035,6 @@
   "4477": {
    "id": "4477",
    "first_seen": "2026-11-26T04:38:37Z",
-   "headline": "Kommentti: Harri Heliövaaran ja Henry Pattenin ero hämmentää - kolme selitystä Pattenin päätökselle",
-   "headline_en": null,
-   "headline_fi": "Kommentti: Harri Heliövaaran ja Henry Pattenin ero hämmentää - kolme selitystä Pattenin päätökselle",
    "state": "acceleration",
    "last_seen": "2026-11-30T20:03:55Z",
    "weekly": [
@@ -12451,7 +12049,6 @@
     "fi": 10
    },
    "outlets": 4,
-   "samples": [],
    "abroad_first": "2026-11-24T09:51:25Z",
    "markets_abroad": 0,
    "subjects": [],
@@ -13920,9 +13517,6 @@
   "4648": {
    "id": "4648",
    "first_seen": "2026-11-27T17:35:56Z",
-   "headline": "Terrorverdacht: Regierung wertet Anschlagspläne als \"gefährliche Eskalation",
-   "headline_en": "Germany news: Catholic church ordered to pay record abuse settlement",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-30T20:04:49Z",
    "weekly": [
@@ -13938,32 +13532,6 @@
     "intl": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Terrorverdacht: Regierung wertet Anschlagspläne als \"gefährliche Eskalation",
-     "u": "https://www.handelsblatt.com/politik/deutschland/terrorverdacht-regierung-wertet-anschlagsplaene-als-gefaehrliche-eskalation/100273126.html",
-     "d": "handelsblatt.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-26T21:34:03Z"
-    },
-    {
-     "t": "Festnahmen in Deutschland wegen Anschlagsplänen auf Synagogen",
-     "u": "https://www.dw.com/de/festnahmen-in-deutschland-wegen-anschlagspl%C3%A4nen-auf-synagogen/a-80060168",
-     "d": "dw.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-26T12:08:48Z"
-    },
-    {
-     "t": "Liveticker Bundespolitik: Reichsbürgern darf der Besitz von Schreckschusswaffen verboten werden",
-     "u": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-reichsbuergern-darf-der-besitz-von-schreckschusswaffen-verboten-werden-faz-110093143.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-26T11:30:26Z"
-    }
-   ],
    "abroad_first": "2026-11-26T09:36:25Z",
    "markets_abroad": 2,
    "subjects": [
@@ -14671,9 +14239,6 @@
   "4506": {
    "id": "4506",
    "first_seen": "2026-11-26T16:46:26Z",
-   "headline": "'Russia wants more than Ukraine,' says Germany's Merz as he defends aid for Kyiv",
-   "headline_en": "'Russia wants more than Ukraine,' says Germany's Merz as he defends aid for Kyiv",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-11-30T20:04:33Z",
    "weekly": [
@@ -14692,32 +14257,6 @@
     "se": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "'Russia wants more than Ukraine,' says Germany's Merz as he defends aid for Kyiv",
-     "u": "https://www.japantimes.co.jp/news/2026/11/26/world/politics/russia-ukraine-germany-merz-aid/",
-     "d": "japantimes.co.jp",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T00:56:00Z"
-    },
-    {
-     "t": "Ukraine: Poland to create no-fly zone near Ukraine border",
-     "u": "https://www.dw.com/en/ukraine-poland-to-set-up-no-fly-zone-near-ukraine-border/live-80047122",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-25T12:39:34Z"
-    },
-    {
-     "t": "Ukraine war briefing: Stop using tear gas on battlefield, dozens of countries tell Russia",
-     "u": "https://www.theguardian.com/world/2026/nov/26/ukraine-war-briefing-stop-using-tear-gas-on-battlefield-dozens-of-countries-tell-russia",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-26T02:32:23Z"
-    }
-   ],
    "abroad_first": "2026-11-25T05:38:00Z",
    "markets_abroad": 5,
    "subjects": [
@@ -30017,7 +29556,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30194,7 +29733,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30948,7 +30487,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31181,7 +30720,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32296,7 +31835,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32426,7 +31965,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32608,7 +32147,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34378,7 +33917,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34508,7 +34047,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35136,7 +34675,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35416,7 +34955,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36011,7 +35550,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36071,7 +35610,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36359,7 +35898,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-30T21:01:17Z",
    "check_how": "url",
    "check_error": null
   },
