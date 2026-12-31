@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-31T19:15:55Z",
+  "last_run": "2026-12-31T22:30:52Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 33,
+  "similar_left": 34,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -10648,9 +10648,6 @@
   "4399": {
    "id": "4399",
    "first_seen": "2026-11-25T15:57:03Z",
-   "headline": "US court convicts China's Huawei for fraud, conspiring to steal trade secrets, in sprawling trial over Iran business",
-   "headline_en": "US court convicts China's Huawei for fraud, conspiring to steal trade secrets, in sprawling trial over Iran business",
-   "headline_fi": "Kiinalainen Huawei sai tuomion Yhdysvalloissa - voi joutua maksamaan miljardien korvaukset",
    "state": "acceleration",
    "last_seen": "2026-12-01T20:43:22Z",
    "weekly": [
@@ -10669,32 +10666,6 @@
     "fi": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "US court convicts China's Huawei for fraud, conspiring to steal trade secrets, in sprawling trial over Iran business",
-     "u": "https://www.cnn.com/2026/11/24/china/china-huawei-iran-conviction-intl-hnk",
-     "d": "cnn.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-25T01:22:11Z"
-    },
-    {
-     "t": "China's Huawei convicted in sprawling U.S. criminal trial over Iran business",
-     "u": "https://www.japantimes.co.jp/business/2026/11/25/tech/china-huawei-us-iran-business/",
-     "d": "japantimes.co.jp",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T01:33:00Z"
-    },
-    {
-     "t": "What Huawei's US court conviction means for the Chinese tech giant",
-     "u": "https://www.reuters.com/video/watch/idRW119125112026RP1/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T17:45:38Z"
-    }
-   ],
    "abroad_first": "2026-11-24T21:11:44Z",
    "markets_abroad": 4,
    "subjects": [
@@ -10708,10 +10679,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-25T03:32:47Z",
-    "d": "mtvuutiset.fi",
-    "u": "https://www.mtvuutiset.fi/artikkeli/kiinalaisjatti-huawei-tuomittiin-yhdysvalloissa/9425798",
-    "t": "Kiinalaisjätti Huawei tuomittiin Yhdysvalloissa",
-    "s": 0.849
+    "d": "mtvuutiset.fi"
    },
    "fi_count": 3,
    "arrived_at": "2026-11-25T18:45:39Z"
@@ -10719,9 +10687,6 @@
   "4325": {
    "id": "4325",
    "first_seen": "2026-11-24T15:11:36Z",
-   "headline": "North Korea expels head of Swiss diplomatic office: State media",
-   "headline_en": "North Korea expels head of Swiss diplomatic office: State media",
-   "headline_fi": "Pohjois-Korea karkotti Sveitsin diplomaatin maasta - edustuston avajaisista ei ehtinyt kulua edes kuukautta",
    "state": "acceleration",
    "last_seen": "2026-12-01T20:42:52Z",
    "weekly": [
@@ -10739,32 +10704,6 @@
     "fi": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "North Korea expels head of Swiss diplomatic office: State media",
-     "u": "https://www.channelnewsasia.com/east-asia/north-korea-expels-head-swiss-diplomatic-office-state-media-6580516",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T03:52:00Z"
-    },
-    {
-     "t": "N. Korea threatens to close Swiss office in Pyongyang over sanctions on children's camp",
-     "u": "https://en.yna.co.kr/view/AEN20261124001100315",
-     "d": "en.yna.co.kr",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-23T23:57:34Z"
-    },
-    {
-     "t": "(LEAD) N. Korea threatens to close Swiss office in Pyongyang over sanctions on children's camp",
-     "u": "https://en.yna.co.kr/view/AEN20261124001151315",
-     "d": "en.yna.co.kr",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T02:29:05Z"
-    }
-   ],
    "abroad_first": "2026-11-23T23:20:27Z",
    "markets_abroad": 3,
    "subjects": [
@@ -10777,10 +10716,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-25T17:00:00Z",
-    "d": "is.fi",
-    "u": "https://www.is.fi/ulkomaat/art-2000012435862.html",
-    "t": "Pohjois-Korea karkotti Sveitsin diplomaatin maasta - edustuston avajaisista ei ehtinyt kulua edes kuukautta",
-    "s": null
+    "d": "is.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-27T20:45:38Z"
@@ -11201,9 +11137,6 @@
   "4481": {
    "id": "4481",
    "first_seen": "2026-11-26T16:46:12Z",
-   "headline": "USA föreslår nya tullar",
-   "headline_en": "Are Trump's tariffs aimed at securing US-friendly trade deals?",
-   "headline_fi": "BBC: Yhdysvallat valmistautuu julkistamaan uusia tuontitulleja jo tänään",
    "state": "acceleration",
    "last_seen": "2026-12-01T20:43:21Z",
    "weekly": [
@@ -11221,32 +11154,6 @@
     "fi": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "USA föreslår nya tullar",
-     "u": "https://www.dn.se/ekonomi/usa-foreslar-nya-tullar/",
-     "d": "dn.se",
-     "c": "se",
-     "l": "sv",
-     "p": "2026-11-25T14:05:39Z"
-    },
-    {
-     "t": "USA planen neue Zölle gegen EU und 13 weitere Handelspartner",
-     "u": "https://www.faz.net/aktuell/wirtschaft/usa-planen-neue-zoelle-gegen-eu-und-13-weitere-handelspartner-201716698.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-25T13:21:31Z"
-    },
-    {
-     "t": "Are Trump's tariffs aimed at securing US-friendly trade deals?",
-     "u": "https://www.aljazeera.com/news/2026/11/26/are-trumps-tariffs-aimed-at-securing-us-friendly-trade-deals",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T11:07:30Z"
-    }
-   ],
    "abroad_first": "2026-11-25T13:20:51Z",
    "markets_abroad": 3,
    "subjects": [
@@ -11259,10 +11166,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-25T07:45:39Z",
-    "d": "mtvuutiset.fi",
-    "u": "https://www.mtvuutiset.fi/artikkeli/trump-valayttelee-taas-tulli-korttia/9425866",
-    "t": "Trump väläyttelee taas \"tulli-korttia\"",
-    "s": 0.846
+    "d": "mtvuutiset.fi"
    },
    "fi_count": 7,
    "arrived_at": "2026-11-26T19:30:54Z"
@@ -11270,9 +11174,6 @@
   "4305": {
    "id": "4305",
    "first_seen": "2026-11-23T14:36:50Z",
-   "headline": "UK household energy bills to soar 26% from January",
-   "headline_en": "UK household energy bills to soar 26% from January",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-12-01T20:42:18Z",
    "weekly": [
@@ -11288,32 +11189,6 @@
     "uk": 7
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "UK household energy bills to soar 26% from January",
-     "u": "https://www.ft.com/content/e9dea6f2-dcf8-4ec5-96ec-0415694bf897",
-     "d": "ft.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T07:13:39Z"
-    },
-    {
-     "t": "UK households to suffer energy bill shock caused by Middle East crisis | The National",
-     "u": "https://www.thenationalnews.com/news/uk/2026/11/25/uk-households-to-suffer-energy-bill-shock-caused-by-middle-east-crisis/",
-     "d": "thenationalnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T10:43:18Z"
-    },
-    {
-     "t": "Stick or switch? UK billpayers weigh up how to beat January energy jump",
-     "u": "https://www.theguardian.com/money/2026/nov/25/heating-uk-householders-grapple-with-energy-bills",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-25T15:02:41Z"
-    }
-   ],
    "abroad_first": "2026-11-22T11:24:22Z",
    "markets_abroad": 2,
    "subjects": [
@@ -11415,9 +11290,6 @@
   "4484": {
    "id": "4484",
    "first_seen": "2026-11-26T16:46:13Z",
-   "headline": "Fury as Poundland staff pointed to charity linked to former owner",
-   "headline_en": "Investment firm Xyra plots renewed bid for Poundland",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-12-01T20:42:03Z",
    "weekly": [
@@ -11433,32 +11305,6 @@
     "intl": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Investment firm Xyra plots renewed bid for Poundland",
-     "u": "https://www.cityam.com/investment-firm-xyra-plots-renewed-bid-for-poundland/",
-     "d": "cityam.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-26T10:45:54Z"
-    },
-    {
-     "t": "Is Poundland closing down? What next for retailer after falling into administration?",
-     "u": "https://www.independent.co.uk/news/uk/home-news/poundland-gordon-brothers-administration-closing-b3091714.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-25T18:29:31Z"
-    },
-    {
-     "t": "Poundland owners hauled back to parliament over ‘devastating’ collapse",
-     "u": "https://www.cityam.com/poundland-owner-hauled-back-to-parliament-after-devastating-collapse/",
-     "d": "cityam.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-25T16:38:13Z"
-    }
-   ],
    "abroad_first": "2026-11-25T14:19:46Z",
    "markets_abroad": 2,
    "subjects": [
@@ -11472,9 +11318,6 @@
   "4401": {
    "id": "4401",
    "first_seen": "2026-11-25T15:57:05Z",
-   "headline": "Xi probes Shanghai boss, widening biggest shakeup in decades",
-   "headline_en": "Xi probes Shanghai boss, widening biggest shakeup in decades",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-12-01T20:43:21Z",
    "weekly": [
@@ -11491,32 +11334,6 @@
     "uk": 3
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Xi probes Shanghai boss, widening biggest shakeup in decades",
-     "u": "https://www.japantimes.co.jp/news/2026/11/25/asia-pacific/politics/xi-shanghai-boss-shakeup/",
-     "d": "japantimes.co.jp",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T00:38:00Z"
-    },
-    {
-     "t": "Chen Jining: Chinas Antikorruptionsbehörde ermittelt gegen Shanghais KP-Chef",
-     "u": "https://www.spiegel.de/ausland/chen-jining-chinas-antikorruptionsbehoerde-ermittelt-gegen-shanghais-kp-chef-a-e43b07b9-34da-4daf-8b2e-f1a9c96e6e35",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-25T05:41:00Z"
-    },
-    {
-     "t": "China: Xi Jinping's anti-corruption campaign ensnares rising star and Shanghai party chief Chen Jining",
-     "u": "https://www.bbc.co.uk/news/articles/c6y80kk4zmdno",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-25T05:37:25Z"
-    }
-   ],
    "abroad_first": "2026-11-24T13:02:31Z",
    "markets_abroad": 3,
    "subjects": [
@@ -11597,9 +11414,6 @@
   "4403": {
    "id": "4403",
    "first_seen": "2026-11-25T15:57:07Z",
-   "headline": "Houthis threaten Saudi ports over coalition's Hodeidah evacuation order",
-   "headline_en": "Houthis threaten Saudi ports over coalition's Hodeidah evacuation order",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-12-01T20:42:21Z",
    "weekly": [
@@ -11616,32 +11430,6 @@
     "de": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Houthis threaten Saudi ports over coalition's Hodeidah evacuation order",
-     "u": "https://www.aljazeera.com/news/liveblog/2026/11/25/iran-war-live-houthis-threaten-saudi-ports-over-coalitions-hodeidah-order",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T00:00:00Z"
-    },
-    {
-     "t": "Yemen's Houthis threaten to target Jeddah and other Saudi Red Sea ports",
-     "u": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-target-jeddah-other-saudi-red-sea-ports-2026-11-25/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-24T21:42:00Z"
-    },
-    {
-     "t": "Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower injures 11",
-     "u": "https://www.cnbc.com/2026/11/25/us-iran-war-trump-hormuz-houthi-saudi-pif-tower.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-25T02:30:48Z"
-    }
-   ],
    "abroad_first": "2026-11-19T08:10:39Z",
    "markets_abroad": 3,
    "subjects": [
@@ -11951,9 +11739,6 @@
   "4488": {
    "id": "4488",
    "first_seen": "2026-11-26T16:46:16Z",
-   "headline": "Duran Duranin kitaristi Andy Taylor on kuollut",
-   "headline_en": "Duran Duran guitarist Andy Taylor, sound of the 1980s, dies at 65",
-   "headline_fi": "Duran Duranin kitaristi Andy Taylor on kuollut",
    "state": "emergence",
    "last_seen": "2026-12-01T20:43:40Z",
    "weekly": [
@@ -11972,32 +11757,6 @@
     "uk": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Duran Duran guitarist Andy Taylor, sound of the 1980s, dies at 65",
-     "u": "https://www.scmp.com/news/world/europe/article/3375817/duran-duran-guitarist-andy-taylor-sound-1980s-dies-65",
-     "d": "scmp.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T23:20:50Z"
-    },
-    {
-     "t": "Ehemaliger Duran-Duran-Gitarrist Andy Taylor ist tot",
-     "u": "https://www.diepresse.com/41492516/ehemaliger-duran-duran-gitarrist-andy-taylor-ist-tot",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-26T05:16:35Z"
-    },
-    {
-     "t": "Nach Krebserkrankung: Duran-Duran-Gitarrist Andy Taylor stirbt mit 65 Jahren",
-     "u": "https://www.welt.de/vermischtes/article6b075763d4a4a3142c573df0/nach-krebserkrankung-duran-duran-gitarrist-andy-taylor-stirbt-mit-65-jahren.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-25T21:55:06Z"
-    }
-   ],
    "abroad_first": "2026-11-25T21:41:34Z",
    "markets_abroad": 4,
    "subjects": [],
@@ -12340,9 +12099,6 @@
   "4631": {
    "id": "4631",
    "first_seen": "2026-11-27T17:35:49Z",
-   "headline": "Trumpin tukema miljardööri sopi venäläisen öljyjätti Lukoilin ulkomaisen omaisuuden ostamisesta",
-   "headline_en": "Investors led by U.S. billionaire Todd Boehly to buy Lukoil's oil and gas assets outside Russia, sources say",
-   "headline_fi": "Trumpin tukema miljardööri sopi venäläisen öljyjätti Lukoilin ulkomaisen omaisuuden ostamisesta",
    "state": "acceleration",
    "last_seen": "2026-12-01T20:43:36Z",
    "weekly": [
@@ -12360,32 +12116,6 @@
     "intl": 2
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "US-Konsortium unter Führung von Todd Boehly übernimmt Lukoil...",
-     "u": "https://www.diepresse.com/41492400/us-konsortium-unter-fuehrung-von-todd-boehly-uebernimmt-lukoil",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-25T19:48:27Z"
-    },
-    {
-     "t": "Investors led by U.S. billionaire Todd Boehly to buy Lukoil's oil and gas assets outside Russia, sources say",
-     "u": "https://www.cnbc.com/2026/11/25/investors-led-by-todd-boehly-to-buy-lukoil-oil-and-gas-assets-outside-russia.html",
-     "d": "cnbc.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-25T16:00:45Z"
-    },
-    {
-     "t": "US-led group reaches deal to acquire Lukoil's global assets | The National",
-     "u": "https://www.thenationalnews.com/business/energy/2026/11/25/us-led-group-reaches-deal-to-acquire-lukoils-global-assets/",
-     "d": "thenationalnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T18:52:48Z"
-    }
-   ],
    "abroad_first": "2026-11-25T16:00:45Z",
    "markets_abroad": 3,
    "subjects": [
@@ -12398,10 +12128,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-25T21:35:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/visio/art-2000012437895.html",
-    "t": "Teboilin taustayhtiön Lukoilin ulkomaiset liiketoiminnot myytiin miljardisopimuksella",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 6,
    "arrived_at": "2026-11-27T20:45:38Z"
@@ -12942,9 +12669,6 @@
   "4010": {
    "id": "4010",
    "first_seen": "2026-11-17T10:28:01Z",
-   "headline": "Bundeshaushalt 2027: Wie hoch die neuen Schulden wirklich sind",
-   "headline_en": "German Bundestag approves record 2027 budget as borrowing hits €210bn",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-12-01T20:43:18Z",
    "weekly": [
@@ -12960,32 +12684,6 @@
     "intl": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Bundeshaushalt 2027: Wie hoch die neuen Schulden wirklich sind",
-     "u": "https://www.wiwo.de/politik/deutschland/bundeshaushalt-2027-wie-hoch-die-neuen-schulden-wirklich-sind/100272370.html",
-     "d": "wiwo.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-25T06:13:14Z"
-    },
-    {
-     "t": "German Bundestag approves record 2027 budget as borrowing hits €210bn",
-     "u": "https://www.euronews.com/2026/11/27/german-bundestag-approves-record-2027-budget-as-borrowing-hits-210bn",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-27T16:15:51Z"
-    },
-    {
-     "t": "Germany news: Parliament approves €556 billion 2027 budget",
-     "u": "https://www.dw.com/en/germany-news-lawmakers-approve-debt-laden-2027-budget/live-80071074",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-27T08:59:34Z"
-    }
-   ],
    "abroad_first": "2026-11-17T10:28:01Z",
    "markets_abroad": 2,
    "subjects": [
@@ -13368,9 +13066,6 @@
   "4408": {
    "id": "4408",
    "first_seen": "2026-11-25T15:57:09Z",
-   "headline": "Meet the Nirps*: The young people not in relationships, or having any sex",
-   "headline_en": "Meet the Nirps*: The young people not in relationships, or having any sex",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-12-01T20:42:40Z",
    "weekly": [
@@ -13387,32 +13082,6 @@
     "de": 1
    },
    "outlets": 6,
-   "samples": [
-    {
-     "t": "Meet the Nirps*: The young people not in relationships, or having any sex",
-     "u": "https://www.independent.co.uk/life-style/relationships-sex-young-people-committed-dating-b3090817.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-25T15:00:00Z"
-    },
-    {
-     "t": "Toddoba dal oo dadkooda ay ku qanacsan yihiin noloshooda guurka - daraasad - BBC News Somali",
-     "u": "https://www.bbc.com/somali/articles/c6gre4xgnddwo",
-     "d": "bbc.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-30T11:55:49Z"
-    },
-    {
-     "t": "Why young people are having less sex, according to an ethicist, a matchmaker ... and you",
-     "u": "https://www.theguardian.com/news/2026/nov/28/why-young-people-are-having-less-sex",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-28T06:00:34Z"
-    }
-   ],
    "abroad_first": "2026-11-24T23:30:00Z",
    "markets_abroad": 3,
    "subjects": [],
@@ -13484,9 +13153,6 @@
   "4540": {
    "id": "4540",
    "first_seen": "2026-11-26T16:46:52Z",
-   "headline": "Israeli justice system at tipping point as judges call for end to Netanyahu trial",
-   "headline_en": "Israeli justice system at tipping point as judges call for end to Netanyahu trial",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-12-01T20:43:03Z",
    "weekly": [
@@ -13504,32 +13170,6 @@
     "us": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Israeli justice system at tipping point as judges call for end to Netanyahu trial",
-     "u": "https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-27T10:48:29Z"
-    },
-    {
-     "t": "Netanyahu's corruption trial: Is it really all over?",
-     "u": "https://www.aljazeera.com/news/2026/11/26/netanyahus-corruption-trial-is-it-really-all-over",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T17:38:02Z"
-    },
-    {
-     "t": "Israeli judges recommend prosecutors drop one bribery case against Netanyahu",
-     "u": "https://www.channelnewsasia.com/world/israeli-judges-recommend-prosecutors-drop-one-bribery-case-against-netanyahu-6582791",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T21:24:07Z"
-    }
-   ],
    "abroad_first": "2026-11-25T15:12:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -13543,9 +13183,6 @@
   "4483": {
    "id": "4483",
    "first_seen": "2026-11-26T16:46:13Z",
-   "headline": "S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch",
-   "headline_en": "S&P puts Nvidia’s AA credit rating on downgrade watch over governance",
-   "headline_fi": "Luottoluokittaja harkitsee Nvidian luokituksen laskua",
    "state": "emergence",
    "last_seen": "2026-12-01T20:42:36Z",
    "weekly": [
@@ -13564,32 +13201,6 @@
     "uk": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "S&P puts Nvidia’s AA credit rating on downgrade watch over governance",
-     "u": "https://thenextweb.com/news/nvidia-credit-rating-sp-creditwatch-governance",
-     "d": "thenextweb.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T14:56:46Z"
-    },
-    {
-     "t": "S&P warns Nvidia's board may be compromised, puts chipmaker's rating on downgrade watch",
-     "u": "https://www.channelnewsasia.com/business/s-and-p-nvidia-board-compromised-rating-downgrade-watch-6582441",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T05:17:58Z"
-    },
-    {
-     "t": "Jensen Huang says he doesn't believe in succession planning. Nvidia's board has a job to do.",
-     "u": "https://www.businessinsider.com/jensen-huangs-succession-message-nvidia-we-dont-need-plan-b-2026-11",
-     "d": "businessinsider.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-25T00:00:00Z"
-    }
-   ],
    "abroad_first": "2026-11-25T00:00:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -13601,10 +13212,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-25T19:19:16Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/f2b2e61f-c24b-4561-a3ad-4f91464ce3c4",
-    "t": "Luottoluokittaja harkitsee Nvidian luokituksen laskua",
-    "s": null
+    "d": "kauppalehti.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-29T16:45:38Z"
@@ -14320,9 +13928,6 @@
   "4405": {
    "id": "4405",
    "first_seen": "2026-11-25T15:57:08Z",
-   "headline": "Pakistan’s Zeeshan Ali is the first foreign astronaut on China’s station",
-   "headline_en": "Pakistan’s Zeeshan Ali is the first foreign astronaut on China’s station",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-12-01T20:42:20Z",
    "weekly": [
@@ -14339,32 +13944,6 @@
     "uk": 1
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "Pakistan’s Zeeshan Ali is the first foreign astronaut on China’s station",
-     "u": "https://thenextweb.com/news/shenzhou-24-pakistani-astronaut-zeeshan-ali-tiangong-first-foreign",
-     "d": "thenextweb.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T11:35:18Z"
-    },
-    {
-     "t": "Pakistani astronaut returns from China's space station",
-     "u": "https://www.dw.com/en/pakistani-astronaut-returns-from-chinas-space-station/a-80093840",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-11-30T04:19:07Z"
-    },
-    {
-     "t": "China's Shenzhou-24 space flight takes off with Pakistani national as first foreign astronaut",
-     "u": "https://www.reuters.com/science/chinas-shenzhou-24-space-flight-takes-off-with-pakistani-national-first-foreign-2026-11-25/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T00:27:07Z"
-    }
-   ],
    "abroad_first": "2026-11-24T10:25:41Z",
    "markets_abroad": 3,
    "subjects": [
@@ -14376,10 +13955,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-25T06:12:12Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20258818",
-    "t": "Kiina lähetti ensimmäisen ulkomaisen avaruuslentäjän Tiangong-asemalle",
-    "s": 0.841
+    "d": "yle.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-12-01T09:30:57Z"
@@ -14635,9 +14211,6 @@
   "4831": {
    "id": "4831",
    "first_seen": "2026-12-01T08:19:14Z",
-   "headline": "Elon Musk says every single child in America will receive two shares of SpaceX",
-   "headline_en": "Elon Musk says every single child in America will receive two shares of SpaceX",
-   "headline_fi": null,
    "state": "acceleration",
    "last_seen": "2026-12-01T20:42:05Z",
    "weekly": [
@@ -14655,32 +14228,6 @@
     "us": 4
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Elon Musk says every single child in America will receive two shares of SpaceX",
-     "u": "https://www.independent.co.uk/tech/elon-musk-children-kids-spacex-shares-b3091931.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-26T07:16:39Z"
-    },
-    {
-     "t": "Elon Musk pledges to give two SpaceX shares to every child in the US",
-     "u": "https://www.theguardian.com/technology/2026/nov/26/elon-musk-pledges-to-give-two-spacex-shares-to-every-child-in-the-us",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-26T07:02:37Z"
-    },
-    {
-     "t": "Musk pledges two SpaceX shares for every American child",
-     "u": "https://www.channelnewsasia.com/business/musk-pledges-two-spacex-shares-every-american-child-6584096",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T04:17:43Z"
-    }
-   ],
    "abroad_first": "2026-11-26T04:17:43Z",
    "markets_abroad": 4,
    "subjects": [
@@ -14818,9 +14365,6 @@
   "4569": {
    "id": "4569",
    "first_seen": "2026-11-26T16:47:09Z",
-   "headline": "Oil prices edge up after mine strikes on ships revive supply concerns",
-   "headline_en": "Oil prices edge up after mine strikes on ships revive supply concerns",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-12-01T20:42:23Z",
    "weekly": [
@@ -14835,32 +14379,6 @@
     "intl": 10
    },
    "outlets": 2,
-   "samples": [
-    {
-     "t": "Oil prices edge up after mine strikes on ships revive supply concerns",
-     "u": "https://www.channelnewsasia.com/business/oil-prices-edge-up-after-mine-strikes-ships-revive-supply-concerns-6583906",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T09:30:01Z"
-    },
-    {
-     "t": "Oil prices fall as supply concerns linger after Iran claims mine strikes on ships",
-     "u": "https://www.channelnewsasia.com/business/oil-prices-fall-supply-concerns-linger-after-iran-claims-mine-strikes-ships-6583906",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T09:30:01Z"
-    },
-    {
-     "t": "Oil prices rise after mine strikes on ships revive supply concerns",
-     "u": "https://www.channelnewsasia.com/business/oil-prices-rise-after-mine-strikes-ships-revive-supply-concerns-6583906",
-     "d": "channelnewsasia.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T09:30:01Z"
-    }
-   ],
    "abroad_first": "2026-11-25T09:05:26Z",
    "markets_abroad": 1,
    "subjects": [
@@ -14941,9 +14459,6 @@
   "4785": {
    "id": "4785",
    "first_seen": "2026-11-30T07:44:57Z",
-   "headline": "Duterte's war on drugs: Families of victims gather as ICC trial begins",
-   "headline_en": "Former Philippine president Duterte faces ICC trial over drug war killings",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-12-01T20:42:18Z",
    "weekly": [
@@ -14961,32 +14476,6 @@
     "us": 1
    },
    "outlets": 5,
-   "samples": [
-    {
-     "t": "Former Philippine president Duterte faces ICC trial over drug war killings",
-     "u": "https://www.independent.co.uk/asia/southeast-asia/icc-philippine-rodrigo-duterte-trial-b3093395.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-29T10:17:31Z"
-    },
-    {
-     "t": "Duterte on ICC trial over Philippines drug war killings",
-     "u": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-29T19:40:26Z"
-    },
-    {
-     "t": "Justiz: Internationaler Prozess gegen Ex-Präsident Duterte beginnt",
-     "u": "https://www.wiwo.de/politik/ausland/justiz-internationaler-prozess-gegen-ex-praesident-duterte-beginnt/100273607.html",
-     "d": "wiwo.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-30T03:30:06Z"
-    }
-   ],
    "abroad_first": "2026-11-27T00:01:42Z",
    "markets_abroad": 4,
    "subjects": [
@@ -14998,10 +14487,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-30T09:47:09Z",
-    "d": "yle.fi",
-    "u": "https://yle.fi/a/74-20259709",
-    "t": "Oikeudenkäynti Filippiinien entistä presidenttiä vastaan alkoi - syytetään kymmenistä murhista",
-    "s": 0.875
+    "d": "yle.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-12-01T22:01:05Z"
@@ -15009,9 +14495,6 @@
   "4514": {
    "id": "4514",
    "first_seen": "2026-11-26T16:46:32Z",
-   "headline": "Italy Rebukes Ukraine Over Attacks on Russian Ships in Libya",
-   "headline_en": "Italy Rebukes Ukraine Over Attacks on Russian Ships in Libya",
-   "headline_fi": "Saksa varoittaa Ukrainaa iskuista venäläisaluksiin Itämerellä ja Välimerellä",
    "state": "acceleration",
    "last_seen": "2026-12-01T20:42:28Z",
    "weekly": [
@@ -15030,32 +14513,6 @@
     "uk": 1
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Italy Rebukes Ukraine Over Attacks on Russian Ships in Libya",
-     "u": "https://gcaptain.com/italy-rebukes-ukraine-over-attacks-on-russian-ships-in-libya/",
-     "d": "gcaptain.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-25T16:44:12Z"
-    },
-    {
-     "t": "Italy rebukes Ukraine over attacks on Russian ships in Libya",
-     "u": "https://www.reuters.com/world/italy-rebukes-ukraine-over-attacks-russian-ships-libya-2026-11-25/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-25T05:28:00Z"
-    },
-    {
-     "t": "Libyen und Italien kritisieren ukrainischen Angriff auf russische Schiffe",
-     "u": "https://www.welt.de/politik/ausland/article6b094b5e46039c5f0be5bfb2/libyen-und-italien-kritisieren-ukrainischen-angriff-auf-russische-schiffe.html",
-     "d": "welt.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-27T10:30:11Z"
-    }
-   ],
    "abroad_first": "2026-11-25T05:28:00Z",
    "markets_abroad": 4,
    "subjects": [
@@ -15067,10 +14524,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-30T19:40:00Z",
-    "d": "hs.fi",
-    "u": "https://www.hs.fi/politiikka/art-2000012448158.html",
-    "t": "Saksa varoittaa Ukrainaa iskuista venäläisaluksiin Itämerellä ja Välimerellä",
-    "s": null
+    "d": "hs.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-12-01T22:01:05Z"
@@ -29495,7 +28949,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2026-12-31T22:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30426,7 +29880,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2026-12-31T22:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31774,7 +31228,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2026-12-31T22:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31904,7 +31358,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2026-12-31T22:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32086,7 +31540,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2026-12-31T22:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34616,7 +34070,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2026-12-31T22:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34888,7 +34342,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2026-12-31T22:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35483,7 +34937,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2026-12-31T22:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35543,7 +34997,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2026-12-31T22:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35845,7 +35299,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2026-12-31T22:30:52Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36833,7 +36287,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2026-12-31T22:30:52Z",
    "check_how": "url",
    "check_error": null
   },
