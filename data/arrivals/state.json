@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-31T00:15:40Z",
+  "last_run": "2026-12-31T03:16:01Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 40,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -29556,7 +29556,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29733,7 +29733,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30487,7 +30487,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30720,7 +30720,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31835,7 +31835,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31965,7 +31965,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32147,7 +32147,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33917,7 +33917,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34047,7 +34047,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34675,7 +34675,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34955,7 +34955,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35550,7 +35550,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35610,7 +35610,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35898,7 +35898,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T21:01:17Z",
+   "checked": "2026-12-31T03:16:01Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36706,6 +36706,61 @@
    ],
    "abroad_first": "2026-12-28T00:00:00Z",
    "markets_abroad": 3,
+   "subjects": [],
+   "relevant": false
+  },
+  "6891": {
+   "id": "6891",
+   "first_seen": "2026-12-30T17:48:30Z",
+   "headline": "Kuba: ++ \"Darüber werden wir nicht sprechen\" - Trump blockte Frage von \"Politico\"-Korrespondentin gezielt ab ++",
+   "headline_en": "Cuba arrests dissident hours after US attack, activist group says",
+   "headline_fi": "AFP: Oppositiojohtaja pidätetty Kuubassa",
+   "state": "emergence",
+   "last_seen": "2026-12-30T17:48:30Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 2.4,
+   "markets": {
+    "de": 2,
+    "intl": 2,
+    "fi": 1,
+    "se": 1,
+    "uk": 2
+   },
+   "outlets": 8,
+   "samples": [
+    {
+     "t": "Kuba: ++ \"Darüber werden wir nicht sprechen\" - Trump blockte Frage von \"Politico\"-Korrespondentin gezielt ab ++",
+     "u": "https://www.welt.de/politik/ausland/article6b3218065a25007e0a36deae/kuba-darueber-werden-wir-nicht-sprechen-trump-blockte-frage-von-politico-korrespondentin-gezielt-ab.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-29T07:30:00Z"
+    },
+    {
+     "t": "Cuba arrests dissident hours after US attack, activist group says",
+     "u": "https://www.reuters.com/world/americas/cuba-arrests-dissident-hours-after-us-attack-activist-group-says-2026-12-29/",
+     "d": "reuters.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-29T22:37:52Z"
+    },
+    {
+     "t": "Oppositionsledare gripen på Kuba",
+     "u": "https://www.dn.se/direkt/2026-12-29/oppositionsledare-gripen-pa-kuba/",
+     "d": "dn.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-29T12:55:11Z"
+    }
+   ],
+   "abroad_first": "2026-12-29T07:30:00Z",
+   "markets_abroad": 4,
    "subjects": [],
    "relevant": false
   }
