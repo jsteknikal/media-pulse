@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-31T12:46:05Z",
+  "last_run": "2026-12-31T16:01:10Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 39,
+  "similar_left": 29,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -29495,7 +29495,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30426,7 +30426,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31774,7 +31774,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31904,7 +31904,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32086,7 +32086,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33856,7 +33856,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33986,7 +33986,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34045,7 +34045,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34614,7 +34614,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34894,7 +34894,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35489,7 +35489,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35549,7 +35549,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35851,7 +35851,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T09:31:08Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35896,18 +35896,18 @@
   "6795": {
    "id": "6795",
    "first_seen": "2026-12-28T16:33:21Z",
-   "headline": "Trump rages against Somali ‘SCAMMERS’ but stays silent on the topic people actually want an update on",
+   "headline": "Trump Threatens to Ban U.S. Remittances to Somalia",
    "headline_en": "Trump rages against Somali ‘SCAMMERS’ but stays silent on the topic people actually want an update on",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-30T05:37:09Z",
+   "last_seen": "2026-12-31T06:12:39Z",
    "weekly": [
     0,
     0,
     0,
-    11
+    12
    ],
-   "this_week": 11,
+   "this_week": 12,
    "velocity": 2,
    "markets": {
     "uk": 2,
@@ -35948,7 +35948,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-30T14:45:46Z",
+   "checked": "2026-12-31T16:01:10Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36563,28 +36563,36 @@
    "headline": "Suche nach Opfer dauert an: Vermisster von Hausexplosion in Jülich ist wohl 18-jähriger Sohn der Familie",
    "headline_en": "Germany news: Police probe homophobic attack at Berlin bar",
    "headline_fi": null,
-   "state": "emergence",
-   "last_seen": "2026-12-30T17:48:37Z",
+   "state": "acceleration",
+   "last_seen": "2026-12-31T06:12:55Z",
    "weekly": [
     0,
     0,
-    0,
-    14
+    2,
+    12
    ],
-   "this_week": 14,
-   "velocity": 1.8,
+   "this_week": 12,
+   "velocity": 6,
    "markets": {
-    "de": 9
+    "de": 10
    },
    "outlets": 5,
    "samples": [
     {
-     "t": "Jülich: Eine Person wird nach Explosion in Haus vermisst",
-     "u": "https://www.faz.net/aktuell/gesellschaft/ungluecke/juelich-eine-person-wird-nach-explosion-in-haus-vermisst-accg-201805259.html",
-     "d": "faz.net",
+     "t": "Suche nach Opfer dauert an: Vermisster von Hausexplosion in Jülich ist wohl 18-jähriger Sohn der Familie",
+     "u": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-afp-suche-nach-opfer-dauert-an-vermisster-von-hausexplosion-in-julich-ist-wohl-18-jahriger-sohn-der-familie-16451883.html",
+     "d": "tagesspiegel.de",
      "c": "de",
      "l": "de",
-     "p": "2026-12-25T10:24:42Z"
+     "p": "2026-12-26T18:23:00Z"
+    },
+    {
+     "t": "Jülich: Rettungskräfte bergen Leiche aus Keller nach Hausexplosion",
+     "u": "https://www.spiegel.de/panorama/juelich-rettungskraefte-bergen-leiche-aus-keller-nach-hausexplosion-a-36ee360f-685c-4bb8-9c72-adb0b88b3086",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-29T13:50:00Z"
     },
     {
      "t": "Detonation in Jülich: Wollte der Vermisste Böller bauen?",
@@ -36593,14 +36601,6 @@
      "c": "de",
      "l": "de",
      "p": "2026-12-27T12:05:42Z"
-    },
-    {
-     "t": "Germany news: Police probe homophobic attack at Berlin bar",
-     "u": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799",
-     "d": "dw.com",
-     "c": "de",
-     "l": "en",
-     "p": "2026-12-27T13:53:17Z"
     }
    ],
    "abroad_first": "2026-12-24T16:23:00Z",
@@ -36778,6 +36778,163 @@
    "checked": "2026-12-31T12:46:05Z",
    "check_how": "url",
    "check_error": null
+  },
+  "6857": {
+   "id": "6857",
+   "first_seen": "2026-12-30T05:36:57Z",
+   "headline": "Taiwan hits back at Trump’s ‘wrongful remarks’ about the island and China",
+   "headline_en": "Taiwan hits back at Trump’s ‘wrongful remarks’ about the island and China",
+   "headline_fi": "Trump sanoi, että Taiwan on osa Kiinaa",
+   "state": "emergence",
+   "last_seen": "2026-12-31T06:12:42Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 1.2,
+   "markets": {
+    "uk": 1,
+    "intl": 2,
+    "us": 1,
+    "de": 1,
+    "fi": 1
+   },
+   "outlets": 6,
+   "samples": [
+    {
+     "t": "Taiwan hits back at Trump’s ‘wrongful remarks’ about the island and China",
+     "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-taiwan-china-president-lai-ching-te-b3109660.html",
+     "d": "independent.co.uk",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-29T15:57:08Z"
+    },
+    {
+     "t": "Trump refuses to sign the AI chip bill but will let it become law",
+     "u": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan",
+     "d": "thenextweb.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-28T08:29:59Z"
+    },
+    {
+     "t": "Taiwan Rejects Trump's Claim that Island is Part of China",
+     "u": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-28T08:27:55Z"
+    }
+   ],
+   "abroad_first": "2026-12-28T07:54:21Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "geopolitics",
+    "tech",
+    "policy"
+   ],
+   "relevant": true,
+   "checked": "2026-12-31T16:01:10Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6904": {
+   "id": "6904",
+   "first_seen": "2026-12-31T06:12:22Z",
+   "headline": "Gucci boss apologises after saying top customers 'milked like cows' - video",
+   "headline_en": "Gucci boss apologises after saying top customers 'milked like cows' - video",
+   "headline_fi": "Toimitusjohtaja nimitteli asiakkaita hulluiksi ja lypsettäviksi lehmiksi",
+   "state": "emergence",
+   "last_seen": "2026-12-31T06:12:22Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 2.4,
+   "markets": {
+    "uk": 2,
+    "de": 2,
+    "intl": 3,
+    "fi": 2,
+    "us": 1
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Gucci boss apologises after saying top customers 'milked like cows' - video",
+     "u": "https://www.theguardian.com/business/video/2026/dec/31/gucci-boss-luca-de-meo-apologises-after-saying-top-customers-milked-like-cows-kering-video",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-30T23:40:45Z"
+    },
+    {
+     "t": "Skandal bei Gucci: Luca de Meo macht sich über Kunden lustig",
+     "u": "https://www.faz.net/aktuell/gesellschaft/menschen/skandal-bei-gucci-luca-de-meo-macht-sich-ueber-kunden-lustig-201813970.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-29T21:54:30Z"
+    },
+    {
+     "t": "Gucci owner Kering's CEO calls luxury customers 'crazies' and says they are milked like cows",
+     "u": "https://www.channelnewsasia.com/luxury/obsessions/gucci-kering-ceo-luxury-customers-crazies-6742376",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-30T03:12:42Z"
+    }
+   ],
+   "abroad_first": "2026-12-29T21:54:30Z",
+   "markets_abroad": 4,
+   "subjects": [
+    "business"
+   ],
+   "relevant": true,
+   "checked": "2026-12-31T16:01:10Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-30T11:02:07Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20264488",
+    "t": "FT: Guccin pääjohtaja ruoski \"masentunutta\" henkilökuntaa",
+    "s": 0.861
+   },
+   "fi_count": 5,
+   "arrived_at": "2026-12-31T16:01:10Z"
+  },
+  "6855": {
+   "id": "6855",
+   "first_seen": "2026-12-30T05:36:55Z",
+   "headline": "Uuttavuotta juhlitaan monin paikoin märissä tunnelmissa",
+   "headline_en": null,
+   "headline_fi": "Uuttavuotta juhlitaan monin paikoin märissä tunnelmissa",
+   "state": "emergence",
+   "last_seen": "2026-12-31T06:12:26Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    12
+   ],
+   "this_week": 12,
+   "velocity": 1,
+   "markets": {
+    "fi": 5
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-30T05:36:55Z",
+   "markets_abroad": 0,
+   "subjects": [],
+   "relevant": false
   }
  }
 }
