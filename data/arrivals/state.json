@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2026-12-31T06:30:55Z",
+  "last_run": "2026-12-31T09:31:08Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 38,
+  "similar_left": 31,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -12568,9 +12568,6 @@
   "4587": {
    "id": "4587",
    "first_seen": "2026-11-27T05:24:41Z",
-   "headline": "UK net migration falls to almost three-decade low, excluding pandemic period",
-   "headline_en": "UK net migration falls to almost three-decade low, excluding pandemic period",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-12-01T08:20:47Z",
    "weekly": [
@@ -12586,32 +12583,6 @@
     "uk": 7
    },
    "outlets": 7,
-   "samples": [
-    {
-     "t": "UK net migration falls to almost three-decade low, excluding pandemic period",
-     "u": "https://www.reuters.com/world/uk/uk-annual-net-migration-drops-77000-year-june-2026-2026-11-26/",
-     "d": "reuters.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T09:35:56Z"
-    },
-    {
-     "t": "Newscast - Net Migration Falls To Lowest Level This Century - BBC Sounds",
-     "u": "https://www.bbc.co.uk/sounds/play/curation/m001bm45/p0ppgyyn",
-     "d": "bbc.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-26T22:23:56Z"
-    },
-    {
-     "t": "UK net migration drops to lowest since 1997 | The National",
-     "u": "https://www.thenationalnews.com/news/uk/2026/11/26/uk-net-migration-drops-to-lowest-since-1997/",
-     "d": "thenationalnews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T14:08:58Z"
-    }
-   ],
    "abroad_first": "2026-11-26T09:35:56Z",
    "markets_abroad": 2,
    "subjects": [
@@ -13450,9 +13421,6 @@
   "4493": {
    "id": "4493",
    "first_seen": "2026-11-26T16:46:19Z",
-   "headline": "Kim Jong Un says North Korea should widen deployment of tactical nukes",
-   "headline_en": "Kim Jong Un says North Korea should widen deployment of tactical nukes",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-12-01T08:20:44Z",
    "weekly": [
@@ -13469,32 +13437,6 @@
     "us": 1
    },
    "outlets": 8,
-   "samples": [
-    {
-     "t": "Kim Jong Un says North Korea should widen deployment of tactical nukes",
-     "u": "https://www.aljazeera.com/news/2026/11/26/kim-jong-un-says-north-korea-should-widen-deployment-of-tactical-nukes",
-     "d": "aljazeera.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-26T02:03:03Z"
-    },
-    {
-     "t": "Key developments on North Korea this week",
-     "u": "https://en.yna.co.kr/view/AEN20261127006700315",
-     "d": "en.yna.co.kr",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-11-27T07:39:48Z"
-    },
-    {
-     "t": "Nordkoreas Machthaber Kim kündigt weiteren Ausbau des Atomprogramms an",
-     "u": "https://www.diepresse.com/41492564/nordkoreas-machthaber-kim-kuendigt-weiteren-ausbau-des-atomprogramms-an",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-26T05:48:31Z"
-    }
-   ],
    "abroad_first": "2026-11-25T21:22:54Z",
    "markets_abroad": 3,
    "subjects": [
@@ -13506,10 +13448,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-25T21:48:19Z",
-    "d": "mtvuutiset.fi",
-    "u": "https://www.mtvuutiset.fi/artikkeli/kim-jong-un-uhitteli-ydinaseillaan-trump-ylisti-taas-hetkea-aiemmin/9426282",
-    "t": "Kim Jong-un uhitteli ydinaseillaan - Trump ylisti taas hetkeä aiemmin",
-    "s": 0.875
+    "d": "mtvuutiset.fi"
    },
    "fi_count": 1,
    "arrived_at": "2026-11-29T10:15:42Z"
@@ -29556,7 +29495,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29733,7 +29672,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30487,7 +30426,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30720,7 +30659,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31835,7 +31774,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31965,7 +31904,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -32147,7 +32086,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33917,7 +33856,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34047,7 +33986,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34675,7 +34614,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34955,7 +34894,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35550,7 +35489,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35610,7 +35549,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35912,7 +35851,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T03:16:01Z",
+   "checked": "2026-12-31T09:31:08Z",
    "check_how": "url",
    "check_error": null
   },
