@@ -1,11 +1,11 @@
 {
- "time": "2027-01-01T00:45:56Z",
+ "time": "2027-01-01T01:01:00Z",
  "new_articles": 0,
  "sources": [
   {
    "id": "yle-uutiset",
    "state": "ok",
-   "fetched": 35,
+   "fetched": 36,
    "new": 0,
    "errors": [],
    "feeds_used": [
@@ -159,11 +159,11 @@
    "fetched": 0,
    "new": 0,
    "errors": [
-    "https://www.uusisuomi.fi/rss/uusimmat.xml: ParseError: not well-formed (invalid token): line 1, column 92134",
-    "https://www.uusisuomi.fi/rss/uutiset.xml: ParseError: not well-formed (invalid token): line 1, column 92134",
-    "https://www.uusisuomi.fi/feed: ParseError: not well-formed (invalid token): line 1, column 92134",
-    "https://www.uusisuomi.fi/api/feed/rss: ParseError: not well-formed (invalid token): line 1, column 92134",
-    "https://www.uusisuomi.fi/rss/uusisuomi.xml: ParseError: not well-formed (invalid token): line 1, column 92134"
+    "https://www.uusisuomi.fi/rss/uusimmat.xml: ParseError: not well-formed (invalid token): line 1, column 92138",
+    "https://www.uusisuomi.fi/rss/uutiset.xml: ParseError: not well-formed (invalid token): line 1, column 92138",
+    "https://www.uusisuomi.fi/feed: ParseError: not well-formed (invalid token): line 1, column 92138",
+    "https://www.uusisuomi.fi/api/feed/rss: ParseError: not well-formed (invalid token): line 1, column 92138",
+    "https://www.uusisuomi.fi/rss/uusisuomi.xml: ParseError: not well-formed (invalid token): line 1, column 92138"
    ],
    "feeds_used": [],
    "discovered": [
