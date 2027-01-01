@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2027-01-01T04:45:40Z",
+  "last_run": "2027-01-01T07:45:53Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 32,
+  "similar_left": 34,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -28316,54 +28316,56 @@
   "6378": {
    "id": "6378",
    "first_seen": "2026-12-20T11:28:08Z",
-   "headline": "Greifen die USA Kuba an?: Union sieht bei möglichem Regimewechsel Grund zur \"Hoffnung\" - Opposition warnt",
-   "headline_en": "Steve Bannon tells buddy Trump Cuba attack would be mega MAGA mistake",
-   "headline_fi": "USA:n kongressissa kavahdetaan Trumpin vihjailemaa hyökkäystä Kuubaan",
+   "headline": "USA:s grannar manar till lugn efter Kuba-attack",
+   "headline_en": "Donald Trump orders strike on Cuba",
+   "headline_fi": "Trump esitteli Kuuban \"vaarallisia aseita\" - yksi drooneista saattaa olla halpa harrastelijalennokki",
    "state": "acceleration",
-   "last_seen": "2026-12-29T04:56:32Z",
+   "last_seen": "2027-01-01T06:48:10Z",
    "weekly": [
-    0,
-    4,
-    28,
-    46
+    7,
+    27,
+    70,
+    976
    ],
-   "this_week": 46,
-   "velocity": 1.7407407407407407,
+   "this_week": 976,
+   "velocity": 13.942857142857143,
    "markets": {
-    "de": 4,
-    "uk": 2,
-    "intl": 1,
-    "fi": 3
+    "se": 1,
+    "uk": 4,
+    "de": 1,
+    "intl": 2,
+    "fi": 1,
+    "us": 1
    },
    "outlets": 8,
    "samples": [
     {
-     "t": "Greifen die USA Kuba an?: Union sieht bei möglichem Regimewechsel Grund zur \"Hoffnung\" - Opposition warnt",
-     "u": "https://www.tagesspiegel.de/internationales/greifen-die-usa-kuba-an-union-sieht-grund-zur-hoffnung--opposition-warnt-vor-eskalation-16455033.html",
-     "d": "tagesspiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-27T17:50:00Z"
+     "t": "USA:s grannar manar till lugn efter Kuba-attack",
+     "u": "https://www.di.se/nyheter/usa-s-grannar-manar-till-lugn-efter-kuba-attack/",
+     "d": "di.se",
+     "c": "se",
+     "l": "sv",
+     "p": "2026-12-29T04:37:18Z"
     },
     {
-     "t": "USA erwägen offenbar Angriff auf Kubas Drohnenflotte",
-     "u": "https://www.spiegel.de/ausland/usa-erwaegen-offenbar-angriff-auf-kubas-drohnenflotte-a-0797e9be-41f3-4f64-a279-b3cfa926028e",
-     "d": "spiegel.de",
-     "c": "de",
-     "l": "de",
-     "p": "2026-12-27T06:18:00Z"
-    },
-    {
-     "t": "Steve Bannon tells buddy Trump Cuba attack would be mega MAGA mistake",
-     "u": "https://www.independent.co.uk/news/world/americas/us-politics/steve-bannon-trump-cuba-attack-mistake-b3108862.html",
-     "d": "independent.co.uk",
+     "t": "Donald Trump orders strike on Cuba",
+     "u": "https://www.bbc.co.uk/newsround/articles/c8vgg9z00dy2o",
+     "d": "bbc.co.uk",
      "c": "uk",
      "l": "en",
-     "p": "2026-12-27T16:49:22Z"
+     "p": "2026-12-28T10:26:42Z"
+    },
+    {
+     "t": "Kuba: Trump meldet \"Präzisionsangriff\" auf Inselstaat - Waffen und Marinewerft zerstört",
+     "u": "https://www.welt.de/politik/ausland/article6b320c6bd4ca574e749cbab4/kuba-trump-meldet-praezisionsangriff-auf-inselstaat-waffen-und-marinewerft-zerstoert.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-28T12:12:33Z"
     }
    ],
    "abroad_first": "2026-12-20T06:28:00Z",
-   "markets_abroad": 3,
+   "markets_abroad": 5,
    "subjects": [],
    "relevant": false,
    "checked": "2026-12-24T14:45:45Z",
@@ -30227,7 +30229,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2027-01-01T01:30:54Z",
+   "checked": "2027-01-01T07:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30353,7 +30355,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-01T01:30:54Z",
+   "checked": "2027-01-01T07:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30411,7 +30413,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2027-01-01T01:30:54Z",
+   "checked": "2027-01-01T07:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31687,14 +31689,14 @@
    "headline_en": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-31T18:24:23Z",
+   "last_seen": "2027-01-01T06:48:42Z",
    "weekly": [
     6,
     4,
-    16,
-    59
+    21,
+    54
    ],
-   "this_week": 59,
+   "this_week": 54,
    "velocity": 3.6875,
    "markets": {
     "intl": 3,
@@ -32898,7 +32900,7 @@
    "headline_en": "US warship spotted off Cuba coast sparks military strike fears",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:59Z",
+   "last_seen": "2027-01-01T06:49:13Z",
    "weekly": [
     0,
     0,
@@ -33035,14 +33037,14 @@
    "headline_en": "Syrian mother and toddler daughter deported from Germany",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-31T18:24:49Z",
+   "last_seen": "2027-01-01T06:49:04Z",
    "weekly": [
     0,
     0,
-    7,
-    25
+    9,
+    23
    ],
-   "this_week": 25,
+   "this_week": 23,
    "velocity": 3.5714285714285716,
    "markets": {
     "de": 10
@@ -34081,9 +34083,9 @@
    "headline_en": "Political earthquake: Serbia elects student-backed professor as president",
    "headline_fi": "Opiskelijaliikkeen ehdokkaalle murskavoitto Serbian presidentinvaaleissa",
    "state": "acceleration",
-   "last_seen": "2026-12-31T18:24:31Z",
+   "last_seen": "2027-01-01T06:48:48Z",
    "weekly": [
-    7,
+    4,
     0,
     9,
     61
@@ -34134,14 +34136,14 @@
    "headline_en": null,
    "headline_fi": "Asiantuntija täpinöissään Nuorten Leijonien MM-avauksesta: \"Näytti paremmalta kuin osasin edes ajatella",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:44Z",
+   "last_seen": "2027-01-01T06:48:26Z",
    "weekly": [
     0,
     0,
     0,
-    38
+    40
    ],
-   "this_week": 38,
+   "this_week": 40,
    "velocity": 7.6,
    "markets": {
     "fi": 10
@@ -34162,7 +34164,7 @@
    "headline_en": null,
    "headline_fi": "Poliisi epäilee: Nuoret ampuivat naisen ja tämän pojan omakotitalolla",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:49Z",
+   "last_seen": "2027-01-01T06:49:05Z",
    "weekly": [
     0,
     0,
@@ -34214,7 +34216,7 @@
    "headline_en": "Cameroon: Many killed in Tiakola concert crush",
    "headline_fi": "Suositun räppärin keikka sai järkyttävän käänteen - 21 kuollut",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:48Z",
+   "last_seen": "2027-01-01T06:49:03Z",
    "weekly": [
     0,
     0,
@@ -34270,14 +34272,14 @@
    "headline_en": null,
    "headline_fi": "BB-taloon astuu 14 asukasta - mukana manipuloija ja entinen liigatason salibandypelaaja",
    "state": "acceleration",
-   "last_seen": "2026-12-31T18:24:47Z",
+   "last_seen": "2027-01-01T06:49:02Z",
    "weekly": [
     0,
-    1,
-    8,
-    18
+    3,
+    7,
+    17
    ],
-   "this_week": 18,
+   "this_week": 17,
    "velocity": 2.125,
    "markets": {
     "fi": 10
@@ -34296,14 +34298,14 @@
    "headline_en": "Iraq's Kataib Hezbollah warns residents near US embassy to move away",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-31T18:24:04Z",
+   "last_seen": "2027-01-01T06:48:20Z",
    "weekly": [
-    5,
+    4,
+    15,
     10,
-    13,
-    35
+    33
    ],
-   "this_week": 35,
+   "this_week": 33,
    "velocity": 1.6428571428571428,
    "markets": {
     "intl": 7,
@@ -34408,7 +34410,7 @@
    "headline_en": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:16Z",
+   "last_seen": "2027-01-01T06:48:37Z",
    "weekly": [
     0,
     0,
@@ -34476,9 +34478,9 @@
    "headline_en": "Serbia's student-backed Saicic projected to win presidential election",
    "headline_fi": "Korruptiota vastustava noviisi nousemassa valtaan: Serbiassa äänestetään presidentistä",
    "state": "acceleration",
-   "last_seen": "2026-12-31T18:25:01Z",
+   "last_seen": "2027-01-01T06:49:14Z",
    "weekly": [
-    7,
+    2,
     0,
     1,
     14
@@ -34752,14 +34754,14 @@
    "headline_en": "Cuba Strikes",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-31T18:24:11Z",
+   "last_seen": "2027-01-01T06:48:14Z",
    "weekly": [
-    8,
-    24,
+    6,
+    27,
     34,
-    65
+    63
    ],
-   "this_week": 65,
+   "this_week": 63,
    "velocity": 1.5294117647058822,
    "markets": {
     "de": 6,
@@ -34819,7 +34821,7 @@
    "headline_en": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
    "headline_fi": "Venäjän ulkomaantiedustelu kommentoi ohjuksia: \"Jos Nato hyökkää, iskemme ensin tutka-asemiin Puolassa ja Romaniassa",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:44Z",
+   "last_seen": "2027-01-01T06:49:00Z",
    "weekly": [
     0,
     0,
@@ -34889,7 +34891,7 @@
    "headline_en": "Travel chaos grips Beirut as Hezbollah renews blockades | The National",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:28Z",
+   "last_seen": "2027-01-01T06:48:46Z",
    "weekly": [
     0,
     0,
@@ -35008,7 +35010,7 @@
    "headline_en": "At least two dead, several missing in western Germany building collapse",
    "headline_fi": "Asuintalo romahti Saksassa - 11 kateissa, videolla lohduton näky raunioilta",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:07Z",
+   "last_seen": "2027-01-01T06:48:24Z",
    "weekly": [
     0,
     0,
@@ -35131,7 +35133,7 @@
    "headline_en": "Shots fired at German luxury spa: Man seriously injured",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:50Z",
+   "last_seen": "2027-01-01T06:49:05Z",
    "weekly": [
     0,
     0,
@@ -35252,7 +35254,7 @@
    "headline_en": "Hezbollah blocks roads to Beirut airport, flights canceled",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-31T18:25:00Z",
+   "last_seen": "2027-01-01T06:49:13Z",
    "weekly": [
     3,
     0,
@@ -35527,7 +35529,7 @@
    "headline_en": "Six people transported to hospital after shooting at a Sikh temple in California, authorities say",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:19Z",
+   "last_seen": "2027-01-01T06:48:39Z",
    "weekly": [
     0,
     0,
@@ -35580,7 +35582,7 @@
    "headline_en": "Google says cutting-edge AI code stolen in Christmas hack",
    "headline_fi": "Hakkeri varasti Googlelta huipputekoälyjen koodia, FBI tutkii",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:07Z",
+   "last_seen": "2027-01-01T06:48:23Z",
    "weekly": [
     0,
     0,
@@ -35719,7 +35721,7 @@
    "headline_en": "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:17Z",
+   "last_seen": "2027-01-01T06:48:37Z",
    "weekly": [
     0,
     0,
@@ -35767,7 +35769,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2027-01-01T01:30:54Z",
+   "checked": "2027-01-01T07:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35778,7 +35780,7 @@
    "headline_en": "Spain's king nominates Feijóo for prime minister after wrapping up political consultations",
    "headline_fi": null,
    "state": "acceleration",
-   "last_seen": "2026-12-31T18:23:57Z",
+   "last_seen": "2027-01-01T06:48:14Z",
    "weekly": [
     5,
     7,
@@ -35826,7 +35828,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2027-01-01T01:30:54Z",
+   "checked": "2027-01-01T07:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35837,14 +35839,14 @@
    "headline_en": null,
    "headline_fi": "Venäläiskapellimestari johtaa Wienin filharmonikkojen uudenvuodenkonsertin",
    "state": "acceleration",
-   "last_seen": "2026-12-31T18:24:00Z",
+   "last_seen": "2027-01-01T06:48:17Z",
    "weekly": [
     0,
-    0,
-    6,
-    25
+    1,
+    5,
+    28
    ],
-   "this_week": 25,
+   "this_week": 28,
    "velocity": 2.5,
    "markets": {
     "fi": 1,
@@ -35903,7 +35905,7 @@
    "headline_en": "Pope Leo welcomes puppy Max the Chow Chow to Vatican",
    "headline_fi": "Kuusikuukautinen koiranpentu on paavin huushollin uusin asukki",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:39Z",
+   "last_seen": "2027-01-01T06:48:55Z",
    "weekly": [
     0,
     0,
@@ -35959,7 +35961,7 @@
    "headline_en": "US strikes on Cuba: UNSC meeting ends without action",
    "headline_fi": "Yhdysvaltain YK-lähettiläs puhui \"Trumpin velvollisuudesta\"",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:19Z",
+   "last_seen": "2027-01-01T06:48:40Z",
    "weekly": [
     0,
     0,
@@ -36065,7 +36067,7 @@
    "headline_en": "HBO's 'Harry Potter' Premiere Was Bigger Than Both 'Game Of Thrones' Spinoffs Combined",
    "headline_fi": "Uusi Harry Potter ylsi heti HBO:n katsojaennätykseen",
    "state": "acceleration",
-   "last_seen": "2026-12-31T18:24:20Z",
+   "last_seen": "2027-01-01T06:48:40Z",
    "weekly": [
     0,
     0,
@@ -36119,14 +36121,14 @@
    "headline_en": "Cuba arrests dissident hours after US attack, activist group says",
    "headline_fi": "AFP: Oppositiojohtaja pidätetty Kuubassa",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:03Z",
+   "last_seen": "2027-01-01T06:48:12Z",
    "weekly": [
     0,
     0,
     0,
-    14
+    22
    ],
-   "this_week": 14,
+   "this_week": 22,
    "velocity": 2.4,
    "markets": {
     "de": 2,
@@ -36236,7 +36238,7 @@
    "headline_en": "Taiwan hits back at Trump’s ‘wrongful remarks’ about the island and China",
    "headline_fi": "Trump sanoi, että Taiwan on osa Kiinaa",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:40Z",
+   "last_seen": "2027-01-01T06:48:56Z",
    "weekly": [
     0,
     0,
@@ -36298,14 +36300,14 @@
    "headline_en": "Gucci boss apologises after saying top customers 'milked like cows' - video",
    "headline_fi": "Toimitusjohtaja nimitteli asiakkaita hulluiksi ja lypsettäviksi lehmiksi",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:23:59Z",
+   "last_seen": "2027-01-01T06:48:16Z",
    "weekly": [
     0,
     0,
     0,
-    36
+    40
    ],
-   "this_week": 36,
+   "this_week": 40,
    "velocity": 2.4,
    "markets": {
     "uk": 2,
@@ -36367,14 +36369,14 @@
    "headline_en": null,
    "headline_fi": "Uuttavuotta juhlitaan monin paikoin märissä tunnelmissa",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:04Z",
+   "last_seen": "2027-01-01T06:48:21Z",
    "weekly": [
     0,
     0,
     0,
-    14
+    15
    ],
-   "this_week": 14,
+   "this_week": 15,
    "velocity": 1,
    "markets": {
     "fi": 5
@@ -36393,14 +36395,14 @@
    "headline_en": "Tech executives offer competing visions of AI's future | The National",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:11Z",
+   "last_seen": "2027-01-01T06:48:09Z",
    "weekly": [
     0,
     0,
     0,
-    22
+    24
    ],
-   "this_week": 22,
+   "this_week": 24,
    "velocity": 1,
    "markets": {
     "intl": 4,
@@ -36439,9 +36441,18 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2027-01-01T01:30:54Z",
+   "checked": "2027-01-01T07:45:53Z",
    "check_how": "url",
-   "check_error": null
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-31T09:26:25Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20264580",
+    "t": "Suurin haaste, jonka lajimme on kohdannut\" - Microsoftin tekoälyjohtaja teki 15 ennustetta vuodelle 2027",
+    "s": 0.849
+   },
+   "fi_count": 1,
+   "arrived_at": "2027-01-01T07:45:53Z"
   },
   "6932": {
    "id": "6932",
@@ -36498,25 +36509,25 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-01T01:30:54Z",
+   "checked": "2027-01-01T07:45:53Z",
    "check_how": "url",
    "check_error": null
   },
   "6925": {
    "id": "6925",
    "first_seen": "2026-12-31T18:24:06Z",
-   "headline": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims",
+   "headline": "Snapchat: Für US-Teenager gilt bald ein 90-Minuten-Tageslimit",
    "headline_en": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:06Z",
+   "last_seen": "2027-01-01T06:48:22Z",
    "weekly": [
     0,
     0,
     0,
-    17
+    18
    ],
-   "this_week": 17,
+   "this_week": 18,
    "velocity": 3.4,
    "markets": {
     "intl": 3,
@@ -36577,7 +36588,7 @@
    "headline_en": "Russian attacks on Ukraine kill at least one, trap miners underground",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:24Z",
+   "last_seen": "2027-01-01T06:48:43Z",
    "weekly": [
     0,
     0,
@@ -36644,14 +36655,14 @@
    "headline_en": "Netanyahu refuses to leave state residence as successor waits to move in | The National",
    "headline_fi": "Netanjahu ei suostu muuttamaan pois Israelin pääministerin virka-asunnosta",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:02Z",
+   "last_seen": "2027-01-01T06:48:19Z",
    "weekly": [
     0,
     0,
     0,
-    15
+    17
    ],
-   "this_week": 15,
+   "this_week": 17,
    "velocity": 1.4,
    "markets": {
     "de": 3,
@@ -36714,7 +36725,7 @@
    "headline_en": "Gucci owner Kering's CEO calls luxury customers 'crazies' and says they are milked like cows",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:15Z",
+   "last_seen": "2027-01-01T06:48:35Z",
    "weekly": [
     0,
     0,
@@ -36833,7 +36844,7 @@
     "tech"
    ],
    "relevant": true,
-   "checked": "2027-01-01T01:30:54Z",
+   "checked": "2027-01-01T07:45:53Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36844,7 +36855,7 @@
    "headline_en": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
    "headline_fi": "Tuomari: Trumpin Truth Social -palvelun maksullinen versio rikkoo todennäköisesti USA:n perustuslakia",
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:09Z",
+   "last_seen": "2027-01-01T06:48:32Z",
    "weekly": [
     0,
     0,
@@ -36899,14 +36910,14 @@
    "headline_en": "Yonhap News Summary",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:13Z",
+   "last_seen": "2027-01-01T06:48:12Z",
    "weekly": [
     0,
     0,
     0,
-    14
+    19
    ],
-   "this_week": 14,
+   "this_week": 19,
    "velocity": 1.4,
    "markets": {
     "intl": 6,
@@ -36951,7 +36962,7 @@
    "headline_en": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T18:24:00Z",
+   "last_seen": "2027-01-01T06:48:17Z",
    "weekly": [
     0,
     0,
@@ -36997,6 +37008,378 @@
    ],
    "abroad_first": "2026-12-28T12:00:56Z",
    "markets_abroad": 6,
+   "subjects": [],
+   "relevant": false
+  },
+  "6951": {
+   "id": "6951",
+   "first_seen": "2026-12-31T18:24:27Z",
+   "headline": "Ilotulitteet paukkuvat Herttoniemessä - Anun mukaan tilanne on pahin ikinä: \"Ihan hullua",
+   "headline_en": null,
+   "headline_fi": "Helsingin pormestarilla meni kuppi nurin - iskisi ilotulitteille täyskiellon",
+   "state": "emergence",
+   "last_seen": "2027-01-01T06:48:25Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    19
+   ],
+   "this_week": 19,
+   "velocity": 2.2,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 4,
+   "samples": [],
+   "abroad_first": "2026-12-31T18:24:27Z",
+   "markets_abroad": 0,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true
+  },
+  "6980": {
+   "id": "6980",
+   "first_seen": "2027-01-01T06:48:08Z",
+   "headline": "Trump korotti kanadalaisautojen tulleja - Carney pitää täysin perusteettomana",
+   "headline_en": "U.S. raises tariff on Canadian autos, intensifying trade war",
+   "headline_fi": "Trump korotti kanadalaisautojen tulleja - Carney pitää täysin perusteettomana",
+   "state": "emergence",
+   "last_seen": "2027-01-01T06:48:08Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    15
+   ],
+   "this_week": 15,
+   "velocity": 3,
+   "markets": {
+    "fi": 1,
+    "intl": 2,
+    "uk": 1,
+    "de": 1,
+    "se": 1,
+    "us": 1
+   },
+   "outlets": 7,
+   "samples": [
+    {
+     "t": "U.S. raises tariff on Canadian autos, intensifying trade war",
+     "u": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+     "d": "japantimes.co.jp",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-31T23:43:00Z"
+    },
+    {
+     "t": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+     "u": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "d": "theguardian.com",
+     "c": "uk",
+     "l": "en",
+     "p": "2026-12-31T23:20:27Z"
+    },
+    {
+     "t": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
+     "u": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-31T22:50:16Z"
+    }
+   ],
+   "abroad_first": "2026-12-31T22:06:02Z",
+   "markets_abroad": 5,
+   "subjects": [
+    "business",
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2027-01-01T07:45:53Z",
+   "check_how": "url",
+   "check_error": null,
+   "fi_first": {
+    "p": "2026-12-31T22:35:59Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20264727",
+    "t": "Yhdysvallat nostaa kanadalaisautojen tuontitulleja",
+    "s": 0.879
+   },
+   "fi_count": 2,
+   "arrived_at": "2027-01-01T07:45:53Z"
+  },
+  "6987": {
+   "id": "6987",
+   "first_seen": "2027-01-01T06:48:12Z",
+   "headline": "Fyrverkerier mot polisbil i Lund",
+   "headline_en": "Trump announces 15 percent tariff on copper imports to US",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2027-01-01T06:48:12Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    14
+   ],
+   "this_week": 14,
+   "velocity": 2.8,
+   "markets": {
+    "intl": 5,
+    "uk": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Trump announces 15 percent tariff on copper imports to US",
+     "u": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2027-01-01T01:41:26Z"
+    },
+    {
+     "t": "Trump signs two key bills targeting China, as Beijing condemns move",
+     "u": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-31T20:39:45Z"
+    },
+    {
+     "t": "US to set 15% tariff on refined copper imports",
+     "u": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+     "d": "datacenterdynamics.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-31T22:34:15Z"
+    }
+   ],
+   "abroad_first": "2026-12-31T04:30:42Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "business",
+    "geopolitics",
+    "policy",
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2027-01-01T07:45:53Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "7005": {
+   "id": "7005",
+   "first_seen": "2027-01-01T06:49:12Z",
+   "headline": "Nordkoreas Machthaber und Tochter: Kim zeigt sich mit möglicher Nachfolgerin im Ski-Resort",
+   "headline_en": "North Korea's leader attends opening of ski resort with daughter in tow",
+   "headline_fi": "Kim Jong-unista leviää uusia kuvia - mahdollinen seuraaja lasketteli nahkatakissa",
+   "state": "acceleration",
+   "last_seen": "2027-01-01T06:49:12Z",
+   "weekly": [
+    0,
+    1,
+    1,
+    13
+   ],
+   "this_week": 13,
+   "velocity": 13,
+   "markets": {
+    "de": 4,
+    "intl": 2,
+    "fi": 2,
+    "uk": 2
+   },
+   "outlets": 9,
+   "samples": [
+    {
+     "t": "Nordkoreas Machthaber und Tochter: Kim zeigt sich mit möglicher Nachfolgerin im Ski-Resort",
+     "u": "https://www.tagesspiegel.de/internationales/dpa-kim-zeigt-sich-mit-moglicher-nachfolgerin-im-ski-resort-16453171.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-26T08:48:43Z"
+    },
+    {
+     "t": "An der Grenze zu China: \"Ganz besonderer Charme\" - Nordkoreas Machthaber Kim eröffnet mit Tochter Skiresort",
+     "u": "https://www.welt.de/wirtschaft/article6b2f6a965a25007e0a36b9b8/an-der-grenze-zu-china-ganz-besonderer-charme-nordkoreas-machthaber-kim-eroeffnet-mit-tochter-skiresort.html",
+     "d": "welt.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-26T08:04:53Z"
+    },
+    {
+     "t": "North Korea's leader attends opening of ski resort with daughter in tow",
+     "u": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow",
+     "d": "aljazeera.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-26T05:32:04Z"
+    }
+   ],
+   "abroad_first": "2026-12-26T01:30:11Z",
+   "markets_abroad": 3,
+   "subjects": [
+    "geopolitics"
+   ],
+   "relevant": true,
+   "checked": "2027-01-01T07:45:53Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6984": {
+   "id": "6984",
+   "first_seen": "2027-01-01T06:48:11Z",
+   "headline": "Spritpreise: Tanken wird teurer - Was sich zum Jahreswechsel ändert",
+   "headline_en": null,
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2027-01-01T06:48:11Z",
+   "weekly": [
+    15,
+    14,
+    2,
+    28
+   ],
+   "this_week": 28,
+   "velocity": 14,
+   "markets": {
+    "de": 10
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "Spritpreise: Tanken wird teurer - Was sich zum Jahreswechsel ändert",
+     "u": "https://www.handelsblatt.com/politik/deutschland/spritpreise-tanken-wird-teurer-was-sich-zum-jahreswechsel-aendert/100280419.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-29T12:13:15Z"
+    },
+    {
+     "t": "Benzin und Diesel: Vor Ende des Tankrabatts: Vorgezogene Preiserhöhungen?",
+     "u": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-vor-ende-des-tankrabatts-vorgezogene-preiserhoehungen/100281268.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-31T13:08:50Z"
+    },
+    {
+     "t": "Jahreswechsel: Tanken, Fliegen, Führerschein - das ist 2027 neu im Verkehr",
+     "u": "https://www.handelsblatt.com/politik/deutschland/jahreswechsel-tanken-fliegen-fuehrerschein-das-ist-2027-neu-im-verkehr/100281192.html",
+     "d": "handelsblatt.com",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-31T03:00:28Z"
+    }
+   ],
+   "abroad_first": "2026-12-28T13:36:00Z",
+   "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
+  },
+  "6922": {
+   "id": "6922",
+   "first_seen": "2026-12-31T18:24:02Z",
+   "headline": "Jahreswechsel: \"Ruhe vor dem Sturm\" - Berlin rüstet sich für Silvester",
+   "headline_en": null,
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2027-01-01T06:48:06Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    24
+   ],
+   "this_week": 24,
+   "velocity": 1.2,
+   "markets": {
+    "de": 6
+   },
+   "outlets": 3,
+   "samples": [
+    {
+     "t": "Berliner Polizei bereitet sich mit 4000 Einsatzkräften auf Silvester vor - und serviert Kekse",
+     "u": "https://www.faz.net/aktuell/gesellschaft/menschen/berliner-polizei-bereitet-sich-mit-4000-einsatzkraeften-auf-silvester-vor-und-serviert-kekse-accg-201813440.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-30T14:04:32Z"
+    },
+    {
+     "t": "Pyrotechnik: Silvesternacht zwischen Partystimmung und Anspannung",
+     "u": "https://www.tagesspiegel.de/berlin/dpa-pyrotechnik-silvesternacht-zwischen-partystimmung-und-anspannung-16470751.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-31T02:32:09Z"
+    },
+    {
+     "t": "Was die Berliner Polizei für Silvester erwartet",
+     "u": "https://www.faz.net/aktuell/politik/inland/was-die-berliner-polizei-fuer-silvester-erwartet-201814865.html",
+     "d": "faz.net",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-30T20:18:20Z"
+    }
+   ],
+   "abroad_first": "2026-12-29T15:31:30Z",
+   "markets_abroad": 1,
+   "subjects": [],
+   "relevant": false
+  },
+  "6943": {
+   "id": "6943",
+   "first_seen": "2026-12-31T18:24:20Z",
+   "headline": "'Don't forget': Survivors, bereaved mark Swiss bar fire a year on",
+   "headline_en": null,
+   "headline_fi": null,
+   "state": "acceleration",
+   "last_seen": "2027-01-01T06:48:06Z",
+   "weekly": [
+    2,
+    1,
+    6,
+    16
+   ],
+   "this_week": 16,
+   "velocity": 1.75,
+   "markets": {
+    "de": 6,
+    "se": 1
+   },
+   "outlets": 5,
+   "samples": [
+    {
+     "t": "Brandkatastrophe Crans-Montana: \"Ich sehe wieder ein wenig Licht\"",
+     "u": "https://www.spiegel.de/ausland/brandkatastrophe-crans-montana-ich-sehe-wieder-ein-wenig-licht-a-842a7c18-ab89-47a0-8df3-703c627e6ab6",
+     "d": "spiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-30T19:59:00Z"
+    },
+    {
+     "t": "Nicolas Féraud: Warum der Gemeindepräsident von Crans-Montana nicht zurücktritt",
+     "u": "https://www.nzz.ch/schweiz/nicolas-feraud-ist-zum-symbol-geworden-fuers-versagen-der-walliser-behoerden-im-fall-crans-montana-warum-tritt-er-nicht-zurueck-ld.10098657",
+     "d": "nzz.ch",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-29T04:30:00Z"
+    },
+    {
+     "t": "Die Wunde von Crans-Montana: Die Hinterbliebenen fordern Antworten, aber das Dorf will vergessen",
+     "u": "https://www.tagesspiegel.de/gesellschaft/die-wunde-von-crans-montana-die-hinterbliebenen-fordern-antworten-aber-das-dorf-will-vergessen-16457558.html",
+     "d": "tagesspiegel.de",
+     "c": "de",
+     "l": "de",
+     "p": "2026-12-29T11:43:27Z"
+    }
+   ],
+   "abroad_first": "2026-12-27T04:55:00Z",
+   "markets_abroad": 2,
    "subjects": [],
    "relevant": false
   }
