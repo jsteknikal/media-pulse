@@ -1,6 +1,6 @@
 {
- "time": "2027-01-01T03:31:10Z",
- "new_articles": 2,
+ "time": "2027-01-01T03:45:43Z",
+ "new_articles": 0,
  "sources": [
   {
    "id": "yle-uutiset",
@@ -87,7 +87,7 @@
    "id": "kauppalehti",
    "state": "ok",
    "fetched": 10,
-   "new": 1,
+   "new": 0,
    "errors": [],
    "feeds_used": [
     "https://feeds.kauppalehti.fi/rss/main"
@@ -117,7 +117,7 @@
    "id": "aamulehti",
    "state": "ok",
    "fetched": 100,
-   "new": 1,
+   "new": 0,
    "errors": [],
    "feeds_used": [
     "https://www.aamulehti.fi/rss/tuoreimmat.xml"
