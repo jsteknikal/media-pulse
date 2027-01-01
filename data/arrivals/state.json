@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2027-01-01T01:30:54Z",
+  "last_run": "2027-01-01T04:45:40Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 37,
+  "similar_left": 32,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -28949,7 +28949,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T22:30:52Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29880,7 +29880,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T22:30:52Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31228,7 +31228,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T22:30:52Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31540,7 +31540,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T22:30:52Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33311,7 +33311,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33441,7 +33441,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34070,7 +34070,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T22:30:52Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34342,7 +34342,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T22:30:52Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34937,7 +34937,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T22:30:52Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34997,7 +34997,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T22:30:52Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35299,7 +35299,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2026-12-31T22:30:52Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35527,7 +35527,7 @@
    "headline_en": "Six people transported to hospital after shooting at a Sikh temple in California, authorities say",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T06:12:34Z",
+   "last_seen": "2026-12-31T18:24:19Z",
    "weekly": [
     0,
     0,
@@ -36174,7 +36174,7 @@
    "headline_en": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T06:13:10Z",
+   "last_seen": "2026-12-31T18:25:03Z",
    "weekly": [
     0,
     0,
@@ -36225,7 +36225,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2026-12-31T12:46:05Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36287,7 +36287,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T22:30:52Z",
+   "checked": "2027-01-01T04:45:40Z",
    "check_how": "url",
    "check_error": null
   },
