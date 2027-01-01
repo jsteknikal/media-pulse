@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2027-01-01T14:01:04Z",
+  "last_run": "2027-01-01T17:15:45Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 36,
+  "similar_left": 33,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -29853,7 +29853,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2027-01-01T11:00:59Z",
+   "checked": "2027-01-01T17:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31201,7 +31201,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2027-01-01T11:00:59Z",
+   "checked": "2027-01-01T17:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31513,7 +31513,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-01T11:00:59Z",
+   "checked": "2027-01-01T17:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33284,7 +33284,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T17:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33414,7 +33414,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T17:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34043,7 +34043,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2027-01-01T11:00:59Z",
+   "checked": "2027-01-01T17:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34315,7 +34315,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-01T11:00:59Z",
+   "checked": "2027-01-01T17:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34910,7 +34910,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-01T11:00:59Z",
+   "checked": "2027-01-01T17:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34970,7 +34970,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T17:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35272,7 +35272,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-01T11:00:59Z",
+   "checked": "2027-01-01T17:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35317,27 +35317,36 @@
   "6795": {
    "id": "6795",
    "first_seen": "2026-12-28T16:33:21Z",
-   "headline": "Trump Threatens to Ban U.S. Remittances to Somalia",
-   "headline_en": "Trump rages against Somali ‘SCAMMERS’ but stays silent on the topic people actually want an update on",
+   "headline": "Trump rages against Somali ‘SCAMMERS’ but stays silent on the topic people actually want an update on",
+   "headline_en": "Trump Threatens to Ban U.S. Remittances to Somalia",
    "headline_fi": null,
    "state": "emergence",
-   "last_seen": "2026-12-31T06:12:39Z",
+   "last_seen": "2027-01-01T06:48:24Z",
    "weekly": [
     0,
     0,
     0,
-    12
+    13
    ],
-   "this_week": 12,
-   "velocity": 2,
+   "this_week": 13,
+   "velocity": 2.4,
    "markets": {
+    "us": 1,
     "uk": 2,
     "intl": 3,
     "de": 1,
     "se": 1
    },
-   "outlets": 7,
+   "outlets": 8,
    "samples": [
+    {
+     "t": "Trump Threatens to Ban U.S. Remittances to Somalia",
+     "u": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+     "d": "nytimes.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-30T21:21:14Z"
+    },
     {
      "t": "Trump rages against Somali ‘SCAMMERS’ but stays silent on the topic people actually want an update on",
      "u": "https://www.independent.co.uk/news/world/americas/us-politics/trump-somalia-immigrants-cuba-conflict-b3108893.html",
@@ -35353,23 +35362,15 @@
      "c": "uk",
      "l": "en",
      "p": "2026-12-27T21:44:15Z"
-    },
-    {
-     "t": "Trump targets Somali-Americans with remittance ban",
-     "u": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
-     "d": "euronews.com",
-     "c": "intl",
-     "l": "en",
-     "p": "2026-12-27T21:17:24Z"
     }
    ],
    "abroad_first": "2026-12-27T17:14:20Z",
-   "markets_abroad": 4,
+   "markets_abroad": 5,
    "subjects": [
     "policy"
    ],
    "relevant": true,
-   "checked": "2026-12-31T16:01:10Z",
+   "checked": "2027-01-01T17:15:45Z",
    "check_how": "url",
    "check_error": null
   },
@@ -37360,6 +37361,89 @@
    ],
    "abroad_first": "2026-12-27T04:55:00Z",
    "markets_abroad": 2,
+   "subjects": [],
+   "relevant": false
+  },
+  "6785": {
+   "id": "6785",
+   "first_seen": "2026-12-28T16:33:13Z",
+   "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "headline_en": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "headline_fi": null,
+   "state": "emergence",
+   "last_seen": "2027-01-01T06:48:06Z",
+   "weekly": [
+    0,
+    0,
+    0,
+    13
+   ],
+   "this_week": 13,
+   "velocity": 2.4,
+   "markets": {
+    "us": 1,
+    "intl": 9
+   },
+   "outlets": 4,
+   "samples": [
+    {
+     "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+     "u": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+     "d": "cnbc.com",
+     "c": "us",
+     "l": "en",
+     "p": "2026-12-30T01:42:42Z"
+    },
+    {
+     "t": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
+     "u": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
+     "d": "channelnewsasia.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-30T07:35:04Z"
+    },
+    {
+     "t": "Maybank Singapore breach drains US$175,000 from 138 accounts",
+     "u": "https://www.scmp.com/news/asia/southeast-asia/article/3379480/maybank-singapore-breach-drains-us175000-138-accounts",
+     "d": "scmp.com",
+     "c": "intl",
+     "l": "en",
+     "p": "2026-12-28T02:04:30Z"
+    }
+   ],
+   "abroad_first": "2026-12-27T15:17:32Z",
+   "markets_abroad": 2,
+   "subjects": [
+    "tech"
+   ],
+   "relevant": true,
+   "checked": "2027-01-01T17:15:45Z",
+   "check_how": "url",
+   "check_error": null
+  },
+  "6911": {
+   "id": "6911",
+   "first_seen": "2026-12-31T06:12:27Z",
+   "headline": "Alkoholin kotiinkuljetus alkaa tammikuussa - Näillä perusteilla lähetti voi evätä juomat",
+   "headline_en": null,
+   "headline_fi": "Alkoholin kotiinkuljetus alkaa tammikuussa - Näillä perusteilla lähetti voi evätä juomat",
+   "state": "acceleration",
+   "last_seen": "2027-01-01T06:48:15Z",
+   "weekly": [
+    7,
+    7,
+    1,
+    13
+   ],
+   "this_week": 13,
+   "velocity": 5,
+   "markets": {
+    "fi": 10
+   },
+   "outlets": 6,
+   "samples": [],
+   "abroad_first": "2026-12-31T06:12:27Z",
+   "markets_abroad": 0,
    "subjects": [],
    "relevant": false
   }
