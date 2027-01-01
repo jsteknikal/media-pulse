@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2027-01-01T07:45:53Z",
+  "last_run": "2027-01-01T11:00:59Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 34,
+  "similar_left": 36,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -12901,9 +12901,6 @@
   "4613": {
    "id": "4613",
    "first_seen": "2026-11-27T17:35:25Z",
-   "headline": "Besiktas-Anhänger nach Festnahmen in Batumi wieder freigelassen",
-   "headline_en": "Besiktas vs Hapoel Europa League game interrupted after police clashes over Palestine banner",
-   "headline_fi": null,
    "state": "emergence",
    "last_seen": "2026-12-02T09:05:04Z",
    "weekly": [
@@ -12922,32 +12919,6 @@
     "uk": 1
    },
    "outlets": 10,
-   "samples": [
-    {
-     "t": "Besiktas-Anhänger nach Festnahmen in Batumi wieder freigelassen",
-     "u": "https://www.faz.net/aktuell/sport/fussball/besiktas-anhaenger-nach-festnahmen-in-batumi-wieder-freigelassen-accg-201721768.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-27T10:11:00Z"
-    },
-    {
-     "t": "Besiktas vs Hapoel Europa League game interrupted after police clashes over Palestine banner",
-     "u": "https://apnews.com/article/europa-league-besiktas-hapoel-suspended-police-clashes-47656d47d4ab9cf9b4736d82677a2db9",
-     "d": "apnews.com",
-     "c": "us",
-     "l": "en",
-     "p": "2026-11-26T20:14:56Z"
-    },
-    {
-     "t": "Diplomatischer Eklat nach Krawallen von türkischen Fans in Georgien",
-     "u": "https://www.diepresse.com/41496309/diplomatischer-eklat-nach-krawallen-von-tuerkischen-fans-in-georgien",
-     "d": "diepresse.com",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-27T05:48:28Z"
-    }
-   ],
    "abroad_first": "2026-11-26T19:21:51Z",
    "markets_abroad": 5,
    "subjects": [
@@ -28951,7 +28922,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T11:00:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -29882,7 +29853,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T11:00:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31230,7 +31201,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T11:00:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -31542,7 +31513,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T11:00:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34072,7 +34043,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T11:00:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34344,7 +34315,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T11:00:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34939,7 +34910,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T11:00:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -35301,7 +35272,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T11:00:59Z",
    "check_how": "url",
    "check_error": null
   },
@@ -36289,9 +36260,18 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2027-01-01T04:45:40Z",
+   "checked": "2027-01-01T11:00:59Z",
    "check_how": "url",
-   "check_error": null
+   "check_error": null,
+   "fi_first": {
+    "p": "2027-01-01T03:46:29Z",
+    "d": "yle.fi",
+    "u": "https://yle.fi/a/74-20264737",
+    "t": "Taiwan: Suhde Yhdysvaltoihin on edelleen vahva ja vakaa",
+    "s": 0.842
+   },
+   "fi_count": 1,
+   "arrived_at": "2027-01-01T11:00:59Z"
   },
   "6904": {
    "id": "6904",
