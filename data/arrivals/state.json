@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "last_run": "2027-01-02T09:00:58Z",
+  "last_run": "2027-01-02T12:00:58Z",
   "error": null,
   "similar_fields": [
    "domain",
@@ -15,7 +15,7 @@
    "title",
    "url"
   ],
-  "similar_left": 31,
+  "similar_left": 38,
   "stories_in": 100,
   "version": 2,
   "subjects_hash": "9b23793ab85c"
@@ -12047,9 +12047,6 @@
   "4509": {
    "id": "4509",
    "first_seen": "2026-11-26T16:46:28Z",
-   "headline": "Business-Liveticker: Rheinmetall-Mitarbeiter durch Drohnenangriff in Kuwait getötet",
-   "headline_en": "All flights suspended as budget airline Norse Atlantic flags bankruptcy risk",
-   "headline_fi": "Norjalainen halpalentoyhtiö meni konkurssiin - Kaikki lennot peruttu",
    "state": "acceleration",
    "last_seen": "2026-12-03T09:53:03Z",
    "weekly": [
@@ -12067,32 +12064,6 @@
     "intl": 2
    },
    "outlets": 9,
-   "samples": [
-    {
-     "t": "Business-Liveticker: Rheinmetall-Mitarbeiter durch Drohnenangriff in Kuwait getötet",
-     "u": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-rheinmetall-mitarbeiter-durch-drohnenangriff-in-kuwait-getoetet-faz-200452404.html",
-     "d": "faz.net",
-     "c": "de",
-     "l": "de",
-     "p": "2026-11-27T11:13:16Z"
-    },
-    {
-     "t": "All flights suspended as budget airline Norse Atlantic flags bankruptcy risk",
-     "u": "https://www.independent.co.uk/travel/news-and-advice/norse-atlantic-airways-flight-cancellations-bankruptcy-b3092027.html",
-     "d": "independent.co.uk",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-26T10:08:09Z"
-    },
-    {
-     "t": "Norse Atlantic Airways suspends all flights as it makes urgent funding plea",
-     "u": "https://www.theguardian.com/business/2026/nov/26/norse-atlantic-airways-suspends-all-flights-urgent-funding-plea",
-     "d": "theguardian.com",
-     "c": "uk",
-     "l": "en",
-     "p": "2026-11-26T10:15:18Z"
-    }
-   ],
    "abroad_first": "2026-11-25T08:18:06Z",
    "markets_abroad": 3,
    "subjects": [
@@ -12104,10 +12075,7 @@
    "check_error": null,
    "fi_first": {
     "p": "2026-11-26T08:44:12Z",
-    "d": "kauppalehti.fi",
-    "u": "https://www.kauppalehti.fi/uutiset/a/0fe3831b-8129-46af-bee1-8045a374fb9c",
-    "t": "Lennot peruttu, osake romahti - Norjalainen lentoyhtiö konkurssin partaalla",
-    "s": 0.86
+    "d": "kauppalehti.fi"
    },
    "fi_count": 2,
    "arrived_at": "2026-11-28T09:01:01Z"
@@ -30577,7 +30545,7 @@
     "business"
    ],
    "relevant": true,
-   "checked": "2027-01-02T06:00:57Z",
+   "checked": "2027-01-02T12:00:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -30889,7 +30857,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-02T06:00:57Z",
+   "checked": "2027-01-02T12:00:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33419,7 +33387,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2027-01-02T06:00:57Z",
+   "checked": "2027-01-02T12:00:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -33691,7 +33659,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-02T06:00:57Z",
+   "checked": "2027-01-02T12:00:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34285,7 +34253,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-02T06:00:57Z",
+   "checked": "2027-01-02T12:00:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34646,7 +34614,7 @@
     "geopolitics"
    ],
    "relevant": true,
-   "checked": "2027-01-02T06:00:57Z",
+   "checked": "2027-01-02T12:00:58Z",
    "check_how": "url",
    "check_error": null
   },
@@ -34744,7 +34712,7 @@
     "policy"
    ],
    "relevant": true,
-   "checked": "2027-01-02T06:00:57Z",
+   "checked": "2027-01-02T12:00:58Z",
    "check_how": "url",
    "check_error": null
   },
